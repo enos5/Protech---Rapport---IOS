@@ -43,30 +43,11 @@ struct InterfaceFuncInvoker0
 		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
 	}
 };
-template <typename R, typename T1, typename T2>
-struct InterfaceFuncInvoker2
-{
-	typedef R (*Func)(void*, T1, T2, const RuntimeMethod*);
 
-	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2)
-	{
-		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
-		return ((Func)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
-	}
-};
-
-// System.Action`1<UnityEngine.UIElements.BaseVisualElementPanel>
-struct Action_1_tF0C1AFCCE9CE63382F43540DC0DA04A8939A8A53;
 // System.Action`1<UnityEngine.Font>
 struct Action_1_tD91E4D0ED3C2E385D3BDD4B3EA48B5F99D39F1DC;
-// System.Action`1<UnityEngine.UIElements.IPanel>
-struct Action_1_tE55F8AC1EEC45D0C976E56B2950D65EC814C06E6;
-// System.Action`1<UnityEngine.Material>
-struct Action_1_t996DFD52B4BDA6CBE8058C13167C4D2B8C612CAA;
 // System.Action`1<UnityEngine.UIElements.MeshGenerationContext>
 struct Action_1_t3DC3411926243F1DB9C330F8E105B904E38C1A0B;
-// System.Action`1<UnityEngine.UIElements.Panel>
-struct Action_1_tEFD4B3570567C07AE1CC4A2D290987F4347F2F01;
 // UnityEngine.UIElements.UIR.BasicNode`1<UnityEngine.UIElements.UIR.TextureEntry>
 struct BasicNode_1_t7B4D545DCD6949B2E1C85D63DF038E44602F7DDB;
 // System.Collections.Generic.Dictionary`2<System.Int32,System.Globalization.CultureInfo>
@@ -117,8 +98,6 @@ struct Func_2_tCCD9285ED7257102C8EE45B514FB667F28CFDE59;
 struct Func_2_tFD36EA818BBCBD1EDE1E1540FC3EF156A6ADCCAD;
 // System.Func`2<UnityEngine.UIElements.StyleSelectorPart,System.String>
 struct Func_2_tFA25374333A94339FCFCCF26E23AE7046335A359;
-// System.Func`2<UnityEngine.Vector2,UnityEngine.Vector2>
-struct Func_2_t33ED521BE3A7E943FA8D764514952EDF1AF1C0FA;
 // System.Collections.Generic.HashSet`1<System.Int32>
 struct HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2;
 // System.Collections.Generic.HashSet`1<System.UInt32>
@@ -363,12 +342,8 @@ struct ImportStructU5BU5D_t42D231FD5BB4B620965D7BED87D56D531B4C7AE9;
 struct ResolveContextU5BU5D_tA44F71F5EFF2CE305C748D326687E840F314B3FB;
 // UnityEngine.UIElements.TextureRegistry/TextureInfo[]
 struct TextureInfoU5BU5D_t0571178EAC2A0DE9A1F27F2C00A9301E04AAFB83;
-// System.Action
-struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
 // System.ArgumentOutOfRangeException
 struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F;
-// UnityEngine.UIElements.AtlasBase
-struct AtlasBase_t196C45243F41C19DC6258965057BBAA150D278BC;
 // UnityEngine.UIElements.Background
 struct Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8;
 // UnityEngine.UIElements.BaseVisualElementPanel
@@ -379,8 +354,6 @@ struct BaselineFunction_t13AFADEF52F63320B2159C237635948AEB801679;
 struct Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B;
 // System.Globalization.CompareInfo
 struct CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57;
-// UnityEngine.UIElements.ContextualMenuManager
-struct ContextualMenuManager_tEE3B1F33FFFD180705467CA625AEBA0F5D63154B;
 // System.CultureAwareComparer
 struct CultureAwareComparer_t5822A6535A6EB4C448D1B7736067D1188BAEE8CD;
 // System.Globalization.CultureData
@@ -393,56 +366,36 @@ struct Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82;
 struct DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A;
 // System.DelegateData
 struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
-// UnityEngine.UIElements.DynamicAtlasSettings
-struct DynamicAtlasSettings_t183239B7B0968331CEA91684F0942D3189C50DC5;
-// UnityEngine.UIElements.ElementUnderPointer
-struct ElementUnderPointer_tB43AD64F79C6F06829D8B90318AF1A6BBE9C1904;
 // System.Enum
 struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2;
 // UnityEngine.UIElements.EventCallbackRegistry
 struct EventCallbackRegistry_tE18297C3F7E535BD82EDA83EC6D6DAA386226B85;
-// UnityEngine.UIElements.EventDispatcher
-struct EventDispatcher_t9BC38CC96E93EAD1D818EE751260FE4687B0D398;
 // UnityEngine.UIElements.StyleSheets.Syntax.Expression
 struct Expression_tCF765985229BD440260CA349B7CCD263AEF4A7C6;
-// UnityEngine.UIElements.FocusController
-struct FocusController_t5D2E45F2CCBE3B7082DE4088EE03C2E8F736011A;
 // UnityEngine.Font
 struct Font_tC95270EA3198038970422D78B74A7F2E218A96B6;
 // UnityEngine.TextCore.Text.FontAsset
 struct FontAsset_t61A6446D934E582651044E33D250EA8D306AB958;
+// UnityEngine.UIElements.FontDefinition
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C;
 // UnityEngine.TextCore.Text.FontFeatureTable
 struct FontFeatureTable_t992E0493CD7E9D7834DF204E0198237F0D25B3B7;
-// UnityEngine.GameObject
-struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
-// UnityEngine.UIElements.GetViewDataDictionary
-struct GetViewDataDictionary_tF745E6CC7E18A67630A2B294F0BBFB27C6E57638;
-// UnityEngine.UIElements.HierarchyEvent
-struct HierarchyEvent_tB23E4347BC47656A014CA104A5B1DDC172A2A705;
-// UnityEngine.UIElements.ICursorManager
-struct ICursorManager_t78B026DED2559C62810B21C54C5F882457073A8B;
 // System.Collections.IDictionary
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
 // System.IFormatProvider
 struct IFormatProvider_tC202922D43BFF3525109ABF3FB79625F5646AB52;
-// UnityEngine.UIElements.IMGUIContainer
-struct IMGUIContainer_t2BB1312DCDFA8AC98E9ADA9EA696F2328A598A26;
 // UnityEngine.UIElements.IPanel
 struct IPanel_tAD0F3807B6DE2ECA557380E7DB5F3A179BE5A7A5;
 // UnityEngine.UIElements.IResolvedStyle
 struct IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89;
 // UnityEngine.UIElements.IStyle
 struct IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7;
-// UnityEngine.UIElements.IStylePropertyAnimationSystem
-struct IStylePropertyAnimationSystem_t120D77C8BFB230CA7DBF45D3FB1F5AFBA0504DE2;
 // UnityEngine.UIElements.IStylePropertyAnimations
 struct IStylePropertyAnimations_tB90A36DDFC6923EE285E54A51D9B78316CE06764;
 // UnityEngine.UIElements.ITextHandle
 struct ITextHandle_tE073838D8ECC8553222F256E181F96527EC273E4;
 // UnityEngine.UIElements.InlineStyleAccess
 struct InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165;
-// UnityEngine.UIElements.LoadResourceFunction
-struct LoadResourceFunction_tA999A2DDCB9CDCF68E4274A58336A39ABB7AF850;
 // UnityEngine.Material
 struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
 // UnityEngine.Yoga.MeasureFunction
@@ -459,8 +412,6 @@ struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
 struct OrdinalCaseSensitiveComparer_t581CA7CB51DCF00B6012A697A4B4B3067144521A;
 // System.OrdinalIgnoreCaseComparer
 struct OrdinalIgnoreCaseComparer_t8BAE11990A4C855D3BCBBFB42F4EF8D45088FBB0;
-// UnityEngine.UIElements.PanelSettings
-struct PanelSettings_t0621207D5DD3BB89DB587440E8F9E07234283DEC;
 // UnityEngine.UIElements.PanelTextSettings
 struct PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25;
 // System.Text.RegularExpressions.Regex
@@ -469,22 +420,14 @@ struct Regex_tE773142C2BE45C5D362B0F815AFF831707A51772;
 struct RenderChainCommand_t4F70E36AF4BC3645C8F9C822B7A3ACE9CB815727;
 // UnityEngine.RenderTexture
 struct RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27;
-// UnityEngine.UIElements.RepaintData
-struct RepaintData_t90534752135661579EC254884F550545D001B5EA;
 // UnityEngine.UIElements.Rotate
 struct Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7;
-// UnityEngine.UIElements.RuntimePanel
-struct RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346;
 // System.Runtime.Serialization.SafeSerializationManager
 struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
-// UnityEngine.UIElements.SavePersistentViewData
-struct SavePersistentViewData_tFE77B8450170D95B16B3017D62F81F2139D4F716;
 // UnityEngine.UIElements.Scale
 struct Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7;
 // UnityEngine.ScriptableObject
 struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
-// UnityEngine.Shader
-struct Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692;
 // UnityEngine.Sprite
 struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99;
 // UnityEngine.TextCore.Text.SpriteAsset
@@ -539,14 +482,8 @@ struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
 struct TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B;
 // UnityEngine.UIElements.ThemeStyleSheet
 struct ThemeStyleSheet_t770F966C0D561FCCB90D490215FCE8B01B709553;
-// UnityEngine.UIElements.TimeMsFunction
-struct TimeMsFunction_t1893856976EB95CF5608ACC3642AD8B79994CA2B;
-// UnityEngine.UIElements.TimerEventScheduler
-struct TimerEventScheduler_tAF33EE8B1C54425235E4893B0C5088629FBE7862;
 // UnityEngine.UIElements.Translate
 struct Translate_t494F6E802F8A640D67819C9D26BE62DED1218A8E;
-// UnityEngine.UIElements.UIDocumentList
-struct UIDocumentList_tA2A8305DE916298E4C586EC8235085560914E7C3;
 // UnityEngine.TextCore.Text.UnicodeLineBreakingRules
 struct UnicodeLineBreakingRules_t80BE36F5E16AE48FE7B6DE1C91D36B1142B4EC0E;
 // UnityEngine.UIElements.VectorImage
@@ -555,8 +492,6 @@ struct VectorImage_t7BD8CE948377FFE95FCA0C48014ACDFC13B8F8FC;
 struct VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115;
 // UnityEngine.UIElements.VisualTreeAsset
 struct VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB;
-// UnityEngine.UIElements.VisualTreeUpdater
-struct VisualTreeUpdater_tFDE7D9F9A146A26B2ED69565B7BD142B416AB9C9;
 // System.Void
 struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
 // System.WeakReference
@@ -569,8 +504,6 @@ struct YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA;
 struct U3CU3Ec_t93D1A1A39288C3945FC44D03D7B269DE34D23B56;
 // UnityEngine.Font/FontTextureRebuildCallback
 struct FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1;
-// UnityEngine.UIElements.PanelSettings/RuntimePanelAccess
-struct RuntimePanelAccess_t88FC30C79AE159279E2BB55A190D2E69259B7482;
 // UnityEngine.UIElements.StyleComplexSelector/<>c
 struct U3CU3Ec_tDA559FC773D2264A94A17FCFE12C229758632850;
 // UnityEngine.UIElements.StyleSheets.StylePropertyReader/GetCursorIdFunction
@@ -584,7 +517,6 @@ struct TypeData_t01D670B4E71B5571B38C7412B1E652A47D6AF66A;
 
 IL2CPP_EXTERN_C RuntimeClass* Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* Assert_tDC16963451AC4364803739B73A4477ADCB365863_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ComputedTransitionPropertyU5BU5D_t25B9E78F5276CDA297C8215C316452CAB8219E82_il2cpp_TypeInfo_var;
@@ -606,7 +538,6 @@ IL2CPP_EXTERN_C RuntimeClass* Func_2_tFA25374333A94339FCFCCF26E23AE7046335A359_i
 IL2CPP_EXTERN_C RuntimeClass* IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IStylePropertyAnimations_tB90A36DDFC6923EE285E54A51D9B78316CE06764_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* ITextHandle_tE073838D8ECC8553222F256E181F96527EC273E4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Il2CppComObject_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* InitialStyle_tB45723AD8BBFFB1A576F025D76BB814D983B19FF_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165_il2cpp_TypeInfo_var;
@@ -628,7 +559,6 @@ IL2CPP_EXTERN_C RuntimeClass* PanelTextSettings_tB4960351E6865BC34421430949C4CA6
 IL2CPP_EXTERN_C RuntimeClass* Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Shaders_t84A2F64B101E87AC42866AA74DC014837843389D_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99_il2cpp_TypeInfo_var;
@@ -644,6 +574,7 @@ IL2CPP_EXTERN_C RuntimeClass* StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F049
 IL2CPP_EXTERN_C RuntimeClass* StyleComplexSelector_tE46C29F65FDBA48D3152781187401C8B55B7D8AD_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* StyleKeyword_t2812E72266C15CBA8927586972DC2FD27B10E705_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_il2cpp_TypeInfo_var;
@@ -669,7 +600,6 @@ IL2CPP_EXTERN_C RuntimeClass* TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2
 IL2CPP_EXTERN_C RuntimeClass* TextGenerationSettings_t3E75DB1D14DF53934AF76C9ACB1CD94A344A92A2_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* TextGeneratorUtilities_tAD0F329B1A5C7CC27CF63086C11FE092B43FED53_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B_il2cpp_TypeInfo_var;
@@ -691,6 +621,7 @@ IL2CPP_EXTERN_C RuntimeField* InlineRule_t33A25EE06BCFCD5561E60223DF8544C8EF644C
 IL2CPP_EXTERN_C RuntimeField* ResolveContext_tEF37DBA22D641E4FE1568C5EBE1605A98D86C992____sheet_0_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B____m_Value_0_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610____m_Value_0_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* StyleVariable_t5D4DEC936102A13961F4F2C6214B83D6CDC56269____sheet_1_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5____m_CurrentGenerationSettings_4_FieldInfo_var;
 IL2CPP_EXTERN_C RuntimeField* TextureInfo_t581C305A0444F786E0E7405054714685BE3A5A5B____texture_0_FieldInfo_var;
@@ -747,7 +678,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralB6EC324CECDA4F5EFE8BDB0781C279DFADEC6B75
 IL2CPP_EXTERN_C String_t* _stringLiteralB71620C733E44991BE845B6E0C4D9177EE70446D;
 IL2CPP_EXTERN_C String_t* _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2;
 IL2CPP_EXTERN_C String_t* _stringLiteralBBEDB9DC254528B25B178CAE11A4637AF34D2036;
-IL2CPP_EXTERN_C String_t* _stringLiteralCB7D3AC16B76BA409DDD86D8333087AA56BED0F5;
 IL2CPP_EXTERN_C String_t* _stringLiteralCC2E1BA4F9F2F93ECDA07A8BE9F28DE602D58F75;
 IL2CPP_EXTERN_C String_t* _stringLiteralCEE4BEC9969079A1DA2F65E0F044E4FF1AF5EEAE;
 IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
@@ -761,7 +691,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralED800A4E669837FC3F654BBC8A992AAE6E79DEA7
 IL2CPP_EXTERN_C String_t* _stringLiteralF152B296BCB34070EE69020F0A59C611E4BBA10F;
 IL2CPP_EXTERN_C String_t* _stringLiteralF5B39063A519F09357D03E2CC5A61560903D499C;
 IL2CPP_EXTERN_C String_t* _stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B;
-IL2CPP_EXTERN_C const RuntimeMethod* Assert_IsNotNull_TisFont_tC95270EA3198038970422D78B74A7F2E218A96B6_m23D40EA79151C942667AB85F5F1D441CF9D4896C_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* ComputedTransitionUtils_GetWrappingTransitionData_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_m233E74800F72E0878F26BE044511E7B8FA490E84_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* ComputedTransitionUtils_GetWrappingTransitionData_TisTimeValue_t45AE43B219493F9459363F32C79E8986B5F82E0E_m6CD7BED6CF04DF81F36422F080DAB7F37132103E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_mA0377D6C184256EB1E81773FA901F280599B0488_RuntimeMethod_var;
@@ -802,9 +731,11 @@ IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisAlign_t2
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisDisplayStyle_t87BEDA2F78F764785ED41FC5E622ECB0091B2459_m81683517B098B03D83815E08D546A78DEDA6E9CA_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisFlexDirection_t0B086E97C9B1B8F1D94B51CBEAE6564B2A7C15DC_m210A3FAC249DBC48CD26DE484AB6407E0532839D_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisFontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_m1D04A56DF36477C874150806480BAA9EA75AE1FE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisJustify_t91B96D47B47940372289EFCB244DDB5F1F7BD057_m04E9BCD81AE9AC648E6D4CE09E81C89CEED90DE9_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisOverflowInternal_t6A74561363466CCB7905A65D3E5E24887AE0F11F_m63A24938CC393D78AFD9B3CEA13E63D073B63DCA_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisPosition_t066B59B8657DAFCFBEDDAE8CBCE96E88796E1319_mB698877AE649EE38D027D206970FD4C5A4B91441_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisTextAnchor_tA46E794186AC1CD0F22888652F589EBF7DFDF830_m6B952E5F8BD3F99DB08C64C526DBE96C9D838CA3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisTextOverflow_tF5F972A9B8C1DF48FD3E878216CE6B4F94B94ADA_m41F2E04E6B2F37C29EE6397D1E7DBA4AF51646A1_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisVisibility_t1AEE2D871B126DD95D6F1D3B36EC92FE0D489F47_mFF5EAF8551BA6425453FD8E9397A92BFA3228412_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisWhiteSpace_t05265AA4B0C087FAE778422383EA36AF84EDCDD2_m144A670D819A439E4FDE1C71194602DF3D07A2B3_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* InlineStyleAccess_SetStyleValue_TisWrap_tDDCA30F27EC4967717380ECCC67C0818EFA8BC53_m220A4B58C7737EC37A16855A66E6EFAB869E8034_RuntimeMethod_var;
@@ -931,6 +862,7 @@ IL2CPP_EXTERN_C const RuntimeType* InlineRule_t33A25EE06BCFCD5561E60223DF8544C8E
 IL2CPP_EXTERN_C const RuntimeType* ResolveContext_tEF37DBA22D641E4FE1568C5EBE1605A98D86C992_0_0_0_var;
 IL2CPP_EXTERN_C const RuntimeType* StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_0_0_0_var;
 IL2CPP_EXTERN_C const RuntimeType* StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var;
 IL2CPP_EXTERN_C const RuntimeType* StyleVariable_t5D4DEC936102A13961F4F2C6214B83D6CDC56269_0_0_0_var;
 IL2CPP_EXTERN_C const RuntimeType* TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5_0_0_0_var;
 IL2CPP_EXTERN_C const RuntimeType* TextureInfo_t581C305A0444F786E0E7405054714685BE3A5A5B_0_0_0_var;
@@ -954,6 +886,11 @@ struct Delegate_t_marshaled_com;
 struct Delegate_t_marshaled_pinvoke;
 struct Exception_t_marshaled_com;
 struct Exception_t_marshaled_pinvoke;
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C;;
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_com;
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_com;;
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_pinvoke;
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_pinvoke;;
 struct Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7;;
 struct Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_com;
 struct Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_com;;
@@ -1661,11 +1598,6 @@ struct TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09  : public RuntimeObjec
 	bool ___isDirty_16;
 };
 
-// UnityEngine.UIElements.TextUtilities
-struct TextUtilities_tC52E9C85AEB33F87F8A1354213478686A9534F84  : public RuntimeObject
-{
-};
-
 // UnityEngine.UIElements.TextureRegistry
 struct TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B  : public RuntimeObject
 {
@@ -1926,31 +1858,6 @@ struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
 // Native definition for COM marshalling of System.Enum
 struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
 {
-};
-
-// UnityEngine.EventInterests
-struct EventInterests_tF375F3296A6689BC4B016F237123DB5457515EC8 
-{
-	// System.Boolean UnityEngine.EventInterests::<wantsMouseMove>k__BackingField
-	bool ___U3CwantsMouseMoveU3Ek__BackingField_0;
-	// System.Boolean UnityEngine.EventInterests::<wantsMouseEnterLeaveWindow>k__BackingField
-	bool ___U3CwantsMouseEnterLeaveWindowU3Ek__BackingField_1;
-	// System.Boolean UnityEngine.EventInterests::<wantsLessLayoutEvents>k__BackingField
-	bool ___U3CwantsLessLayoutEventsU3Ek__BackingField_2;
-};
-// Native definition for P/Invoke marshalling of UnityEngine.EventInterests
-struct EventInterests_tF375F3296A6689BC4B016F237123DB5457515EC8_marshaled_pinvoke
-{
-	int32_t ___U3CwantsMouseMoveU3Ek__BackingField_0;
-	int32_t ___U3CwantsMouseEnterLeaveWindowU3Ek__BackingField_1;
-	int32_t ___U3CwantsLessLayoutEventsU3Ek__BackingField_2;
-};
-// Native definition for COM marshalling of UnityEngine.EventInterests
-struct EventInterests_tF375F3296A6689BC4B016F237123DB5457515EC8_marshaled_com
-{
-	int32_t ___U3CwantsMouseMoveU3Ek__BackingField_0;
-	int32_t ___U3CwantsMouseEnterLeaveWindowU3Ek__BackingField_1;
-	int32_t ___U3CwantsLessLayoutEventsU3Ek__BackingField_2;
 };
 
 // UnityEngine.TextCore.FaceInfo
@@ -2342,15 +2249,6 @@ struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7
 	float ___y_1;
 };
 
-// UnityEngine.Vector2Int
-struct Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A 
-{
-	// System.Int32 UnityEngine.Vector2Int::m_X
-	int32_t ___m_X_0;
-	// System.Int32 UnityEngine.Vector2Int::m_Y
-	int32_t ___m_Y_1;
-};
-
 // UnityEngine.Vector3
 struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
 {
@@ -2512,13 +2410,6 @@ struct Align_t293AAB5F8D4239F304F48DA84CAAB4071C78902C
 	int32_t ___value___2;
 };
 
-// Unity.Collections.Allocator
-struct Allocator_t996642592271AAD9EE688F142741D512C07B5824 
-{
-	// System.Int32 Unity.Collections.Allocator::value__
-	int32_t ___value___2;
-};
-
 // UnityEngine.UIElements.AngleUnit
 struct AngleUnit_tBF6F2F35C63DB0F3F4AD8C279B515D1FED86B59F 
 {
@@ -2604,13 +2495,6 @@ struct ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C_marshaled_com
 	int64_t ___matchingRulesHash_8;
 	float ___dpiScaling_9;
 	ComputedTransitionProperty_tD8E4D8EB5DD69E063944F27A48D9263F4F1354E1_marshaled_com* ___computedTransitions_10;
-};
-
-// UnityEngine.UIElements.ContextType
-struct ContextType_t50FAC10DB1D4E29B37E532DED9CAA804FC4E59A0 
-{
-	// System.Int32 UnityEngine.UIElements.ContextType::value__
-	int32_t ___value___2;
 };
 
 // UnityEngine.UIElements.Cursor
@@ -2873,6 +2757,13 @@ struct Int32Enum_tCBAC8BA2BFF3A845FA599F303093BBBA374B6F0C
 	int32_t ___value___2;
 };
 
+// UnityEngine.UIElements.Justify
+struct Justify_t91B96D47B47940372289EFCB244DDB5F1F7BD057 
+{
+	// System.Int32 UnityEngine.UIElements.Justify::value__
+	int32_t ___value___2;
+};
+
 // UnityEngine.UIElements.LengthUnit
 struct LengthUnit_t746199A94302055274F284E176E01D38EE8A669A 
 {
@@ -2928,45 +2819,6 @@ struct OwnedState_t0957CA36E21DE8A443B616EBE83B25CCCA70B5A4
 {
 	// System.Byte UnityEngine.UIElements.UIR.OwnedState::value__
 	uint8_t ___value___2;
-};
-
-// UnityEngine.UIElements.PanelClearSettings
-struct PanelClearSettings_tA3D8EE9A4864781CE3E5FED5225C6FB37ED66EE7 
-{
-	// System.Boolean UnityEngine.UIElements.PanelClearSettings::clearDepthStencil
-	bool ___clearDepthStencil_0;
-	// System.Boolean UnityEngine.UIElements.PanelClearSettings::clearColor
-	bool ___clearColor_1;
-	// UnityEngine.Color UnityEngine.UIElements.PanelClearSettings::color
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color_2;
-};
-// Native definition for P/Invoke marshalling of UnityEngine.UIElements.PanelClearSettings
-struct PanelClearSettings_tA3D8EE9A4864781CE3E5FED5225C6FB37ED66EE7_marshaled_pinvoke
-{
-	int32_t ___clearDepthStencil_0;
-	int32_t ___clearColor_1;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color_2;
-};
-// Native definition for COM marshalling of UnityEngine.UIElements.PanelClearSettings
-struct PanelClearSettings_tA3D8EE9A4864781CE3E5FED5225C6FB37ED66EE7_marshaled_com
-{
-	int32_t ___clearDepthStencil_0;
-	int32_t ___clearColor_1;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color_2;
-};
-
-// UnityEngine.UIElements.PanelScaleMode
-struct PanelScaleMode_t3E197E96ADB48A57291EB6A97ECA17277A72B16F 
-{
-	// System.Int32 UnityEngine.UIElements.PanelScaleMode::value__
-	int32_t ___value___2;
-};
-
-// UnityEngine.UIElements.PanelScreenMatchMode
-struct PanelScreenMatchMode_t55EF21EB86F03FC7E17800DD95CBED44B23C6F70 
-{
-	// System.Int32 UnityEngine.UIElements.PanelScreenMatchMode::value__
-	int32_t ___value___2;
 };
 
 // UnityEngine.UIElements.PickingMode
@@ -3162,23 +3014,6 @@ struct TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5_marshaled_com
 	int32_t ___isDirty_8;
 };
 
-// UnityEngine.UIElements.UIR.TextCoreSettings
-struct TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115 
-{
-	// UnityEngine.Color UnityEngine.UIElements.UIR.TextCoreSettings::faceColor
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___faceColor_0;
-	// UnityEngine.Color UnityEngine.UIElements.UIR.TextCoreSettings::outlineColor
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___outlineColor_1;
-	// System.Single UnityEngine.UIElements.UIR.TextCoreSettings::outlineWidth
-	float ___outlineWidth_2;
-	// UnityEngine.Color UnityEngine.UIElements.UIR.TextCoreSettings::underlayColor
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___underlayColor_3;
-	// UnityEngine.Vector2 UnityEngine.UIElements.UIR.TextCoreSettings::underlayOffset
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___underlayOffset_4;
-	// System.Single UnityEngine.UIElements.UIR.TextCoreSettings::underlaySoftness
-	float ___underlaySoftness_5;
-};
-
 // UnityEngine.TextCore.Text.TextElementType
 struct TextElementType_tEBCF09EEF888E8B1F62D3DD66AF21890D12545EB 
 {
@@ -3317,6 +3152,13 @@ struct YogaFlexDirection_t2B82EB0C50F214529ADADBB7F0924CD2AF035FF0
 	int32_t ___value___2;
 };
 
+// UnityEngine.Yoga.YogaJustify
+struct YogaJustify_t88CB1119A9E3AE4FB4AA9837472E0DC1C8400E93 
+{
+	// System.Int32 UnityEngine.Yoga.YogaJustify::value__
+	int32_t ___value___2;
+};
+
 // UnityEngine.Yoga.YogaNode
 struct YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA  : public RuntimeObject
 {
@@ -3392,29 +3234,11 @@ struct Result_t42BB8D38B4EB21132ACD5E02F101485AAA287D38
 	int32_t ___value___2;
 };
 
-// UnityEngine.UIElements.VisualElement/MeasureMode
-struct MeasureMode_t35F26AA967A10198AA0924BD26D23DA0D999BE53 
-{
-	// System.Int32 UnityEngine.UIElements.VisualElement/MeasureMode::value__
-	int32_t ___value___2;
-};
-
 // UnityEngine.UIElements.VisualElement/RenderTargetMode
 struct RenderTargetMode_tAE75E29BB61A64BDE7646D5CBD353B64BCFA9F3A 
 {
 	// System.Int32 UnityEngine.UIElements.VisualElement/RenderTargetMode::value__
 	int32_t ___value___2;
-};
-
-// Unity.Collections.NativeArray`1<UnityEngine.UIElements.TextVertex>
-struct NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 
-{
-	// System.Void* Unity.Collections.NativeArray`1::m_Buffer
-	void* ___m_Buffer_0;
-	// System.Int32 Unity.Collections.NativeArray`1::m_Length
-	int32_t ___m_Length_1;
-	// Unity.Collections.Allocator Unity.Collections.NativeArray`1::m_AllocatorLabel
-	int32_t ___m_AllocatorLabel_2;
 };
 
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Align>
@@ -3462,6 +3286,15 @@ struct StyleEnum_1_t3DD2EBD4E359AFE77C2974ECAA1DEE50E0FACEDC
 	int32_t ___m_Keyword_1;
 };
 
+// UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Justify>
+struct StyleEnum_1_t34BA4FFF165BCD81079E00E954FA752C1047ABBF 
+{
+	// T UnityEngine.UIElements.StyleEnum`1::m_Value
+	int32_t ___m_Value_0;
+	// UnityEngine.UIElements.StyleKeyword UnityEngine.UIElements.StyleEnum`1::m_Keyword
+	int32_t ___m_Keyword_1;
+};
+
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Overflow>
 struct StyleEnum_1_tFD98CA17238874382648721187F3EECC7595961E 
 {
@@ -3491,6 +3324,15 @@ struct StyleEnum_1_tDDEAB09F1AAFEA72821D32D702E5349040FF46D9
 
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.TextAnchor>
 struct StyleEnum_1_t2F8C00EB33835C80CE2797790C7B05012C4B545D 
+{
+	// T UnityEngine.UIElements.StyleEnum`1::m_Value
+	int32_t ___m_Value_0;
+	// UnityEngine.UIElements.StyleKeyword UnityEngine.UIElements.StyleEnum`1::m_Keyword
+	int32_t ___m_Keyword_1;
+};
+
+// UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.TextOverflow>
+struct StyleEnum_1_t614F8C724C9170A5F65DB65E806EBC7B9865E77A 
 {
 	// T UnityEngine.UIElements.StyleEnum`1::m_Value
 	int32_t ___m_Value_0;
@@ -3545,45 +3387,6 @@ struct BMPAlloc_t29DA9D09157B8BAD2D5643711A53A5F11D216D30
 	uint8_t ___bitIndex_3;
 	// UnityEngine.UIElements.UIR.OwnedState UnityEngine.UIElements.UIR.BMPAlloc::ownedState
 	uint8_t ___ownedState_4;
-};
-
-// UnityEngine.UIElements.BaseVisualElementPanel
-struct BaseVisualElementPanel_tE3811F3D1474B72CB6CD5BCEECFF5B5CBEC1E303  : public RuntimeObject
-{
-	// System.Action`1<UnityEngine.UIElements.BaseVisualElementPanel> UnityEngine.UIElements.BaseVisualElementPanel::panelDisposed
-	Action_1_tF0C1AFCCE9CE63382F43540DC0DA04A8939A8A53* ___panelDisposed_0;
-	// System.Single UnityEngine.UIElements.BaseVisualElementPanel::m_Scale
-	float ___m_Scale_1;
-	// UnityEngine.Yoga.YogaConfig UnityEngine.UIElements.BaseVisualElementPanel::yogaConfig
-	YogaConfig_tE8B56F99460C291C1F7F46DBD8BAC9F0B653A345* ___yogaConfig_2;
-	// System.Single UnityEngine.UIElements.BaseVisualElementPanel::m_PixelsPerPoint
-	float ___m_PixelsPerPoint_3;
-	// UnityEngine.UIElements.PanelClearSettings UnityEngine.UIElements.BaseVisualElementPanel::<clearSettings>k__BackingField
-	PanelClearSettings_tA3D8EE9A4864781CE3E5FED5225C6FB37ED66EE7 ___U3CclearSettingsU3Ek__BackingField_4;
-	// System.Boolean UnityEngine.UIElements.BaseVisualElementPanel::<duringLayoutPhase>k__BackingField
-	bool ___U3CduringLayoutPhaseU3Ek__BackingField_5;
-	// UnityEngine.UIElements.RepaintData UnityEngine.UIElements.BaseVisualElementPanel::<repaintData>k__BackingField
-	RepaintData_t90534752135661579EC254884F550545D001B5EA* ___U3CrepaintDataU3Ek__BackingField_6;
-	// UnityEngine.UIElements.ICursorManager UnityEngine.UIElements.BaseVisualElementPanel::<cursorManager>k__BackingField
-	RuntimeObject* ___U3CcursorManagerU3Ek__BackingField_7;
-	// UnityEngine.UIElements.ContextualMenuManager UnityEngine.UIElements.BaseVisualElementPanel::<contextualMenuManager>k__BackingField
-	ContextualMenuManager_tEE3B1F33FFFD180705467CA625AEBA0F5D63154B* ___U3CcontextualMenuManagerU3Ek__BackingField_8;
-	// System.Boolean UnityEngine.UIElements.BaseVisualElementPanel::<disposed>k__BackingField
-	bool ___U3CdisposedU3Ek__BackingField_9;
-	// UnityEngine.UIElements.ElementUnderPointer UnityEngine.UIElements.BaseVisualElementPanel::m_TopElementUnderPointers
-	ElementUnderPointer_tB43AD64F79C6F06829D8B90318AF1A6BBE9C1904* ___m_TopElementUnderPointers_10;
-	// System.Action UnityEngine.UIElements.BaseVisualElementPanel::standardShaderChanged
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___standardShaderChanged_11;
-	// System.Action UnityEngine.UIElements.BaseVisualElementPanel::standardWorldSpaceShaderChanged
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___standardWorldSpaceShaderChanged_12;
-	// System.Action UnityEngine.UIElements.BaseVisualElementPanel::atlasChanged
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___atlasChanged_13;
-	// System.Action`1<UnityEngine.Material> UnityEngine.UIElements.BaseVisualElementPanel::updateMaterial
-	Action_1_t996DFD52B4BDA6CBE8058C13167C4D2B8C612CAA* ___updateMaterial_14;
-	// UnityEngine.UIElements.HierarchyEvent UnityEngine.UIElements.BaseVisualElementPanel::hierarchyChanged
-	HierarchyEvent_tB23E4347BC47656A014CA104A5B1DDC172A2A705* ___hierarchyChanged_15;
-	// System.Action`1<UnityEngine.UIElements.IPanel> UnityEngine.UIElements.BaseVisualElementPanel::beforeUpdate
-	Action_1_tE55F8AC1EEC45D0C976E56B2950D65EC814C06E6* ___beforeUpdate_16;
 };
 
 // UnityEngine.UIElements.ComputedTransitionProperty
@@ -3873,6 +3676,27 @@ struct StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841
 	float ___m_Value_0;
 	// UnityEngine.UIElements.StyleKeyword UnityEngine.UIElements.StyleFloat::m_Keyword
 	int32_t ___m_Keyword_1;
+};
+
+// UnityEngine.UIElements.StyleFontDefinition
+struct StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 
+{
+	// UnityEngine.UIElements.StyleKeyword UnityEngine.UIElements.StyleFontDefinition::m_Keyword
+	int32_t ___m_Keyword_0;
+	// UnityEngine.UIElements.FontDefinition UnityEngine.UIElements.StyleFontDefinition::m_Value
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___m_Value_1;
+};
+// Native definition for P/Invoke marshalling of UnityEngine.UIElements.StyleFontDefinition
+struct StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_pinvoke
+{
+	int32_t ___m_Keyword_0;
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_pinvoke ___m_Value_1;
+};
+// Native definition for COM marshalling of UnityEngine.UIElements.StyleFontDefinition
+struct StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_com
+{
+	int32_t ___m_Keyword_0;
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_com ___m_Value_1;
 };
 
 // UnityEngine.UIElements.StyleInt
@@ -4296,59 +4120,6 @@ struct TextGenerationSettings_t3E75DB1D14DF53934AF76C9ACB1CD94A344A92A2  : publi
 	float ___charWidthMaxAdj_44;
 };
 
-// UnityEngine.UIElements.TextNativeSettings
-struct TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 
-{
-	// System.String UnityEngine.UIElements.TextNativeSettings::text
-	String_t* ___text_0;
-	// UnityEngine.Font UnityEngine.UIElements.TextNativeSettings::font
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___font_1;
-	// System.Int32 UnityEngine.UIElements.TextNativeSettings::size
-	int32_t ___size_2;
-	// System.Single UnityEngine.UIElements.TextNativeSettings::scaling
-	float ___scaling_3;
-	// UnityEngine.FontStyle UnityEngine.UIElements.TextNativeSettings::style
-	int32_t ___style_4;
-	// UnityEngine.Color UnityEngine.UIElements.TextNativeSettings::color
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color_5;
-	// UnityEngine.TextAnchor UnityEngine.UIElements.TextNativeSettings::anchor
-	int32_t ___anchor_6;
-	// System.Boolean UnityEngine.UIElements.TextNativeSettings::wordWrap
-	bool ___wordWrap_7;
-	// System.Single UnityEngine.UIElements.TextNativeSettings::wordWrapWidth
-	float ___wordWrapWidth_8;
-	// System.Boolean UnityEngine.UIElements.TextNativeSettings::richText
-	bool ___richText_9;
-};
-// Native definition for P/Invoke marshalling of UnityEngine.UIElements.TextNativeSettings
-struct TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062_marshaled_pinvoke
-{
-	char* ___text_0;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___font_1;
-	int32_t ___size_2;
-	float ___scaling_3;
-	int32_t ___style_4;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color_5;
-	int32_t ___anchor_6;
-	int32_t ___wordWrap_7;
-	float ___wordWrapWidth_8;
-	int32_t ___richText_9;
-};
-// Native definition for COM marshalling of UnityEngine.UIElements.TextNativeSettings
-struct TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062_marshaled_com
-{
-	Il2CppChar* ___text_0;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___font_1;
-	int32_t ___size_2;
-	float ___scaling_3;
-	int32_t ___style_4;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color_5;
-	int32_t ___anchor_6;
-	int32_t ___wordWrap_7;
-	float ___wordWrapWidth_8;
-	int32_t ___richText_9;
-};
-
 // UnityEngine.Texture
 struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
@@ -4502,120 +4273,6 @@ struct Expression_tCF765985229BD440260CA349B7CCD263AEF4A7C6  : public RuntimeObj
 	ExpressionU5BU5D_tD46A409FDDFCA9729C58372D8A196785A7816170* ___subExpressions_4;
 	// System.String UnityEngine.UIElements.StyleSheets.Syntax.Expression::keyword
 	String_t* ___keyword_5;
-};
-
-// UnityEngine.UIElements.Panel
-struct Panel_t2B0DCF68A7A5EBC347FAE66F046EA98B53AF1AB9  : public BaseVisualElementPanel_tE3811F3D1474B72CB6CD5BCEECFF5B5CBEC1E303
-{
-	// UnityEngine.UIElements.VisualElement UnityEngine.UIElements.Panel::m_RootContainer
-	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___m_RootContainer_17;
-	// UnityEngine.UIElements.VisualTreeUpdater UnityEngine.UIElements.Panel::m_VisualTreeUpdater
-	VisualTreeUpdater_tFDE7D9F9A146A26B2ED69565B7BD142B416AB9C9* ___m_VisualTreeUpdater_18;
-	// UnityEngine.UIElements.IStylePropertyAnimationSystem UnityEngine.UIElements.Panel::m_StylePropertyAnimationSystem
-	RuntimeObject* ___m_StylePropertyAnimationSystem_19;
-	// System.String UnityEngine.UIElements.Panel::m_PanelName
-	String_t* ___m_PanelName_20;
-	// System.UInt32 UnityEngine.UIElements.Panel::m_Version
-	uint32_t ___m_Version_21;
-	// System.UInt32 UnityEngine.UIElements.Panel::m_RepaintVersion
-	uint32_t ___m_RepaintVersion_22;
-	// System.UInt32 UnityEngine.UIElements.Panel::m_HierarchyVersion
-	uint32_t ___m_HierarchyVersion_23;
-	// Unity.Profiling.ProfilerMarker UnityEngine.UIElements.Panel::m_MarkerBeforeUpdate
-	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerBeforeUpdate_24;
-	// Unity.Profiling.ProfilerMarker UnityEngine.UIElements.Panel::m_MarkerUpdate
-	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerUpdate_25;
-	// Unity.Profiling.ProfilerMarker UnityEngine.UIElements.Panel::m_MarkerLayout
-	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerLayout_26;
-	// Unity.Profiling.ProfilerMarker UnityEngine.UIElements.Panel::m_MarkerBindings
-	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerBindings_27;
-	// Unity.Profiling.ProfilerMarker UnityEngine.UIElements.Panel::m_MarkerAnimations
-	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_MarkerAnimations_28;
-	// UnityEngine.UIElements.EventDispatcher UnityEngine.UIElements.Panel::<dispatcher>k__BackingField
-	EventDispatcher_t9BC38CC96E93EAD1D818EE751260FE4687B0D398* ___U3CdispatcherU3Ek__BackingField_30;
-	// UnityEngine.UIElements.TimerEventScheduler UnityEngine.UIElements.Panel::m_Scheduler
-	TimerEventScheduler_tAF33EE8B1C54425235E4893B0C5088629FBE7862* ___m_Scheduler_31;
-	// UnityEngine.ScriptableObject UnityEngine.UIElements.Panel::<ownerObject>k__BackingField
-	ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* ___U3CownerObjectU3Ek__BackingField_32;
-	// UnityEngine.UIElements.ContextType UnityEngine.UIElements.Panel::<contextType>k__BackingField
-	int32_t ___U3CcontextTypeU3Ek__BackingField_33;
-	// UnityEngine.UIElements.SavePersistentViewData UnityEngine.UIElements.Panel::<saveViewData>k__BackingField
-	SavePersistentViewData_tFE77B8450170D95B16B3017D62F81F2139D4F716* ___U3CsaveViewDataU3Ek__BackingField_34;
-	// UnityEngine.UIElements.GetViewDataDictionary UnityEngine.UIElements.Panel::<getViewDataDictionary>k__BackingField
-	GetViewDataDictionary_tF745E6CC7E18A67630A2B294F0BBFB27C6E57638* ___U3CgetViewDataDictionaryU3Ek__BackingField_35;
-	// UnityEngine.UIElements.FocusController UnityEngine.UIElements.Panel::<focusController>k__BackingField
-	FocusController_t5D2E45F2CCBE3B7082DE4088EE03C2E8F736011A* ___U3CfocusControllerU3Ek__BackingField_36;
-	// UnityEngine.EventInterests UnityEngine.UIElements.Panel::<IMGUIEventInterests>k__BackingField
-	EventInterests_tF375F3296A6689BC4B016F237123DB5457515EC8 ___U3CIMGUIEventInterestsU3Ek__BackingField_37;
-	// System.Int32 UnityEngine.UIElements.Panel::<IMGUIContainersCount>k__BackingField
-	int32_t ___U3CIMGUIContainersCountU3Ek__BackingField_40;
-	// UnityEngine.UIElements.IMGUIContainer UnityEngine.UIElements.Panel::<rootIMGUIContainer>k__BackingField
-	IMGUIContainer_t2BB1312DCDFA8AC98E9ADA9EA696F2328A598A26* ___U3CrootIMGUIContainerU3Ek__BackingField_41;
-	// UnityEngine.Shader UnityEngine.UIElements.Panel::m_StandardShader
-	Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* ___m_StandardShader_42;
-	// UnityEngine.UIElements.AtlasBase UnityEngine.UIElements.Panel::m_Atlas
-	AtlasBase_t196C45243F41C19DC6258965057BBAA150D278BC* ___m_Atlas_43;
-	// System.Boolean UnityEngine.UIElements.Panel::m_ValidatingLayout
-	bool ___m_ValidatingLayout_44;
-};
-
-// UnityEngine.UIElements.PanelSettings
-struct PanelSettings_t0621207D5DD3BB89DB587440E8F9E07234283DEC  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
-{
-	// UnityEngine.UIElements.ThemeStyleSheet UnityEngine.UIElements.PanelSettings::themeUss
-	ThemeStyleSheet_t770F966C0D561FCCB90D490215FCE8B01B709553* ___themeUss_7;
-	// UnityEngine.RenderTexture UnityEngine.UIElements.PanelSettings::m_TargetTexture
-	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___m_TargetTexture_8;
-	// UnityEngine.UIElements.PanelScaleMode UnityEngine.UIElements.PanelSettings::m_ScaleMode
-	int32_t ___m_ScaleMode_9;
-	// System.Single UnityEngine.UIElements.PanelSettings::m_Scale
-	float ___m_Scale_10;
-	// System.Single UnityEngine.UIElements.PanelSettings::m_ReferenceDpi
-	float ___m_ReferenceDpi_12;
-	// System.Single UnityEngine.UIElements.PanelSettings::m_FallbackDpi
-	float ___m_FallbackDpi_13;
-	// UnityEngine.Vector2Int UnityEngine.UIElements.PanelSettings::m_ReferenceResolution
-	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___m_ReferenceResolution_14;
-	// UnityEngine.UIElements.PanelScreenMatchMode UnityEngine.UIElements.PanelSettings::m_ScreenMatchMode
-	int32_t ___m_ScreenMatchMode_15;
-	// System.Single UnityEngine.UIElements.PanelSettings::m_Match
-	float ___m_Match_16;
-	// System.Single UnityEngine.UIElements.PanelSettings::m_SortingOrder
-	float ___m_SortingOrder_17;
-	// System.Int32 UnityEngine.UIElements.PanelSettings::m_TargetDisplay
-	int32_t ___m_TargetDisplay_18;
-	// System.Boolean UnityEngine.UIElements.PanelSettings::m_ClearDepthStencil
-	bool ___m_ClearDepthStencil_19;
-	// System.Boolean UnityEngine.UIElements.PanelSettings::m_ClearColor
-	bool ___m_ClearColor_20;
-	// UnityEngine.Color UnityEngine.UIElements.PanelSettings::m_ColorClearValue
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_ColorClearValue_21;
-	// UnityEngine.UIElements.PanelSettings/RuntimePanelAccess UnityEngine.UIElements.PanelSettings::m_PanelAccess
-	RuntimePanelAccess_t88FC30C79AE159279E2BB55A190D2E69259B7482* ___m_PanelAccess_22;
-	// UnityEngine.UIElements.UIDocumentList UnityEngine.UIElements.PanelSettings::m_AttachedUIDocumentsList
-	UIDocumentList_tA2A8305DE916298E4C586EC8235085560914E7C3* ___m_AttachedUIDocumentsList_23;
-	// UnityEngine.UIElements.DynamicAtlasSettings UnityEngine.UIElements.PanelSettings::m_DynamicAtlasSettings
-	DynamicAtlasSettings_t183239B7B0968331CEA91684F0942D3189C50DC5* ___m_DynamicAtlasSettings_24;
-	// UnityEngine.Shader UnityEngine.UIElements.PanelSettings::m_AtlasBlitShader
-	Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* ___m_AtlasBlitShader_25;
-	// UnityEngine.Shader UnityEngine.UIElements.PanelSettings::m_RuntimeShader
-	Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* ___m_RuntimeShader_26;
-	// UnityEngine.Shader UnityEngine.UIElements.PanelSettings::m_RuntimeWorldShader
-	Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* ___m_RuntimeWorldShader_27;
-	// UnityEngine.UIElements.PanelTextSettings UnityEngine.UIElements.PanelSettings::textSettings
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* ___textSettings_28;
-	// UnityEngine.Rect UnityEngine.UIElements.PanelSettings::m_TargetRect
-	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___m_TargetRect_29;
-	// System.Single UnityEngine.UIElements.PanelSettings::m_ResolvedScale
-	float ___m_ResolvedScale_30;
-	// UnityEngine.UIElements.StyleSheet UnityEngine.UIElements.PanelSettings::m_OldThemeUss
-	StyleSheet_t6FAF43FCDB45BC6BED0522A222FD4C1A9BB10428* ___m_OldThemeUss_31;
-	// System.Int32 UnityEngine.UIElements.PanelSettings::m_EmptyPanelCounter
-	int32_t ___m_EmptyPanelCounter_32;
-	// System.Single UnityEngine.UIElements.PanelSettings::<ScreenDPI>k__BackingField
-	float ___U3CScreenDPIU3Ek__BackingField_33;
-	// System.Func`2<UnityEngine.Vector2,UnityEngine.Vector2> UnityEngine.UIElements.PanelSettings::m_AssignedScreenToPanel
-	Func_2_t33ED521BE3A7E943FA8D764514952EDF1AF1C0FA* ___m_AssignedScreenToPanel_34;
 };
 
 // UnityEngine.UIElements.UIR.RenderChainVEData
@@ -5005,19 +4662,6 @@ struct TextAsset_tB28F1843A877CCA74B89DC4F63EA532618B049B8  : public ScriptableO
 	int32_t ___m_MaterialHashCode_8;
 };
 
-// UnityEngine.UIElements.TextNativeHandle
-struct TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2 
-{
-	// UnityEngine.Vector2 UnityEngine.UIElements.TextNativeHandle::<MeasuredSizes>k__BackingField
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CMeasuredSizesU3Ek__BackingField_0;
-	// UnityEngine.Vector2 UnityEngine.UIElements.TextNativeHandle::<RoundedSizes>k__BackingField
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CRoundedSizesU3Ek__BackingField_1;
-	// Unity.Collections.NativeArray`1<UnityEngine.UIElements.TextVertex> UnityEngine.UIElements.TextNativeHandle::textVertices
-	NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 ___textVertices_2;
-	// System.Int32 UnityEngine.UIElements.TextNativeHandle::m_PreviousTextParamsHash
-	int32_t ___m_PreviousTextParamsHash_3;
-};
-
 // UnityEngine.TextCore.Text.TextSettings
 struct TextSettings_tB7F55685AFFD4A96F714427BCACFD6958E357D64  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
 {
@@ -5226,31 +4870,6 @@ struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F  : 
 {
 	// System.Object System.ArgumentOutOfRangeException::_actualValue
 	RuntimeObject* ____actualValue_19;
-};
-
-// UnityEngine.UIElements.BaseRuntimePanel
-struct BaseRuntimePanel_tEDFA512CC6692082EBBB87E5DC446A88D2E75DC4  : public Panel_t2B0DCF68A7A5EBC347FAE66F046EA98B53AF1AB9
-{
-	// UnityEngine.GameObject UnityEngine.UIElements.BaseRuntimePanel::m_SelectableGameObject
-	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_SelectableGameObject_46;
-	// System.Int32 UnityEngine.UIElements.BaseRuntimePanel::m_RuntimePanelCreationIndex
-	int32_t ___m_RuntimePanelCreationIndex_48;
-	// System.Single UnityEngine.UIElements.BaseRuntimePanel::m_SortingPriority
-	float ___m_SortingPriority_49;
-	// System.Action UnityEngine.UIElements.BaseRuntimePanel::destroyed
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___destroyed_50;
-	// UnityEngine.Shader UnityEngine.UIElements.BaseRuntimePanel::m_StandardWorldSpaceShader
-	Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* ___m_StandardWorldSpaceShader_51;
-	// System.Boolean UnityEngine.UIElements.BaseRuntimePanel::m_DrawToCameras
-	bool ___m_DrawToCameras_52;
-	// UnityEngine.RenderTexture UnityEngine.UIElements.BaseRuntimePanel::targetTexture
-	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___targetTexture_53;
-	// UnityEngine.Matrix4x4 UnityEngine.UIElements.BaseRuntimePanel::panelToWorld
-	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___panelToWorld_54;
-	// System.Int32 UnityEngine.UIElements.BaseRuntimePanel::<targetDisplay>k__BackingField
-	int32_t ___U3CtargetDisplayU3Ek__BackingField_55;
-	// System.Func`2<UnityEngine.Vector2,UnityEngine.Vector2> UnityEngine.UIElements.BaseRuntimePanel::m_ScreenToPanelSpace
-	Func_2_t33ED521BE3A7E943FA8D764514952EDF1AF1C0FA* ___m_ScreenToPanelSpace_57;
 };
 
 // UnityEngine.TextCore.Text.FontAsset
@@ -5539,13 +5158,6 @@ struct InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165  : public Sty
 	InlineRule_t33A25EE06BCFCD5561E60223DF8544C8EF644C30 ___m_InlineRule_16;
 };
 
-// UnityEngine.UIElements.RuntimePanel
-struct RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346  : public BaseRuntimePanel_tEDFA512CC6692082EBBB87E5DC446A88D2E75DC4
-{
-	// UnityEngine.UIElements.PanelSettings UnityEngine.UIElements.RuntimePanel::m_PanelSettings
-	PanelSettings_t0621207D5DD3BB89DB587440E8F9E07234283DEC* ___m_PanelSettings_59;
-};
-
 // System.Collections.Generic.Dictionary`2<System.String,UnityEngine.UIElements.StyleComplexSelector>
 
 // System.Collections.Generic.Dictionary`2<System.String,UnityEngine.UIElements.StyleComplexSelector>
@@ -5832,10 +5444,6 @@ struct TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09_StaticFields
 
 // UnityEngine.TextCore.Text.TextInfo
 
-// UnityEngine.UIElements.TextUtilities
-
-// UnityEngine.UIElements.TextUtilities
-
 // UnityEngine.UIElements.TextureRegistry
 struct TextureRegistry_t888D6D46880722862102416F500D6784DDA46C1B_StaticFields
 {
@@ -6027,17 +5635,6 @@ struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields
 
 // UnityEngine.Mathf
 
-// UnityEngine.Matrix4x4
-struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_StaticFields
-{
-	// UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::zeroMatrix
-	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___zeroMatrix_16;
-	// UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::identityMatrix
-	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___identityMatrix_17;
-};
-
-// UnityEngine.Matrix4x4
-
 // UnityEngine.Quaternion
 struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
 {
@@ -6205,6 +5802,10 @@ struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_StaticFields
 
 // System.Int32Enum
 
+// UnityEngine.UIElements.Justify
+
+// UnityEngine.UIElements.Justify
+
 // UnityEngine.UIElements.LengthUnit
 
 // UnityEngine.UIElements.LengthUnit
@@ -6302,10 +5903,6 @@ struct TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5_StaticFields
 
 // UnityEngine.UIElements.TextCoreHandle
 
-// UnityEngine.UIElements.UIR.TextCoreSettings
-
-// UnityEngine.UIElements.UIR.TextCoreSettings
-
 // UnityEngine.UIElements.TextOverflow
 
 // UnityEngine.UIElements.TextOverflow
@@ -6346,6 +5943,10 @@ struct TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5_StaticFields
 
 // UnityEngine.Yoga.YogaFlexDirection
 
+// UnityEngine.Yoga.YogaJustify
+
+// UnityEngine.Yoga.YogaJustify
+
 // UnityEngine.Yoga.YogaNode
 
 // UnityEngine.Yoga.YogaNode
@@ -6378,14 +5979,6 @@ struct TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5_StaticFields
 
 // UnityEngine.UIElements.StyleVariableResolver/Result
 
-// UnityEngine.UIElements.VisualElement/MeasureMode
-
-// UnityEngine.UIElements.VisualElement/MeasureMode
-
-// Unity.Collections.NativeArray`1<UnityEngine.UIElements.TextVertex>
-
-// Unity.Collections.NativeArray`1<UnityEngine.UIElements.TextVertex>
-
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Align>
 
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Align>
@@ -6406,6 +5999,10 @@ struct TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5_StaticFields
 
 // UnityEngine.UIElements.StyleEnum`1<System.Int32Enum>
 
+// UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Justify>
+
+// UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Justify>
+
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Overflow>
 
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Overflow>
@@ -6421,6 +6018,10 @@ struct TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5_StaticFields
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.TextAnchor>
 
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.TextAnchor>
+
+// UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.TextOverflow>
+
+// UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.TextOverflow>
 
 // UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Visibility>
 
@@ -6503,6 +6104,10 @@ struct Font_tC95270EA3198038970422D78B74A7F2E218A96B6_StaticFields
 
 // UnityEngine.UIElements.StyleFloat
 
+// UnityEngine.UIElements.StyleFontDefinition
+
+// UnityEngine.UIElements.StyleFontDefinition
+
 // UnityEngine.UIElements.StyleInt
 
 // UnityEngine.UIElements.StyleInt
@@ -6555,10 +6160,6 @@ struct StylePropertyReader_tA960AF3A0C411045E92E04E997D7EB2EF1B7552A_StaticField
 // UnityEngine.TextCore.Text.TextGenerationSettings
 
 // UnityEngine.TextCore.Text.TextGenerationSettings
-
-// UnityEngine.UIElements.TextNativeSettings
-
-// UnityEngine.UIElements.TextNativeSettings
 
 // UnityEngine.Texture
 struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700_StaticFields
@@ -6629,10 +6230,6 @@ struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700_StaticFields
 
 // UnityEngine.UIElements.StyleSheets.Syntax.Expression
 
-// UnityEngine.UIElements.PanelSettings
-
-// UnityEngine.UIElements.PanelSettings
-
 // UnityEngine.RenderTexture
 
 // UnityEngine.RenderTexture
@@ -6665,10 +6262,6 @@ struct StyleSheet_t6FAF43FCDB45BC6BED0522A222FD4C1A9BB10428_StaticFields
 // UnityEngine.TextCore.Text.TextAsset
 
 // UnityEngine.TextCore.Text.TextAsset
-
-// UnityEngine.UIElements.TextNativeHandle
-
-// UnityEngine.UIElements.TextNativeHandle
 
 // UnityEngine.TextCore.Text.TextSettings
 
@@ -6805,15 +6398,6 @@ struct InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165_StaticFields
 };
 
 // UnityEngine.UIElements.InlineStyleAccess
-
-// UnityEngine.UIElements.RuntimePanel
-struct RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346_StaticFields
-{
-	// UnityEngine.UIElements.EventDispatcher UnityEngine.UIElements.RuntimePanel::s_EventDispatcher
-	EventDispatcher_t9BC38CC96E93EAD1D818EE751260FE4687B0D398* ___s_EventDispatcher_58;
-};
-
-// UnityEngine.UIElements.RuntimePanel
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7667,6 +7251,12 @@ IL2CPP_EXTERN_C void Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_marshal_pi
 IL2CPP_EXTERN_C void Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_marshal_com(const Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82& unmarshaled, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_marshaled_com& marshaled);
 IL2CPP_EXTERN_C void Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_marshal_com_back(const Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_marshaled_com& marshaled, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82& unmarshaled);
 IL2CPP_EXTERN_C void Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_marshal_com_cleanup(Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_marshaled_com& marshaled);
+IL2CPP_EXTERN_C void FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshal_pinvoke(const FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C& unmarshaled, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshal_pinvoke_back(const FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_pinvoke& marshaled, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C& unmarshaled);
+IL2CPP_EXTERN_C void FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshal_pinvoke_cleanup(FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_pinvoke& marshaled);
+IL2CPP_EXTERN_C void FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshal_com(const FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C& unmarshaled, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_com& marshaled);
+IL2CPP_EXTERN_C void FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshal_com_back(const FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_com& marshaled, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C& unmarshaled);
+IL2CPP_EXTERN_C void FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshal_com_cleanup(FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_com& marshaled);
 IL2CPP_EXTERN_C void Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshal_pinvoke(const Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7& unmarshaled, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_pinvoke& marshaled);
 IL2CPP_EXTERN_C void Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshal_pinvoke_back(const Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_pinvoke& marshaled, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7& unmarshaled);
 IL2CPP_EXTERN_C void Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshal_pinvoke_cleanup(Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_pinvoke& marshaled);
@@ -7940,8 +7530,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Func_2_Invoke_mDBA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m3C58DBC69A321AF2826595584FF3E9F43C07EA56_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___0_index, RuntimeObject* ___1_value, const RuntimeMethod* method) ;
 // System.Int32 System.Collections.Generic.List`1<System.Object>::get_Count()
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
-// System.Void UnityEngine.Assertions.Assert::IsNotNull<System.Object>(T)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_IsNotNull_TisRuntimeObject_mFA75318800124DED2E924476F16DD129394A20AC_gshared (RuntimeObject* ___0_value, const RuntimeMethod* method) ;
 
 // System.Void UnityEngine.UIElements.TextureId::.ctor(System.Int32)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextureId__ctor_mC0EC5799BE63A6506AEDF82D0FF7DC457060FAB8 (TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58* __this, int32_t ___0_index, const RuntimeMethod* method) ;
@@ -8576,6 +8164,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Background_t3C720DED4FAF016332D29FB86C9BE8D5D
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StyleBackground_get_keyword_mD304FDBE9190B2E45A3E386F76CBB7852CD2EAEE (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, const RuntimeMethod* method) ;
 // System.Runtime.InteropServices.GCHandle System.Runtime.InteropServices.GCHandle::Alloc(System.Object)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D (RuntimeObject* ___0_value, const RuntimeMethod* method) ;
+// UnityEngine.UIElements.FontDefinition UnityEngine.UIElements.StyleFontDefinition::get_value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12 (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, const RuntimeMethod* method) ;
+// UnityEngine.UIElements.StyleKeyword UnityEngine.UIElements.StyleFontDefinition::get_keyword()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StyleFontDefinition_get_keyword_m8413F4640E065DCE383C8C9A3F9B94F30A9AD0E4 (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, const RuntimeMethod* method) ;
 // System.Boolean UnityEngine.UIElements.Translate::op_Equality(UnityEngine.UIElements.Translate,UnityEngine.UIElements.Translate)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Translate_op_Equality_m320CFAF67C0BEF258338E5529C9E5921A3C822F1 (Translate_t494F6E802F8A640D67819C9D26BE62DED1218A8E ___0_lhs, Translate_t494F6E802F8A640D67819C9D26BE62DED1218A8E ___1_rhs, const RuntimeMethod* method) ;
 // UnityEngine.UIElements.StyleKeyword UnityEngine.UIElements.StyleTranslate::get_keyword()
@@ -8619,6 +8211,10 @@ inline bool InlineStyleAccess_SetStyleValue_TisAlign_t293AAB5F8D4239F304F48DA84C
 }
 // UnityEngine.Yoga.YogaNode UnityEngine.UIElements.VisualElement::get_yogaNode()
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA* VisualElement_get_yogaNode_m1D80145AA8652A871E1538B1C5A2E540CE2DEC45_inline (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) ;
+// UnityEngine.UIElements.Align UnityEngine.UIElements.ComputedStyle::get_alignItems()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ComputedStyle_get_alignItems_mBE765C96621EB060DCCBB22188B2EEFAB2D44502 (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Yoga.YogaNode::set_AlignItems(UnityEngine.Yoga.YogaAlign)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void YogaNode_set_AlignItems_m8443F468878AF728A2F82505F4B53D2065DA89BF (YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 // UnityEngine.UIElements.Align UnityEngine.UIElements.ComputedStyle::get_alignSelf()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ComputedStyle_get_alignSelf_m443298BF5B7E466CC4A671C9804FDD58AD47A494 (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
 // System.Void UnityEngine.Yoga.YogaNode::set_AlignSelf(UnityEngine.Yoga.YogaAlign)
@@ -8709,6 +8305,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StyleLength_tF02B24735FC88BE29BEB36F7A87709CA
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ComputedStyle_get_height_mDC4140C598EF1CB1E1EB0E8B71B8A2668B5A22B9 (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
 // System.Void UnityEngine.Yoga.YogaNode::set_Height(UnityEngine.Yoga.YogaValue)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void YogaNode_set_Height_m4AFF9C286F42919CA1C5C7A152A4ED477C56969E (YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA* __this, YogaValue_t9066126971BFC18D9B4A8AB11435557F19598F8C ___0_value, const RuntimeMethod* method) ;
+// System.Boolean UnityEngine.UIElements.InlineStyleAccess::SetStyleValue<UnityEngine.UIElements.Justify>(UnityEngine.UIElements.StyleSheets.StylePropertyId,UnityEngine.UIElements.StyleEnum`1<T>)
+inline bool InlineStyleAccess_SetStyleValue_TisJustify_t91B96D47B47940372289EFCB244DDB5F1F7BD057_m04E9BCD81AE9AC648E6D4CE09E81C89CEED90DE9 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, int32_t ___0_id, StyleEnum_1_t34BA4FFF165BCD81079E00E954FA752C1047ABBF ___1_inlineValue, const RuntimeMethod* method)
+{
+	return ((  bool (*) (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165*, int32_t, StyleEnum_1_t34BA4FFF165BCD81079E00E954FA752C1047ABBF, const RuntimeMethod*))InlineStyleAccess_SetStyleValue_TisInt32Enum_tCBAC8BA2BFF3A845FA599F303093BBBA374B6F0C_m0ECD0984424862322B2FE0E2F25DCDBD6C0054CE_gshared)(__this, ___0_id, ___1_inlineValue, method);
+}
+// UnityEngine.UIElements.Justify UnityEngine.UIElements.ComputedStyle::get_justifyContent()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ComputedStyle_get_justifyContent_m9EE22F38A70693AA0C6DE5CD04F26EC6F475B7C9 (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
+// System.Void UnityEngine.Yoga.YogaNode::set_JustifyContent(UnityEngine.Yoga.YogaJustify)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void YogaNode_set_JustifyContent_m008464E5DA37AEDD2DDA37E89CEB2E3A1C25C286 (YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 // UnityEngine.UIElements.Length UnityEngine.UIElements.ComputedStyle::get_left()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ComputedStyle_get_left_mCB615ED7024EFF16884F7937BFD9475EFFB2262F (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
 // System.Void UnityEngine.Yoga.YogaNode::set_Left(UnityEngine.Yoga.YogaValue)
@@ -8798,10 +8403,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void YogaNode_set_PositionType_m958F7BB665C87
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ComputedStyle_get_right_m923272C5914ECEA9853966A9D29A5D6F24316B8F (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
 // System.Void UnityEngine.Yoga.YogaNode::set_Right(UnityEngine.Yoga.YogaValue)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void YogaNode_set_Right_m35D7139ECEB7CC1B82A5DCFBFDC96EA9AFC686E5 (YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA* __this, YogaValue_t9066126971BFC18D9B4A8AB11435557F19598F8C ___0_value, const RuntimeMethod* method) ;
+// System.Boolean UnityEngine.UIElements.InlineStyleAccess::SetStyleValue<UnityEngine.UIElements.TextOverflow>(UnityEngine.UIElements.StyleSheets.StylePropertyId,UnityEngine.UIElements.StyleEnum`1<T>)
+inline bool InlineStyleAccess_SetStyleValue_TisTextOverflow_tF5F972A9B8C1DF48FD3E878216CE6B4F94B94ADA_m41F2E04E6B2F37C29EE6397D1E7DBA4AF51646A1 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, int32_t ___0_id, StyleEnum_1_t614F8C724C9170A5F65DB65E806EBC7B9865E77A ___1_inlineValue, const RuntimeMethod* method)
+{
+	return ((  bool (*) (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165*, int32_t, StyleEnum_1_t614F8C724C9170A5F65DB65E806EBC7B9865E77A, const RuntimeMethod*))InlineStyleAccess_SetStyleValue_TisInt32Enum_tCBAC8BA2BFF3A845FA599F303093BBBA374B6F0C_m0ECD0984424862322B2FE0E2F25DCDBD6C0054CE_gshared)(__this, ___0_id, ___1_inlineValue, method);
+}
 // UnityEngine.UIElements.Length UnityEngine.UIElements.ComputedStyle::get_top()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ComputedStyle_get_top_mF2517ACC94BE35285C8EED379EDD520D863DA779 (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
 // System.Void UnityEngine.Yoga.YogaNode::set_Top(UnityEngine.Yoga.YogaValue)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void YogaNode_set_Top_m2F3AE8DA9025B7A1EB370C67C8B4560BA23CE5A4 (YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA* __this, YogaValue_t9066126971BFC18D9B4A8AB11435557F19598F8C ___0_value, const RuntimeMethod* method) ;
+// System.Boolean UnityEngine.UIElements.InlineStyleAccess::SetStyleValue(UnityEngine.UIElements.StyleSheets.StylePropertyId,UnityEngine.UIElements.StyleFontDefinition)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InlineStyleAccess_SetStyleValue_mAF26368074AB5B3FE50E8E95CA0CF04FA8E10417 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, int32_t ___0_id, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 ___1_inlineValue, const RuntimeMethod* method) ;
 // System.Boolean UnityEngine.UIElements.InlineStyleAccess::SetStyleValue<UnityEngine.FontStyle>(UnityEngine.UIElements.StyleSheets.StylePropertyId,UnityEngine.UIElements.StyleEnum`1<T>)
 inline bool InlineStyleAccess_SetStyleValue_TisFontStyle_tDD46734FA9BCB99FB315CD7CAD1137EE536136D1_m1D04A56DF36477C874150806480BAA9EA75AE1FE (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, int32_t ___0_id, StyleEnum_1_t630D2707E7AE53091B41095FD2A6F4C5163DF9B8 ___1_inlineValue, const RuntimeMethod* method)
 {
@@ -8915,6 +8527,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Scale_Equals_mBC77FF15A4E956C17CECA719B2
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Scale_GetHashCode_m1B766BD8284D4E093BD69BE58D0F6B886AC29B30 (Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* __this, const RuntimeMethod* method) ;
 // System.String UnityEngine.UIElements.Scale::ToString()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Scale_ToString_m39452AB5DCF36AFCEF9E5F0307D0CAA84D67BD67 (Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* __this, const RuntimeMethod* method) ;
+// System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.UIElements.Background,UnityEngine.UIElements.StyleKeyword)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_mDECA40A9C01B5A5D99BDFC91DCB712751D1B5D46 (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 ___0_v, int32_t ___1_keyword, const RuntimeMethod* method) ;
+// System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.UIElements.Background)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_m24F1FAD11CB95B8A05F77FC7CC7AADCCE23C7E4B (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 ___0_v, const RuntimeMethod* method) ;
 // System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.Texture2D,UnityEngine.UIElements.StyleKeyword)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_m0CBA8BD30BC4CDCE745965C05AAFE7331CAA7349 (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_v, int32_t ___1_keyword, const RuntimeMethod* method) ;
 // System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.Texture2D)
@@ -8923,8 +8539,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_mAE5C20EF56A944F38
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_mB0FB48886C5A78E0E8FC1B48368FD7FC6E9962ED (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_v, int32_t ___1_keyword, const RuntimeMethod* method) ;
 // System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.Sprite)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_mFBD280CC7814525DBEE2EB60A770DA5E31EC59E4 (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_v, const RuntimeMethod* method) ;
-// System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.UIElements.Background,UnityEngine.UIElements.StyleKeyword)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_mDECA40A9C01B5A5D99BDFC91DCB712751D1B5D46 (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 ___0_v, int32_t ___1_keyword, const RuntimeMethod* method) ;
+// System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.UIElements.StyleKeyword)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_mCC4C096DD7242B43C20E0314D6BC7816E14836EB (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, int32_t ___0_keyword, const RuntimeMethod* method) ;
 // System.Boolean UnityEngine.UIElements.StyleBackground::op_Equality(UnityEngine.UIElements.StyleBackground,UnityEngine.UIElements.StyleBackground)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StyleBackground_op_Equality_m86AD435A3A0370F071803583576EDA20B6B187E8 (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B ___0_lhs, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B ___1_rhs, const RuntimeMethod* method) ;
 // System.Boolean UnityEngine.UIElements.StyleBackground::Equals(UnityEngine.UIElements.StyleBackground)
@@ -9007,6 +8623,16 @@ inline String_t* StyleValueExtensions_DebugString_TisSingle_t4530F2FF86FCB0DC29F
 }
 // System.String UnityEngine.UIElements.StyleFloat::ToString()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StyleFloat_ToString_m7A7F649DB8118AA3A140722480C2A8547A52D7CA (StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* __this, const RuntimeMethod* method) ;
+// System.Void UnityEngine.UIElements.StyleFontDefinition::.ctor(UnityEngine.UIElements.FontDefinition,UnityEngine.UIElements.StyleKeyword)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleFontDefinition__ctor_m224FDE7CBC5483F7E361138307B26F82303FB827 (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___0_f, int32_t ___1_keyword, const RuntimeMethod* method) ;
+// System.Void UnityEngine.UIElements.StyleFontDefinition::.ctor(UnityEngine.UIElements.FontDefinition)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleFontDefinition__ctor_m6A24BE29732E048EBBAB4646BAC46D57DC6E55AD (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___0_f, const RuntimeMethod* method) ;
+// System.Boolean UnityEngine.UIElements.StyleFontDefinition::Equals(UnityEngine.UIElements.StyleFontDefinition)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StyleFontDefinition_Equals_m87387C8E1DA4A690ADC83067E7DE3E18A2B5E35F (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 ___0_other, const RuntimeMethod* method) ;
+// System.Boolean UnityEngine.UIElements.StyleFontDefinition::Equals(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StyleFontDefinition_Equals_m71C8220BD16F30F7C542F22E31AAE19130CAA305 (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+// System.Int32 UnityEngine.UIElements.StyleFontDefinition::GetHashCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StyleFontDefinition_GetHashCode_m4744F6FAE4C3F8CB26569EF1B9DCA99612C8722E (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, const RuntimeMethod* method) ;
 // System.Void UnityEngine.UIElements.StyleInt::.ctor(UnityEngine.UIElements.StyleKeyword)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleInt__ctor_m83F824AF205EA67089F09A75FCD6D60431469364 (StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* __this, int32_t ___0_keyword, const RuntimeMethod* method) ;
 // System.Boolean UnityEngine.UIElements.StyleInt::op_Equality(UnityEngine.UIElements.StyleInt,UnityEngine.UIElements.StyleInt)
@@ -9743,95 +9369,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TextGeneratorUtilities_LegacyAlignmen
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TextCoreHandle_GetTextOverflowMode_mA717EE24FFB54D9C97CEB618A83E2B4045AA9FB7 (TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_textParams, const RuntimeMethod* method) ;
 // System.Boolean UnityEngine.UIElements.TextCoreHandle::IsElided()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextCoreHandle_IsElided_mDFF269AA42996A09927C01E83091F068A9BFEB79 (TextCoreHandle_t06766751C4FA547A46F83A8E3DD33A6FF2EBE4B5* __this, const RuntimeMethod* method) ;
-// UnityEngine.Vector2 UnityEngine.UIElements.TextNativeHandle::get_MeasuredSizes()
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_get_MeasuredSizes_mFE87FB484F80445C4B41776B9D5DB1BA99A98275_inline (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) ;
-// System.Void UnityEngine.UIElements.TextNativeHandle::set_MeasuredSizes(UnityEngine.Vector2)
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextNativeHandle_set_MeasuredSizes_m795ED9C20B5F8383F49521E4B201C5290D6BF5CF_inline (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
-// UnityEngine.Vector2 UnityEngine.UIElements.TextNativeHandle::get_RoundedSizes()
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_get_RoundedSizes_m61AC0D7244896E3C68A3918D5EB4F96F6F1373D8_inline (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) ;
-// System.Void UnityEngine.UIElements.TextNativeHandle::set_RoundedSizes(UnityEngine.Vector2)
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextNativeHandle_set_RoundedSizes_m622EA4AF8D5211BD07D79E9B3E1D824A5A50B720_inline (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
-// System.Boolean UnityEngine.UIElements.TextNativeHandle::IsLegacy()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextNativeHandle_IsLegacy_mE090DB23298B9A19896E64E7D25A8345CBCC5D62 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) ;
-// System.Single UnityEngine.UIElements.TextNativeHandle::ComputeTextHeight(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextNativeHandle_ComputeTextHeight_mC34FDC68F1CF13407B7CE9AAD3EE2F05355BAB7F (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method) ;
-// System.Single UnityEngine.UIElements.TextNativeHandle::GetLineHeight(System.Int32,UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextNativeHandle_GetLineHeight_mCB567B4A0CE467F0F755E574285DB89C05957200 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, int32_t ___0_characterIndex, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___1_textParams, float ___2_textScaling, float ___3_pixelPerPoint, const RuntimeMethod* method) ;
-// System.Void UnityEngine.Debug::Log(System.Object)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
-// UnityEngine.TextCore.Text.TextInfo UnityEngine.UIElements.TextNativeHandle::Update(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09* TextNativeHandle_Update_m0248BEBF8EE7B9970F0108C8EF390D50F3E4EFCF (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_pixelsPerPoint, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.TextNativeSettings UnityEngine.UIElements.MeshGenerationContextUtils/TextParams::GetTextNativeSettings(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 TextParams_GetTextNativeSettings_m9DB7A56B76F6076566ED602969C517C7A4CB6DC0 (TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_textParams, float ___1_scaling, const RuntimeMethod* method) ;
-// System.Void UnityEngine.Assertions.Assert::IsNotNull<UnityEngine.Font>(T)
-inline void Assert_IsNotNull_TisFont_tC95270EA3198038970422D78B74A7F2E218A96B6_m23D40EA79151C942667AB85F5F1D441CF9D4896C (Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___0_value, const RuntimeMethod* method)
-{
-	((  void (*) (Font_tC95270EA3198038970422D78B74A7F2E218A96B6*, const RuntimeMethod*))Assert_IsNotNull_TisRuntimeObject_mFA75318800124DED2E924476F16DD129394A20AC_gshared)(___0_value, method);
-}
-// Unity.Collections.NativeArray`1<UnityEngine.UIElements.TextVertex> UnityEngine.UIElements.TextNative::GetVertices(UnityEngine.UIElements.TextNativeSettings)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 TextNative_GetVertices_m877716FCDD7F1D2C5849487C88691A5BA2441088 (TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 ___0_settings, const RuntimeMethod* method) ;
-// Unity.Collections.NativeArray`1<UnityEngine.UIElements.TextVertex> UnityEngine.UIElements.TextNativeHandle::GetVertices(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 TextNativeHandle_GetVertices_m8AE5CB4E80201525F5E36B3648FE1B8670D0652A (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.TextNativeSettings UnityEngine.UIElements.CursorPositionStylePainterParameters::GetTextNativeSettings(System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 CursorPositionStylePainterParameters_GetTextNativeSettings_mFB0A41E2E939BE85A76F31604E8D36B8F0170049 (CursorPositionStylePainterParameters_tB79C17871EE8D6764B717689E7E93478D54BC81A* __this, float ___0_scaling, const RuntimeMethod* method) ;
-// UnityEngine.Vector2 UnityEngine.UIElements.TextNative::GetCursorPosition(UnityEngine.UIElements.TextNativeSettings,UnityEngine.Rect,System.Int32)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNative_GetCursorPosition_mF7B2D51841761A24623EE9DCAA354F30CB9523F4 (TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 ___0_settings, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___1_rect, int32_t ___2_cursorIndex, const RuntimeMethod* method) ;
-// UnityEngine.Vector2 UnityEngine.UIElements.TextNativeHandle::GetCursorPosition(UnityEngine.UIElements.CursorPositionStylePainterParameters,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_GetCursorPosition_m5630AF5161016756153882341F84325C69DD0326 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, CursorPositionStylePainterParameters_tB79C17871EE8D6764B717689E7E93478D54BC81A ___0_parms, float ___1_scaling, const RuntimeMethod* method) ;
-// System.Single UnityEngine.UIElements.TextNative::ComputeTextWidth(UnityEngine.UIElements.TextNativeSettings)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextNative_ComputeTextWidth_mE3A73219F780DB79A4BFCEA91CA1C4DB9AF7F00F (TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 ___0_settings, const RuntimeMethod* method) ;
-// System.Single UnityEngine.UIElements.TextNativeHandle::ComputeTextWidth(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextNativeHandle_ComputeTextWidth_m2D4531ECFFE5C4EF978C446F4DC5E28BE29E9AD6 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method) ;
-// System.Single UnityEngine.UIElements.TextNative::ComputeTextHeight(UnityEngine.UIElements.TextNativeSettings)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextNative_ComputeTextHeight_m2DB34E72014B203E83A17A7321793ED979D36AD8 (TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 ___0_settings, const RuntimeMethod* method) ;
-// System.Boolean UnityEngine.UIElements.TextNativeHandle::IsElided()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextNativeHandle_IsElided_mE761E0BF287AA7217FE8A87F514674E1D126CA92 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) ;
-// System.Single UnityEngine.Vector3::get_magnitude()
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
-// System.Boolean UnityEngine.UIElements.TextUtilities::IsFontAssigned(UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextUtilities_IsFontAssigned_mF8C7AB1EA0F4C0611A680D48F4FD7F2053FE39DB (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) ;
-// System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
-// System.Single UnityEngine.UIElements.VisualElement::get_scaledPixelsPerPoint()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float VisualElement_get_scaledPixelsPerPoint_m44984C56A992E21CE90E3DC15136DDF7DCDA11CD (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.MeshGenerationContextUtils/TextParams UnityEngine.UIElements.MeshGenerationContextUtils/TextParams::MakeStyleBased(UnityEngine.UIElements.VisualElement,System.String)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F TextParams_MakeStyleBased_mDF20795C3A27408BAD96FB1FCF077694FFB05124 (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, String_t* ___1_text, const RuntimeMethod* method) ;
-// System.Single UnityEngine.Rect::get_x()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
-// System.Single UnityEngine.Rect::get_y()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49 (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
-// System.Void UnityEngine.Rect::.ctor(System.Single,System.Single,System.Single,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23 (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) ;
-// System.Single UnityEngine.Mathf::Min(System.Single,System.Single)
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
-// System.Single UnityEngine.UIElements.AlignmentUtils::CeilToPixelGrid(System.Single,System.Single,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AlignmentUtils_CeilToPixelGrid_m4A98E79C0F6956E4D814A27197271F6A281624AE (float ___0_v, float ___1_pixelsPerPoint, float ___2_offset, const RuntimeMethod* method) ;
-// UnityEngine.TextCore.Text.FontAsset UnityEngine.UIElements.PanelTextSettings::GetCachedFontAsset(UnityEngine.Font)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* PanelTextSettings_GetCachedFontAsset_m670BF041E517A0B004E4745FBF1482AFEC55F357 (PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* __this, Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___0_font, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.FontDefinition UnityEngine.UIElements.ComputedStyle::get_unityFontDefinition()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.PanelTextSettings UnityEngine.UIElements.TextUtilities::GetTextSettingsFrom(UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* TextUtilities_GetTextSettingsFrom_m3885FFB03C6D9DA29A08045DF3692617FC54218D (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) ;
-// UnityEngine.Font UnityEngine.UIElements.ComputedStyle::get_unityFont()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ComputedStyle_get_unityFont_m54E6172041232D304DA1B2716FEAB128830B9406 (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
-// UnityEngine.Font UnityEngine.TextCore.Text.FontAsset::get_sourceFontFile()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Font_tC95270EA3198038970422D78B74A7F2E218A96B6* FontAsset_get_sourceFontFile_m6B0E805BD1B7712F0B5135D157E96F3F40314830 (FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* __this, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.IPanel UnityEngine.UIElements.VisualElement::get_panel()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* VisualElement_get_panel_m44AEFA3041785E57641AA3F895D11215C841BED1 (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.PanelSettings UnityEngine.UIElements.RuntimePanel::get_panelSettings()
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PanelSettings_t0621207D5DD3BB89DB587440E8F9E07234283DEC* RuntimePanel_get_panelSettings_mB9679B0ECC5D26BF090043809C8099F561325C8C_inline (RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346* __this, const RuntimeMethod* method) ;
-// UnityEngine.TextCore.Text.FontAsset UnityEngine.UIElements.TextUtilities::GetFontAsset(UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* TextUtilities_GetFontAsset_m9FFADED783DEA40EA39D4EB833A8E4ABCC4EBE89 (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) ;
-// System.Int32 UnityEngine.TextCore.Text.FontAsset::get_atlasPadding()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FontAsset_get_atlasPadding_m251A35FB5F499EE66CC2E2150CBEDB2C8C5D5581 (FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* __this, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.Length UnityEngine.UIElements.ComputedStyle::get_fontSize()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ComputedStyle_get_fontSize_m8EC7665FA467E17E3FF44A3A3AA61B1BB1D79272 (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
 // System.Single UnityEngine.Mathf::Max(System.Single,System.Single)
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
-// UnityEngine.UIElements.TextShadow UnityEngine.UIElements.ComputedStyle::get_textShadow()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextShadow_t6BADF37AB90ABCB63859A225B58AC5A580950A05 ComputedStyle_get_textShadow_m74DC8025A89CDA100956D9B97FDC67BCDAC0192C (ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* __this, const RuntimeMethod* method) ;
-// UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(UnityEngine.Vector2,System.Single)
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) ;
 // UnityEngine.Vector4 UnityEngine.Color::op_Implicit(UnityEngine.Color)
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Color_op_Implicit_m9B3228DAFA8DC57A75DE00CBBF13ED4F1E7B01FF_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_c, const RuntimeMethod* method) ;
 // System.Boolean UnityEngine.Vector4::op_Equality(UnityEngine.Vector4,UnityEngine.Vector4)
@@ -10938,7 +10477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRUtility_IsRoundRect_m60294350FB23984A
 		RuntimeObject* L_2 = V_0;
 		NullCheck(L_2);
 		float L_3;
-		L_3 = InterfaceFuncInvoker0< float >::Invoke(10 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_borderTopLeftRadius() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_2);
+		L_3 = InterfaceFuncInvoker0< float >::Invoke(11 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_borderTopLeftRadius() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_2);
 		if ((!(((float)L_3) < ((float)(1.0E-30f)))))
 		{
 			goto IL_0041;
@@ -10948,7 +10487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRUtility_IsRoundRect_m60294350FB23984A
 		RuntimeObject* L_4 = V_0;
 		NullCheck(L_4);
 		float L_5;
-		L_5 = InterfaceFuncInvoker0< float >::Invoke(11 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_borderTopRightRadius() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_4);
+		L_5 = InterfaceFuncInvoker0< float >::Invoke(12 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_borderTopRightRadius() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_4);
 		if ((!(((float)L_5) < ((float)(1.0E-30f)))))
 		{
 			goto IL_0041;
@@ -10958,7 +10497,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRUtility_IsRoundRect_m60294350FB23984A
 		RuntimeObject* L_6 = V_0;
 		NullCheck(L_6);
 		float L_7;
-		L_7 = InterfaceFuncInvoker0< float >::Invoke(2 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_borderBottomLeftRadius() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_6);
+		L_7 = InterfaceFuncInvoker0< float >::Invoke(3 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_borderBottomLeftRadius() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_6);
 		if ((!(((float)L_7) < ((float)(1.0E-30f)))))
 		{
 			goto IL_0041;
@@ -10968,7 +10507,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRUtility_IsRoundRect_m60294350FB23984A
 		RuntimeObject* L_8 = V_0;
 		NullCheck(L_8);
 		float L_9;
-		L_9 = InterfaceFuncInvoker0< float >::Invoke(3 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_borderBottomRightRadius() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_8);
+		L_9 = InterfaceFuncInvoker0< float >::Invoke(4 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_borderBottomRightRadius() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_8);
 		G_B5_0 = ((((int32_t)((((float)L_9) < ((float)(1.0E-30f)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		goto IL_0042;
 	}
@@ -11042,7 +10581,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UIRUtility_IsElementSelfHidden_mB784EB08
 		L_1 = VisualElement_get_resolvedStyle_m3885B7534A94E0BCE024A9621465A0F273DA0AEB(L_0, NULL);
 		NullCheck(L_1);
 		int32_t L_2;
-		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(42 /* UnityEngine.UIElements.Visibility UnityEngine.UIElements.IResolvedStyle::get_visibility() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_1);
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(44 /* UnityEngine.UIElements.Visibility UnityEngine.UIElements.IResolvedStyle::get_visibility() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_1);
 		V_0 = (bool)((((int32_t)L_2) == ((int32_t)1))? 1 : 0);
 		goto IL_0012;
 	}
@@ -17210,7 +16749,7 @@ IL_0118:
 		L_41 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_40, NULL);
 		NullCheck(L_41);
 		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 L_42;
-		L_42 = InterfaceFuncInvoker0< StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 >::Invoke(17 /* UnityEngine.UIElements.StyleCursor UnityEngine.UIElements.IStyle::get_cursor() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_41);
+		L_42 = InterfaceFuncInvoker0< StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 >::Invoke(18 /* UnityEngine.UIElements.StyleCursor UnityEngine.UIElements.IStyle::get_cursor() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_41);
 		V_10 = L_42;
 		int32_t L_43;
 		L_43 = StyleCursor_get_keyword_m186FAD95B09F8F04C5E58214C52C047CC13F90BB((&V_10), NULL);
@@ -17230,7 +16769,7 @@ IL_0118:
 		L_47 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_46, NULL);
 		NullCheck(L_47);
 		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 L_48;
-		L_48 = InterfaceFuncInvoker0< StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 >::Invoke(17 /* UnityEngine.UIElements.StyleCursor UnityEngine.UIElements.IStyle::get_cursor() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_47);
+		L_48 = InterfaceFuncInvoker0< StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 >::Invoke(18 /* UnityEngine.UIElements.StyleCursor UnityEngine.UIElements.IStyle::get_cursor() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_47);
 		V_10 = L_48;
 		Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 L_49;
 		L_49 = StyleCursor_get_value_mCD6667DB89822E033CF9F5597A95786E42C185B6((&V_10), NULL);
@@ -17246,7 +16785,7 @@ IL_015f:
 		L_51 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_50, NULL);
 		NullCheck(L_51);
 		StyleTextShadow_tCDDF1FE733ADBAA5ACA3B74620D4728E83F54252 L_52;
-		L_52 = InterfaceFuncInvoker0< StyleTextShadow_tCDDF1FE733ADBAA5ACA3B74620D4728E83F54252 >::Invoke(50 /* UnityEngine.UIElements.StyleTextShadow UnityEngine.UIElements.IStyle::get_textShadow() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_51);
+		L_52 = InterfaceFuncInvoker0< StyleTextShadow_tCDDF1FE733ADBAA5ACA3B74620D4728E83F54252 >::Invoke(53 /* UnityEngine.UIElements.StyleTextShadow UnityEngine.UIElements.IStyle::get_textShadow() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_51);
 		V_12 = L_52;
 		int32_t L_53;
 		L_53 = StyleTextShadow_get_keyword_m0936C51AC4D42481FA64A1CEB7A62EC2CF19470E((&V_12), NULL);
@@ -17266,7 +16805,7 @@ IL_015f:
 		L_57 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_56, NULL);
 		NullCheck(L_57);
 		StyleTextShadow_tCDDF1FE733ADBAA5ACA3B74620D4728E83F54252 L_58;
-		L_58 = InterfaceFuncInvoker0< StyleTextShadow_tCDDF1FE733ADBAA5ACA3B74620D4728E83F54252 >::Invoke(50 /* UnityEngine.UIElements.StyleTextShadow UnityEngine.UIElements.IStyle::get_textShadow() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_57);
+		L_58 = InterfaceFuncInvoker0< StyleTextShadow_tCDDF1FE733ADBAA5ACA3B74620D4728E83F54252 >::Invoke(53 /* UnityEngine.UIElements.StyleTextShadow UnityEngine.UIElements.IStyle::get_textShadow() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_57);
 		V_12 = L_58;
 		TextShadow_t6BADF37AB90ABCB63859A225B58AC5A580950A05 L_59;
 		L_59 = StyleTextShadow_get_value_m42277240BF34F859A5E0C6933106F98CDDD3439C((&V_12), NULL);
@@ -17292,7 +16831,7 @@ IL_01a6:
 		L_64 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_63, NULL);
 		NullCheck(L_64);
 		StyleTransformOrigin_t708B2E73541ECAE23D286FE68D6BC2CCFAAB84A6 L_65;
-		L_65 = InterfaceFuncInvoker0< StyleTransformOrigin_t708B2E73541ECAE23D286FE68D6BC2CCFAAB84A6 >::Invoke(52 /* UnityEngine.UIElements.StyleTransformOrigin UnityEngine.UIElements.IStyle::get_transformOrigin() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_64);
+		L_65 = InterfaceFuncInvoker0< StyleTransformOrigin_t708B2E73541ECAE23D286FE68D6BC2CCFAAB84A6 >::Invoke(55 /* UnityEngine.UIElements.StyleTransformOrigin UnityEngine.UIElements.IStyle::get_transformOrigin() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_64);
 		V_14 = L_65;
 		TransformOrigin_tD11A368A96C0771398EBB4E6D435318AC0EF8502 L_66;
 		L_66 = StyleTransformOrigin_get_value_m3DD31B222FEAF76A0D053A39820373A00BD1928E((&V_14), NULL);
@@ -17318,7 +16857,7 @@ IL_01d4:
 		L_71 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_70, NULL);
 		NullCheck(L_71);
 		StyleTranslate_tF9528CA4B45EE4EB2C4D294336A83D88DB6AF089 L_72;
-		L_72 = InterfaceFuncInvoker0< StyleTranslate_tF9528CA4B45EE4EB2C4D294336A83D88DB6AF089 >::Invoke(53 /* UnityEngine.UIElements.StyleTranslate UnityEngine.UIElements.IStyle::get_translate() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_71);
+		L_72 = InterfaceFuncInvoker0< StyleTranslate_tF9528CA4B45EE4EB2C4D294336A83D88DB6AF089 >::Invoke(56 /* UnityEngine.UIElements.StyleTranslate UnityEngine.UIElements.IStyle::get_translate() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_71);
 		V_16 = L_72;
 		Translate_t494F6E802F8A640D67819C9D26BE62DED1218A8E L_73;
 		L_73 = StyleTranslate_get_value_m3D6727DEDAB4FF2313B2842FE295C41D4D9D0355((&V_16), NULL);
@@ -17344,7 +16883,7 @@ IL_0202:
 		L_78 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_77, NULL);
 		NullCheck(L_78);
 		StyleScale_t45D687B313B39CD6FB3686ED44DECDDA402923BC L_79;
-		L_79 = InterfaceFuncInvoker0< StyleScale_t45D687B313B39CD6FB3686ED44DECDDA402923BC >::Invoke(49 /* UnityEngine.UIElements.StyleScale UnityEngine.UIElements.IStyle::get_scale() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_78);
+		L_79 = InterfaceFuncInvoker0< StyleScale_t45D687B313B39CD6FB3686ED44DECDDA402923BC >::Invoke(51 /* UnityEngine.UIElements.StyleScale UnityEngine.UIElements.IStyle::get_scale() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_78);
 		V_18 = L_79;
 		Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7 L_80;
 		L_80 = StyleScale_get_value_mF8E29AE4DA4671C9462D02642348BF78A796854B((&V_18), NULL);
@@ -17370,7 +16909,7 @@ IL_0230:
 		L_85 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_84, NULL);
 		NullCheck(L_85);
 		StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B L_86;
-		L_86 = InterfaceFuncInvoker0< StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B >::Invoke(47 /* UnityEngine.UIElements.StyleRotate UnityEngine.UIElements.IStyle::get_rotate() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_85);
+		L_86 = InterfaceFuncInvoker0< StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B >::Invoke(49 /* UnityEngine.UIElements.StyleRotate UnityEngine.UIElements.IStyle::get_rotate() */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_85);
 		V_20 = L_86;
 		Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 L_87;
 		L_87 = StyleRotate_get_value_m20936D0783AD0F977486948A51C430265A61CAF4((&V_20), NULL);
@@ -18480,6 +18019,294 @@ IL_02a6:
 	{
 		bool L_82 = V_8;
 		return L_82;
+	}
+}
+// System.Boolean UnityEngine.UIElements.InlineStyleAccess::SetStyleValue(UnityEngine.UIElements.StyleSheets.StylePropertyId,UnityEngine.UIElements.StyleFontDefinition)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InlineStyleAccess_SetStyleValue_mAF26368074AB5B3FE50E8E95CA0CF04FA8E10417 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, int32_t ___0_id, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 ___1_inlineValue, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FontAsset_t61A6446D934E582651044E33D250EA8D306AB958_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Font_tC95270EA3198038970422D78B74A7F2E218A96B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	StyleValue_t56307594EC04E04EFBCC3220595B4AAD66FF93C5 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* V_2 = NULL;
+	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* V_3 = NULL;
+	bool V_4 = false;
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	bool V_6 = false;
+	bool V_7 = false;
+	bool V_8 = false;
+	bool V_9 = false;
+	bool V_10 = false;
+	bool V_11 = false;
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* G_B4_0 = NULL;
+	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* G_B7_0 = NULL;
+	int32_t G_B11_0 = 0;
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(StyleValue_t56307594EC04E04EFBCC3220595B4AAD66FF93C5));
+		int32_t L_0 = ___0_id;
+		bool L_1;
+		L_1 = StyleValueCollection_TryGetStyleValue_m440C7A9E0F94731ACB08A11B7FF06F75925BE40B(__this, L_0, (&V_0), NULL);
+		V_1 = L_1;
+		bool L_2 = V_1;
+		if (!L_2)
+		{
+			goto IL_00d2;
+		}
+	}
+	{
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_3 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&(&V_0)->___resource_5);
+		bool L_4;
+		L_4 = GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843(L_3, NULL);
+		if (L_4)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		G_B4_0 = ((Font_tC95270EA3198038970422D78B74A7F2E218A96B6*)(NULL));
+		goto IL_003c;
+	}
+
+IL_002b:
+	{
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_5 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&(&V_0)->___resource_5);
+		RuntimeObject* L_6;
+		L_6 = GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5(L_5, NULL);
+		G_B4_0 = ((Font_tC95270EA3198038970422D78B74A7F2E218A96B6*)IsInstSealed((RuntimeObject*)L_6, Font_tC95270EA3198038970422D78B74A7F2E218A96B6_il2cpp_TypeInfo_var));
+	}
+
+IL_003c:
+	{
+		V_2 = G_B4_0;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_7 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&(&V_0)->___resource_5);
+		bool L_8;
+		L_8 = GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843(L_7, NULL);
+		if (L_8)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		G_B7_0 = ((FontAsset_t61A6446D934E582651044E33D250EA8D306AB958*)(NULL));
+		goto IL_005f;
+	}
+
+IL_004e:
+	{
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_9 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&(&V_0)->___resource_5);
+		RuntimeObject* L_10;
+		L_10 = GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5(L_9, NULL);
+		G_B7_0 = ((FontAsset_t61A6446D934E582651044E33D250EA8D306AB958*)IsInstClass((RuntimeObject*)L_10, FontAsset_t61A6446D934E582651044E33D250EA8D306AB958_il2cpp_TypeInfo_var));
+	}
+
+IL_005f:
+	{
+		V_3 = G_B7_0;
+		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_11 = V_2;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_12;
+		L_12 = StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12((&___1_inlineValue), NULL);
+		V_5 = L_12;
+		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_13;
+		L_13 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107((&V_5), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_14;
+		L_14 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_11, L_13, NULL);
+		if (!L_14)
+		{
+			goto IL_00a1;
+		}
+	}
+	{
+		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_15 = V_3;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_16;
+		L_16 = StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12((&___1_inlineValue), NULL);
+		V_5 = L_16;
+		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_17;
+		L_17 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0((&V_5), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_18;
+		L_18 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_15, L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00a1;
+		}
+	}
+	{
+		StyleValue_t56307594EC04E04EFBCC3220595B4AAD66FF93C5 L_19 = V_0;
+		int32_t L_20 = L_19.___keyword_1;
+		int32_t L_21;
+		L_21 = StyleFontDefinition_get_keyword_m8413F4640E065DCE383C8C9A3F9B94F30A9AD0E4((&___1_inlineValue), NULL);
+		G_B11_0 = ((((int32_t)L_20) == ((int32_t)L_21))? 1 : 0);
+		goto IL_00a2;
+	}
+
+IL_00a1:
+	{
+		G_B11_0 = 0;
+	}
+
+IL_00a2:
+	{
+		V_4 = (bool)G_B11_0;
+		bool L_22 = V_4;
+		if (!L_22)
+		{
+			goto IL_00b0;
+		}
+	}
+	{
+		V_6 = (bool)0;
+		goto IL_01b2;
+	}
+
+IL_00b0:
+	{
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_23 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&(&V_0)->___resource_5);
+		bool L_24;
+		L_24 = GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843(L_23, NULL);
+		V_7 = L_24;
+		bool L_25 = V_7;
+		if (!L_25)
+		{
+			goto IL_00cf;
+		}
+	}
+	{
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_26 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&(&V_0)->___resource_5);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3(L_26, NULL);
+	}
+
+IL_00cf:
+	{
+		goto IL_00eb;
+	}
+
+IL_00d2:
+	{
+		int32_t L_27;
+		L_27 = StyleFontDefinition_get_keyword_m8413F4640E065DCE383C8C9A3F9B94F30A9AD0E4((&___1_inlineValue), NULL);
+		V_8 = (bool)((((int32_t)L_27) == ((int32_t)1))? 1 : 0);
+		bool L_28 = V_8;
+		if (!L_28)
+		{
+			goto IL_00eb;
+		}
+	}
+	{
+		V_6 = (bool)0;
+		goto IL_01b2;
+	}
+
+IL_00eb:
+	{
+		int32_t L_29 = ___0_id;
+		(&V_0)->___id_0 = L_29;
+		int32_t L_30;
+		L_30 = StyleFontDefinition_get_keyword_m8413F4640E065DCE383C8C9A3F9B94F30A9AD0E4((&___1_inlineValue), NULL);
+		(&V_0)->___keyword_1 = L_30;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_31;
+		L_31 = StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12((&___1_inlineValue), NULL);
+		V_5 = L_31;
+		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_32;
+		L_32 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107((&V_5), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_33;
+		L_33 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_32, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_9 = L_33;
+		bool L_34 = V_9;
+		if (!L_34)
+		{
+			goto IL_013b;
+		}
+	}
+	{
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_35;
+		L_35 = StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12((&___1_inlineValue), NULL);
+		V_5 = L_35;
+		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_36;
+		L_36 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107((&V_5), NULL);
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_37;
+		L_37 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_36, NULL);
+		(&V_0)->___resource_5 = L_37;
+		goto IL_0182;
+	}
+
+IL_013b:
+	{
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_38;
+		L_38 = StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12((&___1_inlineValue), NULL);
+		V_5 = L_38;
+		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_39;
+		L_39 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0((&V_5), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_40;
+		L_40 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_39, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_10 = L_40;
+		bool L_41 = V_10;
+		if (!L_41)
+		{
+			goto IL_0175;
+		}
+	}
+	{
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_42;
+		L_42 = StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12((&___1_inlineValue), NULL);
+		V_5 = L_42;
+		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_43;
+		L_43 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0((&V_5), NULL);
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_44;
+		L_44 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_43, NULL);
+		(&V_0)->___resource_5 = L_44;
+		goto IL_0182;
+	}
+
+IL_0175:
+	{
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_45 = (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)(&(&V_0)->___resource_5);
+		il2cpp_codegen_initobj(L_45, sizeof(GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC));
+	}
+
+IL_0182:
+	{
+		StyleValue_t56307594EC04E04EFBCC3220595B4AAD66FF93C5 L_46 = V_0;
+		StyleValueCollection_SetStyleValue_m0D2893CB063806B31C41887327B73877CD0101AC(__this, L_46, NULL);
+		int32_t L_47;
+		L_47 = StyleFontDefinition_get_keyword_m8413F4640E065DCE383C8C9A3F9B94F30A9AD0E4((&___1_inlineValue), NULL);
+		V_11 = (bool)((((int32_t)L_47) == ((int32_t)1))? 1 : 0);
+		bool L_48 = V_11;
+		if (!L_48)
+		{
+			goto IL_01a5;
+		}
+	}
+	{
+		int32_t L_49 = ___0_id;
+		bool L_50;
+		L_50 = InlineStyleAccess_RemoveInlineStyle_m225E781B5CCEC21106CDE484CB72371A14BEB0BC(__this, L_49, NULL);
+		V_6 = L_50;
+		goto IL_01b2;
+	}
+
+IL_01a5:
+	{
+		StyleValue_t56307594EC04E04EFBCC3220595B4AAD66FF93C5 L_51 = V_0;
+		InlineStyleAccess_ApplyStyleValue_m3E012D35FB1ADCCF2CB9601319F257E3B7859441(__this, L_51, NULL);
+		V_6 = (bool)1;
+		goto IL_01b2;
+	}
+
+IL_01b2:
+	{
+		bool L_52 = V_6;
+		return L_52;
 	}
 }
 // System.Boolean UnityEngine.UIElements.InlineStyleAccess::SetInlineTranslate(UnityEngine.UIElements.StyleTranslate)
@@ -19677,6 +19504,53 @@ IL_0020:
 		return L_4;
 	}
 }
+// System.Void UnityEngine.UIElements.InlineStyleAccess::UnityEngine.UIElements.IStyle.set_alignItems(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Align>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InlineStyleAccess_UnityEngine_UIElements_IStyle_set_alignItems_m3A23B80DC182F6190C319855B46015D2D0209BC0 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, StyleEnum_1_t5578A741DA42584CA127D6AF3539B91F3E8CD180 ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InlineStyleAccess_SetStyleValue_TisAlign_t293AAB5F8D4239F304F48DA84CAAB4071C78902C_m27F4629DB9E8F85952C700F72EAAC0A78CEA747E_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		StyleEnum_1_t5578A741DA42584CA127D6AF3539B91F3E8CD180 L_0 = ___0_value;
+		bool L_1;
+		L_1 = InlineStyleAccess_SetStyleValue_TisAlign_t293AAB5F8D4239F304F48DA84CAAB4071C78902C_m27F4629DB9E8F85952C700F72EAAC0A78CEA747E(__this, ((int32_t)131073), L_0, InlineStyleAccess_SetStyleValue_TisAlign_t293AAB5F8D4239F304F48DA84CAAB4071C78902C_m27F4629DB9E8F85952C700F72EAAC0A78CEA747E_RuntimeMethod_var);
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3;
+		L_3 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
+		NullCheck(L_3);
+		VisualElement_IncrementVersion_m03581665EE480D3C329058FFE08734450493E33E(L_3, ((int32_t)40), NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4;
+		L_4 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
+		NullCheck(L_4);
+		YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA* L_5;
+		L_5 = VisualElement_get_yogaNode_m1D80145AA8652A871E1538B1C5A2E540CE2DEC45_inline(L_4, NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6;
+		L_6 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
+		NullCheck(L_6);
+		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_7;
+		L_7 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_6, NULL);
+		int32_t L_8;
+		L_8 = ComputedStyle_get_alignItems_mBE765C96621EB060DCCBB22188B2EEFAB2D44502(L_7, NULL);
+		NullCheck(L_5);
+		YogaNode_set_AlignItems_m8443F468878AF728A2F82505F4B53D2065DA89BF(L_5, L_8, NULL);
+	}
+
+IL_0042:
+	{
+		return;
+	}
+}
 // System.Void UnityEngine.UIElements.InlineStyleAccess::UnityEngine.UIElements.IStyle.set_alignSelf(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Align>)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InlineStyleAccess_UnityEngine_UIElements_IStyle_set_alignSelf_m20D1B149CF2CCCE4F2392146356D5D32FA82E39F (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, StyleEnum_1_t5578A741DA42584CA127D6AF3539B91F3E8CD180 ___0_value, const RuntimeMethod* method) 
 {
@@ -20634,6 +20508,53 @@ IL_0047:
 		return;
 	}
 }
+// System.Void UnityEngine.UIElements.InlineStyleAccess::UnityEngine.UIElements.IStyle.set_justifyContent(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Justify>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InlineStyleAccess_UnityEngine_UIElements_IStyle_set_justifyContent_mC30EBDD3219094B06AF1EEDA2B7E0F2D33E88748 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, StyleEnum_1_t34BA4FFF165BCD81079E00E954FA752C1047ABBF ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InlineStyleAccess_SetStyleValue_TisJustify_t91B96D47B47940372289EFCB244DDB5F1F7BD057_m04E9BCD81AE9AC648E6D4CE09E81C89CEED90DE9_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		StyleEnum_1_t34BA4FFF165BCD81079E00E954FA752C1047ABBF L_0 = ___0_value;
+		bool L_1;
+		L_1 = InlineStyleAccess_SetStyleValue_TisJustify_t91B96D47B47940372289EFCB244DDB5F1F7BD057_m04E9BCD81AE9AC648E6D4CE09E81C89CEED90DE9(__this, ((int32_t)131087), L_0, InlineStyleAccess_SetStyleValue_TisJustify_t91B96D47B47940372289EFCB244DDB5F1F7BD057_m04E9BCD81AE9AC648E6D4CE09E81C89CEED90DE9_RuntimeMethod_var);
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3;
+		L_3 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
+		NullCheck(L_3);
+		VisualElement_IncrementVersion_m03581665EE480D3C329058FFE08734450493E33E(L_3, ((int32_t)40), NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4;
+		L_4 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
+		NullCheck(L_4);
+		YogaNode_t4B5B593220CCB315B5A60CB48BA4795636F04DDA* L_5;
+		L_5 = VisualElement_get_yogaNode_m1D80145AA8652A871E1538B1C5A2E540CE2DEC45_inline(L_4, NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6;
+		L_6 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
+		NullCheck(L_6);
+		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_7;
+		L_7 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_6, NULL);
+		int32_t L_8;
+		L_8 = ComputedStyle_get_justifyContent_m9EE22F38A70693AA0C6DE5CD04F26EC6F475B7C9(L_7, NULL);
+		NullCheck(L_5);
+		YogaNode_set_JustifyContent_m008464E5DA37AEDD2DDA37E89CEB2E3A1C25C286(L_5, L_8, NULL);
+	}
+
+IL_0042:
+	{
+		return;
+	}
+}
 // System.Void UnityEngine.UIElements.InlineStyleAccess::UnityEngine.UIElements.IStyle.set_left(UnityEngine.UIElements.StyleLength)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InlineStyleAccess_UnityEngine_UIElements_IStyle_set_left_m0BD3F45B765051E1E86C602DD0046925620F8CA8 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 ___0_value, const RuntimeMethod* method) 
 {
@@ -21385,6 +21306,39 @@ IL_0047:
 		return;
 	}
 }
+// System.Void UnityEngine.UIElements.InlineStyleAccess::UnityEngine.UIElements.IStyle.set_textOverflow(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.TextOverflow>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InlineStyleAccess_UnityEngine_UIElements_IStyle_set_textOverflow_mE46BA8229376FDD77B6F3E8BBEEE0F5431820A51 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, StyleEnum_1_t614F8C724C9170A5F65DB65E806EBC7B9865E77A ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InlineStyleAccess_SetStyleValue_TisTextOverflow_tF5F972A9B8C1DF48FD3E878216CE6B4F94B94ADA_m41F2E04E6B2F37C29EE6397D1E7DBA4AF51646A1_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		StyleEnum_1_t614F8C724C9170A5F65DB65E806EBC7B9865E77A L_0 = ___0_value;
+		bool L_1;
+		L_1 = InlineStyleAccess_SetStyleValue_TisTextOverflow_tF5F972A9B8C1DF48FD3E878216CE6B4F94B94ADA_m41F2E04E6B2F37C29EE6397D1E7DBA4AF51646A1(__this, ((int32_t)196609), L_0, InlineStyleAccess_SetStyleValue_TisTextOverflow_tF5F972A9B8C1DF48FD3E878216CE6B4F94B94ADA_m41F2E04E6B2F37C29EE6397D1E7DBA4AF51646A1_RuntimeMethod_var);
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3;
+		L_3 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
+		NullCheck(L_3);
+		VisualElement_IncrementVersion_m03581665EE480D3C329058FFE08734450493E33E(L_3, ((int32_t)2088), NULL);
+	}
+
+IL_0024:
+	{
+		return;
+	}
+}
 // System.Void UnityEngine.UIElements.InlineStyleAccess::UnityEngine.UIElements.IStyle.set_top(UnityEngine.UIElements.StyleLength)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InlineStyleAccess_UnityEngine_UIElements_IStyle_set_top_m67788BDB1B9CE2565F0D2AC95D74F5B85C898664 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 ___0_value, const RuntimeMethod* method) 
 {
@@ -21448,6 +21402,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InlineStyleAccess_UnityEngine_UIElements
 		L_3 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
 		NullCheck(L_3);
 		VisualElement_IncrementVersion_m03581665EE480D3C329058FFE08734450493E33E(L_3, ((int32_t)8224), NULL);
+	}
+
+IL_0024:
+	{
+		return;
+	}
+}
+// System.Void UnityEngine.UIElements.InlineStyleAccess::UnityEngine.UIElements.IStyle.set_unityFontDefinition(UnityEngine.UIElements.StyleFontDefinition)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InlineStyleAccess_UnityEngine_UIElements_IStyle_set_unityFontDefinition_m4CD8B6760F5E00EB9F6133FEB524ABCED6FF7B16 (InlineStyleAccess_t5CA7877999C9442491A220AE50D605C84D09A165* __this, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 ___0_value, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 L_0 = ___0_value;
+		bool L_1;
+		L_1 = InlineStyleAccess_SetStyleValue_mAF26368074AB5B3FE50E8E95CA0CF04FA8E10417(__this, ((int32_t)65541), L_0, NULL);
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_3;
+		L_3 = InlineStyleAccess_get_ve_m829453361EF7B6C9855EEADDA1F744EB27D2AE21_inline(__this, NULL);
+		NullCheck(L_3);
+		VisualElement_IncrementVersion_m03581665EE480D3C329058FFE08734450493E33E(L_3, ((int32_t)2104), NULL);
 	}
 
 IL_0024:
@@ -23203,6 +23184,22 @@ IL2CPP_EXTERN_C  int32_t StyleBackground_get_keyword_mD304FDBE9190B2E45A3E386F76
 	_returnValue = StyleBackground_get_keyword_mD304FDBE9190B2E45A3E386F76CBB7852CD2EAEE(_thisAdjusted, method);
 	return _returnValue;
 }
+// System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.UIElements.Background)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_m24F1FAD11CB95B8A05F77FC7CC7AADCCE23C7E4B (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 ___0_v, const RuntimeMethod* method) 
+{
+	{
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_0 = ___0_v;
+		StyleBackground__ctor_mDECA40A9C01B5A5D99BDFC91DCB712751D1B5D46(__this, L_0, 0, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StyleBackground__ctor_m24F1FAD11CB95B8A05F77FC7CC7AADCCE23C7E4B_AdjustorThunk (RuntimeObject* __this, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 ___0_v, const RuntimeMethod* method)
+{
+	StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*>(__this + _offset);
+	StyleBackground__ctor_m24F1FAD11CB95B8A05F77FC7CC7AADCCE23C7E4B(_thisAdjusted, ___0_v, method);
+}
 // System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.Texture2D)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_mAE5C20EF56A944F38DA9913A708BE9DBFF33770D (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_v, const RuntimeMethod* method) 
 {
@@ -23234,6 +23231,26 @@ IL2CPP_EXTERN_C  void StyleBackground__ctor_mFBD280CC7814525DBEE2EB60A770DA5E31E
 	int32_t _offset = 1;
 	_thisAdjusted = reinterpret_cast<StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*>(__this + _offset);
 	StyleBackground__ctor_mFBD280CC7814525DBEE2EB60A770DA5E31EC59E4(_thisAdjusted, ___0_v, method);
+}
+// System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.UIElements.StyleKeyword)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_mCC4C096DD7242B43C20E0314D6BC7816E14836EB (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, int32_t ___0_keyword, const RuntimeMethod* method) 
+{
+	Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8));
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_0 = V_0;
+		int32_t L_1 = ___0_keyword;
+		StyleBackground__ctor_mDECA40A9C01B5A5D99BDFC91DCB712751D1B5D46(__this, L_0, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StyleBackground__ctor_mCC4C096DD7242B43C20E0314D6BC7816E14836EB_AdjustorThunk (RuntimeObject* __this, int32_t ___0_keyword, const RuntimeMethod* method)
+{
+	StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*>(__this + _offset);
+	StyleBackground__ctor_mCC4C096DD7242B43C20E0314D6BC7816E14836EB(_thisAdjusted, ___0_keyword, method);
 }
 // System.Void UnityEngine.UIElements.StyleBackground::.ctor(UnityEngine.Texture2D,UnityEngine.UIElements.StyleKeyword)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleBackground__ctor_m0CBA8BD30BC4CDCE745965C05AAFE7331CAA7349 (StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_v, int32_t ___1_keyword, const RuntimeMethod* method) 
@@ -23342,6 +23359,46 @@ IL_0026:
 	{
 		bool L_9 = V_0;
 		return L_9;
+	}
+}
+// UnityEngine.UIElements.StyleBackground UnityEngine.UIElements.StyleBackground::op_Implicit(UnityEngine.UIElements.StyleKeyword)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B StyleBackground_op_Implicit_m42B6D663506AA8BEF773EA4C871CC76AC5FE9154 (int32_t ___0_keyword, const RuntimeMethod* method) 
+{
+	StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		int32_t L_0 = ___0_keyword;
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		StyleBackground__ctor_mCC4C096DD7242B43C20E0314D6BC7816E14836EB((&L_1), L_0, /*hidden argument*/NULL);
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B L_2 = V_0;
+		return L_2;
+	}
+}
+// UnityEngine.UIElements.StyleBackground UnityEngine.UIElements.StyleBackground::op_Implicit(UnityEngine.UIElements.Background)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B StyleBackground_op_Implicit_mC10C193385046B7C5BE52A0370E39DCF9059CCF4 (Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 ___0_v, const RuntimeMethod* method) 
+{
+	StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_0 = ___0_v;
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		StyleBackground__ctor_m24F1FAD11CB95B8A05F77FC7CC7AADCCE23C7E4B((&L_1), L_0, /*hidden argument*/NULL);
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B L_2 = V_0;
+		return L_2;
 	}
 }
 // UnityEngine.UIElements.StyleBackground UnityEngine.UIElements.StyleBackground::op_Implicit(UnityEngine.Texture2D)
@@ -24625,6 +24682,343 @@ IL2CPP_EXTERN_C  String_t* StyleFloat_ToString_m7A7F649DB8118AA3A140722480C2A854
 	_thisAdjusted = reinterpret_cast<StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841*>(__this + _offset);
 	String_t* _returnValue;
 	_returnValue = StyleFloat_ToString_m7A7F649DB8118AA3A140722480C2A8547A52D7CA(_thisAdjusted, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+
+// Conversion methods for marshalling of: UnityEngine.UIElements.StyleFontDefinition
+IL2CPP_EXTERN_C void StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshal_pinvoke(const StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4& unmarshaled, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_pinvoke& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___m_Value_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s'.", StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___m_Value_1Exception, NULL);
+}
+IL2CPP_EXTERN_C void StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshal_pinvoke_back(const StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_pinvoke& marshaled, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___m_Value_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s'.", StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___m_Value_1Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: UnityEngine.UIElements.StyleFontDefinition
+IL2CPP_EXTERN_C void StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshal_pinvoke_cleanup(StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_pinvoke& marshaled)
+{
+}
+
+
+// Conversion methods for marshalling of: UnityEngine.UIElements.StyleFontDefinition
+IL2CPP_EXTERN_C void StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshal_com(const StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4& unmarshaled, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_com& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___m_Value_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s'.", StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___m_Value_1Exception, NULL);
+}
+IL2CPP_EXTERN_C void StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshal_com_back(const StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_com& marshaled, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___m_Value_1Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s'.", StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4____m_Value_1_FieldInfo_var, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___m_Value_1Exception, NULL);
+}
+// Conversion method for clean up from marshalling of: UnityEngine.UIElements.StyleFontDefinition
+IL2CPP_EXTERN_C void StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshal_com_cleanup(StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_com& marshaled)
+{
+}
+// UnityEngine.UIElements.FontDefinition UnityEngine.UIElements.StyleFontDefinition::get_value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12 (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, const RuntimeMethod* method) 
+{
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		int32_t L_0 = __this->___m_Keyword_0;
+		if (!L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C));
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_1 = V_0;
+		G_B3_0 = L_1;
+		goto IL_001a;
+	}
+
+IL_0014:
+	{
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_2 = __this->___m_Value_1;
+		G_B3_0 = L_2;
+	}
+
+IL_001a:
+	{
+		V_1 = G_B3_0;
+		goto IL_001d;
+	}
+
+IL_001d:
+	{
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_3 = V_1;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*>(__this + _offset);
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C _returnValue;
+	_returnValue = StyleFontDefinition_get_value_mB9CF53EE1514C82C81AAA3305A1B048CE1D41C12(_thisAdjusted, method);
+	return _returnValue;
+}
+// UnityEngine.UIElements.StyleKeyword UnityEngine.UIElements.StyleFontDefinition::get_keyword()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StyleFontDefinition_get_keyword_m8413F4640E065DCE383C8C9A3F9B94F30A9AD0E4 (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___m_Keyword_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		int32_t L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  int32_t StyleFontDefinition_get_keyword_m8413F4640E065DCE383C8C9A3F9B94F30A9AD0E4_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = StyleFontDefinition_get_keyword_m8413F4640E065DCE383C8C9A3F9B94F30A9AD0E4(_thisAdjusted, method);
+	return _returnValue;
+}
+// System.Void UnityEngine.UIElements.StyleFontDefinition::.ctor(UnityEngine.UIElements.FontDefinition)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleFontDefinition__ctor_m6A24BE29732E048EBBAB4646BAC46D57DC6E55AD (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___0_f, const RuntimeMethod* method) 
+{
+	{
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_0 = ___0_f;
+		StyleFontDefinition__ctor_m224FDE7CBC5483F7E361138307B26F82303FB827(__this, L_0, 0, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StyleFontDefinition__ctor_m6A24BE29732E048EBBAB4646BAC46D57DC6E55AD_AdjustorThunk (RuntimeObject* __this, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___0_f, const RuntimeMethod* method)
+{
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*>(__this + _offset);
+	StyleFontDefinition__ctor_m6A24BE29732E048EBBAB4646BAC46D57DC6E55AD(_thisAdjusted, ___0_f, method);
+}
+// System.Void UnityEngine.UIElements.StyleFontDefinition::.ctor(UnityEngine.UIElements.FontDefinition,UnityEngine.UIElements.StyleKeyword)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StyleFontDefinition__ctor_m224FDE7CBC5483F7E361138307B26F82303FB827 (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___0_f, int32_t ___1_keyword, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___1_keyword;
+		__this->___m_Keyword_0 = L_0;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_1 = ___0_f;
+		__this->___m_Value_1 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_Value_1))->___m_Font_0), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_Value_1))->___m_FontAsset_1), (void*)NULL);
+		#endif
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void StyleFontDefinition__ctor_m224FDE7CBC5483F7E361138307B26F82303FB827_AdjustorThunk (RuntimeObject* __this, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___0_f, int32_t ___1_keyword, const RuntimeMethod* method)
+{
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*>(__this + _offset);
+	StyleFontDefinition__ctor_m224FDE7CBC5483F7E361138307B26F82303FB827(_thisAdjusted, ___0_f, ___1_keyword, method);
+}
+// UnityEngine.UIElements.StyleFontDefinition UnityEngine.UIElements.StyleFontDefinition::op_Implicit(UnityEngine.UIElements.FontDefinition)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 StyleFontDefinition_op_Implicit_mC86E754D796EA7BF54E9DAE0EEC6268299CC7613 (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___0_f, const RuntimeMethod* method) 
+{
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_0 = ___0_f;
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		StyleFontDefinition__ctor_m6A24BE29732E048EBBAB4646BAC46D57DC6E55AD((&L_1), L_0, /*hidden argument*/NULL);
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 L_2 = V_0;
+		return L_2;
+	}
+}
+// System.Boolean UnityEngine.UIElements.StyleFontDefinition::Equals(UnityEngine.UIElements.StyleFontDefinition)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StyleFontDefinition_Equals_m87387C8E1DA4A690ADC83067E7DE3E18A2B5E35F (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 ___0_other, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
+	{
+		int32_t L_0 = __this->___m_Keyword_0;
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 L_1 = ___0_other;
+		int32_t L_2 = L_1.___m_Keyword_0;
+		if ((!(((uint32_t)L_0) == ((uint32_t)L_2))))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_3 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&__this->___m_Value_1);
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 L_4 = ___0_other;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_5 = L_4.___m_Value_1;
+		bool L_6;
+		L_6 = FontDefinition_Equals_m1425312D070F3FF049917D5FE1744BF65EEC1A05(L_3, L_5, NULL);
+		G_B3_0 = ((int32_t)(L_6));
+		goto IL_0023;
+	}
+
+IL_0022:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0023:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_0026;
+	}
+
+IL_0026:
+	{
+		bool L_7 = V_0;
+		return L_7;
+	}
+}
+IL2CPP_EXTERN_C  bool StyleFontDefinition_Equals_m87387C8E1DA4A690ADC83067E7DE3E18A2B5E35F_AdjustorThunk (RuntimeObject* __this, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 ___0_other, const RuntimeMethod* method)
+{
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = StyleFontDefinition_Equals_m87387C8E1DA4A690ADC83067E7DE3E18A2B5E35F(_thisAdjusted, ___0_other, method);
+	return _returnValue;
+}
+// System.Boolean UnityEngine.UIElements.StyleFontDefinition::Equals(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StyleFontDefinition_Equals_m71C8220BD16F30F7C542F22E31AAE19130CAA305 (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
+	{
+		RuntimeObject* L_0 = ___0_obj;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		RuntimeObject* L_1 = ___0_obj;
+		V_0 = ((*(StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*)((StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*)(StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*)UnBox(L_1, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_il2cpp_TypeInfo_var))));
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 L_2 = V_0;
+		bool L_3;
+		L_3 = StyleFontDefinition_Equals_m87387C8E1DA4A690ADC83067E7DE3E18A2B5E35F(__this, L_2, NULL);
+		G_B3_0 = ((int32_t)(L_3));
+		goto IL_001a;
+	}
+
+IL_0019:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001a:
+	{
+		V_1 = (bool)G_B3_0;
+		goto IL_001d;
+	}
+
+IL_001d:
+	{
+		bool L_4 = V_1;
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C  bool StyleFontDefinition_Equals_m71C8220BD16F30F7C542F22E31AAE19130CAA305_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = StyleFontDefinition_Equals_m71C8220BD16F30F7C542F22E31AAE19130CAA305(_thisAdjusted, ___0_obj, method);
+	return _returnValue;
+}
+// System.Int32 UnityEngine.UIElements.StyleFontDefinition::GetHashCode()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StyleFontDefinition_GetHashCode_m4744F6FAE4C3F8CB26569EF1B9DCA99612C8722E (StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___m_Keyword_0;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_1 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&__this->___m_Value_1);
+		int32_t L_2;
+		L_2 = FontDefinition_GetHashCode_mAE455799B250E80471E797D4497B1DB9B715D8F6(L_1, NULL);
+		V_0 = ((int32_t)(((int32_t)il2cpp_codegen_multiply((int32_t)L_0, ((int32_t)397)))^L_2));
+		goto IL_0023;
+	}
+
+IL_0023:
+	{
+		int32_t L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  int32_t StyleFontDefinition_GetHashCode_m4744F6FAE4C3F8CB26569EF1B9DCA99612C8722E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = StyleFontDefinition_GetHashCode_m4744F6FAE4C3F8CB26569EF1B9DCA99612C8722E(_thisAdjusted, method);
 	return _returnValue;
 }
 #ifdef __clang__
@@ -35196,1612 +35590,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextCoreHandle__cctor_mE7D47D6DF451BA7E8
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// UnityEngine.Vector2 UnityEngine.UIElements.TextNativeHandle::get_MeasuredSizes()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_get_MeasuredSizes_mFE87FB484F80445C4B41776B9D5DB1BA99A98275 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) 
-{
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CMeasuredSizesU3Ek__BackingField_0;
-		return L_0;
-	}
-}
-IL2CPP_EXTERN_C  Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_get_MeasuredSizes_mFE87FB484F80445C4B41776B9D5DB1BA99A98275_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 _returnValue;
-	_returnValue = TextNativeHandle_get_MeasuredSizes_mFE87FB484F80445C4B41776B9D5DB1BA99A98275_inline(_thisAdjusted, method);
-	return _returnValue;
-}
-// System.Void UnityEngine.UIElements.TextNativeHandle::set_MeasuredSizes(UnityEngine.Vector2)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextNativeHandle_set_MeasuredSizes_m795ED9C20B5F8383F49521E4B201C5290D6BF5CF (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
-{
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
-		__this->___U3CMeasuredSizesU3Ek__BackingField_0 = L_0;
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void TextNativeHandle_set_MeasuredSizes_m795ED9C20B5F8383F49521E4B201C5290D6BF5CF_AdjustorThunk (RuntimeObject* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	TextNativeHandle_set_MeasuredSizes_m795ED9C20B5F8383F49521E4B201C5290D6BF5CF_inline(_thisAdjusted, ___0_value, method);
-}
-// UnityEngine.Vector2 UnityEngine.UIElements.TextNativeHandle::get_RoundedSizes()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_get_RoundedSizes_m61AC0D7244896E3C68A3918D5EB4F96F6F1373D8 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) 
-{
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CRoundedSizesU3Ek__BackingField_1;
-		return L_0;
-	}
-}
-IL2CPP_EXTERN_C  Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_get_RoundedSizes_m61AC0D7244896E3C68A3918D5EB4F96F6F1373D8_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 _returnValue;
-	_returnValue = TextNativeHandle_get_RoundedSizes_m61AC0D7244896E3C68A3918D5EB4F96F6F1373D8_inline(_thisAdjusted, method);
-	return _returnValue;
-}
-// System.Void UnityEngine.UIElements.TextNativeHandle::set_RoundedSizes(UnityEngine.Vector2)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextNativeHandle_set_RoundedSizes_m622EA4AF8D5211BD07D79E9B3E1D824A5A50B720 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
-{
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
-		__this->___U3CRoundedSizesU3Ek__BackingField_1 = L_0;
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void TextNativeHandle_set_RoundedSizes_m622EA4AF8D5211BD07D79E9B3E1D824A5A50B720_AdjustorThunk (RuntimeObject* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	TextNativeHandle_set_RoundedSizes_m622EA4AF8D5211BD07D79E9B3E1D824A5A50B720_inline(_thisAdjusted, ___0_value, method);
-}
-// UnityEngine.UIElements.ITextHandle UnityEngine.UIElements.TextNativeHandle::New()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TextNativeHandle_New_m72C0860D772FB592A1998C71A79D81F779ECD474 (const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	RuntimeObject* V_1 = NULL;
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2));
-		NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656* L_0 = (NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656*)(&(&V_0)->___textVertices_2);
-		il2cpp_codegen_initobj(L_0, sizeof(NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656));
-		TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2 L_1 = V_0;
-		TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2 L_2 = L_1;
-		RuntimeObject* L_3 = Box(TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2_il2cpp_TypeInfo_var, &L_2);
-		V_1 = (RuntimeObject*)L_3;
-		goto IL_001f;
-	}
-
-IL_001f:
-	{
-		RuntimeObject* L_4 = V_1;
-		return L_4;
-	}
-}
-// System.Boolean UnityEngine.UIElements.TextNativeHandle::IsLegacy()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextNativeHandle_IsLegacy_mE090DB23298B9A19896E64E7D25A8345CBCC5D62 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) 
-{
-	bool V_0 = false;
-	{
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		bool L_0 = V_0;
-		return L_0;
-	}
-}
-IL2CPP_EXTERN_C  bool TextNativeHandle_IsLegacy_mE090DB23298B9A19896E64E7D25A8345CBCC5D62_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	bool _returnValue;
-	_returnValue = TextNativeHandle_IsLegacy_mE090DB23298B9A19896E64E7D25A8345CBCC5D62(_thisAdjusted, method);
-	return _returnValue;
-}
-// System.Single UnityEngine.UIElements.TextNativeHandle::GetLineHeight(System.Int32,UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextNativeHandle_GetLineHeight_mCB567B4A0CE467F0F755E574285DB89C05957200 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, int32_t ___0_characterIndex, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___1_textParams, float ___2_textScaling, float ___3_pixelPerPoint, const RuntimeMethod* method) 
-{
-	float V_0 = 0.0f;
-	{
-		(&___1_textParams)->___wordWrapWidth_12 = (0.0f);
-		(&___1_textParams)->___wordWrap_11 = (bool)0;
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_0 = ___1_textParams;
-		float L_1 = ___2_textScaling;
-		float L_2;
-		L_2 = TextNativeHandle_ComputeTextHeight_mC34FDC68F1CF13407B7CE9AAD3EE2F05355BAB7F(__this, L_0, L_1, NULL);
-		V_0 = L_2;
-		goto IL_0020;
-	}
-
-IL_0020:
-	{
-		float L_3 = V_0;
-		return L_3;
-	}
-}
-IL2CPP_EXTERN_C  float TextNativeHandle_GetLineHeight_mCB567B4A0CE467F0F755E574285DB89C05957200_AdjustorThunk (RuntimeObject* __this, int32_t ___0_characterIndex, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___1_textParams, float ___2_textScaling, float ___3_pixelPerPoint, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	float _returnValue;
-	_returnValue = TextNativeHandle_GetLineHeight_mCB567B4A0CE467F0F755E574285DB89C05957200(_thisAdjusted, ___0_characterIndex, ___1_textParams, ___2_textScaling, ___3_pixelPerPoint, method);
-	return _returnValue;
-}
-// UnityEngine.TextCore.Text.TextInfo UnityEngine.UIElements.TextNativeHandle::Update(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09* TextNativeHandle_Update_m0248BEBF8EE7B9970F0108C8EF390D50F3E4EFCF (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_pixelsPerPoint, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCB7D3AC16B76BA409DDD86D8333087AA56BED0F5);
-		s_Il2CppMethodInitialized = true;
-	}
-	TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09* V_0 = NULL;
-	{
-		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralCB7D3AC16B76BA409DDD86D8333087AA56BED0F5, NULL);
-		V_0 = (TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09*)NULL;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09* L_0 = V_0;
-		return L_0;
-	}
-}
-IL2CPP_EXTERN_C  TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09* TextNativeHandle_Update_m0248BEBF8EE7B9970F0108C8EF390D50F3E4EFCF_AdjustorThunk (RuntimeObject* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_pixelsPerPoint, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	TextInfo_t27E58E62A7552C66D38C175AF9D22622365F5D09* _returnValue;
-	_returnValue = TextNativeHandle_Update_m0248BEBF8EE7B9970F0108C8EF390D50F3E4EFCF(_thisAdjusted, ___0_parms, ___1_pixelsPerPoint, method);
-	return _returnValue;
-}
-// Unity.Collections.NativeArray`1<UnityEngine.UIElements.TextVertex> UnityEngine.UIElements.TextNativeHandle::GetVertices(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 TextNativeHandle_GetVertices_m8AE5CB4E80201525F5E36B3648FE1B8670D0652A (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Assert_IsNotNull_TisFont_tC95270EA3198038970422D78B74A7F2E218A96B6_m23D40EA79151C942667AB85F5F1D441CF9D4896C_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Assert_tDC16963451AC4364803739B73A4477ADCB365863_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	int32_t V_1 = 0;
-	TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	bool V_3 = false;
-	bool V_4 = false;
-	NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	int32_t G_B3_0 = 0;
-	{
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_0 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&___0_parms)->___rect_0);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
-		L_1 = Rect_get_size_mFB990FFC0FE0152179C8C74A59E4AC258CB44267(L_0, NULL);
-		V_0 = L_1;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_2 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&___0_parms)->___rect_0);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
-		L_3 = Rect_get_size_mFB990FFC0FE0152179C8C74A59E4AC258CB44267(L_2, NULL);
-		float L_4 = L_3.___x_0;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
-		L_5 = TextNativeHandle_get_RoundedSizes_m61AC0D7244896E3C68A3918D5EB4F96F6F1373D8_inline(__this, NULL);
-		float L_6 = L_5.___x_0;
-		float L_7;
-		L_7 = fabsf(((float)il2cpp_codegen_subtract(L_4, L_6)));
-		if ((!(((float)L_7) < ((float)(0.00999999978f)))))
-		{
-			goto IL_0062;
-		}
-	}
-	{
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_8 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&___0_parms)->___rect_0);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
-		L_9 = Rect_get_size_mFB990FFC0FE0152179C8C74A59E4AC258CB44267(L_8, NULL);
-		float L_10 = L_9.___y_1;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11;
-		L_11 = TextNativeHandle_get_RoundedSizes_m61AC0D7244896E3C68A3918D5EB4F96F6F1373D8_inline(__this, NULL);
-		float L_12 = L_11.___y_1;
-		float L_13;
-		L_13 = fabsf(((float)il2cpp_codegen_subtract(L_10, L_12)));
-		G_B3_0 = ((((float)L_13) < ((float)(0.00999999978f)))? 1 : 0);
-		goto IL_0063;
-	}
-
-IL_0062:
-	{
-		G_B3_0 = 0;
-	}
-
-IL_0063:
-	{
-		V_3 = (bool)G_B3_0;
-		bool L_14 = V_3;
-		if (!L_14)
-		{
-			goto IL_007f;
-		}
-	}
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15;
-		L_15 = TextNativeHandle_get_MeasuredSizes_mFE87FB484F80445C4B41776B9D5DB1BA99A98275_inline(__this, NULL);
-		V_0 = L_15;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16 = V_0;
-		float L_17 = L_16.___x_0;
-		(&___0_parms)->___wordWrapWidth_12 = L_17;
-		goto IL_0091;
-	}
-
-IL_007f:
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18 = V_0;
-		TextNativeHandle_set_RoundedSizes_m622EA4AF8D5211BD07D79E9B3E1D824A5A50B720_inline(__this, L_18, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19 = V_0;
-		TextNativeHandle_set_MeasuredSizes_m795ED9C20B5F8383F49521E4B201C5290D6BF5CF_inline(__this, L_19, NULL);
-	}
-
-IL_0091:
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20;
-		L_20 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21 = V_0;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_22;
-		memset((&L_22), 0, sizeof(L_22));
-		Rect__ctor_m503705FE0E4E413041E3CE7F09270489F401C675((&L_22), L_20, L_21, /*hidden argument*/NULL);
-		(&___0_parms)->___rect_0 = L_22;
-		int32_t L_23;
-		L_23 = TextParams_GetHashCode_mC8A715BCEEDF161F0CDF1510C352C3C72B30C4A6((&___0_parms), NULL);
-		V_1 = L_23;
-		int32_t L_24 = __this->___m_PreviousTextParamsHash_3;
-		int32_t L_25 = V_1;
-		V_4 = (bool)((((int32_t)L_24) == ((int32_t)L_25))? 1 : 0);
-		bool L_26 = V_4;
-		if (!L_26)
-		{
-			goto IL_00ca;
-		}
-	}
-	{
-		NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 L_27 = __this->___textVertices_2;
-		V_5 = L_27;
-		goto IL_00fb;
-	}
-
-IL_00ca:
-	{
-		int32_t L_28 = V_1;
-		__this->___m_PreviousTextParamsHash_3 = L_28;
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_29 = ___0_parms;
-		float L_30 = ___1_scaling;
-		TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 L_31;
-		L_31 = TextParams_GetTextNativeSettings_m9DB7A56B76F6076566ED602969C517C7A4CB6DC0(L_29, L_30, NULL);
-		V_2 = L_31;
-		TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 L_32 = V_2;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_33 = L_32.___font_1;
-		il2cpp_codegen_runtime_class_init_inline(Assert_tDC16963451AC4364803739B73A4477ADCB365863_il2cpp_TypeInfo_var);
-		Assert_IsNotNull_TisFont_tC95270EA3198038970422D78B74A7F2E218A96B6_m23D40EA79151C942667AB85F5F1D441CF9D4896C(L_33, Assert_IsNotNull_TisFont_tC95270EA3198038970422D78B74A7F2E218A96B6_m23D40EA79151C942667AB85F5F1D441CF9D4896C_RuntimeMethod_var);
-		TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 L_34 = V_2;
-		NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 L_35;
-		L_35 = TextNative_GetVertices_m877716FCDD7F1D2C5849487C88691A5BA2441088(L_34, NULL);
-		__this->___textVertices_2 = L_35;
-		NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 L_36 = __this->___textVertices_2;
-		V_5 = L_36;
-		goto IL_00fb;
-	}
-
-IL_00fb:
-	{
-		NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 L_37 = V_5;
-		return L_37;
-	}
-}
-IL2CPP_EXTERN_C  NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 TextNativeHandle_GetVertices_m8AE5CB4E80201525F5E36B3648FE1B8670D0652A_AdjustorThunk (RuntimeObject* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	NativeArray_1_t8B2EB0176812FFDC7FF26382470CBFDCA595A656 _returnValue;
-	_returnValue = TextNativeHandle_GetVertices_m8AE5CB4E80201525F5E36B3648FE1B8670D0652A(_thisAdjusted, ___0_parms, ___1_scaling, method);
-	return _returnValue;
-}
-// UnityEngine.Vector2 UnityEngine.UIElements.TextNativeHandle::GetCursorPosition(UnityEngine.UIElements.CursorPositionStylePainterParameters,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_GetCursorPosition_m5630AF5161016756153882341F84325C69DD0326 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, CursorPositionStylePainterParameters_tB79C17871EE8D6764B717689E7E93478D54BC81A ___0_parms, float ___1_scaling, const RuntimeMethod* method) 
-{
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		float L_0 = ___1_scaling;
-		TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 L_1;
-		L_1 = CursorPositionStylePainterParameters_GetTextNativeSettings_mFB0A41E2E939BE85A76F31604E8D36B8F0170049((&___0_parms), L_0, NULL);
-		CursorPositionStylePainterParameters_tB79C17871EE8D6764B717689E7E93478D54BC81A L_2 = ___0_parms;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_3 = L_2.___rect_0;
-		CursorPositionStylePainterParameters_tB79C17871EE8D6764B717689E7E93478D54BC81A L_4 = ___0_parms;
-		int32_t L_5 = L_4.___cursorIndex_8;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
-		L_6 = TextNative_GetCursorPosition_mF7B2D51841761A24623EE9DCAA354F30CB9523F4(L_1, L_3, L_5, NULL);
-		V_0 = L_6;
-		goto IL_001d;
-	}
-
-IL_001d:
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = V_0;
-		return L_7;
-	}
-}
-IL2CPP_EXTERN_C  Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_GetCursorPosition_m5630AF5161016756153882341F84325C69DD0326_AdjustorThunk (RuntimeObject* __this, CursorPositionStylePainterParameters_tB79C17871EE8D6764B717689E7E93478D54BC81A ___0_parms, float ___1_scaling, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 _returnValue;
-	_returnValue = TextNativeHandle_GetCursorPosition_m5630AF5161016756153882341F84325C69DD0326(_thisAdjusted, ___0_parms, ___1_scaling, method);
-	return _returnValue;
-}
-// System.Single UnityEngine.UIElements.TextNativeHandle::ComputeTextWidth(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextNativeHandle_ComputeTextWidth_m2D4531ECFFE5C4EF978C446F4DC5E28BE29E9AD6 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method) 
-{
-	float V_0 = 0.0f;
-	bool V_1 = false;
-	float V_2 = 0.0f;
-	int32_t G_B3_0 = 0;
-	{
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_0 = ___0_parms;
-		float L_1 = ___1_scaling;
-		TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 L_2;
-		L_2 = TextParams_GetTextNativeSettings_m9DB7A56B76F6076566ED602969C517C7A4CB6DC0(L_0, L_1, NULL);
-		float L_3;
-		L_3 = TextNative_ComputeTextWidth_mE3A73219F780DB79A4BFCEA91CA1C4DB9AF7F00F(L_2, NULL);
-		V_0 = L_3;
-		float L_4 = ___1_scaling;
-		if ((((float)L_4) == ((float)(1.0f))))
-		{
-			goto IL_0023;
-		}
-	}
-	{
-		float L_5 = V_0;
-		G_B3_0 = ((((int32_t)((((float)L_5) == ((float)(0.0f)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		goto IL_0024;
-	}
-
-IL_0023:
-	{
-		G_B3_0 = 0;
-	}
-
-IL_0024:
-	{
-		V_1 = (bool)G_B3_0;
-		bool L_6 = V_1;
-		if (!L_6)
-		{
-			goto IL_0032;
-		}
-	}
-	{
-		float L_7 = V_0;
-		V_2 = ((float)il2cpp_codegen_add(L_7, (9.99999975E-05f)));
-		goto IL_0036;
-	}
-
-IL_0032:
-	{
-		float L_8 = V_0;
-		V_2 = L_8;
-		goto IL_0036;
-	}
-
-IL_0036:
-	{
-		float L_9 = V_2;
-		return L_9;
-	}
-}
-IL2CPP_EXTERN_C  float TextNativeHandle_ComputeTextWidth_m2D4531ECFFE5C4EF978C446F4DC5E28BE29E9AD6_AdjustorThunk (RuntimeObject* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	float _returnValue;
-	_returnValue = TextNativeHandle_ComputeTextWidth_m2D4531ECFFE5C4EF978C446F4DC5E28BE29E9AD6(_thisAdjusted, ___0_parms, ___1_scaling, method);
-	return _returnValue;
-}
-// System.Single UnityEngine.UIElements.TextNativeHandle::ComputeTextHeight(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextNativeHandle_ComputeTextHeight_mC34FDC68F1CF13407B7CE9AAD3EE2F05355BAB7F (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method) 
-{
-	float V_0 = 0.0f;
-	{
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_0 = ___0_parms;
-		float L_1 = ___1_scaling;
-		TextNativeSettings_tE9D302AD381537B4FD42C3D02583F719CFF40062 L_2;
-		L_2 = TextParams_GetTextNativeSettings_m9DB7A56B76F6076566ED602969C517C7A4CB6DC0(L_0, L_1, NULL);
-		float L_3;
-		L_3 = TextNative_ComputeTextHeight_m2DB34E72014B203E83A17A7321793ED979D36AD8(L_2, NULL);
-		V_0 = L_3;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		float L_4 = V_0;
-		return L_4;
-	}
-}
-IL2CPP_EXTERN_C  float TextNativeHandle_ComputeTextHeight_mC34FDC68F1CF13407B7CE9AAD3EE2F05355BAB7F_AdjustorThunk (RuntimeObject* __this, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_parms, float ___1_scaling, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	float _returnValue;
-	_returnValue = TextNativeHandle_ComputeTextHeight_mC34FDC68F1CF13407B7CE9AAD3EE2F05355BAB7F(_thisAdjusted, ___0_parms, ___1_scaling, method);
-	return _returnValue;
-}
-// System.Boolean UnityEngine.UIElements.TextNativeHandle::IsElided()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextNativeHandle_IsElided_mE761E0BF287AA7217FE8A87F514674E1D126CA92 (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) 
-{
-	bool V_0 = false;
-	{
-		V_0 = (bool)0;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		bool L_0 = V_0;
-		return L_0;
-	}
-}
-IL2CPP_EXTERN_C  bool TextNativeHandle_IsElided_mE761E0BF287AA7217FE8A87F514674E1D126CA92_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2*>(__this + _offset);
-	bool _returnValue;
-	_returnValue = TextNativeHandle_IsElided_mE761E0BF287AA7217FE8A87F514674E1D126CA92(_thisAdjusted, method);
-	return _returnValue;
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// System.Single UnityEngine.UIElements.TextUtilities::ComputeTextScaling(UnityEngine.Matrix4x4,System.Single)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TextUtilities_ComputeTextScaling_m94A19D2387829B6A4970FDCA72D4BE08EAD8F136 (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_worldMatrix, float ___1_pixelsPerPoint, const RuntimeMethod* method) 
-{
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	float V_2 = 0.0f;
-	float V_3 = 0.0f;
-	{
-		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0 = ___0_worldMatrix;
-		float L_1 = L_0.___m00_0;
-		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_2 = ___0_worldMatrix;
-		float L_3 = L_2.___m10_1;
-		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_4 = ___0_worldMatrix;
-		float L_5 = L_4.___m20_2;
-		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_0), L_1, L_3, L_5, NULL);
-		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_6 = ___0_worldMatrix;
-		float L_7 = L_6.___m01_4;
-		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_8 = ___0_worldMatrix;
-		float L_9 = L_8.___m11_5;
-		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_10 = ___0_worldMatrix;
-		float L_11 = L_10.___m21_6;
-		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_1), L_7, L_9, L_11, NULL);
-		float L_12;
-		L_12 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline((&V_0), NULL);
-		float L_13;
-		L_13 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline((&V_1), NULL);
-		V_2 = ((float)(((float)il2cpp_codegen_add(L_12, L_13))/(2.0f)));
-		float L_14 = V_2;
-		float L_15 = ___1_pixelsPerPoint;
-		V_3 = ((float)il2cpp_codegen_multiply(L_14, L_15));
-		goto IL_004f;
-	}
-
-IL_004f:
-	{
-		float L_16 = V_3;
-		return L_16;
-	}
-}
-// UnityEngine.Vector2 UnityEngine.UIElements.TextUtilities::MeasureVisualElementTextSize(UnityEngine.UIElements.VisualElement,System.String,System.Single,UnityEngine.UIElements.VisualElement/MeasureMode,System.Single,UnityEngine.UIElements.VisualElement/MeasureMode,UnityEngine.UIElements.ITextHandle)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextUtilities_MeasureVisualElementTextSize_mDFC56166DDEA46A5C23F8CC55986E05FA0220A1A (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, String_t* ___1_textToMeasure, float ___2_width, int32_t ___3_widthMode, float ___4_height, int32_t ___5_heightMode, RuntimeObject* ___6_textHandle, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITextHandle_tE073838D8ECC8553222F256E181F96527EC273E4_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	float V_0 = 0.0f;
-	float V_1 = 0.0f;
-	float V_2 = 0.0f;
-	float V_3 = 0.0f;
-	float V_4 = 0.0f;
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	bool V_6 = false;
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	bool V_8 = false;
-	TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F V_9;
-	memset((&V_9), 0, sizeof(V_9));
-	bool V_10 = false;
-	bool V_11 = false;
-	TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F V_12;
-	memset((&V_12), 0, sizeof(V_12));
-	bool V_13 = false;
-	int32_t G_B3_0 = 0;
-	{
-		V_0 = (std::numeric_limits<float>::quiet_NaN());
-		V_1 = (std::numeric_limits<float>::quiet_NaN());
-		String_t* L_0 = ___1_textToMeasure;
-		if (!L_0)
-		{
-			goto IL_001b;
-		}
-	}
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_1 = ___0_ve;
-		bool L_2;
-		L_2 = TextUtilities_IsFontAssigned_mF8C7AB1EA0F4C0611A680D48F4FD7F2053FE39DB(L_1, NULL);
-		G_B3_0 = ((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
-		goto IL_001c;
-	}
-
-IL_001b:
-	{
-		G_B3_0 = 1;
-	}
-
-IL_001c:
-	{
-		V_6 = (bool)G_B3_0;
-		bool L_3 = V_6;
-		if (!L_3)
-		{
-			goto IL_0030;
-		}
-	}
-	{
-		float L_4 = V_0;
-		float L_5 = V_1;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
-		memset((&L_6), 0, sizeof(L_6));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_6), L_4, L_5, /*hidden argument*/NULL);
-		V_7 = L_6;
-		goto IL_0151;
-	}
-
-IL_0030:
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_7 = ___0_ve;
-		NullCheck(L_7);
-		float L_8;
-		L_8 = VisualElement_get_scaledPixelsPerPoint_m44984C56A992E21CE90E3DC15136DDF7DCDA11CD(L_7, NULL);
-		V_2 = L_8;
-		int32_t L_9 = ___3_widthMode;
-		V_8 = (bool)((((int32_t)L_9) == ((int32_t)1))? 1 : 0);
-		bool L_10 = V_8;
-		if (!L_10)
-		{
-			goto IL_0047;
-		}
-	}
-	{
-		float L_11 = ___2_width;
-		V_0 = L_11;
-		goto IL_00a0;
-	}
-
-IL_0047:
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_12 = ___0_ve;
-		String_t* L_13 = ___1_textToMeasure;
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_14;
-		L_14 = TextParams_MakeStyleBased_mDF20795C3A27408BAD96FB1FCF077694FFB05124(L_12, L_13, NULL);
-		V_9 = L_14;
-		(&V_9)->___wordWrap_11 = (bool)0;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_15 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_9)->___rect_0);
-		float L_16;
-		L_16 = Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB(L_15, NULL);
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_17 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_9)->___rect_0);
-		float L_18;
-		L_18 = Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49(L_17, NULL);
-		float L_19 = ___2_width;
-		float L_20 = ___4_height;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_21;
-		memset((&L_21), 0, sizeof(L_21));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23((&L_21), L_16, L_18, L_19, L_20, /*hidden argument*/NULL);
-		(&V_9)->___rect_0 = L_21;
-		RuntimeObject* L_22 = ___6_textHandle;
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_23 = V_9;
-		float L_24 = V_2;
-		NullCheck(L_22);
-		float L_25;
-		L_25 = InterfaceFuncInvoker2< float, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F, float >::Invoke(1 /* System.Single UnityEngine.UIElements.ITextHandle::ComputeTextWidth(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single) */, ITextHandle_tE073838D8ECC8553222F256E181F96527EC273E4_il2cpp_TypeInfo_var, L_22, L_23, L_24);
-		V_0 = L_25;
-		int32_t L_26 = ___3_widthMode;
-		V_10 = (bool)((((int32_t)L_26) == ((int32_t)2))? 1 : 0);
-		bool L_27 = V_10;
-		if (!L_27)
-		{
-			goto IL_009f;
-		}
-	}
-	{
-		float L_28 = V_0;
-		float L_29 = ___2_width;
-		float L_30;
-		L_30 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_28, L_29, NULL);
-		V_0 = L_30;
-	}
-
-IL_009f:
-	{
-	}
-
-IL_00a0:
-	{
-		int32_t L_31 = ___5_heightMode;
-		V_11 = (bool)((((int32_t)L_31) == ((int32_t)1))? 1 : 0);
-		bool L_32 = V_11;
-		if (!L_32)
-		{
-			goto IL_00b2;
-		}
-	}
-	{
-		float L_33 = ___4_height;
-		V_1 = L_33;
-		goto IL_010d;
-	}
-
-IL_00b2:
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_34 = ___0_ve;
-		String_t* L_35 = ___1_textToMeasure;
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_36;
-		L_36 = TextParams_MakeStyleBased_mDF20795C3A27408BAD96FB1FCF077694FFB05124(L_34, L_35, NULL);
-		V_12 = L_36;
-		float L_37 = V_0;
-		(&V_12)->___wordWrapWidth_12 = L_37;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_38 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_12)->___rect_0);
-		float L_39;
-		L_39 = Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB(L_38, NULL);
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_40 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&(&V_12)->___rect_0);
-		float L_41;
-		L_41 = Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49(L_40, NULL);
-		float L_42 = ___2_width;
-		float L_43 = ___4_height;
-		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_44;
-		memset((&L_44), 0, sizeof(L_44));
-		Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23((&L_44), L_39, L_41, L_42, L_43, /*hidden argument*/NULL);
-		(&V_12)->___rect_0 = L_44;
-		RuntimeObject* L_45 = ___6_textHandle;
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_46 = V_12;
-		float L_47 = V_2;
-		NullCheck(L_45);
-		float L_48;
-		L_48 = InterfaceFuncInvoker2< float, TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F, float >::Invoke(2 /* System.Single UnityEngine.UIElements.ITextHandle::ComputeTextHeight(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams,System.Single) */, ITextHandle_tE073838D8ECC8553222F256E181F96527EC273E4_il2cpp_TypeInfo_var, L_45, L_46, L_47);
-		V_1 = L_48;
-		int32_t L_49 = ___5_heightMode;
-		V_13 = (bool)((((int32_t)L_49) == ((int32_t)2))? 1 : 0);
-		bool L_50 = V_13;
-		if (!L_50)
-		{
-			goto IL_010c;
-		}
-	}
-	{
-		float L_51 = V_1;
-		float L_52 = ___4_height;
-		float L_53;
-		L_53 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_51, L_52, NULL);
-		V_1 = L_53;
-	}
-
-IL_010c:
-	{
-	}
-
-IL_010d:
-	{
-		float L_54 = V_0;
-		float L_55 = V_2;
-		float L_56;
-		L_56 = AlignmentUtils_CeilToPixelGrid_m4A98E79C0F6956E4D814A27197271F6A281624AE(L_54, L_55, (0.0f), NULL);
-		V_3 = L_56;
-		float L_57 = V_1;
-		float L_58 = V_2;
-		float L_59;
-		L_59 = AlignmentUtils_CeilToPixelGrid_m4A98E79C0F6956E4D814A27197271F6A281624AE(L_57, L_58, (0.0f), NULL);
-		V_4 = L_59;
-		float L_60 = V_3;
-		float L_61 = V_4;
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_5), L_60, L_61, NULL);
-		RuntimeObject* L_62 = ___6_textHandle;
-		float L_63 = V_0;
-		float L_64 = V_1;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_65;
-		memset((&L_65), 0, sizeof(L_65));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_65), L_63, L_64, /*hidden argument*/NULL);
-		NullCheck(L_62);
-		InterfaceActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(7 /* System.Void UnityEngine.UIElements.ITextHandle::set_MeasuredSizes(UnityEngine.Vector2) */, ITextHandle_tE073838D8ECC8553222F256E181F96527EC273E4_il2cpp_TypeInfo_var, L_62, L_65);
-		RuntimeObject* L_66 = ___6_textHandle;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_67 = V_5;
-		NullCheck(L_66);
-		InterfaceActionInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(8 /* System.Void UnityEngine.UIElements.ITextHandle::set_RoundedSizes(UnityEngine.Vector2) */, ITextHandle_tE073838D8ECC8553222F256E181F96527EC273E4_il2cpp_TypeInfo_var, L_66, L_67);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_68 = V_5;
-		V_7 = L_68;
-		goto IL_0151;
-	}
-
-IL_0151:
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_69 = V_7;
-		return L_69;
-	}
-}
-// UnityEngine.TextCore.Text.FontAsset UnityEngine.UIElements.TextUtilities::GetFontAsset(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* TextUtilities_GetFontAsset_m0FEC35C27DDE9E9CB6C69C44A9ACF38AF78A48FF (TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_textParam, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* V_0 = NULL;
-	bool V_1 = false;
-	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* V_2 = NULL;
-	bool V_3 = false;
-	{
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_0 = ___0_textParam;
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_1;
-		L_1 = TextUtilities_GetTextSettingsFrom_mE0B53E9301202016E8086E990ADF3513D0EFC618(L_0, NULL);
-		V_0 = L_1;
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_2 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&(&___0_textParam)->___fontDefinition_3);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_3;
-		L_3 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0(L_2, NULL);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_4;
-		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
-		{
-			goto IL_002d;
-		}
-	}
-	{
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_6 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&(&___0_textParam)->___fontDefinition_3);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_7;
-		L_7 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0(L_6, NULL);
-		V_2 = L_7;
-		goto IL_0067;
-	}
-
-IL_002d:
-	{
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_8 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&(&___0_textParam)->___fontDefinition_3);
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_9;
-		L_9 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107(L_8, NULL);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_10;
-		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_3 = L_10;
-		bool L_11 = V_3;
-		if (!L_11)
-		{
-			goto IL_0058;
-		}
-	}
-	{
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_12 = V_0;
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_13 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&(&___0_textParam)->___fontDefinition_3);
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_14;
-		L_14 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107(L_13, NULL);
-		NullCheck(L_12);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_15;
-		L_15 = PanelTextSettings_GetCachedFontAsset_m670BF041E517A0B004E4745FBF1482AFEC55F357(L_12, L_14, NULL);
-		V_2 = L_15;
-		goto IL_0067;
-	}
-
-IL_0058:
-	{
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_16 = V_0;
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_17 = ___0_textParam;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_18 = L_17.___font_2;
-		NullCheck(L_16);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_19;
-		L_19 = PanelTextSettings_GetCachedFontAsset_m670BF041E517A0B004E4745FBF1482AFEC55F357(L_16, L_18, NULL);
-		V_2 = L_19;
-		goto IL_0067;
-	}
-
-IL_0067:
-	{
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_20 = V_2;
-		return L_20;
-	}
-}
-// UnityEngine.TextCore.Text.FontAsset UnityEngine.UIElements.TextUtilities::GetFontAsset(UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* TextUtilities_GetFontAsset_m9FFADED783DEA40EA39D4EB833A8E4ABCC4EBE89 (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* V_0 = NULL;
-	bool V_1 = false;
-	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* V_3 = NULL;
-	bool V_4 = false;
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
-		NullCheck(L_0);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_1;
-		L_1 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_0, NULL);
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_2;
-		L_2 = ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D(L_1, NULL);
-		V_2 = L_2;
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_3;
-		L_3 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0((&V_2), NULL);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_4;
-		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
-		{
-			goto IL_0034;
-		}
-	}
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6 = ___0_ve;
-		NullCheck(L_6);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_7;
-		L_7 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_6, NULL);
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_8;
-		L_8 = ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D(L_7, NULL);
-		V_2 = L_8;
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_9;
-		L_9 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0((&V_2), NULL);
-		V_3 = L_9;
-		goto IL_008a;
-	}
-
-IL_0034:
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_10 = ___0_ve;
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_11;
-		L_11 = TextUtilities_GetTextSettingsFrom_m3885FFB03C6D9DA29A08045DF3692617FC54218D(L_10, NULL);
-		V_0 = L_11;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_12 = ___0_ve;
-		NullCheck(L_12);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_13;
-		L_13 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_12, NULL);
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_14;
-		L_14 = ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D(L_13, NULL);
-		V_2 = L_14;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_15;
-		L_15 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107((&V_2), NULL);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_16;
-		L_16 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_15, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_4 = L_16;
-		bool L_17 = V_4;
-		if (!L_17)
-		{
-			goto IL_0076;
-		}
-	}
-	{
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_18 = V_0;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_19 = ___0_ve;
-		NullCheck(L_19);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_20;
-		L_20 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_19, NULL);
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_21;
-		L_21 = ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D(L_20, NULL);
-		V_2 = L_21;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_22;
-		L_22 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107((&V_2), NULL);
-		NullCheck(L_18);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_23;
-		L_23 = PanelTextSettings_GetCachedFontAsset_m670BF041E517A0B004E4745FBF1482AFEC55F357(L_18, L_22, NULL);
-		V_3 = L_23;
-		goto IL_008a;
-	}
-
-IL_0076:
-	{
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_24 = V_0;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_25 = ___0_ve;
-		NullCheck(L_25);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_26;
-		L_26 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_25, NULL);
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_27;
-		L_27 = ComputedStyle_get_unityFont_m54E6172041232D304DA1B2716FEAB128830B9406(L_26, NULL);
-		NullCheck(L_24);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_28;
-		L_28 = PanelTextSettings_GetCachedFontAsset_m670BF041E517A0B004E4745FBF1482AFEC55F357(L_24, L_27, NULL);
-		V_3 = L_28;
-		goto IL_008a;
-	}
-
-IL_008a:
-	{
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_29 = V_3;
-		return L_29;
-	}
-}
-// UnityEngine.Font UnityEngine.UIElements.TextUtilities::GetFont(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Font_tC95270EA3198038970422D78B74A7F2E218A96B6* TextUtilities_GetFont_m21A5EC974BA144FB68A98629640746F09E4CD478 (TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_textParam, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	bool V_0 = false;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* V_1 = NULL;
-	bool V_2 = false;
-	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* G_B6_0 = NULL;
-	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* G_B5_0 = NULL;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* G_B7_0 = NULL;
-	{
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_0 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&(&___0_textParam)->___fontDefinition_3);
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_1;
-		L_1 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107(L_0, NULL);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_2;
-		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_2;
-		bool L_3 = V_0;
-		if (!L_3)
-		{
-			goto IL_0026;
-		}
-	}
-	{
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_4 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&(&___0_textParam)->___fontDefinition_3);
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_5;
-		L_5 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107(L_4, NULL);
-		V_1 = L_5;
-		goto IL_005a;
-	}
-
-IL_0026:
-	{
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_6 = ___0_textParam;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_7 = L_6.___font_2;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_8;
-		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_2 = L_8;
-		bool L_9 = V_2;
-		if (!L_9)
-		{
-			goto IL_003f;
-		}
-	}
-	{
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_10 = ___0_textParam;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_11 = L_10.___font_2;
-		V_1 = L_11;
-		goto IL_005a;
-	}
-
-IL_003f:
-	{
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_12 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&(&___0_textParam)->___fontDefinition_3);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_13;
-		L_13 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0(L_12, NULL);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_14 = L_13;
-		G_B5_0 = L_14;
-		if (L_14)
-		{
-			G_B6_0 = L_14;
-			goto IL_0052;
-		}
-	}
-	{
-		G_B7_0 = ((Font_tC95270EA3198038970422D78B74A7F2E218A96B6*)(NULL));
-		goto IL_0057;
-	}
-
-IL_0052:
-	{
-		NullCheck(G_B6_0);
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_15;
-		L_15 = FontAsset_get_sourceFontFile_m6B0E805BD1B7712F0B5135D157E96F3F40314830(G_B6_0, NULL);
-		G_B7_0 = L_15;
-	}
-
-IL_0057:
-	{
-		V_1 = G_B7_0;
-		goto IL_005a;
-	}
-
-IL_005a:
-	{
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_16 = V_1;
-		return L_16;
-	}
-}
-// UnityEngine.Font UnityEngine.UIElements.TextUtilities::GetFont(UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Font_tC95270EA3198038970422D78B74A7F2E218A96B6* TextUtilities_GetFont_mE61706BE8FCD6358404E7251B48FD2E46F13F1DF (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	bool V_1 = false;
-	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* V_3 = NULL;
-	bool V_4 = false;
-	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* G_B6_0 = NULL;
-	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* G_B5_0 = NULL;
-	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* G_B7_0 = NULL;
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
-		NullCheck(L_0);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_1;
-		L_1 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_0, NULL);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C L_2 = (*(ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C*)L_1);
-		V_0 = L_2;
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_3;
-		L_3 = ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D((&V_0), NULL);
-		V_2 = L_3;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_4;
-		L_4 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107((&V_2), NULL);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_5;
-		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_5;
-		bool L_6 = V_1;
-		if (!L_6)
-		{
-			goto IL_0038;
-		}
-	}
-	{
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_7;
-		L_7 = ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D((&V_0), NULL);
-		V_2 = L_7;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_8;
-		L_8 = FontDefinition_get_font_mFD2206D2A904040F2E279365ACBEE4FC4FAE4107((&V_2), NULL);
-		V_3 = L_8;
-		goto IL_0073;
-	}
-
-IL_0038:
-	{
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_9;
-		L_9 = ComputedStyle_get_unityFont_m54E6172041232D304DA1B2716FEAB128830B9406((&V_0), NULL);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_10;
-		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_4 = L_10;
-		bool L_11 = V_4;
-		if (!L_11)
-		{
-			goto IL_0055;
-		}
-	}
-	{
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_12;
-		L_12 = ComputedStyle_get_unityFont_m54E6172041232D304DA1B2716FEAB128830B9406((&V_0), NULL);
-		V_3 = L_12;
-		goto IL_0073;
-	}
-
-IL_0055:
-	{
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_13;
-		L_13 = ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D((&V_0), NULL);
-		V_2 = L_13;
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_14;
-		L_14 = FontDefinition_get_fontAsset_m4CF3D4E54557EDF6B688CF40307689F748386EA0((&V_2), NULL);
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_15 = L_14;
-		G_B5_0 = L_15;
-		if (L_15)
-		{
-			G_B6_0 = L_15;
-			goto IL_006b;
-		}
-	}
-	{
-		G_B7_0 = ((Font_tC95270EA3198038970422D78B74A7F2E218A96B6*)(NULL));
-		goto IL_0070;
-	}
-
-IL_006b:
-	{
-		NullCheck(G_B6_0);
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_16;
-		L_16 = FontAsset_get_sourceFontFile_m6B0E805BD1B7712F0B5135D157E96F3F40314830(G_B6_0, NULL);
-		G_B7_0 = L_16;
-	}
-
-IL_0070:
-	{
-		V_3 = G_B7_0;
-		goto IL_0073;
-	}
-
-IL_0073:
-	{
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_17 = V_3;
-		return L_17;
-	}
-}
-// System.Boolean UnityEngine.UIElements.TextUtilities::IsFontAssigned(UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextUtilities_IsFontAssigned_mF8C7AB1EA0F4C0611A680D48F4FD7F2053FE39DB (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	bool V_1 = false;
-	int32_t G_B3_0 = 0;
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
-		NullCheck(L_0);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_1;
-		L_1 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_0, NULL);
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_2;
-		L_2 = ComputedStyle_get_unityFont_m54E6172041232D304DA1B2716FEAB128830B9406(L_1, NULL);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_3;
-		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_3)
-		{
-			goto IL_002c;
-		}
-	}
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = ___0_ve;
-		NullCheck(L_4);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_5;
-		L_5 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_4, NULL);
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_6;
-		L_6 = ComputedStyle_get_unityFontDefinition_mBD060AAC591243B959A2F0E323138C3D6B573A8D(L_5, NULL);
-		V_0 = L_6;
-		bool L_7;
-		L_7 = FontDefinition_IsEmpty_m0AC5C77086840D6B175110062E3F23E8698C80BD((&V_0), NULL);
-		G_B3_0 = ((((int32_t)L_7) == ((int32_t)0))? 1 : 0);
-		goto IL_002d;
-	}
-
-IL_002c:
-	{
-		G_B3_0 = 1;
-	}
-
-IL_002d:
-	{
-		V_1 = (bool)G_B3_0;
-		goto IL_0030;
-	}
-
-IL_0030:
-	{
-		bool L_8 = V_1;
-		return L_8;
-	}
-}
-// System.Boolean UnityEngine.UIElements.TextUtilities::IsFontAssigned(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextUtilities_IsFontAssigned_m0C55FE336283BAE17544C4028FD4E00CF29A9375 (TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_textParams, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	bool V_0 = false;
-	int32_t G_B3_0 = 0;
-	{
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_0 = ___0_textParams;
-		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_1 = L_0.___font_2;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_2;
-		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_2)
-		{
-			goto IL_0020;
-		}
-	}
-	{
-		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_3 = (FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)(&(&___0_textParams)->___fontDefinition_3);
-		bool L_4;
-		L_4 = FontDefinition_IsEmpty_m0AC5C77086840D6B175110062E3F23E8698C80BD(L_3, NULL);
-		G_B3_0 = ((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
-		goto IL_0021;
-	}
-
-IL_0020:
-	{
-		G_B3_0 = 1;
-	}
-
-IL_0021:
-	{
-		V_0 = (bool)G_B3_0;
-		goto IL_0024;
-	}
-
-IL_0024:
-	{
-		bool L_5 = V_0;
-		return L_5;
-	}
-}
-// UnityEngine.UIElements.PanelTextSettings UnityEngine.UIElements.TextUtilities::GetTextSettingsFrom(UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* TextUtilities_GetTextSettingsFrom_m3885FFB03C6D9DA29A08045DF3692617FC54218D (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346* V_0 = NULL;
-	bool V_1 = false;
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* V_2 = NULL;
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* G_B3_0 = NULL;
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* G_B2_0 = NULL;
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
-		NullCheck(L_0);
-		RuntimeObject* L_1;
-		L_1 = VisualElement_get_panel_m44AEFA3041785E57641AA3F895D11215C841BED1(L_0, NULL);
-		V_0 = ((RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346*)IsInstClass((RuntimeObject*)L_1, RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346_il2cpp_TypeInfo_var));
-		RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346* L_2 = V_0;
-		V_1 = (bool)((!(((RuntimeObject*)(RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346*)L_2) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_3 = V_1;
-		if (!L_3)
-		{
-			goto IL_002c;
-		}
-	}
-	{
-		RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346* L_4 = V_0;
-		NullCheck(L_4);
-		PanelSettings_t0621207D5DD3BB89DB587440E8F9E07234283DEC* L_5;
-		L_5 = RuntimePanel_get_panelSettings_mB9679B0ECC5D26BF090043809C8099F561325C8C_inline(L_4, NULL);
-		NullCheck(L_5);
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_6 = L_5->___textSettings_28;
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_7 = L_6;
-		G_B2_0 = L_7;
-		if (L_7)
-		{
-			G_B3_0 = L_7;
-			goto IL_0029;
-		}
-	}
-	{
-		il2cpp_codegen_runtime_class_init_inline(PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25_il2cpp_TypeInfo_var);
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_8;
-		L_8 = PanelTextSettings_get_defaultPanelTextSettings_mD2F61A75913B2AC81C274DDF300EF6EF36BA8917(NULL);
-		G_B3_0 = L_8;
-	}
-
-IL_0029:
-	{
-		V_2 = G_B3_0;
-		goto IL_0034;
-	}
-
-IL_002c:
-	{
-		il2cpp_codegen_runtime_class_init_inline(PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25_il2cpp_TypeInfo_var);
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_9;
-		L_9 = PanelTextSettings_get_defaultPanelTextSettings_mD2F61A75913B2AC81C274DDF300EF6EF36BA8917(NULL);
-		V_2 = L_9;
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_10 = V_2;
-		return L_10;
-	}
-}
-// UnityEngine.UIElements.PanelTextSettings UnityEngine.UIElements.TextUtilities::GetTextSettingsFrom(UnityEngine.UIElements.MeshGenerationContextUtils/TextParams)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* TextUtilities_GetTextSettingsFrom_mE0B53E9301202016E8086E990ADF3513D0EFC618 (TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F ___0_textParam, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346* V_0 = NULL;
-	bool V_1 = false;
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* V_2 = NULL;
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* G_B3_0 = NULL;
-	PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* G_B2_0 = NULL;
-	{
-		TextParams_t943244753F8E3A49632BBEC7272DAEAA8E10546F L_0 = ___0_textParam;
-		RuntimeObject* L_1 = L_0.___panel_18;
-		V_0 = ((RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346*)IsInstClass((RuntimeObject*)L_1, RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346_il2cpp_TypeInfo_var));
-		RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346* L_2 = V_0;
-		V_1 = (bool)((!(((RuntimeObject*)(RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346*)L_2) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_3 = V_1;
-		if (!L_3)
-		{
-			goto IL_002c;
-		}
-	}
-	{
-		RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346* L_4 = V_0;
-		NullCheck(L_4);
-		PanelSettings_t0621207D5DD3BB89DB587440E8F9E07234283DEC* L_5;
-		L_5 = RuntimePanel_get_panelSettings_mB9679B0ECC5D26BF090043809C8099F561325C8C_inline(L_4, NULL);
-		NullCheck(L_5);
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_6 = L_5->___textSettings_28;
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_7 = L_6;
-		G_B2_0 = L_7;
-		if (L_7)
-		{
-			G_B3_0 = L_7;
-			goto IL_0029;
-		}
-	}
-	{
-		il2cpp_codegen_runtime_class_init_inline(PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25_il2cpp_TypeInfo_var);
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_8;
-		L_8 = PanelTextSettings_get_defaultPanelTextSettings_mD2F61A75913B2AC81C274DDF300EF6EF36BA8917(NULL);
-		G_B3_0 = L_8;
-	}
-
-IL_0029:
-	{
-		V_2 = G_B3_0;
-		goto IL_0034;
-	}
-
-IL_002c:
-	{
-		il2cpp_codegen_runtime_class_init_inline(PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25_il2cpp_TypeInfo_var);
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_9;
-		L_9 = PanelTextSettings_get_defaultPanelTextSettings_mD2F61A75913B2AC81C274DDF300EF6EF36BA8917(NULL);
-		V_2 = L_9;
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		PanelTextSettings_tB4960351E6865BC34421430949C4CA68E7425F25* L_10 = V_2;
-		return L_10;
-	}
-}
-// UnityEngine.UIElements.UIR.TextCoreSettings UnityEngine.UIElements.TextUtilities::GetTextCoreSettingsForElement(UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115 TextUtilities_GetTextCoreSettingsForElement_mC7C0F92E72317F5F875F8A77E746D4FF8E146943 (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_ve, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* V_0 = NULL;
-	RuntimeObject* V_1 = NULL;
-	ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	float V_3 = 0.0f;
-	float V_4 = 0.0f;
-	float V_5 = 0.0f;
-	float V_6 = 0.0f;
-	float V_7 = 0.0f;
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_9;
-	memset((&V_9), 0, sizeof(V_9));
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_10;
-	memset((&V_10), 0, sizeof(V_10));
-	bool V_11 = false;
-	TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115 V_12;
-	memset((&V_12), 0, sizeof(V_12));
-	TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115 V_13;
-	memset((&V_13), 0, sizeof(V_13));
-	FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756 V_14;
-	memset((&V_14), 0, sizeof(V_14));
-	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 V_15;
-	memset((&V_15), 0, sizeof(V_15));
-	bool V_16 = false;
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ___0_ve;
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_1;
-		L_1 = TextUtilities_GetFontAsset_m9FFADED783DEA40EA39D4EB833A8E4ABCC4EBE89(L_0, NULL);
-		V_0 = L_1;
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_2 = V_0;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_3;
-		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_11 = L_3;
-		bool L_4 = V_11;
-		if (!L_4)
-		{
-			goto IL_0026;
-		}
-	}
-	{
-		il2cpp_codegen_initobj((&V_12), sizeof(TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115));
-		TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115 L_5 = V_12;
-		V_13 = L_5;
-		goto IL_0132;
-	}
-
-IL_0026:
-	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_6 = ___0_ve;
-		NullCheck(L_6);
-		RuntimeObject* L_7;
-		L_7 = VisualElement_get_resolvedStyle_m3885B7534A94E0BCE024A9621465A0F273DA0AEB(L_6, NULL);
-		V_1 = L_7;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8 = ___0_ve;
-		NullCheck(L_8);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_9;
-		L_9 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_8, NULL);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C L_10 = (*(ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C*)L_9);
-		V_2 = L_10;
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_11 = V_0;
-		NullCheck(L_11);
-		int32_t L_12;
-		L_12 = FontAsset_get_atlasPadding_m251A35FB5F499EE66CC2E2150CBEDB2C8C5D5581(L_11, NULL);
-		V_3 = ((float)((1.0f)/((float)L_12)));
-		FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* L_13 = V_0;
-		NullCheck(L_13);
-		FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756 L_14;
-		L_14 = FontAsset_get_faceInfo_mF020EC579E3C18A6279D55D86AF1C585031B49A9(L_13, NULL);
-		V_14 = L_14;
-		int32_t L_15;
-		L_15 = FaceInfo_get_pointSize_m7EF7429A4725AB715931A220F6BB498C3D6BF7CB((&V_14), NULL);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_16 = ___0_ve;
-		NullCheck(L_16);
-		ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C* L_17;
-		L_17 = VisualElement_get_computedStyle_m8124059EC4D72CCEDE7107FFF72A614131604C3A(L_16, NULL);
-		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_18;
-		L_18 = ComputedStyle_get_fontSize_m8EC7665FA467E17E3FF44A3A3AA61B1BB1D79272(L_17, NULL);
-		V_15 = L_18;
-		float L_19;
-		L_19 = Length_get_value_m28A7FBD9908A795F0C73FED461EE32E5A3D6456F_inline((&V_15), NULL);
-		V_4 = ((float)(((float)L_15)/L_19));
-		float L_20 = V_3;
-		float L_21 = V_4;
-		V_5 = ((float)il2cpp_codegen_multiply(L_20, L_21));
-		RuntimeObject* L_22 = V_1;
-		NullCheck(L_22);
-		float L_23;
-		L_23 = InterfaceFuncInvoker0< float >::Invoke(41 /* System.Single UnityEngine.UIElements.IResolvedStyle::get_unityTextOutlineWidth() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_22);
-		float L_24 = V_5;
-		float L_25;
-		L_25 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), ((float)il2cpp_codegen_multiply(L_23, L_24)), NULL);
-		V_6 = L_25;
-		TextShadow_t6BADF37AB90ABCB63859A225B58AC5A580950A05 L_26;
-		L_26 = ComputedStyle_get_textShadow_m74DC8025A89CDA100956D9B97FDC67BCDAC0192C((&V_2), NULL);
-		float L_27 = L_26.___blurRadius_1;
-		float L_28 = V_5;
-		float L_29;
-		L_29 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), ((float)il2cpp_codegen_multiply(L_27, L_28)), NULL);
-		V_7 = L_29;
-		TextShadow_t6BADF37AB90ABCB63859A225B58AC5A580950A05 L_30;
-		L_30 = ComputedStyle_get_textShadow_m74DC8025A89CDA100956D9B97FDC67BCDAC0192C((&V_2), NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31 = L_30.___offset_0;
-		float L_32 = V_5;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_33;
-		L_33 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_31, L_32, NULL);
-		V_8 = L_33;
-		RuntimeObject* L_34 = V_1;
-		NullCheck(L_34);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_35;
-		L_35 = InterfaceFuncInvoker0< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(14 /* UnityEngine.Color UnityEngine.UIElements.IResolvedStyle::get_color() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_34);
-		V_9 = L_35;
-		RuntimeObject* L_36 = V_1;
-		NullCheck(L_36);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_37;
-		L_37 = InterfaceFuncInvoker0< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(40 /* UnityEngine.Color UnityEngine.UIElements.IResolvedStyle::get_unityTextOutlineColor() */, IResolvedStyle_t6A3530BA6147B091C278593F21F86B09CD42BE89_il2cpp_TypeInfo_var, L_36);
-		V_10 = L_37;
-		float L_38 = V_6;
-		V_16 = (bool)((((float)L_38) < ((float)(1.0E-30f)))? 1 : 0);
-		bool L_39 = V_16;
-		if (!L_39)
-		{
-			goto IL_00e4;
-		}
-	}
-	{
-		(&V_10)->___a_3 = (0.0f);
-	}
-
-IL_00e4:
-	{
-		il2cpp_codegen_initobj((&V_12), sizeof(TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115));
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_40 = V_9;
-		(&V_12)->___faceColor_0 = L_40;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_41 = V_10;
-		(&V_12)->___outlineColor_1 = L_41;
-		float L_42 = V_6;
-		(&V_12)->___outlineWidth_2 = L_42;
-		TextShadow_t6BADF37AB90ABCB63859A225B58AC5A580950A05 L_43;
-		L_43 = ComputedStyle_get_textShadow_m74DC8025A89CDA100956D9B97FDC67BCDAC0192C((&V_2), NULL);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_44 = L_43.___color_2;
-		(&V_12)->___underlayColor_3 = L_44;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_45 = V_8;
-		(&V_12)->___underlayOffset_4 = L_45;
-		float L_46 = V_7;
-		(&V_12)->___underlaySoftness_5 = L_46;
-		TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115 L_47 = V_12;
-		V_13 = L_47;
-		goto IL_0132;
-	}
-
-IL_0132:
-	{
-		TextCoreSettings_t3D724CD0811298B5AB1EA2041CE799CC25CDD115 L_48 = V_13;
-		return L_48;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TextureId_op_Equality_mAAAC3B0A2A6F8C3A3D3F55FF521780B93273B29A_inline (TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 ___0_left, TextureId_tFF4B4AAE53408AB10B0B89CCA5F7B50CF2535E58 ___1_right, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -37451,178 +36239,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Material_t18053F08F347D0DCA5E1140
 		return L_0;
 	}
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_get_MeasuredSizes_mFE87FB484F80445C4B41776B9D5DB1BA99A98275_inline (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) 
-{
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CMeasuredSizesU3Ek__BackingField_0;
-		return L_0;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextNativeHandle_set_MeasuredSizes_m795ED9C20B5F8383F49521E4B201C5290D6BF5CF_inline (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
-{
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
-		__this->___U3CMeasuredSizesU3Ek__BackingField_0 = L_0;
-		return;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 TextNativeHandle_get_RoundedSizes_m61AC0D7244896E3C68A3918D5EB4F96F6F1373D8_inline (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, const RuntimeMethod* method) 
-{
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CRoundedSizesU3Ek__BackingField_1;
-		return L_0;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextNativeHandle_set_RoundedSizes_m622EA4AF8D5211BD07D79E9B3E1D824A5A50B720_inline (TextNativeHandle_t395D81DA6D082099C05B04608D954C9616A254E2* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) 
-{
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_value;
-		__this->___U3CRoundedSizesU3Ek__BackingField_1 = L_0;
-		return;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	float V_0 = 0.0f;
-	{
-		float L_0 = __this->___x_2;
-		float L_1 = __this->___x_2;
-		float L_2 = __this->___y_3;
-		float L_3 = __this->___y_3;
-		float L_4 = __this->___z_4;
-		float L_5 = __this->___z_4;
-		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		double L_6;
-		L_6 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))))));
-		V_0 = ((float)L_6);
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		float L_7 = V_0;
-		return L_7;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
-{
-	{
-		float L_0 = ___0_x;
-		__this->___x_0 = L_0;
-		float L_1 = ___1_y;
-		__this->___y_1 = L_1;
-		return;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
-{
-	float V_0 = 0.0f;
-	float G_B3_0 = 0.0f;
-	{
-		float L_0 = ___0_a;
-		float L_1 = ___1_b;
-		if ((((float)L_0) < ((float)L_1)))
-		{
-			goto IL_0008;
-		}
-	}
-	{
-		float L_2 = ___1_b;
-		G_B3_0 = L_2;
-		goto IL_0009;
-	}
-
-IL_0008:
-	{
-		float L_3 = ___0_a;
-		G_B3_0 = L_3;
-	}
-
-IL_0009:
-	{
-		V_0 = G_B3_0;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		float L_4 = V_0;
-		return L_4;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PanelSettings_t0621207D5DD3BB89DB587440E8F9E07234283DEC* RuntimePanel_get_panelSettings_mB9679B0ECC5D26BF090043809C8099F561325C8C_inline (RuntimePanel_t2ED2270758B54860F1289847C0C78A7D31565346* __this, const RuntimeMethod* method) 
-{
-	{
-		PanelSettings_t0621207D5DD3BB89DB587440E8F9E07234283DEC* L_0 = __this->___m_PanelSettings_59;
-		return L_0;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
-{
-	float V_0 = 0.0f;
-	float G_B3_0 = 0.0f;
-	{
-		float L_0 = ___0_a;
-		float L_1 = ___1_b;
-		if ((((float)L_0) > ((float)L_1)))
-		{
-			goto IL_0008;
-		}
-	}
-	{
-		float L_2 = ___1_b;
-		G_B3_0 = L_2;
-		goto IL_0009;
-	}
-
-IL_0008:
-	{
-		float L_3 = ___0_a;
-		G_B3_0 = L_3;
-	}
-
-IL_0009:
-	{
-		V_0 = G_B3_0;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		float L_4 = V_0;
-		return L_4;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
-{
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
-		float L_1 = L_0.___x_0;
-		float L_2 = ___1_d;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___0_a;
-		float L_4 = L_3.___y_1;
-		float L_5 = ___1_d;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
-		memset((&L_6), 0, sizeof(L_6));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_6), ((float)il2cpp_codegen_multiply(L_1, L_2)), ((float)il2cpp_codegen_multiply(L_4, L_5)), /*hidden argument*/NULL);
-		V_0 = L_6;
-		goto IL_0019;
-	}
-
-IL_0019:
-	{
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = V_0;
-		return L_7;
-	}
-}
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m45215A2B1B83C7EAF6B5BBF38D3A0176A65094F5_gshared_inline (List_1_t33D0D5DC1CC999D9E66584CFA3E5F86E9C719E8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38110,6 +36726,42 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 	{
 		int32_t L_0 = __this->____size_2;
 		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float G_B3_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		G_B3_0 = L_2;
+		goto IL_0009;
+	}
+
+IL_0008:
+	{
+		float L_3 = ___0_a;
+		G_B3_0 = L_3;
+	}
+
+IL_0009:
+	{
+		V_0 = G_B3_0;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		float L_4 = V_0;
+		return L_4;
 	}
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Color_op_Implicit_m9B3228DAFA8DC57A75DE00CBBF13ED4F1E7B01FF_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_c, const RuntimeMethod* method) 

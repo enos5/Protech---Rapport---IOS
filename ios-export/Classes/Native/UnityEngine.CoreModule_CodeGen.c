@@ -434,1810 +434,1810 @@ extern void Debug_Assert_mA460392021AC0A8210C9081E3C1C9652DBF32BF6 (void);
 extern void Debug_LogAssertion_m71A412A496EAB476FFF6253618C706B2F1E4AFF0 (void);
 // 0x000000F7 System.Void UnityEngine.Debug::LogAssertionFormat(System.String,System.Object[])
 extern void Debug_LogAssertionFormat_mBA7469D6C6033C5D45F9B7F2578BFDE7EF1DB578 (void);
-// 0x000000F8 System.Boolean UnityEngine.Debug::get_isDebugBuild()
-extern void Debug_get_isDebugBuild_m9277C4A9591F7E1D8B76340B4CAE5EA33D63AF01 (void);
-// 0x000000F9 System.Boolean UnityEngine.Debug::CallOverridenDebugHandler(System.Exception,UnityEngine.Object)
+// 0x000000F8 System.Boolean UnityEngine.Debug::CallOverridenDebugHandler(System.Exception,UnityEngine.Object)
 extern void Debug_CallOverridenDebugHandler_mB78E42B7792823F50830A325BB1CF50C45FEAA8B (void);
-// 0x000000FA System.Boolean UnityEngine.Debug::IsLoggingEnabled()
+// 0x000000F9 System.Boolean UnityEngine.Debug::IsLoggingEnabled()
 extern void Debug_IsLoggingEnabled_mAB371F62AA458AC5D6CF25ACD58A1C951F3EFD01 (void);
-// 0x000000FB System.Void UnityEngine.Debug::.cctor()
+// 0x000000FA System.Void UnityEngine.Debug::.cctor()
 extern void Debug__cctor_m9D586A54F5AF4804DA5FEC7549187109B05F7831 (void);
-// 0x000000FC System.Void UnityEngine.Bounds::.ctor(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000000FB System.Void UnityEngine.Bounds::.ctor(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A (void);
-// 0x000000FD System.Int32 UnityEngine.Bounds::GetHashCode()
+// 0x000000FC System.Int32 UnityEngine.Bounds::GetHashCode()
 extern void Bounds_GetHashCode_m59C79B529D33866FE45FEFC0C69FBD3B4AC7E172 (void);
-// 0x000000FE System.Boolean UnityEngine.Bounds::Equals(System.Object)
+// 0x000000FD System.Boolean UnityEngine.Bounds::Equals(System.Object)
 extern void Bounds_Equals_m93E0B9D24C73E57A6FABB9D312101D48183C88CC (void);
-// 0x000000FF System.Boolean UnityEngine.Bounds::Equals(UnityEngine.Bounds)
+// 0x000000FE System.Boolean UnityEngine.Bounds::Equals(UnityEngine.Bounds)
 extern void Bounds_Equals_m615135524315743D29633C33B6C8B16B754266DB (void);
-// 0x00000100 UnityEngine.Vector3 UnityEngine.Bounds::get_center()
+// 0x000000FF UnityEngine.Vector3 UnityEngine.Bounds::get_center()
 extern void Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3 (void);
-// 0x00000101 System.Void UnityEngine.Bounds::set_center(UnityEngine.Vector3)
+// 0x00000100 System.Void UnityEngine.Bounds::set_center(UnityEngine.Vector3)
 extern void Bounds_set_center_m891869DD5B1BEEE2D17907BBFB7EB79AAE44884B (void);
-// 0x00000102 UnityEngine.Vector3 UnityEngine.Bounds::get_size()
+// 0x00000101 UnityEngine.Vector3 UnityEngine.Bounds::get_size()
 extern void Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4 (void);
-// 0x00000103 System.Void UnityEngine.Bounds::set_size(UnityEngine.Vector3)
+// 0x00000102 System.Void UnityEngine.Bounds::set_size(UnityEngine.Vector3)
 extern void Bounds_set_size_m950CFB68CDD1BF409E770509A38B958E1AE68128 (void);
-// 0x00000104 UnityEngine.Vector3 UnityEngine.Bounds::get_extents()
+// 0x00000103 UnityEngine.Vector3 UnityEngine.Bounds::get_extents()
 extern void Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25 (void);
-// 0x00000105 System.Void UnityEngine.Bounds::set_extents(UnityEngine.Vector3)
+// 0x00000104 System.Void UnityEngine.Bounds::set_extents(UnityEngine.Vector3)
 extern void Bounds_set_extents_m09496358547B86A93EFE7BE6371E7A6FE937C46F (void);
-// 0x00000106 UnityEngine.Vector3 UnityEngine.Bounds::get_min()
+// 0x00000105 UnityEngine.Vector3 UnityEngine.Bounds::get_min()
 extern void Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13 (void);
-// 0x00000107 UnityEngine.Vector3 UnityEngine.Bounds::get_max()
+// 0x00000106 UnityEngine.Vector3 UnityEngine.Bounds::get_max()
 extern void Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09 (void);
-// 0x00000108 System.Boolean UnityEngine.Bounds::op_Equality(UnityEngine.Bounds,UnityEngine.Bounds)
+// 0x00000107 System.Boolean UnityEngine.Bounds::op_Equality(UnityEngine.Bounds,UnityEngine.Bounds)
 extern void Bounds_op_Equality_m5D72DDC8A0C2493FAFD00E88BC3B21D600CB5B33 (void);
-// 0x00000109 System.Boolean UnityEngine.Bounds::op_Inequality(UnityEngine.Bounds,UnityEngine.Bounds)
+// 0x00000108 System.Boolean UnityEngine.Bounds::op_Inequality(UnityEngine.Bounds,UnityEngine.Bounds)
 extern void Bounds_op_Inequality_mBE4883EFEDADB40B7243DC1F19BD01B5908CD2E0 (void);
-// 0x0000010A System.Void UnityEngine.Bounds::SetMinMax(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x00000109 System.Void UnityEngine.Bounds::SetMinMax(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Bounds_SetMinMax_mB5F7DDF18EDB7F3F25FA6D2B36824F28978C540F (void);
-// 0x0000010B System.Void UnityEngine.Bounds::Encapsulate(UnityEngine.Vector3)
+// 0x0000010A System.Void UnityEngine.Bounds::Encapsulate(UnityEngine.Vector3)
 extern void Bounds_Encapsulate_m1FCA57C58536ADB67B85A703470C6F5BFB837C2F (void);
-// 0x0000010C System.String UnityEngine.Bounds::ToString()
+// 0x0000010B System.String UnityEngine.Bounds::ToString()
 extern void Bounds_ToString_m1BCCCC8C6455A77DE5C964968C33305EF7A4A0D2 (void);
-// 0x0000010D System.String UnityEngine.Bounds::ToString(System.String,System.IFormatProvider)
+// 0x0000010C System.String UnityEngine.Bounds::ToString(System.String,System.IFormatProvider)
 extern void Bounds_ToString_m085531A8E800327829FCD48DEA671A4A0B8D21CA (void);
-// 0x0000010E UnityEngine.Vector3 UnityEngine.Plane::get_normal()
+// 0x0000010D UnityEngine.Vector3 UnityEngine.Plane::get_normal()
 extern void Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB (void);
-// 0x0000010F System.Void UnityEngine.Plane::.ctor(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x0000010E System.Void UnityEngine.Plane::.ctor(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Plane__ctor_m2BFB65EBFF51123791878684ECC375B99FAD10A2 (void);
-// 0x00000110 System.Void UnityEngine.Plane::.ctor(UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x0000010F System.Void UnityEngine.Plane::.ctor(UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Plane__ctor_mBF36EDC369DE0EC29502B4C655CDBAFFB17BD863 (void);
-// 0x00000111 System.Boolean UnityEngine.Plane::Raycast(UnityEngine.Ray,System.Single&)
+// 0x00000110 System.Boolean UnityEngine.Plane::Raycast(UnityEngine.Ray,System.Single&)
 extern void Plane_Raycast_mC6D25A732413A2694A75CB0F2F9E75DEDDA117F0 (void);
-// 0x00000112 System.String UnityEngine.Plane::ToString()
+// 0x00000111 System.String UnityEngine.Plane::ToString()
 extern void Plane_ToString_mF0A98DAF2E4FA36A98B68F015A4DE507D8BB3B5A (void);
-// 0x00000113 System.String UnityEngine.Plane::ToString(System.String,System.IFormatProvider)
+// 0x00000112 System.String UnityEngine.Plane::ToString(System.String,System.IFormatProvider)
 extern void Plane_ToString_mE12B74C757E52A84BE921DF2E758A36E97A11DDA (void);
-// 0x00000114 System.Void UnityEngine.Ray::.ctor(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x00000113 System.Void UnityEngine.Ray::.ctor(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C (void);
-// 0x00000115 UnityEngine.Vector3 UnityEngine.Ray::get_origin()
+// 0x00000114 UnityEngine.Vector3 UnityEngine.Ray::get_origin()
 extern void Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6 (void);
-// 0x00000116 UnityEngine.Vector3 UnityEngine.Ray::get_direction()
+// 0x00000115 UnityEngine.Vector3 UnityEngine.Ray::get_direction()
 extern void Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086 (void);
-// 0x00000117 UnityEngine.Vector3 UnityEngine.Ray::GetPoint(System.Single)
+// 0x00000116 UnityEngine.Vector3 UnityEngine.Ray::GetPoint(System.Single)
 extern void Ray_GetPoint_mAF4E1D38026156E6434EF2BED2420ED5236392AF (void);
-// 0x00000118 System.String UnityEngine.Ray::ToString()
+// 0x00000117 System.String UnityEngine.Ray::ToString()
 extern void Ray_ToString_m06274331D92120539B4C6E0D3747EE620DB468E5 (void);
-// 0x00000119 System.String UnityEngine.Ray::ToString(System.String,System.IFormatProvider)
+// 0x00000118 System.String UnityEngine.Ray::ToString(System.String,System.IFormatProvider)
 extern void Ray_ToString_mA76F7B86876505F674F3E20C18C8258103622C10 (void);
-// 0x0000011A System.Void UnityEngine.Rect::.ctor(System.Single,System.Single,System.Single,System.Single)
+// 0x00000119 System.Void UnityEngine.Rect::.ctor(System.Single,System.Single,System.Single,System.Single)
 extern void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23 (void);
-// 0x0000011B System.Void UnityEngine.Rect::.ctor(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x0000011A System.Void UnityEngine.Rect::.ctor(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Rect__ctor_m503705FE0E4E413041E3CE7F09270489F401C675 (void);
-// 0x0000011C UnityEngine.Rect UnityEngine.Rect::get_zero()
+// 0x0000011B UnityEngine.Rect UnityEngine.Rect::get_zero()
 extern void Rect_get_zero_m5341D8B63DEF1F4C308A685EEC8CFEA12A396C8D (void);
-// 0x0000011D UnityEngine.Rect UnityEngine.Rect::MinMaxRect(System.Single,System.Single,System.Single,System.Single)
+// 0x0000011C UnityEngine.Rect UnityEngine.Rect::MinMaxRect(System.Single,System.Single,System.Single,System.Single)
 extern void Rect_MinMaxRect_m540D2DD8C255D276AD4AE06D9CCA2A667EFA39E5 (void);
-// 0x0000011E System.Single UnityEngine.Rect::get_x()
+// 0x0000011D System.Single UnityEngine.Rect::get_x()
 extern void Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB (void);
-// 0x0000011F System.Void UnityEngine.Rect::set_x(System.Single)
+// 0x0000011E System.Void UnityEngine.Rect::set_x(System.Single)
 extern void Rect_set_x_mAB91AB71898A20762BC66FD0723C4C739C4C3406 (void);
-// 0x00000120 System.Single UnityEngine.Rect::get_y()
+// 0x0000011F System.Single UnityEngine.Rect::get_y()
 extern void Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49 (void);
-// 0x00000121 System.Void UnityEngine.Rect::set_y(System.Single)
+// 0x00000120 System.Void UnityEngine.Rect::set_y(System.Single)
 extern void Rect_set_y_mDE91F4B98A6E8623EFB1250FF6526D5DB5855629 (void);
-// 0x00000122 UnityEngine.Vector2 UnityEngine.Rect::get_position()
+// 0x00000121 UnityEngine.Vector2 UnityEngine.Rect::get_position()
 extern void Rect_get_position_m9B7E583E67443B6F4280A676E644BB0B9E7C4E38 (void);
-// 0x00000123 System.Void UnityEngine.Rect::set_position(UnityEngine.Vector2)
+// 0x00000122 System.Void UnityEngine.Rect::set_position(UnityEngine.Vector2)
 extern void Rect_set_position_m9CD8AA25A83A7A893429C0ED56C36641202C3F05 (void);
-// 0x00000124 UnityEngine.Vector2 UnityEngine.Rect::get_center()
+// 0x00000123 UnityEngine.Vector2 UnityEngine.Rect::get_center()
 extern void Rect_get_center_mAA9A2E1F058B2C9F58E13CC4822F789F42975E5C (void);
-// 0x00000125 UnityEngine.Vector2 UnityEngine.Rect::get_min()
+// 0x00000124 UnityEngine.Vector2 UnityEngine.Rect::get_min()
 extern void Rect_get_min_mD0D1BABF9C955D2D9CCA86E257B0783ACDEE69AC (void);
-// 0x00000126 System.Void UnityEngine.Rect::set_min(UnityEngine.Vector2)
+// 0x00000125 System.Void UnityEngine.Rect::set_min(UnityEngine.Vector2)
 extern void Rect_set_min_m6557D7D73C6F115CA7C92E38C88EA9E95FC89253 (void);
-// 0x00000127 UnityEngine.Vector2 UnityEngine.Rect::get_max()
+// 0x00000126 UnityEngine.Vector2 UnityEngine.Rect::get_max()
 extern void Rect_get_max_m60149158D9A01113214BB417AA48CEF774899167 (void);
-// 0x00000128 System.Void UnityEngine.Rect::set_max(UnityEngine.Vector2)
+// 0x00000127 System.Void UnityEngine.Rect::set_max(UnityEngine.Vector2)
 extern void Rect_set_max_mAD2D6D5DC1F5A6E69A0A0BD7E34C209F91C381F0 (void);
-// 0x00000129 System.Single UnityEngine.Rect::get_width()
+// 0x00000128 System.Single UnityEngine.Rect::get_width()
 extern void Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9 (void);
-// 0x0000012A System.Void UnityEngine.Rect::set_width(System.Single)
+// 0x00000129 System.Void UnityEngine.Rect::set_width(System.Single)
 extern void Rect_set_width_m93B6217CF3EFF89F9B0C81F34D7345DE90B93E5A (void);
-// 0x0000012B System.Single UnityEngine.Rect::get_height()
+// 0x0000012A System.Single UnityEngine.Rect::get_height()
 extern void Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8 (void);
-// 0x0000012C System.Void UnityEngine.Rect::set_height(System.Single)
+// 0x0000012B System.Void UnityEngine.Rect::set_height(System.Single)
 extern void Rect_set_height_mD00038E6E06637137A5626CA8CD421924005BF03 (void);
-// 0x0000012D UnityEngine.Vector2 UnityEngine.Rect::get_size()
+// 0x0000012C UnityEngine.Vector2 UnityEngine.Rect::get_size()
 extern void Rect_get_size_mFB990FFC0FE0152179C8C74A59E4AC258CB44267 (void);
-// 0x0000012E System.Void UnityEngine.Rect::set_size(UnityEngine.Vector2)
+// 0x0000012D System.Void UnityEngine.Rect::set_size(UnityEngine.Vector2)
 extern void Rect_set_size_m346E4F7077E5A1C0F4E21966232CD726CB9E6BAA (void);
-// 0x0000012F System.Single UnityEngine.Rect::get_xMin()
+// 0x0000012E System.Single UnityEngine.Rect::get_xMin()
 extern void Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D (void);
-// 0x00000130 System.Void UnityEngine.Rect::set_xMin(System.Single)
+// 0x0000012F System.Void UnityEngine.Rect::set_xMin(System.Single)
 extern void Rect_set_xMin_mA873FCFAF9EABA46A026B73CA045192DF1946F19 (void);
-// 0x00000131 System.Single UnityEngine.Rect::get_yMin()
+// 0x00000130 System.Single UnityEngine.Rect::get_yMin()
 extern void Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F (void);
-// 0x00000132 System.Void UnityEngine.Rect::set_yMin(System.Single)
+// 0x00000131 System.Void UnityEngine.Rect::set_yMin(System.Single)
 extern void Rect_set_yMin_m9F780E509B9215A9E5826178CF664BD0E486D4EE (void);
-// 0x00000133 System.Single UnityEngine.Rect::get_xMax()
+// 0x00000132 System.Single UnityEngine.Rect::get_xMax()
 extern void Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F (void);
-// 0x00000134 System.Void UnityEngine.Rect::set_xMax(System.Single)
+// 0x00000133 System.Void UnityEngine.Rect::set_xMax(System.Single)
 extern void Rect_set_xMax_m97C28D468455A6D19325D0D862E80A093240D49D (void);
-// 0x00000135 System.Single UnityEngine.Rect::get_yMax()
+// 0x00000134 System.Single UnityEngine.Rect::get_yMax()
 extern void Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E (void);
-// 0x00000136 System.Void UnityEngine.Rect::set_yMax(System.Single)
+// 0x00000135 System.Void UnityEngine.Rect::set_yMax(System.Single)
 extern void Rect_set_yMax_mCF452040E0068A4B3CB15994C0B4B6AD4D78E04B (void);
-// 0x00000137 System.Boolean UnityEngine.Rect::Contains(UnityEngine.Vector2)
+// 0x00000136 System.Boolean UnityEngine.Rect::Contains(UnityEngine.Vector2)
 extern void Rect_Contains_mAB270D6B7E3B0009A50D142C569D63E8FE59F48B (void);
-// 0x00000138 System.Boolean UnityEngine.Rect::Contains(UnityEngine.Vector3)
+// 0x00000137 System.Boolean UnityEngine.Rect::Contains(UnityEngine.Vector3)
 extern void Rect_Contains_mB1160CD465F3E9616AA4EED72AFFD611BD8D2B6B (void);
-// 0x00000139 UnityEngine.Rect UnityEngine.Rect::OrderMinMax(UnityEngine.Rect)
+// 0x00000138 UnityEngine.Rect UnityEngine.Rect::OrderMinMax(UnityEngine.Rect)
 extern void Rect_OrderMinMax_mCF0D63521F398D682E285F8795781C1D2A3418D9 (void);
-// 0x0000013A System.Boolean UnityEngine.Rect::Overlaps(UnityEngine.Rect)
+// 0x00000139 System.Boolean UnityEngine.Rect::Overlaps(UnityEngine.Rect)
 extern void Rect_Overlaps_m5A540A24DAD3327006A3A2E209CC17992173B572 (void);
-// 0x0000013B System.Boolean UnityEngine.Rect::Overlaps(UnityEngine.Rect,System.Boolean)
+// 0x0000013A System.Boolean UnityEngine.Rect::Overlaps(UnityEngine.Rect,System.Boolean)
 extern void Rect_Overlaps_m3F0BA2C8BB81491978B21EB21C8A6D3BBED02E41 (void);
-// 0x0000013C System.Boolean UnityEngine.Rect::op_Inequality(UnityEngine.Rect,UnityEngine.Rect)
+// 0x0000013B System.Boolean UnityEngine.Rect::op_Inequality(UnityEngine.Rect,UnityEngine.Rect)
 extern void Rect_op_Inequality_mB5D7316EB50B1DDA9324F4BE6741DFF6A673137D (void);
-// 0x0000013D System.Boolean UnityEngine.Rect::op_Equality(UnityEngine.Rect,UnityEngine.Rect)
+// 0x0000013C System.Boolean UnityEngine.Rect::op_Equality(UnityEngine.Rect,UnityEngine.Rect)
 extern void Rect_op_Equality_mF2A038255CAF5F1E86079B9EE0FC96DE54307C1F (void);
-// 0x0000013E System.Int32 UnityEngine.Rect::GetHashCode()
+// 0x0000013D System.Int32 UnityEngine.Rect::GetHashCode()
 extern void Rect_GetHashCode_m8E55539476EA6B7A6E0CEC5F980227CD15B778F1 (void);
-// 0x0000013F System.Boolean UnityEngine.Rect::Equals(System.Object)
+// 0x0000013E System.Boolean UnityEngine.Rect::Equals(System.Object)
 extern void Rect_Equals_mD7EB2046512E4A46524A7ED929F1C38A32C408F8 (void);
-// 0x00000140 System.Boolean UnityEngine.Rect::Equals(UnityEngine.Rect)
+// 0x0000013F System.Boolean UnityEngine.Rect::Equals(UnityEngine.Rect)
 extern void Rect_Equals_mE725DE506D3F1DB92F58B876BDA42AACD4D991B5 (void);
-// 0x00000141 System.String UnityEngine.Rect::ToString()
+// 0x00000140 System.String UnityEngine.Rect::ToString()
 extern void Rect_ToString_m7BF74645745862DA4751965D0899F94376F77F10 (void);
-// 0x00000142 System.String UnityEngine.Rect::ToString(System.String,System.IFormatProvider)
+// 0x00000141 System.String UnityEngine.Rect::ToString(System.String,System.IFormatProvider)
 extern void Rect_ToString_mA9EB8EC6A2E940240E0D0ECFA103B9B7EFB3D532 (void);
-// 0x00000143 System.Int32 UnityEngine.RectInt::get_x()
+// 0x00000142 System.Int32 UnityEngine.RectInt::get_x()
 extern void RectInt_get_x_mA1E7EF6DEAD2E900D7D56B7A3957C05081EBA9CA (void);
-// 0x00000144 System.Void UnityEngine.RectInt::set_x(System.Int32)
+// 0x00000143 System.Void UnityEngine.RectInt::set_x(System.Int32)
 extern void RectInt_set_x_m2D2F3A87E9899A29444DBDD0BB11CB19F13AA075 (void);
-// 0x00000145 System.Int32 UnityEngine.RectInt::get_y()
+// 0x00000144 System.Int32 UnityEngine.RectInt::get_y()
 extern void RectInt_get_y_m440422264E6FCAA91E01F81486A78037AC29D878 (void);
-// 0x00000146 System.Void UnityEngine.RectInt::set_y(System.Int32)
+// 0x00000145 System.Void UnityEngine.RectInt::set_y(System.Int32)
 extern void RectInt_set_y_m45D5C1D817698266BED66D41A705956A1571858D (void);
-// 0x00000147 System.Int32 UnityEngine.RectInt::get_width()
+// 0x00000146 System.Int32 UnityEngine.RectInt::get_width()
 extern void RectInt_get_width_m6B7B2FB764EAE83B7F63E7F77FA33973606761A7 (void);
-// 0x00000148 System.Void UnityEngine.RectInt::set_width(System.Int32)
+// 0x00000147 System.Void UnityEngine.RectInt::set_width(System.Int32)
 extern void RectInt_set_width_mCD96AA9D096114147F8411A340CE4AD3476DCD4C (void);
-// 0x00000149 System.Int32 UnityEngine.RectInt::get_height()
+// 0x00000148 System.Int32 UnityEngine.RectInt::get_height()
 extern void RectInt_get_height_mE25FB938714942D7A3BA0B3C21BC5CB913D5709C (void);
-// 0x0000014A System.Void UnityEngine.RectInt::set_height(System.Int32)
+// 0x00000149 System.Void UnityEngine.RectInt::set_height(System.Int32)
 extern void RectInt_set_height_m823A353A80B8B5180AEDF968A6E85B9D9B75C1C6 (void);
-// 0x0000014B System.Int32 UnityEngine.RectInt::get_xMin()
+// 0x0000014A System.Int32 UnityEngine.RectInt::get_xMin()
 extern void RectInt_get_xMin_mA5FB5AF1133380E080CF750D21327DE27EADEE1B (void);
-// 0x0000014C System.Int32 UnityEngine.RectInt::get_yMin()
+// 0x0000014B System.Int32 UnityEngine.RectInt::get_yMin()
 extern void RectInt_get_yMin_m6914C2254158DF797E20E381626DC08A2700147B (void);
-// 0x0000014D System.Int32 UnityEngine.RectInt::get_xMax()
+// 0x0000014C System.Int32 UnityEngine.RectInt::get_xMax()
 extern void RectInt_get_xMax_mBA05CE52847E3D3CB8295055706B3E0D4350E9F0 (void);
-// 0x0000014E System.Int32 UnityEngine.RectInt::get_yMax()
+// 0x0000014D System.Int32 UnityEngine.RectInt::get_yMax()
 extern void RectInt_get_yMax_mAE5D758A1241F7722F8FB9B46861583F76C8FE44 (void);
-// 0x0000014F System.Void UnityEngine.RectInt::.ctor(System.Int32,System.Int32,System.Int32,System.Int32)
+// 0x0000014E System.Void UnityEngine.RectInt::.ctor(System.Int32,System.Int32,System.Int32,System.Int32)
 extern void RectInt__ctor_m6E8B3A6C7EE11257A6B438E36274116FE39B5B42 (void);
-// 0x00000150 System.Boolean UnityEngine.RectInt::Overlaps(UnityEngine.RectInt)
+// 0x0000014F System.Boolean UnityEngine.RectInt::Overlaps(UnityEngine.RectInt)
 extern void RectInt_Overlaps_m9E82E1C8BFDA3297221E5FDC8B8773AD3F50C4EE (void);
-// 0x00000151 System.String UnityEngine.RectInt::ToString()
+// 0x00000150 System.String UnityEngine.RectInt::ToString()
 extern void RectInt_ToString_m7EC8BB4830459B8CF5BF3032E9A526A6EE18D386 (void);
-// 0x00000152 System.String UnityEngine.RectInt::ToString(System.String,System.IFormatProvider)
+// 0x00000151 System.String UnityEngine.RectInt::ToString(System.String,System.IFormatProvider)
 extern void RectInt_ToString_m7EAE8CA8D77B7D6DDD46B61D670C71046006B92F (void);
-// 0x00000153 System.Boolean UnityEngine.RectInt::Equals(UnityEngine.RectInt)
+// 0x00000152 System.Boolean UnityEngine.RectInt::Equals(UnityEngine.RectInt)
 extern void RectInt_Equals_mE9EA164664CA30C1C099EFB658D691F55A793B96 (void);
-// 0x00000154 System.Void UnityEngine.RectOffset::.ctor()
+// 0x00000153 System.Void UnityEngine.RectOffset::.ctor()
 extern void RectOffset__ctor_m7DB8E8EDDB814824299F9EF661DAFA32854F0CC9 (void);
-// 0x00000155 System.Void UnityEngine.RectOffset::.ctor(System.Object,System.IntPtr)
+// 0x00000154 System.Void UnityEngine.RectOffset::.ctor(System.Object,System.IntPtr)
 extern void RectOffset__ctor_m0711AF5DF27B8F3EC6CAF54755CDE46B76C00DBE (void);
-// 0x00000156 System.Void UnityEngine.RectOffset::Finalize()
+// 0x00000155 System.Void UnityEngine.RectOffset::Finalize()
 extern void RectOffset_Finalize_mF43E63CF652D658B255D033A099CAED2C4262FBC (void);
-// 0x00000157 System.Void UnityEngine.RectOffset::.ctor(System.Int32,System.Int32,System.Int32,System.Int32)
+// 0x00000156 System.Void UnityEngine.RectOffset::.ctor(System.Int32,System.Int32,System.Int32,System.Int32)
 extern void RectOffset__ctor_m30E309D1C1C0864870686683EF1FCA8DA791D179 (void);
-// 0x00000158 System.String UnityEngine.RectOffset::ToString()
+// 0x00000157 System.String UnityEngine.RectOffset::ToString()
 extern void RectOffset_ToString_m8FAEA1A73C37F5827D0444EB4A8C5BA0781506F8 (void);
-// 0x00000159 System.String UnityEngine.RectOffset::ToString(System.String,System.IFormatProvider)
+// 0x00000158 System.String UnityEngine.RectOffset::ToString(System.String,System.IFormatProvider)
 extern void RectOffset_ToString_mEE066023D51F743F0370E3547E7145FAE86B00BC (void);
-// 0x0000015A System.Void UnityEngine.RectOffset::Destroy()
+// 0x00000159 System.Void UnityEngine.RectOffset::Destroy()
 extern void RectOffset_Destroy_mFFB78BB790E3BAFE464C29DB5F396FB2FA8E6E70 (void);
-// 0x0000015B System.IntPtr UnityEngine.RectOffset::InternalCreate()
+// 0x0000015A System.IntPtr UnityEngine.RectOffset::InternalCreate()
 extern void RectOffset_InternalCreate_m6570FA60917650C43BBA7229F56215B92EC69873 (void);
-// 0x0000015C System.Void UnityEngine.RectOffset::InternalDestroy(System.IntPtr)
+// 0x0000015B System.Void UnityEngine.RectOffset::InternalDestroy(System.IntPtr)
 extern void RectOffset_InternalDestroy_mFFF37ED69D9FDAE656F347FD3E6E36F7BEB0ACC1 (void);
-// 0x0000015D System.Int32 UnityEngine.RectOffset::get_left()
+// 0x0000015C System.Int32 UnityEngine.RectOffset::get_left()
 extern void RectOffset_get_left_mA406D7AFF76E48507EF143CDB1D157C4D5430D90 (void);
-// 0x0000015E System.Void UnityEngine.RectOffset::set_left(System.Int32)
+// 0x0000015D System.Void UnityEngine.RectOffset::set_left(System.Int32)
 extern void RectOffset_set_left_mEE36418FAC0A5C5AA4A1C886C7CFF5D35AFAD2C0 (void);
-// 0x0000015F System.Int32 UnityEngine.RectOffset::get_right()
+// 0x0000015E System.Int32 UnityEngine.RectOffset::get_right()
 extern void RectOffset_get_right_m07C826B0BC79B0CBC01F5FF489D456C553F047BF (void);
-// 0x00000160 System.Void UnityEngine.RectOffset::set_right(System.Int32)
+// 0x0000015F System.Void UnityEngine.RectOffset::set_right(System.Int32)
 extern void RectOffset_set_right_m6D3608E0973F68CC0D0A6A9863D31D70972A9588 (void);
-// 0x00000161 System.Int32 UnityEngine.RectOffset::get_top()
+// 0x00000160 System.Int32 UnityEngine.RectOffset::get_top()
 extern void RectOffset_get_top_m82E49FB93A5BD417131136F5A7DBA0F251F10263 (void);
-// 0x00000162 System.Void UnityEngine.RectOffset::set_top(System.Int32)
+// 0x00000161 System.Void UnityEngine.RectOffset::set_top(System.Int32)
 extern void RectOffset_set_top_mEF389A8923A33EC2927AD13ADE00D960D4593207 (void);
-// 0x00000163 System.Int32 UnityEngine.RectOffset::get_bottom()
+// 0x00000162 System.Int32 UnityEngine.RectOffset::get_bottom()
 extern void RectOffset_get_bottom_mDF9C1EC125F94245D5532C34FCFB65BE0F2A9D0B (void);
-// 0x00000164 System.Void UnityEngine.RectOffset::set_bottom(System.Int32)
+// 0x00000163 System.Void UnityEngine.RectOffset::set_bottom(System.Int32)
 extern void RectOffset_set_bottom_mB303CE31F9932C3BE8A3FD48E5049D624F395C83 (void);
-// 0x00000165 System.Int32 UnityEngine.RectOffset::get_horizontal()
+// 0x00000164 System.Int32 UnityEngine.RectOffset::get_horizontal()
 extern void RectOffset_get_horizontal_m5C1795C027E4987A8532DC27D88FB3B9FFEC1352 (void);
-// 0x00000166 System.Int32 UnityEngine.RectOffset::get_vertical()
+// 0x00000165 System.Int32 UnityEngine.RectOffset::get_vertical()
 extern void RectOffset_get_vertical_m43E46D9F313BB617044184A65350E6498A0709F0 (void);
-// 0x00000167 UnityEngine.Rect UnityEngine.RectOffset::Remove(UnityEngine.Rect)
+// 0x00000166 UnityEngine.Rect UnityEngine.RectOffset::Remove(UnityEngine.Rect)
 extern void RectOffset_Remove_mC21D85A2BA4D0246FEC0B6C5F3C2D293CD41DB3D (void);
-// 0x00000168 System.Void UnityEngine.RectOffset::Remove_Injected(UnityEngine.Rect&,UnityEngine.Rect&)
+// 0x00000167 System.Void UnityEngine.RectOffset::Remove_Injected(UnityEngine.Rect&,UnityEngine.Rect&)
 extern void RectOffset_Remove_Injected_mEEE12EFCC02FDB71A8A65AF7A52EBD649968C2B0 (void);
-// 0x00000169 System.Void UnityEngine.LightingSettings::LightingSettingsDontStripMe()
+// 0x00000168 System.Void UnityEngine.LightingSettings::LightingSettingsDontStripMe()
 extern void LightingSettings_LightingSettingsDontStripMe_mA06509B760BA1A7DDB4CC3CE584DC2C3E1FE0237 (void);
-// 0x0000016A System.Void UnityEngine.Gizmos::DrawLine(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x00000169 System.Void UnityEngine.Gizmos::DrawLine(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Gizmos_DrawLine_mB139054F55D615637A39A3127AADB16043387F8A (void);
-// 0x0000016B System.Void UnityEngine.Gizmos::set_color(UnityEngine.Color)
+// 0x0000016A System.Void UnityEngine.Gizmos::set_color(UnityEngine.Color)
 extern void Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797 (void);
-// 0x0000016C System.Void UnityEngine.Gizmos::set_matrix(UnityEngine.Matrix4x4)
+// 0x0000016B System.Void UnityEngine.Gizmos::set_matrix(UnityEngine.Matrix4x4)
 extern void Gizmos_set_matrix_m100B4ACA7FBDFF65CE1BD0000E9E0D7566147A15 (void);
-// 0x0000016D System.Void UnityEngine.Gizmos::DrawLine_Injected(UnityEngine.Vector3&,UnityEngine.Vector3&)
+// 0x0000016C System.Void UnityEngine.Gizmos::DrawLine_Injected(UnityEngine.Vector3&,UnityEngine.Vector3&)
 extern void Gizmos_DrawLine_Injected_m3E6D4983E30F5BA53921EAAB275012693FE5C196 (void);
-// 0x0000016E System.Void UnityEngine.Gizmos::set_color_Injected(UnityEngine.Color&)
+// 0x0000016D System.Void UnityEngine.Gizmos::set_color_Injected(UnityEngine.Color&)
 extern void Gizmos_set_color_Injected_m04C1D1D07A6B91B75FC5608101714B74609C637E (void);
-// 0x0000016F System.Void UnityEngine.Gizmos::set_matrix_Injected(UnityEngine.Matrix4x4&)
+// 0x0000016E System.Void UnityEngine.Gizmos::set_matrix_Injected(UnityEngine.Matrix4x4&)
 extern void Gizmos_set_matrix_Injected_mFE60177894229A7B289EA6ED8C4A26BAAF60070E (void);
-// 0x00000170 System.Void UnityEngine.BeforeRenderHelper::Invoke()
+// 0x0000016F System.Void UnityEngine.BeforeRenderHelper::Invoke()
 extern void BeforeRenderHelper_Invoke_mDBB6C0ECACC207FD3A4D354177C93AC24B2184B5 (void);
-// 0x00000171 System.Void UnityEngine.BeforeRenderHelper::.cctor()
+// 0x00000170 System.Void UnityEngine.BeforeRenderHelper::.cctor()
 extern void BeforeRenderHelper__cctor_m1BA6EA4EC2C3720A5966A677530FC51FE683EF44 (void);
-// 0x00000172 System.Void UnityEngine.CustomRenderTextureManager::InvokeOnTextureLoaded_Internal(UnityEngine.CustomRenderTexture)
+// 0x00000171 System.Void UnityEngine.CustomRenderTextureManager::InvokeOnTextureLoaded_Internal(UnityEngine.CustomRenderTexture)
 extern void CustomRenderTextureManager_InvokeOnTextureLoaded_Internal_m18ECD151BFA0492A839269B69A1CDCA444D0FF1F (void);
-// 0x00000173 System.Void UnityEngine.CustomRenderTextureManager::InvokeOnTextureUnloaded_Internal(UnityEngine.CustomRenderTexture)
+// 0x00000172 System.Void UnityEngine.CustomRenderTextureManager::InvokeOnTextureUnloaded_Internal(UnityEngine.CustomRenderTexture)
 extern void CustomRenderTextureManager_InvokeOnTextureUnloaded_Internal_m86253D77C4A01969A81716A470F3D67B079D58DC (void);
-// 0x00000174 System.Void UnityEngine.Display::.ctor()
+// 0x00000173 System.Void UnityEngine.Display::.ctor()
 extern void Display__ctor_mD4B0D1F494D3472058E47A940600FAC93D68D1DF (void);
-// 0x00000175 System.Void UnityEngine.Display::.ctor(System.IntPtr)
+// 0x00000174 System.Void UnityEngine.Display::.ctor(System.IntPtr)
 extern void Display__ctor_m0F78D1B697F3D82FFD274A6AA716E96FA6A4B156 (void);
-// 0x00000176 System.Int32 UnityEngine.Display::get_renderingWidth()
+// 0x00000175 System.Int32 UnityEngine.Display::get_renderingWidth()
 extern void Display_get_renderingWidth_mD23656E7A8270AF79B0EF4124959B3E18BEDF0C7 (void);
-// 0x00000177 System.Int32 UnityEngine.Display::get_renderingHeight()
+// 0x00000176 System.Int32 UnityEngine.Display::get_renderingHeight()
 extern void Display_get_renderingHeight_m0627691B7B2D7037A856597E43BFDF1F0CC2B0B8 (void);
-// 0x00000178 System.Int32 UnityEngine.Display::get_systemWidth()
+// 0x00000177 System.Int32 UnityEngine.Display::get_systemWidth()
 extern void Display_get_systemWidth_m515BF32963F049A9710F11CE8F6445BAA63D7155 (void);
-// 0x00000179 System.Int32 UnityEngine.Display::get_systemHeight()
+// 0x00000178 System.Int32 UnityEngine.Display::get_systemHeight()
 extern void Display_get_systemHeight_mC20ADD124FBEF94796F736684A3AF4D0AA569FC7 (void);
-// 0x0000017A UnityEngine.Vector3 UnityEngine.Display::RelativeMouseAt(UnityEngine.Vector3)
+// 0x00000179 UnityEngine.Vector3 UnityEngine.Display::RelativeMouseAt(UnityEngine.Vector3)
 extern void Display_RelativeMouseAt_m39BFC645EB81B36E705F1E9D3116EFC3995B9FE7 (void);
-// 0x0000017B UnityEngine.Display UnityEngine.Display::get_main()
+// 0x0000017A UnityEngine.Display UnityEngine.Display::get_main()
 extern void Display_get_main_m6EB21BF1B5F545173BEECDB8F1F547FD74B4895C (void);
-// 0x0000017C System.Void UnityEngine.Display::RecreateDisplayList(System.IntPtr[])
+// 0x0000017B System.Void UnityEngine.Display::RecreateDisplayList(System.IntPtr[])
 extern void Display_RecreateDisplayList_m8FB39A95A6DAE41CD0194BECB71B80B79A2E6B88 (void);
-// 0x0000017D System.Void UnityEngine.Display::FireDisplaysUpdated()
+// 0x0000017C System.Void UnityEngine.Display::FireDisplaysUpdated()
 extern void Display_FireDisplaysUpdated_mF99580245BC4B28765E06B57611C52A0497E9994 (void);
-// 0x0000017E System.Void UnityEngine.Display::GetSystemExtImpl(System.IntPtr,System.Int32&,System.Int32&)
+// 0x0000017D System.Void UnityEngine.Display::GetSystemExtImpl(System.IntPtr,System.Int32&,System.Int32&)
 extern void Display_GetSystemExtImpl_m56DF5AA95B2433409A37AB7BECFBC1538A5C112D (void);
-// 0x0000017F System.Void UnityEngine.Display::GetRenderingExtImpl(System.IntPtr,System.Int32&,System.Int32&)
+// 0x0000017E System.Void UnityEngine.Display::GetRenderingExtImpl(System.IntPtr,System.Int32&,System.Int32&)
 extern void Display_GetRenderingExtImpl_m4AF3F04825972A502967DFDE02E2B723CA689E46 (void);
-// 0x00000180 System.Int32 UnityEngine.Display::RelativeMouseAtImpl(System.Int32,System.Int32,System.Int32&,System.Int32&)
+// 0x0000017F System.Int32 UnityEngine.Display::RelativeMouseAtImpl(System.Int32,System.Int32,System.Int32&,System.Int32&)
 extern void Display_RelativeMouseAtImpl_m6950C34B75D0FD275E9ACC264EC41823081EEFC8 (void);
-// 0x00000181 System.Void UnityEngine.Display::.cctor()
+// 0x00000180 System.Void UnityEngine.Display::.cctor()
 extern void Display__cctor_mC3998EEB2068A145697B8B6E65DF16BA7FED52CB (void);
-// 0x00000182 System.Void UnityEngine.Display/DisplaysUpdatedDelegate::.ctor(System.Object,System.IntPtr)
+// 0x00000181 System.Void UnityEngine.Display/DisplaysUpdatedDelegate::.ctor(System.Object,System.IntPtr)
 extern void DisplaysUpdatedDelegate__ctor_mCF8A6ABE7CCC32908022E0AB13ED3BF1EBD2719D (void);
-// 0x00000183 System.Void UnityEngine.Display/DisplaysUpdatedDelegate::Invoke()
+// 0x00000182 System.Void UnityEngine.Display/DisplaysUpdatedDelegate::Invoke()
 extern void DisplaysUpdatedDelegate_Invoke_m4E0A3493E2C3A9CE0D5B5B3FD40A8389BFBA1853 (void);
-// 0x00000184 System.Int32 UnityEngine.Screen::get_width()
+// 0x00000183 System.Int32 UnityEngine.Screen::get_width()
 extern void Screen_get_width_mF608FF3252213E7EFA1F0D2F744C28110E9E5AC9 (void);
-// 0x00000185 System.Int32 UnityEngine.Screen::get_height()
+// 0x00000184 System.Int32 UnityEngine.Screen::get_height()
 extern void Screen_get_height_m01A3102DE71EE1FBEA51D09D6B0261CF864FE8F9 (void);
-// 0x00000186 System.Single UnityEngine.Screen::get_dpi()
+// 0x00000185 System.Single UnityEngine.Screen::get_dpi()
 extern void Screen_get_dpi_mEEDAA2189F84A47BD69D62A611E031D5C59CFE8E (void);
-// 0x00000187 UnityEngine.ScreenOrientation UnityEngine.Screen::GetScreenOrientation()
+// 0x00000186 UnityEngine.ScreenOrientation UnityEngine.Screen::GetScreenOrientation()
 extern void Screen_GetScreenOrientation_m7F30F42A44A2F87CE02F0D95DD1664AEEDDD8279 (void);
-// 0x00000188 UnityEngine.ScreenOrientation UnityEngine.Screen::get_orientation()
+// 0x00000187 UnityEngine.ScreenOrientation UnityEngine.Screen::get_orientation()
 extern void Screen_get_orientation_mA6B22A441187D50831B2B18CA48A8F64BD1BD89E (void);
-// 0x00000189 UnityEngine.Resolution UnityEngine.Screen::get_currentResolution()
+// 0x00000188 UnityEngine.Resolution UnityEngine.Screen::get_currentResolution()
 extern void Screen_get_currentResolution_m8FE4C43E4F6EF28E0B85EB94B6C69D1EC5687CCD (void);
-// 0x0000018A System.Boolean UnityEngine.Screen::get_fullScreen()
+// 0x00000189 System.Boolean UnityEngine.Screen::get_fullScreen()
 extern void Screen_get_fullScreen_m9B3B4F9FB4B6FD6E1AEF626736C4462A2FD7407C (void);
-// 0x0000018B System.Void UnityEngine.Screen::get_currentResolution_Injected(UnityEngine.Resolution&)
+// 0x0000018A System.Void UnityEngine.Screen::get_currentResolution_Injected(UnityEngine.Resolution&)
 extern void Screen_get_currentResolution_Injected_mDD7FDFD0D75C71FB4A7261EEE08B1817C19EBE50 (void);
-// 0x0000018C System.Int32 UnityEngine.Graphics::Internal_GetMaxDrawMeshInstanceCount()
+// 0x0000018B System.Int32 UnityEngine.Graphics::Internal_GetMaxDrawMeshInstanceCount()
 extern void Graphics_Internal_GetMaxDrawMeshInstanceCount_m3CA9D7C4AD2A389C9F4C95B0FF04B6903B5A9048 (void);
-// 0x0000018D System.Void UnityEngine.Graphics::Internal_SetNullRT()
+// 0x0000018C System.Void UnityEngine.Graphics::Internal_SetNullRT()
 extern void Graphics_Internal_SetNullRT_m9D3FB09C1C0176C01B5B9D8299FB29FCC68550A9 (void);
-// 0x0000018E System.Void UnityEngine.Graphics::Internal_SetRTSimple(UnityEngine.RenderBuffer,UnityEngine.RenderBuffer,System.Int32,UnityEngine.CubemapFace,System.Int32)
+// 0x0000018D System.Void UnityEngine.Graphics::Internal_SetRTSimple(UnityEngine.RenderBuffer,UnityEngine.RenderBuffer,System.Int32,UnityEngine.CubemapFace,System.Int32)
 extern void Graphics_Internal_SetRTSimple_m8A08CC6791B24AD4ED3262FC14F65F71FBDE7C01 (void);
-// 0x0000018F System.Void UnityEngine.Graphics::Internal_BlitMaterial5(UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,System.Int32,System.Boolean)
+// 0x0000018E System.Void UnityEngine.Graphics::Internal_BlitMaterial5(UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,System.Int32,System.Boolean)
 extern void Graphics_Internal_BlitMaterial5_m3772C3D1B1679263506C099FB0FF10F015398C57 (void);
-// 0x00000190 System.Void UnityEngine.Graphics::Blit2(UnityEngine.Texture,UnityEngine.RenderTexture)
+// 0x0000018F System.Void UnityEngine.Graphics::Blit2(UnityEngine.Texture,UnityEngine.RenderTexture)
 extern void Graphics_Blit2_m4E6F67D420CBA16548529A7657879D7049E78694 (void);
-// 0x00000191 System.Void UnityEngine.Graphics::SetRenderTargetImpl(UnityEngine.RenderBuffer,UnityEngine.RenderBuffer,System.Int32,UnityEngine.CubemapFace,System.Int32)
+// 0x00000190 System.Void UnityEngine.Graphics::SetRenderTargetImpl(UnityEngine.RenderBuffer,UnityEngine.RenderBuffer,System.Int32,UnityEngine.CubemapFace,System.Int32)
 extern void Graphics_SetRenderTargetImpl_mFA652AAB6B11A0B3740395807051662E51FD9F97 (void);
-// 0x00000192 System.Void UnityEngine.Graphics::SetRenderTargetImpl(UnityEngine.RenderTexture,System.Int32,UnityEngine.CubemapFace,System.Int32)
+// 0x00000191 System.Void UnityEngine.Graphics::SetRenderTargetImpl(UnityEngine.RenderTexture,System.Int32,UnityEngine.CubemapFace,System.Int32)
 extern void Graphics_SetRenderTargetImpl_m20519EB34D9C8900A5BFD438C2B97C69724EFE0B (void);
-// 0x00000193 System.Void UnityEngine.Graphics::SetRenderTarget(UnityEngine.RenderTexture,System.Int32,UnityEngine.CubemapFace,System.Int32)
+// 0x00000192 System.Void UnityEngine.Graphics::SetRenderTarget(UnityEngine.RenderTexture,System.Int32,UnityEngine.CubemapFace,System.Int32)
 extern void Graphics_SetRenderTarget_mCD697A459B0374E91E854C7DB850D4DE9B3523C2 (void);
-// 0x00000194 System.Void UnityEngine.Graphics::Blit(UnityEngine.Texture,UnityEngine.RenderTexture)
+// 0x00000193 System.Void UnityEngine.Graphics::Blit(UnityEngine.Texture,UnityEngine.RenderTexture)
 extern void Graphics_Blit_m8D99E16B74C7D3C8F79F4F142C59DB6B38114504 (void);
-// 0x00000195 System.Void UnityEngine.Graphics::Blit(UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,System.Int32)
+// 0x00000194 System.Void UnityEngine.Graphics::Blit(UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material,System.Int32)
 extern void Graphics_Blit_m1875691D6AAA8CF8EDE8508538714CF895E36779 (void);
-// 0x00000196 System.Void UnityEngine.Graphics::Blit(UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material)
+// 0x00000195 System.Void UnityEngine.Graphics::Blit(UnityEngine.Texture,UnityEngine.RenderTexture,UnityEngine.Material)
 extern void Graphics_Blit_m8DFE1C855FA028398E5072592582721D5DA6253F (void);
-// 0x00000197 System.Void UnityEngine.Graphics::SetRenderTarget(UnityEngine.RenderTexture)
+// 0x00000196 System.Void UnityEngine.Graphics::SetRenderTarget(UnityEngine.RenderTexture)
 extern void Graphics_SetRenderTarget_m995C0F14B97C5BF46CCF2E7EF410C1CC05C46409 (void);
-// 0x00000198 System.Void UnityEngine.Graphics::.cctor()
+// 0x00000197 System.Void UnityEngine.Graphics::.cctor()
 extern void Graphics__cctor_m37525F50A7B79CDD75A1DFA2AEFFA998BCBDD94C (void);
-// 0x00000199 System.Void UnityEngine.Graphics::Internal_SetRTSimple_Injected(UnityEngine.RenderBuffer&,UnityEngine.RenderBuffer&,System.Int32,UnityEngine.CubemapFace,System.Int32)
+// 0x00000198 System.Void UnityEngine.Graphics::Internal_SetRTSimple_Injected(UnityEngine.RenderBuffer&,UnityEngine.RenderBuffer&,System.Int32,UnityEngine.CubemapFace,System.Int32)
 extern void Graphics_Internal_SetRTSimple_Injected_m049F9654EADC509446BE61023C735FE7BDEA590E (void);
-// 0x0000019A System.Void UnityEngine.GL::Vertex3(System.Single,System.Single,System.Single)
+// 0x00000199 System.Void UnityEngine.GL::Vertex3(System.Single,System.Single,System.Single)
 extern void GL_Vertex3_mEA9925548F447556F7899E69604B787EE57F6978 (void);
-// 0x0000019B System.Void UnityEngine.GL::TexCoord3(System.Single,System.Single,System.Single)
+// 0x0000019A System.Void UnityEngine.GL::TexCoord3(System.Single,System.Single,System.Single)
 extern void GL_TexCoord3_mD95B6C3D77105453E0A01B1A29DFDDDF14BB7111 (void);
-// 0x0000019C System.Void UnityEngine.GL::TexCoord2(System.Single,System.Single)
+// 0x0000019B System.Void UnityEngine.GL::TexCoord2(System.Single,System.Single)
 extern void GL_TexCoord2_mBD9A9E6D397F8669FAE40DA950AB1FD7D674D1FB (void);
-// 0x0000019D System.Void UnityEngine.GL::MultiTexCoord3(System.Int32,System.Single,System.Single,System.Single)
+// 0x0000019C System.Void UnityEngine.GL::MultiTexCoord3(System.Int32,System.Single,System.Single,System.Single)
 extern void GL_MultiTexCoord3_m22E91F3EAA220F2B0478453CCCA726BEE8847895 (void);
-// 0x0000019E System.Void UnityEngine.GL::MultiTexCoord2(System.Int32,System.Single,System.Single)
+// 0x0000019D System.Void UnityEngine.GL::MultiTexCoord2(System.Int32,System.Single,System.Single)
 extern void GL_MultiTexCoord2_m0F08BBA31AD1B9A1C608B2241E9B0FDE1E74EEFB (void);
-// 0x0000019F System.Void UnityEngine.GL::ImmediateColor(System.Single,System.Single,System.Single,System.Single)
+// 0x0000019E System.Void UnityEngine.GL::ImmediateColor(System.Single,System.Single,System.Single,System.Single)
 extern void GL_ImmediateColor_m8311AC8E6A292EE6247F6533785F4DC0CB1FA242 (void);
-// 0x000001A0 System.Void UnityEngine.GL::Color(UnityEngine.Color)
+// 0x0000019F System.Void UnityEngine.GL::Color(UnityEngine.Color)
 extern void GL_Color_mE2D27D8FCA9B5E07ECC15574BCBCBA16E6E0CB3E (void);
-// 0x000001A1 System.Void UnityEngine.GL::SetViewMatrix(UnityEngine.Matrix4x4)
+// 0x000001A0 System.Void UnityEngine.GL::SetViewMatrix(UnityEngine.Matrix4x4)
 extern void GL_SetViewMatrix_m7916323155AF8AD717E539A8E0D91391755E9278 (void);
-// 0x000001A2 System.Void UnityEngine.GL::set_modelview(UnityEngine.Matrix4x4)
+// 0x000001A1 System.Void UnityEngine.GL::set_modelview(UnityEngine.Matrix4x4)
 extern void GL_set_modelview_mCAE007CC5BE38316397954370950EB43991FBBD4 (void);
-// 0x000001A3 System.Void UnityEngine.GL::PushMatrix()
+// 0x000001A2 System.Void UnityEngine.GL::PushMatrix()
 extern void GL_PushMatrix_mB505DD9B224528266FCADC716A16343838105A09 (void);
-// 0x000001A4 System.Void UnityEngine.GL::PopMatrix()
+// 0x000001A3 System.Void UnityEngine.GL::PopMatrix()
 extern void GL_PopMatrix_mCE0D33302104D1168B6382136039E979E8C02855 (void);
-// 0x000001A5 System.Void UnityEngine.GL::LoadOrtho()
+// 0x000001A4 System.Void UnityEngine.GL::LoadOrtho()
 extern void GL_LoadOrtho_mE86AB2DBBC5C2BA67E7B743A2352E61C372CEADC (void);
-// 0x000001A6 System.Void UnityEngine.GL::LoadProjectionMatrix(UnityEngine.Matrix4x4)
+// 0x000001A5 System.Void UnityEngine.GL::LoadProjectionMatrix(UnityEngine.Matrix4x4)
 extern void GL_LoadProjectionMatrix_m4310EBD83BF1858124306A227C18FF52152718BD (void);
-// 0x000001A7 System.Void UnityEngine.GL::GLLoadPixelMatrixScript(System.Single,System.Single,System.Single,System.Single)
+// 0x000001A6 System.Void UnityEngine.GL::GLLoadPixelMatrixScript(System.Single,System.Single,System.Single,System.Single)
 extern void GL_GLLoadPixelMatrixScript_m3B24502667E2873BC00326BC5EA7CB1974E1B4CC (void);
-// 0x000001A8 System.Void UnityEngine.GL::LoadPixelMatrix(System.Single,System.Single,System.Single,System.Single)
+// 0x000001A7 System.Void UnityEngine.GL::LoadPixelMatrix(System.Single,System.Single,System.Single,System.Single)
 extern void GL_LoadPixelMatrix_mF1C5A4508C5F110512C116A5DDE7AB0483FE961A (void);
-// 0x000001A9 System.Void UnityEngine.GL::Begin(System.Int32)
+// 0x000001A8 System.Void UnityEngine.GL::Begin(System.Int32)
 extern void GL_Begin_m17A70A7A3C161D8A127C11BDC5FC393392AB70C7 (void);
-// 0x000001AA System.Void UnityEngine.GL::End()
+// 0x000001A9 System.Void UnityEngine.GL::End()
 extern void GL_End_m6CE9D562B738075125F901B1D5254520EC30AB36 (void);
-// 0x000001AB System.Void UnityEngine.GL::GLClear(System.Boolean,System.Boolean,UnityEngine.Color,System.Single)
+// 0x000001AA System.Void UnityEngine.GL::GLClear(System.Boolean,System.Boolean,UnityEngine.Color,System.Single)
 extern void GL_GLClear_m889A7C7A3406665D8631A4946DD478CE1DADE1C4 (void);
-// 0x000001AC System.Void UnityEngine.GL::Clear(System.Boolean,System.Boolean,UnityEngine.Color,System.Single)
+// 0x000001AB System.Void UnityEngine.GL::Clear(System.Boolean,System.Boolean,UnityEngine.Color,System.Single)
 extern void GL_Clear_m49FFE8774C00488FD65A2638F7D02E67325923FA (void);
-// 0x000001AD System.Void UnityEngine.GL::Clear(System.Boolean,System.Boolean,UnityEngine.Color)
+// 0x000001AC System.Void UnityEngine.GL::Clear(System.Boolean,System.Boolean,UnityEngine.Color)
 extern void GL_Clear_mA172E771FC32B516DB826F537832307C3A16BE09 (void);
-// 0x000001AE System.Void UnityEngine.GL::Viewport(UnityEngine.Rect)
+// 0x000001AD System.Void UnityEngine.GL::Viewport(UnityEngine.Rect)
 extern void GL_Viewport_mA93DBAE1018A273684A07C8B8B444EFFBF2B38B7 (void);
-// 0x000001AF System.Void UnityEngine.GL::SetViewMatrix_Injected(UnityEngine.Matrix4x4&)
+// 0x000001AE System.Void UnityEngine.GL::SetViewMatrix_Injected(UnityEngine.Matrix4x4&)
 extern void GL_SetViewMatrix_Injected_m13A8BCB6F2D98B7172E2FF190A6F2E7FE3AB4029 (void);
-// 0x000001B0 System.Void UnityEngine.GL::LoadProjectionMatrix_Injected(UnityEngine.Matrix4x4&)
+// 0x000001AF System.Void UnityEngine.GL::LoadProjectionMatrix_Injected(UnityEngine.Matrix4x4&)
 extern void GL_LoadProjectionMatrix_Injected_mFB43E70DB0AA3CF3FD0B212495D125844579816C (void);
-// 0x000001B1 System.Void UnityEngine.GL::GLClear_Injected(System.Boolean,System.Boolean,UnityEngine.Color&,System.Single)
+// 0x000001B0 System.Void UnityEngine.GL::GLClear_Injected(System.Boolean,System.Boolean,UnityEngine.Color&,System.Single)
 extern void GL_GLClear_Injected_m27F584AF9138B297159C619DEEEB427E722D2DED (void);
-// 0x000001B2 System.Void UnityEngine.GL::Viewport_Injected(UnityEngine.Rect&)
+// 0x000001B1 System.Void UnityEngine.GL::Viewport_Injected(UnityEngine.Rect&)
 extern void GL_Viewport_Injected_m18D18FFCCD4FDD941820797CFBE7270ECFF27D4E (void);
-// 0x000001B3 System.Void UnityEngine.LightProbes::Internal_CallTetrahedralizationCompletedFunction()
+// 0x000001B2 System.Void UnityEngine.LightProbes::Internal_CallTetrahedralizationCompletedFunction()
 extern void LightProbes_Internal_CallTetrahedralizationCompletedFunction_m491992F2C5429BCA63C2076F29BBEE7B10BA54CB (void);
-// 0x000001B4 System.Void UnityEngine.LightProbes::Internal_CallNeedsRetetrahedralizationFunction()
+// 0x000001B3 System.Void UnityEngine.LightProbes::Internal_CallNeedsRetetrahedralizationFunction()
 extern void LightProbes_Internal_CallNeedsRetetrahedralizationFunction_m72321DC24BB3DDFFABCEC02F72A5BE5826B829FE (void);
-// 0x000001B5 System.Int32 UnityEngine.Resolution::get_width()
+// 0x000001B4 System.Int32 UnityEngine.Resolution::get_width()
 extern void Resolution_get_width_mC55423852D453EEC0B66E692AA3E7F5DE772FB24 (void);
-// 0x000001B6 System.Int32 UnityEngine.Resolution::get_height()
+// 0x000001B5 System.Int32 UnityEngine.Resolution::get_height()
 extern void Resolution_get_height_mD46754FA3634CA816BE91D1610D1FEBDECCEBE5B (void);
-// 0x000001B7 System.String UnityEngine.Resolution::ToString()
+// 0x000001B6 System.String UnityEngine.Resolution::ToString()
 extern void Resolution_ToString_m058CE120CC83F314D0C8D4A706F9AA068BC9CF34 (void);
-// 0x000001B8 System.Int32 UnityEngine.QualitySettings::get_vSyncCount()
+// 0x000001B7 System.Int32 UnityEngine.QualitySettings::get_vSyncCount()
 extern void QualitySettings_get_vSyncCount_m0293E74C6CEF18FA03FB12C85802361FA83DC293 (void);
-// 0x000001B9 UnityEngine.ColorSpace UnityEngine.QualitySettings::get_activeColorSpace()
+// 0x000001B8 UnityEngine.ColorSpace UnityEngine.QualitySettings::get_activeColorSpace()
 extern void QualitySettings_get_activeColorSpace_m4F47784E7B0FE0A5497C8BAB9CA86BD576FB92F9 (void);
-// 0x000001BA System.Void UnityEngine.LineRenderer::set_startWidth(System.Single)
+// 0x000001B9 System.Void UnityEngine.LineRenderer::set_startWidth(System.Single)
 extern void LineRenderer_set_startWidth_m3899722E198D636DB216CB61C980214707069F4A (void);
-// 0x000001BB System.Void UnityEngine.LineRenderer::set_positionCount(System.Int32)
+// 0x000001BA System.Void UnityEngine.LineRenderer::set_positionCount(System.Int32)
 extern void LineRenderer_set_positionCount_m2001FB4044053895ECBE897AB833284F3300B205 (void);
-// 0x000001BC System.Void UnityEngine.LineRenderer::SetPositions(UnityEngine.Vector3[])
+// 0x000001BB System.Void UnityEngine.LineRenderer::SetPositions(UnityEngine.Vector3[])
 extern void LineRenderer_SetPositions_m7F7B7B54428437D0BF5256D4C82F92180B577B02 (void);
-// 0x000001BD System.Void UnityEngine.MaterialPropertyBlock::SetFloatImpl(System.Int32,System.Single)
+// 0x000001BC System.Void UnityEngine.MaterialPropertyBlock::SetFloatImpl(System.Int32,System.Single)
 extern void MaterialPropertyBlock_SetFloatImpl_m65B3A7B090CDD9E32BA6D85637C37980C1D38DE8 (void);
-// 0x000001BE System.Void UnityEngine.MaterialPropertyBlock::SetVectorImpl(System.Int32,UnityEngine.Vector4)
+// 0x000001BD System.Void UnityEngine.MaterialPropertyBlock::SetVectorImpl(System.Int32,UnityEngine.Vector4)
 extern void MaterialPropertyBlock_SetVectorImpl_mA91796B91A33617D2BDFEC33612A7C595011CAC1 (void);
-// 0x000001BF System.Void UnityEngine.MaterialPropertyBlock::SetTextureImpl(System.Int32,UnityEngine.Texture)
+// 0x000001BE System.Void UnityEngine.MaterialPropertyBlock::SetTextureImpl(System.Int32,UnityEngine.Texture)
 extern void MaterialPropertyBlock_SetTextureImpl_m4F16E63E86A344A8FB595BBD7132641593427F95 (void);
-// 0x000001C0 System.Void UnityEngine.MaterialPropertyBlock::SetVectorArrayImpl(System.Int32,UnityEngine.Vector4[],System.Int32)
+// 0x000001BF System.Void UnityEngine.MaterialPropertyBlock::SetVectorArrayImpl(System.Int32,UnityEngine.Vector4[],System.Int32)
 extern void MaterialPropertyBlock_SetVectorArrayImpl_mFED50BE8138077759CB79FF448A7AD9B4F27D981 (void);
-// 0x000001C1 System.IntPtr UnityEngine.MaterialPropertyBlock::CreateImpl()
+// 0x000001C0 System.IntPtr UnityEngine.MaterialPropertyBlock::CreateImpl()
 extern void MaterialPropertyBlock_CreateImpl_mB5C499DC3ACC3B8AEB29249CC5896877810467EA (void);
-// 0x000001C2 System.Void UnityEngine.MaterialPropertyBlock::DestroyImpl(System.IntPtr)
+// 0x000001C1 System.Void UnityEngine.MaterialPropertyBlock::DestroyImpl(System.IntPtr)
 extern void MaterialPropertyBlock_DestroyImpl_m169142814063295DE7C2FE69CD3580B2F952776E (void);
-// 0x000001C3 System.Void UnityEngine.MaterialPropertyBlock::Clear(System.Boolean)
+// 0x000001C2 System.Void UnityEngine.MaterialPropertyBlock::Clear(System.Boolean)
 extern void MaterialPropertyBlock_Clear_m18CD90F6F18294A59C408FFCCC8F6F5EE204E6D4 (void);
-// 0x000001C4 System.Void UnityEngine.MaterialPropertyBlock::Clear()
+// 0x000001C3 System.Void UnityEngine.MaterialPropertyBlock::Clear()
 extern void MaterialPropertyBlock_Clear_m83CE1CC476A80F162FC89DBF6C2C78659B6E1253 (void);
-// 0x000001C5 System.Void UnityEngine.MaterialPropertyBlock::SetVectorArray(System.Int32,UnityEngine.Vector4[],System.Int32)
+// 0x000001C4 System.Void UnityEngine.MaterialPropertyBlock::SetVectorArray(System.Int32,UnityEngine.Vector4[],System.Int32)
 extern void MaterialPropertyBlock_SetVectorArray_m92BE44069E96A65D975F989B9C2703819B4D9709 (void);
-// 0x000001C6 System.Void UnityEngine.MaterialPropertyBlock::.ctor()
+// 0x000001C5 System.Void UnityEngine.MaterialPropertyBlock::.ctor()
 extern void MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB (void);
-// 0x000001C7 System.Void UnityEngine.MaterialPropertyBlock::Finalize()
+// 0x000001C6 System.Void UnityEngine.MaterialPropertyBlock::Finalize()
 extern void MaterialPropertyBlock_Finalize_m39FFB2D5E0348431D63EE94E263032CA6C7040BF (void);
-// 0x000001C8 System.Void UnityEngine.MaterialPropertyBlock::Dispose()
+// 0x000001C7 System.Void UnityEngine.MaterialPropertyBlock::Dispose()
 extern void MaterialPropertyBlock_Dispose_m4D2F96068928FBC127E3A48B45DB5F3C0022B3E3 (void);
-// 0x000001C9 System.Void UnityEngine.MaterialPropertyBlock::SetFloat(System.Int32,System.Single)
+// 0x000001C8 System.Void UnityEngine.MaterialPropertyBlock::SetFloat(System.Int32,System.Single)
 extern void MaterialPropertyBlock_SetFloat_m6BA8DA03FAD1ABA0BD339E0E5157C4DF3C987267 (void);
-// 0x000001CA System.Void UnityEngine.MaterialPropertyBlock::SetVector(System.Int32,UnityEngine.Vector4)
+// 0x000001C9 System.Void UnityEngine.MaterialPropertyBlock::SetVector(System.Int32,UnityEngine.Vector4)
 extern void MaterialPropertyBlock_SetVector_m22B010D99231EF5684063F4A07F5948854D590B3 (void);
-// 0x000001CB System.Void UnityEngine.MaterialPropertyBlock::SetTexture(System.Int32,UnityEngine.Texture)
+// 0x000001CA System.Void UnityEngine.MaterialPropertyBlock::SetTexture(System.Int32,UnityEngine.Texture)
 extern void MaterialPropertyBlock_SetTexture_m39F531D3F35D6C5B661A7B4F07DD7B8ACC22627F (void);
-// 0x000001CC System.Void UnityEngine.MaterialPropertyBlock::SetVectorArray(System.Int32,UnityEngine.Vector4[])
+// 0x000001CB System.Void UnityEngine.MaterialPropertyBlock::SetVectorArray(System.Int32,UnityEngine.Vector4[])
 extern void MaterialPropertyBlock_SetVectorArray_m5C0A3017A7EA9EE5F01295E346EA72D70A8BD682 (void);
-// 0x000001CD System.Void UnityEngine.MaterialPropertyBlock::SetVectorImpl_Injected(System.Int32,UnityEngine.Vector4&)
+// 0x000001CC System.Void UnityEngine.MaterialPropertyBlock::SetVectorImpl_Injected(System.Int32,UnityEngine.Vector4&)
 extern void MaterialPropertyBlock_SetVectorImpl_Injected_m3F860A6FF7908C66A89B280CE69E57D1CFB64875 (void);
-// 0x000001CE UnityEngine.Bounds UnityEngine.Renderer::get_bounds()
+// 0x000001CD UnityEngine.Bounds UnityEngine.Renderer::get_bounds()
 extern void Renderer_get_bounds_m390CF334730C3C34E45CE59F1D08C3B9F3109C7C (void);
-// 0x000001CF UnityEngine.Material UnityEngine.Renderer::GetMaterial()
+// 0x000001CE UnityEngine.Material UnityEngine.Renderer::GetMaterial()
 extern void Renderer_GetMaterial_m890C1B7FAA74CFC4B362EE3E8E61F6778D0EA189 (void);
-// 0x000001D0 UnityEngine.Material UnityEngine.Renderer::GetSharedMaterial()
+// 0x000001CF UnityEngine.Material UnityEngine.Renderer::GetSharedMaterial()
 extern void Renderer_GetSharedMaterial_mD825E40750BD40B66D0A9FE4C283040E516FF192 (void);
-// 0x000001D1 System.Void UnityEngine.Renderer::SetMaterial(UnityEngine.Material)
+// 0x000001D0 System.Void UnityEngine.Renderer::SetMaterial(UnityEngine.Material)
 extern void Renderer_SetMaterial_mD7F173BF5941C840EB5A24FEF8B7BC3BAFAF7CCA (void);
-// 0x000001D2 System.Boolean UnityEngine.Renderer::get_enabled()
+// 0x000001D1 System.Boolean UnityEngine.Renderer::get_enabled()
 extern void Renderer_get_enabled_mFDDF363859AEC88105A925FA7EA341C077B09B54 (void);
-// 0x000001D3 System.Void UnityEngine.Renderer::set_enabled(System.Boolean)
+// 0x000001D2 System.Void UnityEngine.Renderer::set_enabled(System.Boolean)
 extern void Renderer_set_enabled_m015E6D7B825528A31182F267234CC6A925F71DA8 (void);
-// 0x000001D4 System.Void UnityEngine.Renderer::set_shadowCastingMode(UnityEngine.Rendering.ShadowCastingMode)
+// 0x000001D3 System.Void UnityEngine.Renderer::set_shadowCastingMode(UnityEngine.Rendering.ShadowCastingMode)
 extern void Renderer_set_shadowCastingMode_mB0CD3D153E43044388AEFF7AEFDA93E80EB36D11 (void);
-// 0x000001D5 System.Void UnityEngine.Renderer::set_receiveShadows(System.Boolean)
+// 0x000001D4 System.Void UnityEngine.Renderer::set_receiveShadows(System.Boolean)
 extern void Renderer_set_receiveShadows_mABEB4C72E96E65117B7FFFD4180247565D0C1A09 (void);
-// 0x000001D6 System.Int32 UnityEngine.Renderer::get_sortingLayerID()
+// 0x000001D5 System.Int32 UnityEngine.Renderer::get_sortingLayerID()
 extern void Renderer_get_sortingLayerID_m3D7AE74F1B87099810CF969CB4520C85F9AE5F92 (void);
-// 0x000001D7 System.Void UnityEngine.Renderer::set_sortingLayerID(System.Int32)
+// 0x000001D6 System.Void UnityEngine.Renderer::set_sortingLayerID(System.Int32)
 extern void Renderer_set_sortingLayerID_m289E44FD06B6692C7B2ADD1189FE4FC013180C49 (void);
-// 0x000001D8 System.Int32 UnityEngine.Renderer::get_sortingOrder()
+// 0x000001D7 System.Int32 UnityEngine.Renderer::get_sortingOrder()
 extern void Renderer_get_sortingOrder_m4CE7ADEEC8E2F28CC1D10B1D4091A10F8F1583FA (void);
-// 0x000001D9 System.Void UnityEngine.Renderer::set_sortingOrder(System.Int32)
+// 0x000001D8 System.Void UnityEngine.Renderer::set_sortingOrder(System.Int32)
 extern void Renderer_set_sortingOrder_m4C67F002AD68CA0D55D20D6B78CDED3DB24467DA (void);
-// 0x000001DA System.Int32 UnityEngine.Renderer::get_sortingGroupID()
+// 0x000001D9 System.Int32 UnityEngine.Renderer::get_sortingGroupID()
 extern void Renderer_get_sortingGroupID_m1DEFE39027236FF31AB603993BBC13C072E52118 (void);
-// 0x000001DB System.Int32 UnityEngine.Renderer::get_sortingGroupOrder()
+// 0x000001DA System.Int32 UnityEngine.Renderer::get_sortingGroupOrder()
 extern void Renderer_get_sortingGroupOrder_m40F058B3AFC92CCEF2475E0BD9A96464154E999E (void);
-// 0x000001DC UnityEngine.Material UnityEngine.Renderer::get_material()
+// 0x000001DB UnityEngine.Material UnityEngine.Renderer::get_material()
 extern void Renderer_get_material_m5BA2A00816C4CC66580D4B2E409CF10718C15656 (void);
-// 0x000001DD System.Void UnityEngine.Renderer::set_material(UnityEngine.Material)
+// 0x000001DC System.Void UnityEngine.Renderer::set_material(UnityEngine.Material)
 extern void Renderer_set_material_m21E88977071E0A914D62F3D9CFF0193B3117C45A (void);
-// 0x000001DE UnityEngine.Material UnityEngine.Renderer::get_sharedMaterial()
+// 0x000001DD UnityEngine.Material UnityEngine.Renderer::get_sharedMaterial()
 extern void Renderer_get_sharedMaterial_mA2E0CA0A564617FFC3E0E50947C6300082C35F81 (void);
-// 0x000001DF System.Void UnityEngine.Renderer::set_sharedMaterial(UnityEngine.Material)
+// 0x000001DE System.Void UnityEngine.Renderer::set_sharedMaterial(UnityEngine.Material)
 extern void Renderer_set_sharedMaterial_m5E842F9A06CFB7B77656EB319881CB4B3E8E4288 (void);
-// 0x000001E0 System.Void UnityEngine.Renderer::get_bounds_Injected(UnityEngine.Bounds&)
+// 0x000001DF System.Void UnityEngine.Renderer::get_bounds_Injected(UnityEngine.Bounds&)
 extern void Renderer_get_bounds_Injected_m1E3CBF8DE9B878D83935F67F9639E31D7477CF96 (void);
-// 0x000001E1 UnityEngine.Shader UnityEngine.Shader::Find(System.String)
+// 0x000001E0 UnityEngine.Shader UnityEngine.Shader::Find(System.String)
 extern void Shader_Find_m183AA54F78320212DDEC811592F98456898A41C5 (void);
-// 0x000001E2 System.Int32 UnityEngine.Shader::TagToID(System.String)
+// 0x000001E1 System.Int32 UnityEngine.Shader::TagToID(System.String)
 extern void Shader_TagToID_m5B5214F0AABE47C7465EEA717C78568AE1251FE9 (void);
-// 0x000001E3 System.Int32 UnityEngine.Shader::PropertyToID(System.String)
+// 0x000001E2 System.Int32 UnityEngine.Shader::PropertyToID(System.String)
 extern void Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA (void);
-// 0x000001E4 System.Void UnityEngine.Shader::.ctor()
+// 0x000001E3 System.Void UnityEngine.Shader::.ctor()
 extern void Shader__ctor_m2BD5A93728781AEF4DCA08F3BCC93C0A62B864C1 (void);
-// 0x000001E5 System.Void UnityEngine.Material::CreateWithShader(UnityEngine.Material,UnityEngine.Shader)
+// 0x000001E4 System.Void UnityEngine.Material::CreateWithShader(UnityEngine.Material,UnityEngine.Shader)
 extern void Material_CreateWithShader_m3AFA4A4172FE7A3BD861AA015F4DA8BF21E7EB3B (void);
-// 0x000001E6 System.Void UnityEngine.Material::CreateWithMaterial(UnityEngine.Material,UnityEngine.Material)
+// 0x000001E5 System.Void UnityEngine.Material::CreateWithMaterial(UnityEngine.Material,UnityEngine.Material)
 extern void Material_CreateWithMaterial_m11AFA8AF4CF07621B8F872D231F52287D510E49B (void);
-// 0x000001E7 System.Void UnityEngine.Material::CreateWithString(UnityEngine.Material)
+// 0x000001E6 System.Void UnityEngine.Material::CreateWithString(UnityEngine.Material)
 extern void Material_CreateWithString_m95D6FADE4506835842E09A7E26513252F560C87A (void);
-// 0x000001E8 System.Void UnityEngine.Material::.ctor(UnityEngine.Shader)
+// 0x000001E7 System.Void UnityEngine.Material::.ctor(UnityEngine.Shader)
 extern void Material__ctor_m7FDF47105D66D19591BE505A0C42B0F90D88C9BF (void);
-// 0x000001E9 System.Void UnityEngine.Material::.ctor(UnityEngine.Material)
+// 0x000001E8 System.Void UnityEngine.Material::.ctor(UnityEngine.Material)
 extern void Material__ctor_mFCC42FB90257F1E8F7516A8640A79C465A39961C (void);
-// 0x000001EA System.Void UnityEngine.Material::.ctor(System.String)
+// 0x000001E9 System.Void UnityEngine.Material::.ctor(System.String)
 extern void Material__ctor_mF1676C2EE42E6BCE74AC3C90E207A35E515D1FD8 (void);
-// 0x000001EB System.Void UnityEngine.Material::set_shader(UnityEngine.Shader)
+// 0x000001EA System.Void UnityEngine.Material::set_shader(UnityEngine.Shader)
 extern void Material_set_shader_mBD3A0D9AB14DE2F7CD5F2775E9AD58E15424C171 (void);
-// 0x000001EC System.Void UnityEngine.Material::set_color(UnityEngine.Color)
+// 0x000001EB System.Void UnityEngine.Material::set_color(UnityEngine.Color)
 extern void Material_set_color_m5C32DEBB215FF9EE35E7B575297D8C2F29CC2A2D (void);
-// 0x000001ED UnityEngine.Texture UnityEngine.Material::get_mainTexture()
+// 0x000001EC UnityEngine.Texture UnityEngine.Material::get_mainTexture()
 extern void Material_get_mainTexture_mC6C6B860B44321F0342AEFA0DD7702384334F37D (void);
-// 0x000001EE System.Int32 UnityEngine.Material::GetFirstPropertyNameIdByAttribute(UnityEngine.Rendering.ShaderPropertyFlags)
+// 0x000001ED System.Int32 UnityEngine.Material::GetFirstPropertyNameIdByAttribute(UnityEngine.Rendering.ShaderPropertyFlags)
 extern void Material_GetFirstPropertyNameIdByAttribute_mCBB72749633F7B8A879D33F0B34DB4F54F8C2439 (void);
-// 0x000001EF System.Boolean UnityEngine.Material::HasProperty(System.Int32)
+// 0x000001EE System.Boolean UnityEngine.Material::HasProperty(System.Int32)
 extern void Material_HasProperty_m52E2D3BC3049B8B228149E023CD73C34B05A5222 (void);
-// 0x000001F0 System.Boolean UnityEngine.Material::HasProperty(System.String)
+// 0x000001EF System.Boolean UnityEngine.Material::HasProperty(System.String)
 extern void Material_HasProperty_mC09A83B44E368A217F606DD4954FA080CC03EC6C (void);
-// 0x000001F1 System.Void UnityEngine.Material::set_renderQueue(System.Int32)
+// 0x000001F0 System.Void UnityEngine.Material::set_renderQueue(System.Int32)
 extern void Material_set_renderQueue_mFBB72A781DCCF0D4B85670B597788EC2D02D1C14 (void);
-// 0x000001F2 System.Void UnityEngine.Material::EnableKeyword(System.String)
+// 0x000001F1 System.Void UnityEngine.Material::EnableKeyword(System.String)
 extern void Material_EnableKeyword_mE8523EF6CF694284DF976D47ADEDE9363A1174AC (void);
-// 0x000001F3 System.Void UnityEngine.Material::DisableKeyword(System.String)
+// 0x000001F2 System.Void UnityEngine.Material::DisableKeyword(System.String)
 extern void Material_DisableKeyword_mC123927EBF2F2A19220A4456C8EA19F2BA416E8C (void);
-// 0x000001F4 System.Int32 UnityEngine.Material::get_passCount()
+// 0x000001F3 System.Int32 UnityEngine.Material::get_passCount()
 extern void Material_get_passCount_m7BA071AFFA34DC3E49B56A16CB8B098566BDE765 (void);
-// 0x000001F5 System.String UnityEngine.Material::GetTagImpl(System.String,System.Boolean,System.String)
+// 0x000001F4 System.String UnityEngine.Material::GetTagImpl(System.String,System.Boolean,System.String)
 extern void Material_GetTagImpl_m0A15070E738DE3834BEDD9D1634C498B5B744C2B (void);
-// 0x000001F6 System.String UnityEngine.Material::GetTag(System.String,System.Boolean)
+// 0x000001F5 System.String UnityEngine.Material::GetTag(System.String,System.Boolean)
 extern void Material_GetTag_m0B37070270E231B88808DB1B3F9EF4C1851627D4 (void);
-// 0x000001F7 System.Boolean UnityEngine.Material::SetPass(System.Int32)
+// 0x000001F6 System.Boolean UnityEngine.Material::SetPass(System.Int32)
 extern void Material_SetPass_mBB03542DFF4FAEADFCED332009F9D61B6DED75FE (void);
-// 0x000001F8 System.Void UnityEngine.Material::CopyPropertiesFromMaterial(UnityEngine.Material)
+// 0x000001F7 System.Void UnityEngine.Material::CopyPropertiesFromMaterial(UnityEngine.Material)
 extern void Material_CopyPropertiesFromMaterial_m4148227E6A0B8E66315D8115F656B7F8BEAE915B (void);
-// 0x000001F9 System.String[] UnityEngine.Material::GetShaderKeywords()
+// 0x000001F8 System.String[] UnityEngine.Material::GetShaderKeywords()
 extern void Material_GetShaderKeywords_mEEE6AA1A327A7D63B8CD31306B70AAED6F7B7456 (void);
-// 0x000001FA System.Void UnityEngine.Material::SetShaderKeywords(System.String[])
+// 0x000001F9 System.Void UnityEngine.Material::SetShaderKeywords(System.String[])
 extern void Material_SetShaderKeywords_mB0751FC936E7546A20DD6531B52E3B0EAF5BB3A8 (void);
-// 0x000001FB System.String[] UnityEngine.Material::get_shaderKeywords()
+// 0x000001FA System.String[] UnityEngine.Material::get_shaderKeywords()
 extern void Material_get_shaderKeywords_m11982F09EED6BB0A892342E1A72AEA470C44B105 (void);
-// 0x000001FC System.Void UnityEngine.Material::set_shaderKeywords(System.String[])
+// 0x000001FB System.Void UnityEngine.Material::set_shaderKeywords(System.String[])
 extern void Material_set_shaderKeywords_mD650CF82B2DBB75F001E373E2E1ACA30876F3AB8 (void);
-// 0x000001FD System.Int32 UnityEngine.Material::ComputeCRC()
+// 0x000001FC System.Int32 UnityEngine.Material::ComputeCRC()
 extern void Material_ComputeCRC_m5F743B7178F5E474A8FE15E5C0B1A6527E6E3A77 (void);
-// 0x000001FE System.Void UnityEngine.Material::SetFloatImpl(System.Int32,System.Single)
+// 0x000001FD System.Void UnityEngine.Material::SetFloatImpl(System.Int32,System.Single)
 extern void Material_SetFloatImpl_m78678CE6EBB67BA3E9D58AD37CE3BDA3789F43AB (void);
-// 0x000001FF System.Void UnityEngine.Material::SetColorImpl(System.Int32,UnityEngine.Color)
+// 0x000001FE System.Void UnityEngine.Material::SetColorImpl(System.Int32,UnityEngine.Color)
 extern void Material_SetColorImpl_mC2AF99ED12166A5219C0E8B79D0D17C0FCFC0E3D (void);
-// 0x00000200 System.Void UnityEngine.Material::SetMatrixImpl(System.Int32,UnityEngine.Matrix4x4)
+// 0x000001FF System.Void UnityEngine.Material::SetMatrixImpl(System.Int32,UnityEngine.Matrix4x4)
 extern void Material_SetMatrixImpl_m634CD43159467FE20FF3860B5F9848101A9B0CE3 (void);
-// 0x00000201 System.Void UnityEngine.Material::SetTextureImpl(System.Int32,UnityEngine.Texture)
+// 0x00000200 System.Void UnityEngine.Material::SetTextureImpl(System.Int32,UnityEngine.Texture)
 extern void Material_SetTextureImpl_mC5772481EBD0F0A488C564B424446514DF34CBD9 (void);
-// 0x00000202 System.Single UnityEngine.Material::GetFloatImpl(System.Int32)
+// 0x00000201 System.Single UnityEngine.Material::GetFloatImpl(System.Int32)
 extern void Material_GetFloatImpl_m39798817949E201E1CF85DBBD416C746F3D64794 (void);
-// 0x00000203 UnityEngine.Color UnityEngine.Material::GetColorImpl(System.Int32)
+// 0x00000202 UnityEngine.Color UnityEngine.Material::GetColorImpl(System.Int32)
 extern void Material_GetColorImpl_m44455DBA8C6391B5638D11934B8E4CC0713B4EFF (void);
-// 0x00000204 UnityEngine.Texture UnityEngine.Material::GetTextureImpl(System.Int32)
+// 0x00000203 UnityEngine.Texture UnityEngine.Material::GetTextureImpl(System.Int32)
 extern void Material_GetTextureImpl_m0363E7A333009D2FBEEBA51FC5D6E219563FF288 (void);
-// 0x00000205 System.Void UnityEngine.Material::SetFloat(System.String,System.Single)
+// 0x00000204 System.Void UnityEngine.Material::SetFloat(System.String,System.Single)
 extern void Material_SetFloat_m879CF81D740BAE6F23C9822400679F4D16365836 (void);
-// 0x00000206 System.Void UnityEngine.Material::SetFloat(System.Int32,System.Single)
+// 0x00000205 System.Void UnityEngine.Material::SetFloat(System.Int32,System.Single)
 extern void Material_SetFloat_m3ECFD92072347A8620254F014865984FA68211A8 (void);
-// 0x00000207 System.Void UnityEngine.Material::SetColor(System.String,UnityEngine.Color)
+// 0x00000206 System.Void UnityEngine.Material::SetColor(System.String,UnityEngine.Color)
 extern void Material_SetColor_mFAB32FAA44461E46FD707B34184EC080CBB3539F (void);
-// 0x00000208 System.Void UnityEngine.Material::SetColor(System.Int32,UnityEngine.Color)
+// 0x00000207 System.Void UnityEngine.Material::SetColor(System.Int32,UnityEngine.Color)
 extern void Material_SetColor_m573C88F2FB1B5A978C53A197B414F9E9C6AC5B9A (void);
-// 0x00000209 System.Void UnityEngine.Material::SetVector(System.Int32,UnityEngine.Vector4)
+// 0x00000208 System.Void UnityEngine.Material::SetVector(System.Int32,UnityEngine.Vector4)
 extern void Material_SetVector_m44CD02D4555E2AF391C30700F0AEC36BA04CFEA7 (void);
-// 0x0000020A System.Void UnityEngine.Material::SetMatrix(System.String,UnityEngine.Matrix4x4)
+// 0x00000209 System.Void UnityEngine.Material::SetMatrix(System.String,UnityEngine.Matrix4x4)
 extern void Material_SetMatrix_m1F4E20583C898A1C1DBA256868E1F98C539F13FB (void);
-// 0x0000020B System.Void UnityEngine.Material::SetMatrix(System.Int32,UnityEngine.Matrix4x4)
+// 0x0000020A System.Void UnityEngine.Material::SetMatrix(System.Int32,UnityEngine.Matrix4x4)
 extern void Material_SetMatrix_m668579C6402F88BFEF769D39E484BAD4CE6B0067 (void);
-// 0x0000020C System.Void UnityEngine.Material::SetTexture(System.String,UnityEngine.Texture)
+// 0x0000020B System.Void UnityEngine.Material::SetTexture(System.String,UnityEngine.Texture)
 extern void Material_SetTexture_m06083C3F52EF02FFB1177901D9907314F280F9A5 (void);
-// 0x0000020D System.Void UnityEngine.Material::SetTexture(System.Int32,UnityEngine.Texture)
+// 0x0000020C System.Void UnityEngine.Material::SetTexture(System.Int32,UnityEngine.Texture)
 extern void Material_SetTexture_mA9F8461850AAB88F992E9C6FA6F24C2E050B83FD (void);
-// 0x0000020E System.Single UnityEngine.Material::GetFloat(System.String)
+// 0x0000020D System.Single UnityEngine.Material::GetFloat(System.String)
 extern void Material_GetFloat_m2A77F10E6AA13EA3FA56166EFEA897115A14FA5A (void);
-// 0x0000020F System.Single UnityEngine.Material::GetFloat(System.Int32)
+// 0x0000020E System.Single UnityEngine.Material::GetFloat(System.Int32)
 extern void Material_GetFloat_m52462F4AEDE20758BFB592B11DE83A79D2774932 (void);
-// 0x00000210 UnityEngine.Color UnityEngine.Material::GetColor(System.Int32)
+// 0x0000020F UnityEngine.Color UnityEngine.Material::GetColor(System.Int32)
 extern void Material_GetColor_mCCC62F29234C5D2D9B19EE2D7DA46A4573AFA765 (void);
-// 0x00000211 UnityEngine.Vector4 UnityEngine.Material::GetVector(System.Int32)
+// 0x00000210 UnityEngine.Vector4 UnityEngine.Material::GetVector(System.Int32)
 extern void Material_GetVector_mFE0366FDCB87331910BCE5E234030C20A25484A2 (void);
-// 0x00000212 UnityEngine.Texture UnityEngine.Material::GetTexture(System.String)
+// 0x00000211 UnityEngine.Texture UnityEngine.Material::GetTexture(System.String)
 extern void Material_GetTexture_mBA07A377A7DDD29CD53E6F687DE6D49A42C0C719 (void);
-// 0x00000213 UnityEngine.Texture UnityEngine.Material::GetTexture(System.Int32)
+// 0x00000212 UnityEngine.Texture UnityEngine.Material::GetTexture(System.Int32)
 extern void Material_GetTexture_mE5D02B13E7AF35ABAE4FFC49E69FAF8F36F91191 (void);
-// 0x00000214 System.Void UnityEngine.Material::SetColorImpl_Injected(System.Int32,UnityEngine.Color&)
+// 0x00000213 System.Void UnityEngine.Material::SetColorImpl_Injected(System.Int32,UnityEngine.Color&)
 extern void Material_SetColorImpl_Injected_m7AF196BB00E62E5B47067FD643740884C692694A (void);
-// 0x00000215 System.Void UnityEngine.Material::SetMatrixImpl_Injected(System.Int32,UnityEngine.Matrix4x4&)
+// 0x00000214 System.Void UnityEngine.Material::SetMatrixImpl_Injected(System.Int32,UnityEngine.Matrix4x4&)
 extern void Material_SetMatrixImpl_Injected_m982E0183155834D0018A8A0174DBE0536F56D49E (void);
-// 0x00000216 System.Void UnityEngine.Material::GetColorImpl_Injected(System.Int32,UnityEngine.Color&)
+// 0x00000215 System.Void UnityEngine.Material::GetColorImpl_Injected(System.Int32,UnityEngine.Color&)
 extern void Material_GetColorImpl_Injected_mC524E0342AAF07A17E22CDBA0FAA0BAC0689CED4 (void);
-// 0x00000217 UnityEngine.LightType UnityEngine.Light::get_type()
+// 0x00000216 UnityEngine.LightType UnityEngine.Light::get_type()
 extern void Light_get_type_m0D12CD1E54E010DC401F7371731D593DEF62D1C7 (void);
-// 0x00000218 System.Single UnityEngine.Light::get_spotAngle()
+// 0x00000217 System.Single UnityEngine.Light::get_spotAngle()
 extern void Light_get_spotAngle_m28B2CD7ADE25422693E7B1FA23E8615E9D7098FC (void);
-// 0x00000219 UnityEngine.Color UnityEngine.Light::get_color()
+// 0x00000218 UnityEngine.Color UnityEngine.Light::get_color()
 extern void Light_get_color_mE7EB8F11BF394877B50A2F335627441889ADE536 (void);
-// 0x0000021A System.Single UnityEngine.Light::get_colorTemperature()
+// 0x00000219 System.Single UnityEngine.Light::get_colorTemperature()
 extern void Light_get_colorTemperature_mA5B7C9A5B315B27625764B8CE7EF5ADC06060B08 (void);
-// 0x0000021B System.Boolean UnityEngine.Light::get_useColorTemperature()
+// 0x0000021A System.Boolean UnityEngine.Light::get_useColorTemperature()
 extern void Light_get_useColorTemperature_mD76967684F904F6068B58EE78BD65001D8AFF3EF (void);
-// 0x0000021C System.Single UnityEngine.Light::get_intensity()
+// 0x0000021B System.Single UnityEngine.Light::get_intensity()
 extern void Light_get_intensity_m8FA28D515853068A93FA68B2148809BBEE4E710F (void);
-// 0x0000021D System.Single UnityEngine.Light::get_bounceIntensity()
+// 0x0000021C System.Single UnityEngine.Light::get_bounceIntensity()
 extern void Light_get_bounceIntensity_m535008F539A0EF22BBB831113EC34F20D6331FAE (void);
-// 0x0000021E System.Single UnityEngine.Light::get_range()
+// 0x0000021D System.Single UnityEngine.Light::get_range()
 extern void Light_get_range_m4156F07BA6CD289DA47080B590D632721D975A22 (void);
-// 0x0000021F UnityEngine.LightBakingOutput UnityEngine.Light::get_bakingOutput()
+// 0x0000021E UnityEngine.LightBakingOutput UnityEngine.Light::get_bakingOutput()
 extern void Light_get_bakingOutput_mF383DB97CFD32D65DA468329E18DD2DD61521CED (void);
-// 0x00000220 UnityEngine.LightShadows UnityEngine.Light::get_shadows()
+// 0x0000021F UnityEngine.LightShadows UnityEngine.Light::get_shadows()
 extern void Light_get_shadows_m1A11721F202C27838A7A8ED72455E6A727CEE6C5 (void);
-// 0x00000221 System.Single UnityEngine.Light::get_cookieSize()
+// 0x00000220 System.Single UnityEngine.Light::get_cookieSize()
 extern void Light_get_cookieSize_m1BB417985207915659198F63CF825A23A8ED30B0 (void);
-// 0x00000222 UnityEngine.Texture UnityEngine.Light::get_cookie()
+// 0x00000221 UnityEngine.Texture UnityEngine.Light::get_cookie()
 extern void Light_get_cookie_m44A0C4B92F6CD6F2F8536A91C51B77FEEF59715E (void);
-// 0x00000223 System.Void UnityEngine.Light::get_color_Injected(UnityEngine.Color&)
+// 0x00000222 System.Void UnityEngine.Light::get_color_Injected(UnityEngine.Color&)
 extern void Light_get_color_Injected_m7B1E67B800788DF5DAF6C3114CBACA3B029A900A (void);
-// 0x00000224 System.Void UnityEngine.Light::get_bakingOutput_Injected(UnityEngine.LightBakingOutput&)
+// 0x00000223 System.Void UnityEngine.Light::get_bakingOutput_Injected(UnityEngine.LightBakingOutput&)
 extern void Light_get_bakingOutput_Injected_m587C60162C878716DF9310258756C2F587E35185 (void);
-// 0x00000225 System.Void UnityEngine.MeshFilter::DontStripMeshFilter()
+// 0x00000224 System.Void UnityEngine.MeshFilter::DontStripMeshFilter()
 extern void MeshFilter_DontStripMeshFilter_m91485EC5EAB0DFED85197CF48DB2DD5C872695AC (void);
-// 0x00000226 System.Void UnityEngine.MeshFilter::set_sharedMesh(UnityEngine.Mesh)
+// 0x00000225 System.Void UnityEngine.MeshFilter::set_sharedMesh(UnityEngine.Mesh)
 extern void MeshFilter_set_sharedMesh_m946F7E3F583761982642BDA4753784AF1DF6E16F (void);
-// 0x00000227 System.Void UnityEngine.MeshRenderer::DontStripMeshRenderer()
+// 0x00000226 System.Void UnityEngine.MeshRenderer::DontStripMeshRenderer()
 extern void MeshRenderer_DontStripMeshRenderer_m6AA14C7B8A41C6BBCDE33338AAB96239048192A1 (void);
-// 0x00000228 System.Void UnityEngine.Mesh::Internal_Create(UnityEngine.Mesh)
+// 0x00000227 System.Void UnityEngine.Mesh::Internal_Create(UnityEngine.Mesh)
 extern void Mesh_Internal_Create_m484E627641C5E449D1B755F473DE5F6CD116FC45 (void);
-// 0x00000229 System.Void UnityEngine.Mesh::.ctor()
+// 0x00000228 System.Void UnityEngine.Mesh::.ctor()
 extern void Mesh__ctor_m5A9AECEDDAFFD84811ED8928012BDE97A9CEBD00 (void);
-// 0x0000022A System.Int32[] UnityEngine.Mesh::GetIndicesImpl(System.Int32,System.Boolean)
+// 0x00000229 System.Int32[] UnityEngine.Mesh::GetIndicesImpl(System.Int32,System.Boolean)
 extern void Mesh_GetIndicesImpl_m2A93DF68D761B4F7559A40617C41B543535B8739 (void);
-// 0x0000022B System.Void UnityEngine.Mesh::SetIndicesImpl(System.Int32,UnityEngine.MeshTopology,UnityEngine.Rendering.IndexFormat,System.Array,System.Int32,System.Int32,System.Boolean,System.Int32)
+// 0x0000022A System.Void UnityEngine.Mesh::SetIndicesImpl(System.Int32,UnityEngine.MeshTopology,UnityEngine.Rendering.IndexFormat,System.Array,System.Int32,System.Int32,System.Boolean,System.Int32)
 extern void Mesh_SetIndicesImpl_m8C51773B1B4F164E4A9EAE3A8A90D73319595B89 (void);
-// 0x0000022C System.Void UnityEngine.Mesh::PrintErrorCantAccessChannel(UnityEngine.Rendering.VertexAttribute)
+// 0x0000022B System.Void UnityEngine.Mesh::PrintErrorCantAccessChannel(UnityEngine.Rendering.VertexAttribute)
 extern void Mesh_PrintErrorCantAccessChannel_mD80AC1870BC51714BE0C97B15D3E3D4EC42AC85E (void);
-// 0x0000022D System.Boolean UnityEngine.Mesh::HasVertexAttribute(UnityEngine.Rendering.VertexAttribute)
+// 0x0000022C System.Boolean UnityEngine.Mesh::HasVertexAttribute(UnityEngine.Rendering.VertexAttribute)
 extern void Mesh_HasVertexAttribute_m6FA9574E4DEE19158535F93281791AD6FB550595 (void);
-// 0x0000022E System.Void UnityEngine.Mesh::SetArrayForChannelImpl(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Array,System.Int32,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x0000022D System.Void UnityEngine.Mesh::SetArrayForChannelImpl(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Array,System.Int32,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_SetArrayForChannelImpl_mB6E87CFC14E1C7F12A921A2EB90004DC0108BE3C (void);
-// 0x0000022F System.Array UnityEngine.Mesh::GetAllocArrayFromChannelImpl(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32)
+// 0x0000022E System.Array UnityEngine.Mesh::GetAllocArrayFromChannelImpl(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32)
 extern void Mesh_GetAllocArrayFromChannelImpl_m30C7972CA5A67CD01EBBDDE2FD8F48CE2F8F86F6 (void);
-// 0x00000230 System.Void UnityEngine.Mesh::GetArrayFromChannelImpl(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Array)
+// 0x0000022F System.Void UnityEngine.Mesh::GetArrayFromChannelImpl(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Array)
 extern void Mesh_GetArrayFromChannelImpl_mBCA166B62E25425D987638F2B4876613D113E66E (void);
-// 0x00000231 System.Boolean UnityEngine.Mesh::get_canAccess()
+// 0x00000230 System.Boolean UnityEngine.Mesh::get_canAccess()
 extern void Mesh_get_canAccess_m97F255BBB8C009D643920E2D095B6DB8868E3572 (void);
-// 0x00000232 System.Int32 UnityEngine.Mesh::get_vertexCount()
+// 0x00000231 System.Int32 UnityEngine.Mesh::get_vertexCount()
 extern void Mesh_get_vertexCount_mB7BE0340AAF272933068D830C8E711FC8978E12C (void);
-// 0x00000233 System.Int32 UnityEngine.Mesh::get_subMeshCount()
+// 0x00000232 System.Int32 UnityEngine.Mesh::get_subMeshCount()
 extern void Mesh_get_subMeshCount_mC0141293D0F339D8D721CCA2612B32E6FD7E3F8B (void);
-// 0x00000234 UnityEngine.Bounds UnityEngine.Mesh::get_bounds()
+// 0x00000233 UnityEngine.Bounds UnityEngine.Mesh::get_bounds()
 extern void Mesh_get_bounds_m9E3A46226824676703990270A722A89A4860A100 (void);
-// 0x00000235 System.Void UnityEngine.Mesh::set_bounds(UnityEngine.Bounds)
+// 0x00000234 System.Void UnityEngine.Mesh::set_bounds(UnityEngine.Bounds)
 extern void Mesh_set_bounds_m2E526E9B61ACA77D644C22A9D8EB49583012B54E (void);
-// 0x00000236 System.Void UnityEngine.Mesh::ClearImpl(System.Boolean)
+// 0x00000235 System.Void UnityEngine.Mesh::ClearImpl(System.Boolean)
 extern void Mesh_ClearImpl_m671C073131284D65405DE7480536EE16A2815A62 (void);
-// 0x00000237 System.Void UnityEngine.Mesh::RecalculateBoundsImpl(UnityEngine.Rendering.MeshUpdateFlags)
+// 0x00000236 System.Void UnityEngine.Mesh::RecalculateBoundsImpl(UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_RecalculateBoundsImpl_m33B65339F18DE70FDB0914F466281CDC39CAE5C2 (void);
-// 0x00000238 System.Void UnityEngine.Mesh::MarkDynamicImpl()
+// 0x00000237 System.Void UnityEngine.Mesh::MarkDynamicImpl()
 extern void Mesh_MarkDynamicImpl_m989606245279A69A710361DC0443BE39960DF857 (void);
-// 0x00000239 UnityEngine.Rendering.VertexAttribute UnityEngine.Mesh::GetUVChannel(System.Int32)
+// 0x00000238 UnityEngine.Rendering.VertexAttribute UnityEngine.Mesh::GetUVChannel(System.Int32)
 extern void Mesh_GetUVChannel_m52936A342F9C96EB7F0214A2F310018E1A25A689 (void);
-// 0x0000023A System.Int32 UnityEngine.Mesh::DefaultDimensionForChannel(UnityEngine.Rendering.VertexAttribute)
+// 0x00000239 System.Int32 UnityEngine.Mesh::DefaultDimensionForChannel(UnityEngine.Rendering.VertexAttribute)
 extern void Mesh_DefaultDimensionForChannel_mCE2BFE4516CB37EA677E8671997D986FF654C130 (void);
-// 0x0000023B T[] UnityEngine.Mesh::GetAllocArrayFromChannel(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32)
-// 0x0000023C T[] UnityEngine.Mesh::GetAllocArrayFromChannel(UnityEngine.Rendering.VertexAttribute)
-// 0x0000023D System.Void UnityEngine.Mesh::SetSizedArrayForChannel(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Array,System.Int32,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x0000023A T[] UnityEngine.Mesh::GetAllocArrayFromChannel(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32)
+// 0x0000023B T[] UnityEngine.Mesh::GetAllocArrayFromChannel(UnityEngine.Rendering.VertexAttribute)
+// 0x0000023C System.Void UnityEngine.Mesh::SetSizedArrayForChannel(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Array,System.Int32,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_SetSizedArrayForChannel_mBF8A0B7A6E58552C4142CD22FF31E7A0E125EC93 (void);
-// 0x0000023E System.Void UnityEngine.Mesh::SetArrayForChannel(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,T[],UnityEngine.Rendering.MeshUpdateFlags)
-// 0x0000023F System.Void UnityEngine.Mesh::SetArrayForChannel(UnityEngine.Rendering.VertexAttribute,T[],UnityEngine.Rendering.MeshUpdateFlags)
-// 0x00000240 System.Void UnityEngine.Mesh::SetListForChannel(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Collections.Generic.List`1<T>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
-// 0x00000241 System.Void UnityEngine.Mesh::SetListForChannel(UnityEngine.Rendering.VertexAttribute,System.Collections.Generic.List`1<T>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
-// 0x00000242 System.Void UnityEngine.Mesh::GetListForChannel(System.Collections.Generic.List`1<T>,System.Int32,UnityEngine.Rendering.VertexAttribute,System.Int32)
-// 0x00000243 System.Void UnityEngine.Mesh::GetListForChannel(System.Collections.Generic.List`1<T>,System.Int32,UnityEngine.Rendering.VertexAttribute,System.Int32,UnityEngine.Rendering.VertexAttributeFormat)
-// 0x00000244 UnityEngine.Vector3[] UnityEngine.Mesh::get_vertices()
+// 0x0000023D System.Void UnityEngine.Mesh::SetArrayForChannel(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,T[],UnityEngine.Rendering.MeshUpdateFlags)
+// 0x0000023E System.Void UnityEngine.Mesh::SetArrayForChannel(UnityEngine.Rendering.VertexAttribute,T[],UnityEngine.Rendering.MeshUpdateFlags)
+// 0x0000023F System.Void UnityEngine.Mesh::SetListForChannel(UnityEngine.Rendering.VertexAttribute,UnityEngine.Rendering.VertexAttributeFormat,System.Int32,System.Collections.Generic.List`1<T>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x00000240 System.Void UnityEngine.Mesh::SetListForChannel(UnityEngine.Rendering.VertexAttribute,System.Collections.Generic.List`1<T>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x00000241 System.Void UnityEngine.Mesh::GetListForChannel(System.Collections.Generic.List`1<T>,System.Int32,UnityEngine.Rendering.VertexAttribute,System.Int32)
+// 0x00000242 System.Void UnityEngine.Mesh::GetListForChannel(System.Collections.Generic.List`1<T>,System.Int32,UnityEngine.Rendering.VertexAttribute,System.Int32,UnityEngine.Rendering.VertexAttributeFormat)
+// 0x00000243 UnityEngine.Vector3[] UnityEngine.Mesh::get_vertices()
 extern void Mesh_get_vertices_mA3577F1B08EDDD54E26AEB3F8FFE4EC247D2ABB9 (void);
-// 0x00000245 System.Void UnityEngine.Mesh::set_vertices(UnityEngine.Vector3[])
+// 0x00000244 System.Void UnityEngine.Mesh::set_vertices(UnityEngine.Vector3[])
 extern void Mesh_set_vertices_m5BB814D89E9ACA00DBF19F7D8E22CB73AC73FE5C (void);
-// 0x00000246 UnityEngine.Vector3[] UnityEngine.Mesh::get_normals()
+// 0x00000245 UnityEngine.Vector3[] UnityEngine.Mesh::get_normals()
 extern void Mesh_get_normals_m2B6B159B799E6E235EA651FCAB2E18EE5B18ED62 (void);
-// 0x00000247 System.Void UnityEngine.Mesh::set_normals(UnityEngine.Vector3[])
+// 0x00000246 System.Void UnityEngine.Mesh::set_normals(UnityEngine.Vector3[])
 extern void Mesh_set_normals_m85D73193C49211BE9FA135FF72D5749B16A4760B (void);
-// 0x00000248 UnityEngine.Vector4[] UnityEngine.Mesh::get_tangents()
+// 0x00000247 UnityEngine.Vector4[] UnityEngine.Mesh::get_tangents()
 extern void Mesh_get_tangents_mEA6C7BF6A2B9A8BD0E9A62963E048F973878299E (void);
-// 0x00000249 System.Void UnityEngine.Mesh::set_tangents(UnityEngine.Vector4[])
+// 0x00000248 System.Void UnityEngine.Mesh::set_tangents(UnityEngine.Vector4[])
 extern void Mesh_set_tangents_mF547B7E4F9C70FB7CD6168139180A70AD306169B (void);
-// 0x0000024A System.Void UnityEngine.Mesh::set_uv(UnityEngine.Vector2[])
+// 0x00000249 System.Void UnityEngine.Mesh::set_uv(UnityEngine.Vector2[])
 extern void Mesh_set_uv_m6ED9C50E0DA8166DD48AC40FD6C828B9AD2E9617 (void);
-// 0x0000024B System.Void UnityEngine.Mesh::set_uv2(UnityEngine.Vector2[])
+// 0x0000024A System.Void UnityEngine.Mesh::set_uv2(UnityEngine.Vector2[])
 extern void Mesh_set_uv2_m37B442C04EBB029C0AD9545C54F95D9BDAD8E9B5 (void);
-// 0x0000024C UnityEngine.Color32[] UnityEngine.Mesh::get_colors32()
+// 0x0000024B UnityEngine.Color32[] UnityEngine.Mesh::get_colors32()
 extern void Mesh_get_colors32_mA230CB5687CDCCEA5527BD5A0640E9535CB640A2 (void);
-// 0x0000024D System.Void UnityEngine.Mesh::set_colors32(UnityEngine.Color32[])
+// 0x0000024C System.Void UnityEngine.Mesh::set_colors32(UnityEngine.Color32[])
 extern void Mesh_set_colors32_m0E4462B7A1D613E6FB15DD7584BCE5491C17820F (void);
-// 0x0000024E System.Void UnityEngine.Mesh::SetVertices(System.Collections.Generic.List`1<UnityEngine.Vector3>)
+// 0x0000024D System.Void UnityEngine.Mesh::SetVertices(System.Collections.Generic.List`1<UnityEngine.Vector3>)
 extern void Mesh_SetVertices_mCE01139EEEC3D10B4A6CEA1749FD84DABC53599E (void);
-// 0x0000024F System.Void UnityEngine.Mesh::SetVertices(System.Collections.Generic.List`1<UnityEngine.Vector3>,System.Int32,System.Int32)
+// 0x0000024E System.Void UnityEngine.Mesh::SetVertices(System.Collections.Generic.List`1<UnityEngine.Vector3>,System.Int32,System.Int32)
 extern void Mesh_SetVertices_m193FDA5D9CB31FDFEEEC4CF17C0524A255E74E2F (void);
-// 0x00000250 System.Void UnityEngine.Mesh::SetVertices(System.Collections.Generic.List`1<UnityEngine.Vector3>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x0000024F System.Void UnityEngine.Mesh::SetVertices(System.Collections.Generic.List`1<UnityEngine.Vector3>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_SetVertices_m13AB485BDB6B8F740338B20075A3E1510A6F96FA (void);
-// 0x00000251 System.Void UnityEngine.Mesh::SetNormals(System.Collections.Generic.List`1<UnityEngine.Vector3>)
+// 0x00000250 System.Void UnityEngine.Mesh::SetNormals(System.Collections.Generic.List`1<UnityEngine.Vector3>)
 extern void Mesh_SetNormals_mB4072A4D2600768FD62BC9CAAFF8C43955A4A365 (void);
-// 0x00000252 System.Void UnityEngine.Mesh::SetNormals(System.Collections.Generic.List`1<UnityEngine.Vector3>,System.Int32,System.Int32)
+// 0x00000251 System.Void UnityEngine.Mesh::SetNormals(System.Collections.Generic.List`1<UnityEngine.Vector3>,System.Int32,System.Int32)
 extern void Mesh_SetNormals_m7EB9E43C0287E99F2140901EB9CE5A75728B1C29 (void);
-// 0x00000253 System.Void UnityEngine.Mesh::SetNormals(System.Collections.Generic.List`1<UnityEngine.Vector3>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x00000252 System.Void UnityEngine.Mesh::SetNormals(System.Collections.Generic.List`1<UnityEngine.Vector3>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_SetNormals_m07608D2B5CA012B8B3502868EF6D4B4DF859DE51 (void);
-// 0x00000254 System.Void UnityEngine.Mesh::SetTangents(System.Collections.Generic.List`1<UnityEngine.Vector4>)
+// 0x00000253 System.Void UnityEngine.Mesh::SetTangents(System.Collections.Generic.List`1<UnityEngine.Vector4>)
 extern void Mesh_SetTangents_m0FAEBB1D9ACF3607640669AD70AD6BFACA9D3CBB (void);
-// 0x00000255 System.Void UnityEngine.Mesh::SetTangents(System.Collections.Generic.List`1<UnityEngine.Vector4>,System.Int32,System.Int32)
+// 0x00000254 System.Void UnityEngine.Mesh::SetTangents(System.Collections.Generic.List`1<UnityEngine.Vector4>,System.Int32,System.Int32)
 extern void Mesh_SetTangents_mAE30C8D38845CEC4002FE0938607CDE0D2358FBE (void);
-// 0x00000256 System.Void UnityEngine.Mesh::SetTangents(System.Collections.Generic.List`1<UnityEngine.Vector4>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x00000255 System.Void UnityEngine.Mesh::SetTangents(System.Collections.Generic.List`1<UnityEngine.Vector4>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_SetTangents_m87066124EB0091440267546DB9A27EC89BF6E21B (void);
-// 0x00000257 System.Void UnityEngine.Mesh::SetColors(System.Collections.Generic.List`1<UnityEngine.Color32>)
+// 0x00000256 System.Void UnityEngine.Mesh::SetColors(System.Collections.Generic.List`1<UnityEngine.Color32>)
 extern void Mesh_SetColors_m4D4920186213CCC1DA28CD3C7BDBD13F0D00541F (void);
-// 0x00000258 System.Void UnityEngine.Mesh::SetColors(System.Collections.Generic.List`1<UnityEngine.Color32>,System.Int32,System.Int32)
+// 0x00000257 System.Void UnityEngine.Mesh::SetColors(System.Collections.Generic.List`1<UnityEngine.Color32>,System.Int32,System.Int32)
 extern void Mesh_SetColors_mEF64AD954EACB5F5EFFD8DA6AEA7D80CD1233F37 (void);
-// 0x00000259 System.Void UnityEngine.Mesh::SetColors(System.Collections.Generic.List`1<UnityEngine.Color32>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x00000258 System.Void UnityEngine.Mesh::SetColors(System.Collections.Generic.List`1<UnityEngine.Color32>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_SetColors_m07FAA75430500D2B2384A4A8185311411C504DEA (void);
-// 0x0000025A System.Void UnityEngine.Mesh::SetUvsImpl(System.Int32,System.Int32,System.Collections.Generic.List`1<T>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
-// 0x0000025B System.Void UnityEngine.Mesh::SetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector4>)
+// 0x00000259 System.Void UnityEngine.Mesh::SetUvsImpl(System.Int32,System.Int32,System.Collections.Generic.List`1<T>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x0000025A System.Void UnityEngine.Mesh::SetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector4>)
 extern void Mesh_SetUVs_mA0EA40129409D956FF22FCF7E01E27382879E255 (void);
-// 0x0000025C System.Void UnityEngine.Mesh::SetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector4>,System.Int32,System.Int32)
+// 0x0000025B System.Void UnityEngine.Mesh::SetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector4>,System.Int32,System.Int32)
 extern void Mesh_SetUVs_m69E3F4333E212B3CAA0EDFFF14A2835897079D35 (void);
-// 0x0000025D System.Void UnityEngine.Mesh::SetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector4>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
+// 0x0000025C System.Void UnityEngine.Mesh::SetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector4>,System.Int32,System.Int32,UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_SetUVs_m25164DB799B915ECE8AE94B4A1F844CE936844B9 (void);
-// 0x0000025E System.Void UnityEngine.Mesh::GetUVsImpl(System.Int32,System.Collections.Generic.List`1<T>,System.Int32)
-// 0x0000025F System.Void UnityEngine.Mesh::GetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector4>)
+// 0x0000025D System.Void UnityEngine.Mesh::GetUVsImpl(System.Int32,System.Collections.Generic.List`1<T>,System.Int32)
+// 0x0000025E System.Void UnityEngine.Mesh::GetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector4>)
 extern void Mesh_GetUVs_m3FCD854132DA16719481B8D97DF335A0C7244344 (void);
-// 0x00000260 System.Void UnityEngine.Mesh::PrintErrorCantAccessIndices()
+// 0x0000025F System.Void UnityEngine.Mesh::PrintErrorCantAccessIndices()
 extern void Mesh_PrintErrorCantAccessIndices_mC2A8F7BBED09D4D6ABC265AFCC2979795C1ABF0C (void);
-// 0x00000261 System.Boolean UnityEngine.Mesh::CheckCanAccessSubmesh(System.Int32,System.Boolean)
+// 0x00000260 System.Boolean UnityEngine.Mesh::CheckCanAccessSubmesh(System.Int32,System.Boolean)
 extern void Mesh_CheckCanAccessSubmesh_m216B541BBC526DB8F0ADBC9210E440D6DF875283 (void);
-// 0x00000262 System.Boolean UnityEngine.Mesh::CheckCanAccessSubmeshTriangles(System.Int32)
+// 0x00000261 System.Boolean UnityEngine.Mesh::CheckCanAccessSubmeshTriangles(System.Int32)
 extern void Mesh_CheckCanAccessSubmeshTriangles_m96B4AFC9B20344F39C936698D23FBA1DACCBA020 (void);
-// 0x00000263 System.Boolean UnityEngine.Mesh::CheckCanAccessSubmeshIndices(System.Int32)
+// 0x00000262 System.Boolean UnityEngine.Mesh::CheckCanAccessSubmeshIndices(System.Int32)
 extern void Mesh_CheckCanAccessSubmeshIndices_mB6659E6FDE4EFDECB233C194E4AC066F5FF60533 (void);
-// 0x00000264 System.Void UnityEngine.Mesh::set_triangles(System.Int32[])
+// 0x00000263 System.Void UnityEngine.Mesh::set_triangles(System.Int32[])
 extern void Mesh_set_triangles_m124405320579A8D92711BB5A124644963A26F60B (void);
-// 0x00000265 System.Int32[] UnityEngine.Mesh::GetIndices(System.Int32)
+// 0x00000264 System.Int32[] UnityEngine.Mesh::GetIndices(System.Int32)
 extern void Mesh_GetIndices_m112B85EF32EE3C446947CE6CBC1AF3D50FC18179 (void);
-// 0x00000266 System.Int32[] UnityEngine.Mesh::GetIndices(System.Int32,System.Boolean)
+// 0x00000265 System.Int32[] UnityEngine.Mesh::GetIndices(System.Int32,System.Boolean)
 extern void Mesh_GetIndices_mFF08708714AB105E1097F1C2065D2A1ACAC88183 (void);
-// 0x00000267 System.Void UnityEngine.Mesh::CheckIndicesArrayRange(System.Int32,System.Int32,System.Int32)
+// 0x00000266 System.Void UnityEngine.Mesh::CheckIndicesArrayRange(System.Int32,System.Int32,System.Int32)
 extern void Mesh_CheckIndicesArrayRange_m0B8030BE6248E1E411D92E3255777E6E530527F4 (void);
-// 0x00000268 System.Void UnityEngine.Mesh::SetTrianglesImpl(System.Int32,UnityEngine.Rendering.IndexFormat,System.Array,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32)
+// 0x00000267 System.Void UnityEngine.Mesh::SetTrianglesImpl(System.Int32,UnityEngine.Rendering.IndexFormat,System.Array,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32)
 extern void Mesh_SetTrianglesImpl_m0B0B6FAC63A88C640C3AA9DD5F1748BE6B2A2EC2 (void);
-// 0x00000269 System.Void UnityEngine.Mesh::SetTriangles(System.Collections.Generic.List`1<System.Int32>,System.Int32)
+// 0x00000268 System.Void UnityEngine.Mesh::SetTriangles(System.Collections.Generic.List`1<System.Int32>,System.Int32)
 extern void Mesh_SetTriangles_mD495DA0B00DB0E60A2B7B500D644F4470C1D61DB (void);
-// 0x0000026A System.Void UnityEngine.Mesh::SetTriangles(System.Collections.Generic.List`1<System.Int32>,System.Int32,System.Boolean,System.Int32)
+// 0x00000269 System.Void UnityEngine.Mesh::SetTriangles(System.Collections.Generic.List`1<System.Int32>,System.Int32,System.Boolean,System.Int32)
 extern void Mesh_SetTriangles_mD3AB650CCB405159EFDB9EC36AB21FF20213BFFB (void);
-// 0x0000026B System.Void UnityEngine.Mesh::SetTriangles(System.Collections.Generic.List`1<System.Int32>,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32)
+// 0x0000026A System.Void UnityEngine.Mesh::SetTriangles(System.Collections.Generic.List`1<System.Int32>,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32)
 extern void Mesh_SetTriangles_m0E33B0C08C74A076A4B79F031DA60629B6CD86BA (void);
-// 0x0000026C System.Void UnityEngine.Mesh::Clear()
+// 0x0000026B System.Void UnityEngine.Mesh::Clear()
 extern void Mesh_Clear_m0F95397EA143D31AD0B4D332E8C6FA25A7957BC0 (void);
-// 0x0000026D System.Void UnityEngine.Mesh::RecalculateBounds()
+// 0x0000026C System.Void UnityEngine.Mesh::RecalculateBounds()
 extern void Mesh_RecalculateBounds_mA9B293F57C6CD298AE2D2DB19061FC23B05AB90B (void);
-// 0x0000026E System.Void UnityEngine.Mesh::RecalculateBounds(UnityEngine.Rendering.MeshUpdateFlags)
+// 0x0000026D System.Void UnityEngine.Mesh::RecalculateBounds(UnityEngine.Rendering.MeshUpdateFlags)
 extern void Mesh_RecalculateBounds_mCCC67392C58860F92A9674D0816BCA2D1730F077 (void);
-// 0x0000026F System.Void UnityEngine.Mesh::MarkDynamic()
+// 0x0000026E System.Void UnityEngine.Mesh::MarkDynamic()
 extern void Mesh_MarkDynamic_m718089940F240AFE625D6DC9DA4E6F20229CC322 (void);
-// 0x00000270 System.Void UnityEngine.Mesh::get_bounds_Injected(UnityEngine.Bounds&)
+// 0x0000026F System.Void UnityEngine.Mesh::get_bounds_Injected(UnityEngine.Bounds&)
 extern void Mesh_get_bounds_Injected_mE40C051E4181E7F70DB928CEA13A3A31DC9C29F7 (void);
-// 0x00000271 System.Void UnityEngine.Mesh::set_bounds_Injected(UnityEngine.Bounds&)
+// 0x00000270 System.Void UnityEngine.Mesh::set_bounds_Injected(UnityEngine.Bounds&)
 extern void Mesh_set_bounds_Injected_m13D417C394E27CE4A14DF253F8DD435677FC2835 (void);
-// 0x00000272 System.Single UnityEngine.BoneWeight::get_weight0()
+// 0x00000271 System.Single UnityEngine.BoneWeight::get_weight0()
 extern void BoneWeight_get_weight0_m2BFE8C332832D2275A154F23FB7CB06E028E79E9 (void);
-// 0x00000273 System.Single UnityEngine.BoneWeight::get_weight1()
+// 0x00000272 System.Single UnityEngine.BoneWeight::get_weight1()
 extern void BoneWeight_get_weight1_m75CB591158586145B4FC4AEC419211950EFA7504 (void);
-// 0x00000274 System.Single UnityEngine.BoneWeight::get_weight2()
+// 0x00000273 System.Single UnityEngine.BoneWeight::get_weight2()
 extern void BoneWeight_get_weight2_m50F71FA90EAAF40F97E8EA595C49454D8D76845E (void);
-// 0x00000275 System.Single UnityEngine.BoneWeight::get_weight3()
+// 0x00000274 System.Single UnityEngine.BoneWeight::get_weight3()
 extern void BoneWeight_get_weight3_m56282055EABEAA7B36CB051706B03D5E1F724EF1 (void);
-// 0x00000276 System.Int32 UnityEngine.BoneWeight::get_boneIndex0()
+// 0x00000275 System.Int32 UnityEngine.BoneWeight::get_boneIndex0()
 extern void BoneWeight_get_boneIndex0_m45EB0601DB11679A351C7F253558873C80F10612 (void);
-// 0x00000277 System.Int32 UnityEngine.BoneWeight::get_boneIndex1()
+// 0x00000276 System.Int32 UnityEngine.BoneWeight::get_boneIndex1()
 extern void BoneWeight_get_boneIndex1_mEC07EAC4229FBEB80D0387EE94EE927FC4A8FE18 (void);
-// 0x00000278 System.Int32 UnityEngine.BoneWeight::get_boneIndex2()
+// 0x00000277 System.Int32 UnityEngine.BoneWeight::get_boneIndex2()
 extern void BoneWeight_get_boneIndex2_m838DE1CFED71082282E00E4F83C24170B1D81310 (void);
-// 0x00000279 System.Int32 UnityEngine.BoneWeight::get_boneIndex3()
+// 0x00000278 System.Int32 UnityEngine.BoneWeight::get_boneIndex3()
 extern void BoneWeight_get_boneIndex3_m9CA9ACCF8AFEE88EAFC99F6B29365447656F086F (void);
-// 0x0000027A System.Int32 UnityEngine.BoneWeight::GetHashCode()
+// 0x00000279 System.Int32 UnityEngine.BoneWeight::GetHashCode()
 extern void BoneWeight_GetHashCode_m4CA57EADC0AF54EBBDCEDF4C243CE3E342ED52AA (void);
-// 0x0000027B System.Boolean UnityEngine.BoneWeight::Equals(System.Object)
+// 0x0000027A System.Boolean UnityEngine.BoneWeight::Equals(System.Object)
 extern void BoneWeight_Equals_m854F30571680D394953146256B0245F294536B7B (void);
-// 0x0000027C System.Boolean UnityEngine.BoneWeight::Equals(UnityEngine.BoneWeight)
+// 0x0000027B System.Boolean UnityEngine.BoneWeight::Equals(UnityEngine.BoneWeight)
 extern void BoneWeight_Equals_m467800572C1622A0B0133BEF7B248AEB2FD0C4EB (void);
-// 0x0000027D System.Void UnityEngine.Texture::.ctor()
+// 0x0000027C System.Void UnityEngine.Texture::.ctor()
 extern void Texture__ctor_mC0C7974BEBD867CEB281409FEA15A78CD91B19CC (void);
-// 0x0000027E System.Int32 UnityEngine.Texture::GetDataWidth()
+// 0x0000027D System.Int32 UnityEngine.Texture::GetDataWidth()
 extern void Texture_GetDataWidth_m9D5166D12895E4E905ED072D611DF6A834C232BC (void);
-// 0x0000027F System.Int32 UnityEngine.Texture::GetDataHeight()
+// 0x0000027E System.Int32 UnityEngine.Texture::GetDataHeight()
 extern void Texture_GetDataHeight_m37C3DE842FB101FD509904A0D76593F970B34995 (void);
-// 0x00000280 System.Int32 UnityEngine.Texture::get_width()
+// 0x0000027F System.Int32 UnityEngine.Texture::get_width()
 extern void Texture_get_width_m9569A27BA478BC380EBF83A53429F0E66E429108 (void);
-// 0x00000281 System.Void UnityEngine.Texture::set_width(System.Int32)
+// 0x00000280 System.Void UnityEngine.Texture::set_width(System.Int32)
 extern void Texture_set_width_m309DEA6AA9203B160624755C5D9EA75AB08AD6AE (void);
-// 0x00000282 System.Int32 UnityEngine.Texture::get_height()
+// 0x00000281 System.Int32 UnityEngine.Texture::get_height()
 extern void Texture_get_height_mE95D093681C11FD77191F51843F6615605A87258 (void);
-// 0x00000283 System.Void UnityEngine.Texture::set_height(System.Int32)
+// 0x00000282 System.Void UnityEngine.Texture::set_height(System.Int32)
 extern void Texture_set_height_m2A62EC27DC1F0AE6A952B2B65FF7BF68710CDF36 (void);
-// 0x00000284 System.Boolean UnityEngine.Texture::get_isReadable()
+// 0x00000283 System.Boolean UnityEngine.Texture::get_isReadable()
 extern void Texture_get_isReadable_m6268EDAFF304287D8754EC0F115377722A316139 (void);
-// 0x00000285 UnityEngine.TextureWrapMode UnityEngine.Texture::get_wrapMode()
+// 0x00000284 UnityEngine.TextureWrapMode UnityEngine.Texture::get_wrapMode()
 extern void Texture_get_wrapMode_m1DE1C2813B72EDCCCEB396CFC91989358E8C3AD0 (void);
-// 0x00000286 System.Void UnityEngine.Texture::set_wrapMode(UnityEngine.TextureWrapMode)
+// 0x00000285 System.Void UnityEngine.Texture::set_wrapMode(UnityEngine.TextureWrapMode)
 extern void Texture_set_wrapMode_m1F74A690E3883EC9C5C371D502D09642F15D0F7E (void);
-// 0x00000287 System.Void UnityEngine.Texture::set_wrapModeU(UnityEngine.TextureWrapMode)
+// 0x00000286 System.Void UnityEngine.Texture::set_wrapModeU(UnityEngine.TextureWrapMode)
 extern void Texture_set_wrapModeU_m2002CCB73143182032BD5ED6C80AB9A0ED2A0981 (void);
-// 0x00000288 System.Void UnityEngine.Texture::set_wrapModeV(UnityEngine.TextureWrapMode)
+// 0x00000287 System.Void UnityEngine.Texture::set_wrapModeV(UnityEngine.TextureWrapMode)
 extern void Texture_set_wrapModeV_m3C79177BAE70103DDBF871896AF464513A0F919D (void);
-// 0x00000289 System.Void UnityEngine.Texture::set_wrapModeW(UnityEngine.TextureWrapMode)
+// 0x00000288 System.Void UnityEngine.Texture::set_wrapModeW(UnityEngine.TextureWrapMode)
 extern void Texture_set_wrapModeW_mCE8F0DA65C902D6D1A95823892D48E10A6949863 (void);
-// 0x0000028A UnityEngine.FilterMode UnityEngine.Texture::get_filterMode()
+// 0x00000289 UnityEngine.FilterMode UnityEngine.Texture::get_filterMode()
 extern void Texture_get_filterMode_mFEF0AEA29E8468450EF85533965DCEBE66D02A45 (void);
-// 0x0000028B System.Void UnityEngine.Texture::set_filterMode(UnityEngine.FilterMode)
+// 0x0000028A System.Void UnityEngine.Texture::set_filterMode(UnityEngine.FilterMode)
 extern void Texture_set_filterMode_mE423E58C0C16D059EA62BA87AD70F44AEA50CCC9 (void);
-// 0x0000028C UnityEngine.Vector2 UnityEngine.Texture::get_texelSize()
+// 0x0000028B UnityEngine.Vector2 UnityEngine.Texture::get_texelSize()
 extern void Texture_get_texelSize_m05CA60DE53EF7CD5D2CBFA68B69B764E4D463359 (void);
-// 0x0000028D System.Int32 UnityEngine.Texture::Internal_GetActiveTextureColorSpace()
+// 0x0000028C System.Int32 UnityEngine.Texture::Internal_GetActiveTextureColorSpace()
 extern void Texture_Internal_GetActiveTextureColorSpace_m2F9F2D07316E0B52679BA943369AFBF7C292949B (void);
-// 0x0000028E UnityEngine.ColorSpace UnityEngine.Texture::get_activeTextureColorSpace()
+// 0x0000028D UnityEngine.ColorSpace UnityEngine.Texture::get_activeTextureColorSpace()
 extern void Texture_get_activeTextureColorSpace_m286856BA92961FD58FE181C8DDC417EC0572643C (void);
-// 0x0000028F UnityEngine.TextureColorSpace UnityEngine.Texture::GetTextureColorSpace(System.Boolean)
+// 0x0000028E UnityEngine.TextureColorSpace UnityEngine.Texture::GetTextureColorSpace(System.Boolean)
 extern void Texture_GetTextureColorSpace_m94DFBCD1BFD13B49E0FDCFB545D41E7E1C99084C (void);
-// 0x00000290 UnityEngine.TextureColorSpace UnityEngine.Texture::GetTextureColorSpace(UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x0000028F UnityEngine.TextureColorSpace UnityEngine.Texture::GetTextureColorSpace(UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void Texture_GetTextureColorSpace_m7536B009835ED0098E1185F3BB2E5EA33558C1C0 (void);
-// 0x00000291 System.Boolean UnityEngine.Texture::ValidateFormat(UnityEngine.TextureFormat)
+// 0x00000290 System.Boolean UnityEngine.Texture::ValidateFormat(UnityEngine.TextureFormat)
 extern void Texture_ValidateFormat_m5E00A267F1E4805EFCE6F6ACE707518221589596 (void);
-// 0x00000292 System.Boolean UnityEngine.Texture::ValidateFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.FormatUsage)
+// 0x00000291 System.Boolean UnityEngine.Texture::ValidateFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.FormatUsage)
 extern void Texture_ValidateFormat_m1BC113E81713CBAF60BCA4D022ACC0C6B239E740 (void);
-// 0x00000293 UnityEngine.UnityException UnityEngine.Texture::CreateNonReadableException(UnityEngine.Texture)
+// 0x00000292 UnityEngine.UnityException UnityEngine.Texture::CreateNonReadableException(UnityEngine.Texture)
 extern void Texture_CreateNonReadableException_m29786CD930E89C281564A9B341FD4088FBC8C94F (void);
-// 0x00000294 UnityEngine.UnityException UnityEngine.Texture::CreateNativeArrayLengthOverflowException()
+// 0x00000293 UnityEngine.UnityException UnityEngine.Texture::CreateNativeArrayLengthOverflowException()
 extern void Texture_CreateNativeArrayLengthOverflowException_m508BE4928B3768ED618EF1FA10E022F6FF12F870 (void);
-// 0x00000295 System.Void UnityEngine.Texture::.cctor()
+// 0x00000294 System.Void UnityEngine.Texture::.cctor()
 extern void Texture__cctor_mDE84772DB367950D96076B69BCF675ECC5819CE8 (void);
-// 0x00000296 System.Void UnityEngine.Texture::get_texelSize_Injected(UnityEngine.Vector2&)
+// 0x00000295 System.Void UnityEngine.Texture::get_texelSize_Injected(UnityEngine.Vector2&)
 extern void Texture_get_texelSize_Injected_m9AD407D56C4BDA37E028DAEDC0D787332BCFDD18 (void);
-// 0x00000297 UnityEngine.TextureFormat UnityEngine.Texture2D::get_format()
+// 0x00000296 UnityEngine.TextureFormat UnityEngine.Texture2D::get_format()
 extern void Texture2D_get_format_mE39DD922F83CA1097383309278BB6F20636A7D9D (void);
-// 0x00000298 UnityEngine.Texture2D UnityEngine.Texture2D::get_whiteTexture()
+// 0x00000297 UnityEngine.Texture2D UnityEngine.Texture2D::get_whiteTexture()
 extern void Texture2D_get_whiteTexture_m3A243ED388F9EF0EC515015A6E0E50FD261D2FA1 (void);
-// 0x00000299 System.Boolean UnityEngine.Texture2D::Internal_CreateImpl(UnityEngine.Texture2D,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
+// 0x00000298 System.Boolean UnityEngine.Texture2D::Internal_CreateImpl(UnityEngine.Texture2D,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
 extern void Texture2D_Internal_CreateImpl_mFB882FB600387B2E10DFA18135544C8C09E07111 (void);
-// 0x0000029A System.Void UnityEngine.Texture2D::Internal_Create(UnityEngine.Texture2D,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
+// 0x00000299 System.Void UnityEngine.Texture2D::Internal_Create(UnityEngine.Texture2D,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
 extern void Texture2D_Internal_Create_mD3A4D41E884131EAAD5768AAD012E5A309B5C4A0 (void);
-// 0x0000029B System.Boolean UnityEngine.Texture2D::get_isReadable()
+// 0x0000029A System.Boolean UnityEngine.Texture2D::get_isReadable()
 extern void Texture2D_get_isReadable_m61A2BCE2B901DF11A910F5F8E93A72D4FD091B84 (void);
-// 0x0000029C System.Void UnityEngine.Texture2D::ApplyImpl(System.Boolean,System.Boolean)
+// 0x0000029B System.Void UnityEngine.Texture2D::ApplyImpl(System.Boolean,System.Boolean)
 extern void Texture2D_ApplyImpl_mF4AA09D491BDA81E4A3B3BA21157436CFEC39DAA (void);
-// 0x0000029D System.Boolean UnityEngine.Texture2D::ReinitializeImpl(System.Int32,System.Int32)
+// 0x0000029C System.Boolean UnityEngine.Texture2D::ReinitializeImpl(System.Int32,System.Int32)
 extern void Texture2D_ReinitializeImpl_m4C524C33B85EDD5FD09CAF2FA2F922FFA8BE366C (void);
-// 0x0000029E System.Void UnityEngine.Texture2D::SetPixelImpl(System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Color)
+// 0x0000029D System.Void UnityEngine.Texture2D::SetPixelImpl(System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Color)
 extern void Texture2D_SetPixelImpl_m9B08AB57ACD44485ECC3728BD3DE39F5E80A64AA (void);
-// 0x0000029F UnityEngine.Color UnityEngine.Texture2D::GetPixelBilinearImpl(System.Int32,System.Int32,System.Single,System.Single)
+// 0x0000029E UnityEngine.Color UnityEngine.Texture2D::GetPixelBilinearImpl(System.Int32,System.Int32,System.Single,System.Single)
 extern void Texture2D_GetPixelBilinearImpl_m1BD6DEFD90A950A3A1A235ED641F4B20F5433C8B (void);
-// 0x000002A0 System.Boolean UnityEngine.Texture2D::ReinitializeWithFormatImpl(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Boolean)
+// 0x0000029F System.Boolean UnityEngine.Texture2D::ReinitializeWithFormatImpl(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Boolean)
 extern void Texture2D_ReinitializeWithFormatImpl_mF71459B3B010311D7BE7FA76611F56323107D327 (void);
-// 0x000002A1 System.Void UnityEngine.Texture2D::ReadPixelsImpl(UnityEngine.Rect,System.Int32,System.Int32,System.Boolean)
+// 0x000002A0 System.Void UnityEngine.Texture2D::ReadPixelsImpl(UnityEngine.Rect,System.Int32,System.Int32,System.Boolean)
 extern void Texture2D_ReadPixelsImpl_mA1DCED357BE3B18F763E678B160C7E297A08AD66 (void);
-// 0x000002A2 System.Boolean UnityEngine.Texture2D::SetPixelDataImpl(System.IntPtr,System.Int32,System.Int32,System.Int32,System.Int32)
+// 0x000002A1 System.Boolean UnityEngine.Texture2D::SetPixelDataImpl(System.IntPtr,System.Int32,System.Int32,System.Int32,System.Int32)
 extern void Texture2D_SetPixelDataImpl_m5DC482DB63F6AF4B9E93A48303486C09977E758B (void);
-// 0x000002A3 System.IntPtr UnityEngine.Texture2D::GetWritableImageData(System.Int32)
+// 0x000002A2 System.IntPtr UnityEngine.Texture2D::GetWritableImageData(System.Int32)
 extern void Texture2D_GetWritableImageData_m8E26026A332040F8713E5A2A13C5545797159A5E (void);
-// 0x000002A4 System.UInt64 UnityEngine.Texture2D::GetRawImageDataSize()
+// 0x000002A3 System.UInt64 UnityEngine.Texture2D::GetRawImageDataSize()
 extern void Texture2D_GetRawImageDataSize_mBD92C0F2A09A023841785BBB642C2B7696EE7CBE (void);
-// 0x000002A5 System.Void UnityEngine.Texture2D::SetAllPixels32(UnityEngine.Color32[],System.Int32)
+// 0x000002A4 System.Void UnityEngine.Texture2D::SetAllPixels32(UnityEngine.Color32[],System.Int32)
 extern void Texture2D_SetAllPixels32_m3B35E8F24EAE2368148524647EA47BC731A7A07A (void);
-// 0x000002A6 UnityEngine.Color32[] UnityEngine.Texture2D::GetPixels32(System.Int32)
+// 0x000002A5 UnityEngine.Color32[] UnityEngine.Texture2D::GetPixels32(System.Int32)
 extern void Texture2D_GetPixels32_m16E5CE04A162EA1027A0D255CA0A303909915909 (void);
-// 0x000002A7 UnityEngine.Color32[] UnityEngine.Texture2D::GetPixels32()
+// 0x000002A6 UnityEngine.Color32[] UnityEngine.Texture2D::GetPixels32()
 extern void Texture2D_GetPixels32_m48230192E7543765C1A517F251D1D9BFCFB58C3D (void);
-// 0x000002A8 System.Boolean UnityEngine.Texture2D::ValidateFormat(UnityEngine.TextureFormat,System.Int32,System.Int32)
+// 0x000002A7 System.Boolean UnityEngine.Texture2D::ValidateFormat(UnityEngine.TextureFormat,System.Int32,System.Int32)
 extern void Texture2D_ValidateFormat_mD70A9FEEADE89325F05E3650404D8815EE9871F4 (void);
-// 0x000002A9 System.Boolean UnityEngine.Texture2D::ValidateFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32,System.Int32)
+// 0x000002A8 System.Boolean UnityEngine.Texture2D::ValidateFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32,System.Int32)
 extern void Texture2D_ValidateFormat_m883E4EC18AB5B75B6DB7D6906F926460A17FEF1B (void);
-// 0x000002AA System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32,System.IntPtr)
+// 0x000002A9 System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32,System.IntPtr)
 extern void Texture2D__ctor_m00EF52EC95FB681E044B1451489E289CC5C4F1EB (void);
-// 0x000002AB System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002AA System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture2D__ctor_mC16513DD7E46C5CF1D85F985D13D78F4F481DCD7 (void);
-// 0x000002AC System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002AB System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture2D__ctor_m2E76254260C768B5D64D1664EE3929D198766CEF (void);
-// 0x000002AD System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.Boolean,System.IntPtr)
+// 0x000002AC System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.Boolean,System.IntPtr)
 extern void Texture2D__ctor_m20EA968E1968A169CC798DB95BC7FA1634F422B5 (void);
-// 0x000002AE System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.Boolean)
+// 0x000002AD System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.Boolean)
 extern void Texture2D__ctor_mB1445796B2A76B3D867B2603205F513AF494B9F3 (void);
-// 0x000002AF System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.Boolean)
+// 0x000002AE System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.Boolean)
 extern void Texture2D__ctor_mC3F84195D1DCEFC0536B3FBD40A8F8E865A4F32A (void);
-// 0x000002B0 System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
+// 0x000002AF System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
 extern void Texture2D__ctor_mECF60A9EC0638EC353C02C8E99B6B465D23BE917 (void);
-// 0x000002B1 System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32)
+// 0x000002B0 System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32)
 extern void Texture2D__ctor_m3BA82E87442B7F69E118477069AE11101B9DF796 (void);
-// 0x000002B2 System.Void UnityEngine.Texture2D::SetPixel(System.Int32,System.Int32,UnityEngine.Color)
+// 0x000002B1 System.Void UnityEngine.Texture2D::SetPixel(System.Int32,System.Int32,UnityEngine.Color)
 extern void Texture2D_SetPixel_m2CCFC5F729135D59DC4A697C2605A3FC5C8574DB (void);
-// 0x000002B3 UnityEngine.Color UnityEngine.Texture2D::GetPixelBilinear(System.Single,System.Single)
+// 0x000002B2 UnityEngine.Color UnityEngine.Texture2D::GetPixelBilinear(System.Single,System.Single)
 extern void Texture2D_GetPixelBilinear_m6AE4AF4FD181C478DF0F2C5C329F22A263ABFF5C (void);
-// 0x000002B4 System.Void UnityEngine.Texture2D::SetPixelData(Unity.Collections.NativeArray`1<T>,System.Int32,System.Int32)
-// 0x000002B5 Unity.Collections.NativeArray`1<T> UnityEngine.Texture2D::GetRawTextureData()
-// 0x000002B6 System.Void UnityEngine.Texture2D::Apply(System.Boolean,System.Boolean)
+// 0x000002B3 System.Void UnityEngine.Texture2D::SetPixelData(Unity.Collections.NativeArray`1<T>,System.Int32,System.Int32)
+// 0x000002B4 Unity.Collections.NativeArray`1<T> UnityEngine.Texture2D::GetRawTextureData()
+// 0x000002B5 System.Void UnityEngine.Texture2D::Apply(System.Boolean,System.Boolean)
 extern void Texture2D_Apply_m36EE27E6F1BF7FB8C70A1D749DC4EE249810AA3A (void);
-// 0x000002B7 System.Void UnityEngine.Texture2D::Apply()
+// 0x000002B6 System.Void UnityEngine.Texture2D::Apply()
 extern void Texture2D_Apply_mA014182C9EE0BBF6EEE3B286854F29E50EB972DC (void);
-// 0x000002B8 System.Boolean UnityEngine.Texture2D::Reinitialize(System.Int32,System.Int32)
+// 0x000002B7 System.Boolean UnityEngine.Texture2D::Reinitialize(System.Int32,System.Int32)
 extern void Texture2D_Reinitialize_m9AB4169DA359C18BB4102F8E00C4321B53714E6B (void);
-// 0x000002B9 System.Boolean UnityEngine.Texture2D::Reinitialize(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
+// 0x000002B8 System.Boolean UnityEngine.Texture2D::Reinitialize(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
 extern void Texture2D_Reinitialize_mE7FBFD2EEF3BE3135269959DBBE253A2B79A82DF (void);
-// 0x000002BA System.Boolean UnityEngine.Texture2D::Resize(System.Int32,System.Int32)
+// 0x000002B9 System.Boolean UnityEngine.Texture2D::Resize(System.Int32,System.Int32)
 extern void Texture2D_Resize_m6A784927A609BAE045AFCF77886AEEE72D19FB90 (void);
-// 0x000002BB System.Boolean UnityEngine.Texture2D::Resize(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
+// 0x000002BA System.Boolean UnityEngine.Texture2D::Resize(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
 extern void Texture2D_Resize_m80C2555F96D9952F9C3B57C53B231A64F3DBA605 (void);
-// 0x000002BC System.Void UnityEngine.Texture2D::ReadPixels(UnityEngine.Rect,System.Int32,System.Int32,System.Boolean)
+// 0x000002BB System.Void UnityEngine.Texture2D::ReadPixels(UnityEngine.Rect,System.Int32,System.Int32,System.Boolean)
 extern void Texture2D_ReadPixels_m7483DB211233F02E46418E9A6077487925F0024C (void);
-// 0x000002BD System.Void UnityEngine.Texture2D::ReadPixels(UnityEngine.Rect,System.Int32,System.Int32)
+// 0x000002BC System.Void UnityEngine.Texture2D::ReadPixels(UnityEngine.Rect,System.Int32,System.Int32)
 extern void Texture2D_ReadPixels_m6B45DF7C051BF599C72ED09691F21A6C769EEBD9 (void);
-// 0x000002BE System.Void UnityEngine.Texture2D::SetPixels32(UnityEngine.Color32[],System.Int32)
+// 0x000002BD System.Void UnityEngine.Texture2D::SetPixels32(UnityEngine.Color32[],System.Int32)
 extern void Texture2D_SetPixels32_m436DA034F0483F6527B7C4B74744A02ABE2EA276 (void);
-// 0x000002BF System.Void UnityEngine.Texture2D::SetPixels32(UnityEngine.Color32[])
+// 0x000002BE System.Void UnityEngine.Texture2D::SetPixels32(UnityEngine.Color32[])
 extern void Texture2D_SetPixels32_m169F9873A21FB8DECA24DC1B8F06FB23D13BEE2A (void);
-// 0x000002C0 System.Void UnityEngine.Texture2D::SetPixelImpl_Injected(System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Color&)
+// 0x000002BF System.Void UnityEngine.Texture2D::SetPixelImpl_Injected(System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Color&)
 extern void Texture2D_SetPixelImpl_Injected_m6B877CD888C30B122813AB3FDB853E336DBCBDE0 (void);
-// 0x000002C1 System.Void UnityEngine.Texture2D::GetPixelBilinearImpl_Injected(System.Int32,System.Int32,System.Single,System.Single,UnityEngine.Color&)
+// 0x000002C0 System.Void UnityEngine.Texture2D::GetPixelBilinearImpl_Injected(System.Int32,System.Int32,System.Single,System.Single,UnityEngine.Color&)
 extern void Texture2D_GetPixelBilinearImpl_Injected_m609C33C58A1944B31C61309F71B459DA3AD99F07 (void);
-// 0x000002C2 System.Void UnityEngine.Texture2D::ReadPixelsImpl_Injected(UnityEngine.Rect&,System.Int32,System.Int32,System.Boolean)
+// 0x000002C1 System.Void UnityEngine.Texture2D::ReadPixelsImpl_Injected(UnityEngine.Rect&,System.Int32,System.Int32,System.Boolean)
 extern void Texture2D_ReadPixelsImpl_Injected_mB66955DB94BEB92932C022A475AB6FB992052216 (void);
-// 0x000002C3 System.Boolean UnityEngine.Cubemap::Internal_CreateImpl(UnityEngine.Cubemap,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
+// 0x000002C2 System.Boolean UnityEngine.Cubemap::Internal_CreateImpl(UnityEngine.Cubemap,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
 extern void Cubemap_Internal_CreateImpl_m475DC72A8FADCE671347FF2167512030FD9FAD73 (void);
-// 0x000002C4 System.Void UnityEngine.Cubemap::Internal_Create(UnityEngine.Cubemap,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
+// 0x000002C3 System.Void UnityEngine.Cubemap::Internal_Create(UnityEngine.Cubemap,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
 extern void Cubemap_Internal_Create_m2E5D8A83C1A13C5309CC1504367206A4A10E68CB (void);
-// 0x000002C5 System.Boolean UnityEngine.Cubemap::get_isReadable()
+// 0x000002C4 System.Boolean UnityEngine.Cubemap::get_isReadable()
 extern void Cubemap_get_isReadable_m66D87D825AE04E10C23B74E93E0111E87AF7478C (void);
-// 0x000002C6 System.Boolean UnityEngine.Cubemap::ValidateFormat(UnityEngine.TextureFormat,System.Int32)
+// 0x000002C5 System.Boolean UnityEngine.Cubemap::ValidateFormat(UnityEngine.TextureFormat,System.Int32)
 extern void Cubemap_ValidateFormat_m60822B130F11C0593CF08E9C6145277C30EF0394 (void);
-// 0x000002C7 System.Boolean UnityEngine.Cubemap::ValidateFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32)
+// 0x000002C6 System.Boolean UnityEngine.Cubemap::ValidateFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32)
 extern void Cubemap_ValidateFormat_m73C8D32EC70CA5CFB8AF951C1E4D8C92A757ACDD (void);
-// 0x000002C8 System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002C7 System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Cubemap__ctor_m3359CE12114733CB661B308AB0F73F65B14F4758 (void);
-// 0x000002C9 System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002C8 System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Cubemap__ctor_m3821285A2DC0E20113E2BEAE3F16C9AF925FE14B (void);
-// 0x000002CA System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.TextureFormat,System.Int32)
+// 0x000002C9 System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.TextureFormat,System.Int32)
 extern void Cubemap__ctor_m4C0C7AD2F162CF6D98856430F3C2A41CE57123E5 (void);
-// 0x000002CB System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32)
+// 0x000002CA System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32)
 extern void Cubemap__ctor_m395695939CC8AE11ABC2EBEE0731AA09B9780DB3 (void);
-// 0x000002CC System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.TextureFormat,System.Int32,System.IntPtr)
+// 0x000002CB System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.TextureFormat,System.Int32,System.IntPtr)
 extern void Cubemap__ctor_mB83680A805288E50B7D0715A94CBF24495E240F7 (void);
-// 0x000002CD System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.TextureFormat,System.Boolean,System.IntPtr)
+// 0x000002CC System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.TextureFormat,System.Boolean,System.IntPtr)
 extern void Cubemap__ctor_mD5E735B11F069D78C5AF0BE1DD36291A8F49785A (void);
-// 0x000002CE System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.TextureFormat,System.Boolean)
+// 0x000002CD System.Void UnityEngine.Cubemap::.ctor(System.Int32,UnityEngine.TextureFormat,System.Boolean)
 extern void Cubemap__ctor_m7FAD821CFD73DA99987C1FEBA363BB2FBF84C034 (void);
-// 0x000002CF System.Void UnityEngine.Cubemap::ValidateIsNotCrunched(UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002CE System.Void UnityEngine.Cubemap::ValidateIsNotCrunched(UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Cubemap_ValidateIsNotCrunched_m8DE2FA7581B5DD6221A458125693A060769EAFE9 (void);
-// 0x000002D0 System.Boolean UnityEngine.Texture3D::get_isReadable()
+// 0x000002CF System.Boolean UnityEngine.Texture3D::get_isReadable()
 extern void Texture3D_get_isReadable_mC8D0F22C0C3C9524FE31A0E3A70A27233AAF1031 (void);
-// 0x000002D1 System.Boolean UnityEngine.Texture3D::Internal_CreateImpl(UnityEngine.Texture3D,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
+// 0x000002D0 System.Boolean UnityEngine.Texture3D::Internal_CreateImpl(UnityEngine.Texture3D,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
 extern void Texture3D_Internal_CreateImpl_m1821CEA836681AC07E9AFEB4D9B70660E9959B6C (void);
-// 0x000002D2 System.Void UnityEngine.Texture3D::Internal_Create(UnityEngine.Texture3D,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
+// 0x000002D1 System.Void UnityEngine.Texture3D::Internal_Create(UnityEngine.Texture3D,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.IntPtr)
 extern void Texture3D_Internal_Create_m931AE6E3EBC7E03D2747E9F3B227B778D6A91644 (void);
-// 0x000002D3 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002D2 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture3D__ctor_mBF5766666A0CAAE44719627620B2BA7F99A14054 (void);
-// 0x000002D4 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002D3 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture3D__ctor_mA853CA41A85C285281FB928BC926B0798987B17F (void);
-// 0x000002D5 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32)
+// 0x000002D4 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32)
 extern void Texture3D__ctor_m2814019477DFC8BAD31E7C3CEEEBB693DC26A67E (void);
-// 0x000002D6 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32)
+// 0x000002D5 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32)
 extern void Texture3D__ctor_mFAEE4FD4E1E5A8093603E8C08F3909DDEDD41EFB (void);
-// 0x000002D7 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.IntPtr)
+// 0x000002D6 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.IntPtr)
 extern void Texture3D__ctor_mD7476DE7FCF3F8811FD94C81CD51AD5A8AF2CD34 (void);
-// 0x000002D8 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
+// 0x000002D7 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
 extern void Texture3D__ctor_m0026373ADF87B100336F82579802E7819A5DB0F2 (void);
-// 0x000002D9 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.IntPtr)
+// 0x000002D8 System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.IntPtr)
 extern void Texture3D__ctor_mD27F46A8B13B79866370D54112CB569B104886A2 (void);
-// 0x000002DA System.Void UnityEngine.Texture3D::ValidateIsNotCrunched(UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002D9 System.Void UnityEngine.Texture3D::ValidateIsNotCrunched(UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture3D_ValidateIsNotCrunched_m7B73D943590E60158407EC4F8C940061D3850A56 (void);
-// 0x000002DB System.Boolean UnityEngine.Texture2DArray::get_isReadable()
+// 0x000002DA System.Boolean UnityEngine.Texture2DArray::get_isReadable()
 extern void Texture2DArray_get_isReadable_m1C8E2BAFBA65C894DAC0F30C9FC685173B879C32 (void);
-// 0x000002DC System.Boolean UnityEngine.Texture2DArray::Internal_CreateImpl(UnityEngine.Texture2DArray,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002DB System.Boolean UnityEngine.Texture2DArray::Internal_CreateImpl(UnityEngine.Texture2DArray,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture2DArray_Internal_CreateImpl_m4EE7049C7DBB008FE670114F5B54B81A4443E41F (void);
-// 0x000002DD System.Void UnityEngine.Texture2DArray::Internal_Create(UnityEngine.Texture2DArray,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002DC System.Void UnityEngine.Texture2DArray::Internal_Create(UnityEngine.Texture2DArray,System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture2DArray_Internal_Create_m11CD6B09AB104B2042FAE24CC112B67A0A3CFDD5 (void);
-// 0x000002DE System.Boolean UnityEngine.Texture2DArray::ValidateFormat(UnityEngine.TextureFormat,System.Int32,System.Int32)
+// 0x000002DD System.Boolean UnityEngine.Texture2DArray::ValidateFormat(UnityEngine.TextureFormat,System.Int32,System.Int32)
 extern void Texture2DArray_ValidateFormat_mBE783ADB196C4C046E69C370387E0CAFB5B26A25 (void);
-// 0x000002DF System.Boolean UnityEngine.Texture2DArray::ValidateFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32,System.Int32)
+// 0x000002DE System.Boolean UnityEngine.Texture2DArray::ValidateFormat(UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32,System.Int32)
 extern void Texture2DArray_ValidateFormat_m2155230AF829C3BD0B76D886B9D83A74F9994921 (void);
-// 0x000002E0 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002DF System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture2DArray__ctor_mE60F3475E1987C78E2055BFDB60394D9CBDEA395 (void);
-// 0x000002E1 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002E0 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture2DArray__ctor_m465591352202E3D5CAF529F8CB094FB2E52C6EA0 (void);
-// 0x000002E2 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32)
+// 0x000002E1 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32)
 extern void Texture2DArray__ctor_m6EA4D33D0E4804BD374D86BDE37A5F7F860200C4 (void);
-// 0x000002E3 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.Boolean)
+// 0x000002E2 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.Boolean)
 extern void Texture2DArray__ctor_m7C3429ECA397399F19C750F842573B920C6CAF78 (void);
-// 0x000002E4 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.Boolean)
+// 0x000002E3 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.Boolean)
 extern void Texture2DArray__ctor_m815CEB6ACC6C586A3D696AFA09D78C5B1957F9C0 (void);
-// 0x000002E5 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
+// 0x000002E4 System.Void UnityEngine.Texture2DArray::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
 extern void Texture2DArray__ctor_m02B575835C1D88384829865AAC5A30228AB9C12C (void);
-// 0x000002E6 System.Void UnityEngine.Texture2DArray::ValidateIsNotCrunched(UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002E5 System.Void UnityEngine.Texture2DArray::ValidateIsNotCrunched(UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void Texture2DArray_ValidateIsNotCrunched_m66FF8B3CB9A2A6695B90FD47E64F17672E7E825D (void);
-// 0x000002E7 System.Boolean UnityEngine.CubemapArray::get_isReadable()
+// 0x000002E6 System.Boolean UnityEngine.CubemapArray::get_isReadable()
 extern void CubemapArray_get_isReadable_m316414972F31FD8FA45F78EB2A41585E886CA868 (void);
-// 0x000002E8 System.Boolean UnityEngine.CubemapArray::Internal_CreateImpl(UnityEngine.CubemapArray,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002E7 System.Boolean UnityEngine.CubemapArray::Internal_CreateImpl(UnityEngine.CubemapArray,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void CubemapArray_Internal_CreateImpl_m6E7C2AA04A147BB82B16156FC0A464EE4DC6B406 (void);
-// 0x000002E9 System.Void UnityEngine.CubemapArray::Internal_Create(UnityEngine.CubemapArray,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002E8 System.Void UnityEngine.CubemapArray::Internal_Create(UnityEngine.CubemapArray,System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.TextureColorSpace,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void CubemapArray_Internal_Create_m522E033D18C28E019CA8B49B6A5F898FE5D2965C (void);
-// 0x000002EA System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002E9 System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void CubemapArray__ctor_m540A30E402A99397CC4A65A38954283C69FB9B75 (void);
-// 0x000002EB System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002EA System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void CubemapArray__ctor_mD255863D4BD2CC18AF0065CAB121609A82019676 (void);
-// 0x000002EC System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32)
+// 0x000002EB System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.TextureCreationFlags,System.Int32)
 extern void CubemapArray__ctor_m0C70134AD214861C2B196A31E5F5156B56CEBF7D (void);
-// 0x000002ED System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.Boolean)
+// 0x000002EC System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Int32,System.Boolean)
 extern void CubemapArray__ctor_m1DB13F0A5997B95E8E30369997CEF9268496881F (void);
-// 0x000002EE System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.Boolean)
+// 0x000002ED System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.Boolean)
 extern void CubemapArray__ctor_m8F5B690A043EB48E7996148A50F243BF5FE3D65E (void);
-// 0x000002EF System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
+// 0x000002EE System.Void UnityEngine.CubemapArray::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)
 extern void CubemapArray__ctor_mF817A910C4140CA704BEA27D6111D1BAFD07E7F1 (void);
-// 0x000002F0 System.Void UnityEngine.CubemapArray::ValidateIsNotCrunched(UnityEngine.Experimental.Rendering.TextureCreationFlags)
+// 0x000002EF System.Void UnityEngine.CubemapArray::ValidateIsNotCrunched(UnityEngine.Experimental.Rendering.TextureCreationFlags)
 extern void CubemapArray_ValidateIsNotCrunched_m10B18C4C73CF14C45CC0C9774DE108E7D106DB37 (void);
-// 0x000002F1 System.Int32 UnityEngine.RenderTexture::get_width()
+// 0x000002F0 System.Int32 UnityEngine.RenderTexture::get_width()
 extern void RenderTexture_get_width_m1B8A7D17591897EFAA8C841795A9BD15EA5C7B31 (void);
-// 0x000002F2 System.Void UnityEngine.RenderTexture::set_width(System.Int32)
+// 0x000002F1 System.Void UnityEngine.RenderTexture::set_width(System.Int32)
 extern void RenderTexture_set_width_mDCDF28DB4E7CC398E5EA31B7A8B39B0D34D7FAB1 (void);
-// 0x000002F3 System.Int32 UnityEngine.RenderTexture::get_height()
+// 0x000002F2 System.Int32 UnityEngine.RenderTexture::get_height()
 extern void RenderTexture_get_height_m9695AE75401A1D89227C6827843F4ADF4A3EAD74 (void);
-// 0x000002F4 System.Void UnityEngine.RenderTexture::set_height(System.Int32)
+// 0x000002F3 System.Void UnityEngine.RenderTexture::set_height(System.Int32)
 extern void RenderTexture_set_height_m04F8A4678F13855D357AA3458097DF1FD6D5BDEE (void);
-// 0x000002F5 System.Void UnityEngine.RenderTexture::set_graphicsFormat(UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x000002F4 System.Void UnityEngine.RenderTexture::set_graphicsFormat(UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void RenderTexture_set_graphicsFormat_m4CFDFF4CEC81B5350AE94D466585C8186E06B733 (void);
-// 0x000002F6 System.Void UnityEngine.RenderTexture::set_depthStencilFormat(UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x000002F5 System.Void UnityEngine.RenderTexture::set_depthStencilFormat(UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void RenderTexture_set_depthStencilFormat_mCEED5DA45F9F19CD67D960D896400E85B1211855 (void);
-// 0x000002F7 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetActive()
+// 0x000002F6 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetActive()
 extern void RenderTexture_GetActive_m01B8BCBAC96889D938D87000815544470E7EE40B (void);
-// 0x000002F8 System.Void UnityEngine.RenderTexture::SetActive(UnityEngine.RenderTexture)
+// 0x000002F7 System.Void UnityEngine.RenderTexture::SetActive(UnityEngine.RenderTexture)
 extern void RenderTexture_SetActive_m54E8330D7137E080D7E2EF2FD495BC906126AEB2 (void);
-// 0x000002F9 UnityEngine.RenderTexture UnityEngine.RenderTexture::get_active()
+// 0x000002F8 UnityEngine.RenderTexture UnityEngine.RenderTexture::get_active()
 extern void RenderTexture_get_active_mA4434B3E79DEF2C01CAE0A53061598B16443C9E7 (void);
-// 0x000002FA System.Void UnityEngine.RenderTexture::set_active(UnityEngine.RenderTexture)
+// 0x000002F9 System.Void UnityEngine.RenderTexture::set_active(UnityEngine.RenderTexture)
 extern void RenderTexture_set_active_m5EE8E2327EF9B306C1425014CC34C41A8384E7AB (void);
-// 0x000002FB UnityEngine.RenderBuffer UnityEngine.RenderTexture::GetColorBuffer()
+// 0x000002FA UnityEngine.RenderBuffer UnityEngine.RenderTexture::GetColorBuffer()
 extern void RenderTexture_GetColorBuffer_mDCF981FDA18342C7D239932B7105CA0DB1798E4A (void);
-// 0x000002FC UnityEngine.RenderBuffer UnityEngine.RenderTexture::GetDepthBuffer()
+// 0x000002FB UnityEngine.RenderBuffer UnityEngine.RenderTexture::GetDepthBuffer()
 extern void RenderTexture_GetDepthBuffer_mA3CA39776C8174D199AD26E868B3EB720C6B801B (void);
-// 0x000002FD System.Void UnityEngine.RenderTexture::SetMipMapCount(System.Int32)
+// 0x000002FC System.Void UnityEngine.RenderTexture::SetMipMapCount(System.Int32)
 extern void RenderTexture_SetMipMapCount_m037EE54855938389E781C6CFA5A398641BC7CB83 (void);
-// 0x000002FE UnityEngine.RenderBuffer UnityEngine.RenderTexture::get_colorBuffer()
+// 0x000002FD UnityEngine.RenderBuffer UnityEngine.RenderTexture::get_colorBuffer()
 extern void RenderTexture_get_colorBuffer_mE043AF01C1B2FB73BDC9C82D78528A367089CDE0 (void);
-// 0x000002FF UnityEngine.RenderBuffer UnityEngine.RenderTexture::get_depthBuffer()
+// 0x000002FE UnityEngine.RenderBuffer UnityEngine.RenderTexture::get_depthBuffer()
 extern void RenderTexture_get_depthBuffer_mBBDFA14B3AC2AE4796795E89A0BCA59D54B859D5 (void);
-// 0x00000300 System.Boolean UnityEngine.RenderTexture::Create()
+// 0x000002FF System.Boolean UnityEngine.RenderTexture::Create()
 extern void RenderTexture_Create_mA6E4D3CCC84AC3F68E85AA0D6609E1692C672AD2 (void);
-// 0x00000301 System.Void UnityEngine.RenderTexture::Release()
+// 0x00000300 System.Void UnityEngine.RenderTexture::Release()
 extern void RenderTexture_Release_mE7399D6187A0E38945D2913D0FFB41247143AB1E (void);
-// 0x00000302 System.Void UnityEngine.RenderTexture::SetSRGBReadWrite(System.Boolean)
+// 0x00000301 System.Void UnityEngine.RenderTexture::SetSRGBReadWrite(System.Boolean)
 extern void RenderTexture_SetSRGBReadWrite_mBE116D34F4B919AC7E48814ABC9D623A9FE518C0 (void);
-// 0x00000303 System.Void UnityEngine.RenderTexture::Internal_Create(UnityEngine.RenderTexture)
+// 0x00000302 System.Void UnityEngine.RenderTexture::Internal_Create(UnityEngine.RenderTexture)
 extern void RenderTexture_Internal_Create_m9468E1F6533E5E80D6CDD6356472423FC6349BFE (void);
-// 0x00000304 System.Void UnityEngine.RenderTexture::SetRenderTextureDescriptor(UnityEngine.RenderTextureDescriptor)
+// 0x00000303 System.Void UnityEngine.RenderTexture::SetRenderTextureDescriptor(UnityEngine.RenderTextureDescriptor)
 extern void RenderTexture_SetRenderTextureDescriptor_m498C0757E95407077AF11B034319DF7AC904BA18 (void);
-// 0x00000305 UnityEngine.RenderTextureDescriptor UnityEngine.RenderTexture::GetDescriptor()
+// 0x00000304 UnityEngine.RenderTextureDescriptor UnityEngine.RenderTexture::GetDescriptor()
 extern void RenderTexture_GetDescriptor_mB180407D5E1215BF1651A913AC146D25EAE9C6BC (void);
-// 0x00000306 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary_Internal(UnityEngine.RenderTextureDescriptor)
+// 0x00000305 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary_Internal(UnityEngine.RenderTextureDescriptor)
 extern void RenderTexture_GetTemporary_Internal_m33027F4E37F8D03F8B8FB931D0A498096F590F63 (void);
-// 0x00000307 System.Void UnityEngine.RenderTexture::ReleaseTemporary(UnityEngine.RenderTexture)
+// 0x00000306 System.Void UnityEngine.RenderTexture::ReleaseTemporary(UnityEngine.RenderTexture)
 extern void RenderTexture_ReleaseTemporary_mEEF2C1990196FF06FDD0DC190928AD3A023EBDD2 (void);
-// 0x00000308 System.Void UnityEngine.RenderTexture::.ctor()
+// 0x00000307 System.Void UnityEngine.RenderTexture::.ctor()
 extern void RenderTexture__ctor_m731283139A246174F3F33B37991F9BFFBD29293D (void);
-// 0x00000309 System.Void UnityEngine.RenderTexture::.ctor(UnityEngine.RenderTextureDescriptor)
+// 0x00000308 System.Void UnityEngine.RenderTexture::.ctor(UnityEngine.RenderTextureDescriptor)
 extern void RenderTexture__ctor_m1CBDB7F13C2CE49A31EE654081F01C4F874EA5E3 (void);
-// 0x0000030A System.Void UnityEngine.RenderTexture::.ctor(UnityEngine.RenderTexture)
+// 0x00000309 System.Void UnityEngine.RenderTexture::.ctor(UnityEngine.RenderTexture)
 extern void RenderTexture__ctor_mF6FCD7FA9976CC646BDF8715157EA198A992E75B (void);
-// 0x0000030B System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat)
+// 0x0000030A System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat)
 extern void RenderTexture__ctor_m69A0AF5C6CCFFFB58D9F5A0C975D0272CA66684B (void);
-// 0x0000030C System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x0000030B System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void RenderTexture__ctor_m0C81127DE754F64FDD3E80E94BE11054B2791F98 (void);
-// 0x0000030D System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32)
+// 0x0000030C System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32)
 extern void RenderTexture__ctor_m583FCACDD5FCA4102329911331B6DC51660795F0 (void);
-// 0x0000030E System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32)
+// 0x0000030D System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32)
 extern void RenderTexture__ctor_m0F1316F315E35B4E305FE929604E8F489189C39D (void);
-// 0x0000030F System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x0000030E System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void RenderTexture__ctor_mD60FB2D8D9560774F2E21BAC0A0061CB17904EA3 (void);
-// 0x00000310 System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite)
+// 0x0000030F System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite)
 extern void RenderTexture__ctor_m68A1B9CAA1BE0B597C5F4895C296E21502D0C962 (void);
-// 0x00000311 System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat)
+// 0x00000310 System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat)
 extern void RenderTexture__ctor_m53215A8EDDE262932758186108347685F6A512C4 (void);
-// 0x00000312 System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32)
+// 0x00000311 System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32)
 extern void RenderTexture__ctor_m45EACC89DDF408948889586516B3CA7AA8B73BFA (void);
-// 0x00000313 System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,System.Int32)
+// 0x00000312 System.Void UnityEngine.RenderTexture::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,System.Int32)
 extern void RenderTexture__ctor_m7E177DB2DEF7CD2EEB812EEB262081E923BEF2AC (void);
-// 0x00000314 System.Void UnityEngine.RenderTexture::Initialize(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32)
+// 0x00000313 System.Void UnityEngine.RenderTexture::Initialize(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32)
 extern void RenderTexture_Initialize_m924B8245CB23DF4FECCF5A68B158A393DC0401D0 (void);
-// 0x00000315 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDepthStencilFormatLegacy(System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x00000314 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDepthStencilFormatLegacy(System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void RenderTexture_GetDepthStencilFormatLegacy_mC4C41354858D1CE6275439361C1763854E42E2C5 (void);
-// 0x00000316 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDepthStencilFormatLegacy(System.Int32,UnityEngine.RenderTextureFormat)
+// 0x00000315 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDepthStencilFormatLegacy(System.Int32,UnityEngine.RenderTextureFormat)
 extern void RenderTexture_GetDepthStencilFormatLegacy_m7903427680451A0E045B90B765E8B365988F5A4B (void);
-// 0x00000317 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDepthStencilFormatLegacy(System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat)
+// 0x00000316 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDepthStencilFormatLegacy(System.Int32,UnityEngine.Experimental.Rendering.DefaultFormat)
 extern void RenderTexture_GetDepthStencilFormatLegacy_mEA344F7BCAAFD3415A95032EBB1F5AED8C0926A1 (void);
-// 0x00000318 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDepthStencilFormatLegacy(System.Int32,System.Boolean)
+// 0x00000317 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDepthStencilFormatLegacy(System.Int32,System.Boolean)
 extern void RenderTexture_GetDepthStencilFormatLegacy_m5062F40BEAE6F266A5B9109335DFDC6DA9B59417 (void);
-// 0x00000319 UnityEngine.RenderTextureDescriptor UnityEngine.RenderTexture::get_descriptor()
+// 0x00000318 UnityEngine.RenderTextureDescriptor UnityEngine.RenderTexture::get_descriptor()
 extern void RenderTexture_get_descriptor_m2FABD5CF6CCF410D1311FCBC7C9D9ECDEE9C7CC2 (void);
-// 0x0000031A System.Void UnityEngine.RenderTexture::ValidateRenderTextureDesc(UnityEngine.RenderTextureDescriptor)
+// 0x00000319 System.Void UnityEngine.RenderTexture::ValidateRenderTextureDesc(UnityEngine.RenderTextureDescriptor)
 extern void RenderTexture_ValidateRenderTextureDesc_m9A67530FAD20FE54836E62B6B45AF9A4375C3340 (void);
-// 0x0000031B UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDefaultColorFormat(UnityEngine.Experimental.Rendering.DefaultFormat)
+// 0x0000031A UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDefaultColorFormat(UnityEngine.Experimental.Rendering.DefaultFormat)
 extern void RenderTexture_GetDefaultColorFormat_m3E5847AB5B7C4EF634A571F032A74BB4F1E1AF71 (void);
-// 0x0000031C UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDefaultDepthStencilFormat(UnityEngine.Experimental.Rendering.DefaultFormat,System.Int32)
+// 0x0000031B UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetDefaultDepthStencilFormat(UnityEngine.Experimental.Rendering.DefaultFormat,System.Int32)
 extern void RenderTexture_GetDefaultDepthStencilFormat_mB411FD8C581A112B308352312EF07BDF7FECD08E (void);
-// 0x0000031D UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetCompatibleFormat(UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite)
+// 0x0000031C UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTexture::GetCompatibleFormat(UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite)
 extern void RenderTexture_GetCompatibleFormat_mF23017BDD92678EBD0B8B861BA6163B04EF55DBB (void);
-// 0x0000031E UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(UnityEngine.RenderTextureDescriptor)
+// 0x0000031D UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(UnityEngine.RenderTextureDescriptor)
 extern void RenderTexture_GetTemporary_mA8C827B80D3C07D0B8CDF7F5270FB5D3E53DD235 (void);
-// 0x0000031F UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporaryImpl(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32,UnityEngine.RenderTextureMemoryless,UnityEngine.VRTextureUsage,System.Boolean)
+// 0x0000031E UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporaryImpl(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32,UnityEngine.RenderTextureMemoryless,UnityEngine.VRTextureUsage,System.Boolean)
 extern void RenderTexture_GetTemporaryImpl_m865E3CCF5F6D0125C51E8CC6B2D86811A4F7F71A (void);
-// 0x00000320 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32,UnityEngine.RenderTextureMemoryless,UnityEngine.VRTextureUsage,System.Boolean)
+// 0x0000031F UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32,UnityEngine.RenderTextureMemoryless,UnityEngine.VRTextureUsage,System.Boolean)
 extern void RenderTexture_GetTemporary_mED96CF4304FE2CAFCC1ECBC08F6AC01EAE26B07B (void);
-// 0x00000321 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32,UnityEngine.RenderTextureMemoryless,UnityEngine.VRTextureUsage)
+// 0x00000320 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32,UnityEngine.RenderTextureMemoryless,UnityEngine.VRTextureUsage)
 extern void RenderTexture_GetTemporary_m8B161095886EFC9B592F153D6C1D933C067DF809 (void);
-// 0x00000322 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32,UnityEngine.RenderTextureMemoryless)
+// 0x00000321 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32,UnityEngine.RenderTextureMemoryless)
 extern void RenderTexture_GetTemporary_m82011491839499F6F3263CD9982B13292142C51D (void);
-// 0x00000323 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32)
+// 0x00000322 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite,System.Int32)
 extern void RenderTexture_GetTemporary_m925A4E25416A9FF58E9CC0CA67BBEB3A971DDFC3 (void);
-// 0x00000324 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite)
+// 0x00000323 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat,UnityEngine.RenderTextureReadWrite)
 extern void RenderTexture_GetTemporary_mA6619EA324AAE80B6892107C6968092F6F1B4C45 (void);
-// 0x00000325 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat)
+// 0x00000324 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32,UnityEngine.RenderTextureFormat)
 extern void RenderTexture_GetTemporary_mDAD0D2A673F07BEC3B1A9555863E24A479E9BB11 (void);
-// 0x00000326 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32)
+// 0x00000325 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32,System.Int32)
 extern void RenderTexture_GetTemporary_m5B16E03FC6142149BDC336285A5C18D5152CA2C3 (void);
-// 0x00000327 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32)
+// 0x00000326 UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary(System.Int32,System.Int32)
 extern void RenderTexture_GetTemporary_m82379FD4C767A36F0677CAF4E68319EAE16ADF7F (void);
-// 0x00000328 System.Void UnityEngine.RenderTexture::GetColorBuffer_Injected(UnityEngine.RenderBuffer&)
+// 0x00000327 System.Void UnityEngine.RenderTexture::GetColorBuffer_Injected(UnityEngine.RenderBuffer&)
 extern void RenderTexture_GetColorBuffer_Injected_m1AC1564038AB3F39ECFDB8C98AC573F4803BEE68 (void);
-// 0x00000329 System.Void UnityEngine.RenderTexture::GetDepthBuffer_Injected(UnityEngine.RenderBuffer&)
+// 0x00000328 System.Void UnityEngine.RenderTexture::GetDepthBuffer_Injected(UnityEngine.RenderBuffer&)
 extern void RenderTexture_GetDepthBuffer_Injected_m5EA9252E3F0DFAEDE76303614E7683CC549B05F4 (void);
-// 0x0000032A System.Void UnityEngine.RenderTexture::SetRenderTextureDescriptor_Injected(UnityEngine.RenderTextureDescriptor&)
+// 0x00000329 System.Void UnityEngine.RenderTexture::SetRenderTextureDescriptor_Injected(UnityEngine.RenderTextureDescriptor&)
 extern void RenderTexture_SetRenderTextureDescriptor_Injected_m92390C2D26840E69E7B8F3DF5DA44FCB078F363F (void);
-// 0x0000032B System.Void UnityEngine.RenderTexture::GetDescriptor_Injected(UnityEngine.RenderTextureDescriptor&)
+// 0x0000032A System.Void UnityEngine.RenderTexture::GetDescriptor_Injected(UnityEngine.RenderTextureDescriptor&)
 extern void RenderTexture_GetDescriptor_Injected_m37E30C68CAB7F283BDD1FA2F580066C4BA80A085 (void);
-// 0x0000032C UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary_Internal_Injected(UnityEngine.RenderTextureDescriptor&)
+// 0x0000032B UnityEngine.RenderTexture UnityEngine.RenderTexture::GetTemporary_Internal_Injected(UnityEngine.RenderTextureDescriptor&)
 extern void RenderTexture_GetTemporary_Internal_Injected_m5CF82A63F62919ACA725691BCA5B4412B906F454 (void);
-// 0x0000032D System.Int32 UnityEngine.RenderTextureDescriptor::get_width()
+// 0x0000032C System.Int32 UnityEngine.RenderTextureDescriptor::get_width()
 extern void RenderTextureDescriptor_get_width_mB159E4EB08B23B19CCCFADB465864361FB840BFF (void);
-// 0x0000032E System.Void UnityEngine.RenderTextureDescriptor::set_width(System.Int32)
+// 0x0000032D System.Void UnityEngine.RenderTextureDescriptor::set_width(System.Int32)
 extern void RenderTextureDescriptor_set_width_m3B2494007BFE3AD4D14403407C9B24F5045E7E10 (void);
-// 0x0000032F System.Int32 UnityEngine.RenderTextureDescriptor::get_height()
+// 0x0000032E System.Int32 UnityEngine.RenderTextureDescriptor::get_height()
 extern void RenderTextureDescriptor_get_height_m1006F9AA45029715C552C8A8C2F102F63D3A91EC (void);
-// 0x00000330 System.Void UnityEngine.RenderTextureDescriptor::set_height(System.Int32)
+// 0x0000032F System.Void UnityEngine.RenderTextureDescriptor::set_height(System.Int32)
 extern void RenderTextureDescriptor_set_height_m1FE41111472DAA9B5E80FFAF3445004D72A3CFA5 (void);
-// 0x00000331 System.Int32 UnityEngine.RenderTextureDescriptor::get_msaaSamples()
+// 0x00000330 System.Int32 UnityEngine.RenderTextureDescriptor::get_msaaSamples()
 extern void RenderTextureDescriptor_get_msaaSamples_mFCC33643AFF2265C8305DCFD79ED8774A1A8FA22 (void);
-// 0x00000332 System.Void UnityEngine.RenderTextureDescriptor::set_msaaSamples(System.Int32)
+// 0x00000331 System.Void UnityEngine.RenderTextureDescriptor::set_msaaSamples(System.Int32)
 extern void RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4 (void);
-// 0x00000333 System.Int32 UnityEngine.RenderTextureDescriptor::get_volumeDepth()
+// 0x00000332 System.Int32 UnityEngine.RenderTextureDescriptor::get_volumeDepth()
 extern void RenderTextureDescriptor_get_volumeDepth_m528818299E101F1B285B08BE12FAC2F9A871BA36 (void);
-// 0x00000334 System.Void UnityEngine.RenderTextureDescriptor::set_volumeDepth(System.Int32)
+// 0x00000333 System.Void UnityEngine.RenderTextureDescriptor::set_volumeDepth(System.Int32)
 extern void RenderTextureDescriptor_set_volumeDepth_mEF9610D1C14182417A01B7243DEE6B559A13B34D (void);
-// 0x00000335 System.Void UnityEngine.RenderTextureDescriptor::set_mipCount(System.Int32)
+// 0x00000334 System.Void UnityEngine.RenderTextureDescriptor::set_mipCount(System.Int32)
 extern void RenderTextureDescriptor_set_mipCount_mDCC85ED7D97BD64A290A21DB91BC5CB1C4BA95EF (void);
-// 0x00000336 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTextureDescriptor::get_graphicsFormat()
+// 0x00000335 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTextureDescriptor::get_graphicsFormat()
 extern void RenderTextureDescriptor_get_graphicsFormat_m50F25A4F179EA318C8D3B0D8685F9C5F59F7DEC0 (void);
-// 0x00000337 System.Void UnityEngine.RenderTextureDescriptor::set_graphicsFormat(UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x00000336 System.Void UnityEngine.RenderTextureDescriptor::set_graphicsFormat(UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void RenderTextureDescriptor_set_graphicsFormat_m037DA25F9A8B956D830C7B7E5C6E258DC1133A13 (void);
-// 0x00000338 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTextureDescriptor::get_depthStencilFormat()
+// 0x00000337 UnityEngine.Experimental.Rendering.GraphicsFormat UnityEngine.RenderTextureDescriptor::get_depthStencilFormat()
 extern void RenderTextureDescriptor_get_depthStencilFormat_m360929BE5BD10E9C3D8C936AA6B44B1D11C119CB (void);
-// 0x00000339 System.Void UnityEngine.RenderTextureDescriptor::set_depthStencilFormat(UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x00000338 System.Void UnityEngine.RenderTextureDescriptor::set_depthStencilFormat(UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void RenderTextureDescriptor_set_depthStencilFormat_m7EC335006743B59AAD1895AD06B2DD74333F9A03 (void);
-// 0x0000033A UnityEngine.RenderTextureFormat UnityEngine.RenderTextureDescriptor::get_colorFormat()
+// 0x00000339 UnityEngine.RenderTextureFormat UnityEngine.RenderTextureDescriptor::get_colorFormat()
 extern void RenderTextureDescriptor_get_colorFormat_mF87FD5E3AC4688BBB921568003ED4A1FFB1614FF (void);
-// 0x0000033B System.Void UnityEngine.RenderTextureDescriptor::set_sRGB(System.Boolean)
+// 0x0000033A System.Void UnityEngine.RenderTextureDescriptor::set_sRGB(System.Boolean)
 extern void RenderTextureDescriptor_set_sRGB_mAB7A494EE8C496C22B3BBBCB90488312D46F3429 (void);
-// 0x0000033C System.Int32 UnityEngine.RenderTextureDescriptor::get_depthBufferBits()
+// 0x0000033B System.Int32 UnityEngine.RenderTextureDescriptor::get_depthBufferBits()
 extern void RenderTextureDescriptor_get_depthBufferBits_mC095E36F9803B2E68E258C03E48ACD0B0E678953 (void);
-// 0x0000033D System.Void UnityEngine.RenderTextureDescriptor::set_depthBufferBits(System.Int32)
+// 0x0000033C System.Void UnityEngine.RenderTextureDescriptor::set_depthBufferBits(System.Int32)
 extern void RenderTextureDescriptor_set_depthBufferBits_mA3710C0D6E485BA6465B328CD8B1954F0E4C5819 (void);
-// 0x0000033E UnityEngine.Rendering.TextureDimension UnityEngine.RenderTextureDescriptor::get_dimension()
+// 0x0000033D UnityEngine.Rendering.TextureDimension UnityEngine.RenderTextureDescriptor::get_dimension()
 extern void RenderTextureDescriptor_get_dimension_mA23ABB2CA03249DCE3A21F5123524A825C33E31B (void);
-// 0x0000033F System.Void UnityEngine.RenderTextureDescriptor::set_dimension(UnityEngine.Rendering.TextureDimension)
+// 0x0000033E System.Void UnityEngine.RenderTextureDescriptor::set_dimension(UnityEngine.Rendering.TextureDimension)
 extern void RenderTextureDescriptor_set_dimension_mCE9A4A08454BB2D9DFE3E505EC336FD480078F39 (void);
-// 0x00000340 UnityEngine.Rendering.ShadowSamplingMode UnityEngine.RenderTextureDescriptor::get_shadowSamplingMode()
+// 0x0000033F UnityEngine.Rendering.ShadowSamplingMode UnityEngine.RenderTextureDescriptor::get_shadowSamplingMode()
 extern void RenderTextureDescriptor_get_shadowSamplingMode_mEDA5D0915E1DF2ED949612B291A20FABD278BF5B (void);
-// 0x00000341 System.Void UnityEngine.RenderTextureDescriptor::set_shadowSamplingMode(UnityEngine.Rendering.ShadowSamplingMode)
+// 0x00000340 System.Void UnityEngine.RenderTextureDescriptor::set_shadowSamplingMode(UnityEngine.Rendering.ShadowSamplingMode)
 extern void RenderTextureDescriptor_set_shadowSamplingMode_m4B4CE918DFFF1CC5E3AF981456E186F15FC5DB93 (void);
-// 0x00000342 System.Void UnityEngine.RenderTextureDescriptor::set_vrUsage(UnityEngine.VRTextureUsage)
+// 0x00000341 System.Void UnityEngine.RenderTextureDescriptor::set_vrUsage(UnityEngine.VRTextureUsage)
 extern void RenderTextureDescriptor_set_vrUsage_m994CB3D4B250A70BE005D9FDFD24D868E07A52F0 (void);
-// 0x00000343 System.Void UnityEngine.RenderTextureDescriptor::set_memoryless(UnityEngine.RenderTextureMemoryless)
+// 0x00000342 System.Void UnityEngine.RenderTextureDescriptor::set_memoryless(UnityEngine.RenderTextureMemoryless)
 extern void RenderTextureDescriptor_set_memoryless_m9ECE149930C0E2629A5CD9DA1CD0EA2A01FFE1B2 (void);
-// 0x00000344 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.RenderTextureFormat,System.Int32)
+// 0x00000343 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.RenderTextureFormat,System.Int32)
 extern void RenderTextureDescriptor__ctor_mE27A3C225736C1F806C12A7C31C0DC66A0AFE61B (void);
-// 0x00000345 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.RenderTextureFormat,System.Int32,System.Int32)
+// 0x00000344 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.RenderTextureFormat,System.Int32,System.Int32)
 extern void RenderTextureDescriptor__ctor_m8E69D45FEC061CB27E5867FF2232D2782A0CEDBE (void);
-// 0x00000346 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.RenderTextureFormat,System.Int32,System.Int32,UnityEngine.RenderTextureReadWrite)
+// 0x00000345 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.RenderTextureFormat,System.Int32,System.Int32,UnityEngine.RenderTextureReadWrite)
 extern void RenderTextureDescriptor__ctor_mDD3012E2FDB89252972FC747D12BE628E6797965 (void);
-// 0x00000347 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat)
+// 0x00000346 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat)
 extern void RenderTextureDescriptor__ctor_m8B0D32DC550540B5546891C2F6300F384D6FE692 (void);
-// 0x00000348 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32)
+// 0x00000347 System.Void UnityEngine.RenderTextureDescriptor::.ctor(System.Int32,System.Int32,UnityEngine.Experimental.Rendering.GraphicsFormat,UnityEngine.Experimental.Rendering.GraphicsFormat,System.Int32)
 extern void RenderTextureDescriptor__ctor_m8F8897C63F614AEA4348A95293C911C1293DA3A4 (void);
-// 0x00000349 System.Void UnityEngine.RenderTextureDescriptor::SetOrClearRenderTextureCreationFlag(System.Boolean,UnityEngine.RenderTextureCreationFlags)
+// 0x00000348 System.Void UnityEngine.RenderTextureDescriptor::SetOrClearRenderTextureCreationFlag(System.Boolean,UnityEngine.RenderTextureCreationFlags)
 extern void RenderTextureDescriptor_SetOrClearRenderTextureCreationFlag_m4C08C7A3F715426EBECA2B983361908D097C6424 (void);
-// 0x0000034A System.Void UnityEngine.RenderTextureDescriptor::set_createdFromScript(System.Boolean)
+// 0x00000349 System.Void UnityEngine.RenderTextureDescriptor::set_createdFromScript(System.Boolean)
 extern void RenderTextureDescriptor_set_createdFromScript_mEE28DED1D3C20DA025A0C44E1C2A531685194F23 (void);
-// 0x0000034B System.Void UnityEngine.RenderTextureDescriptor::set_useDynamicScale(System.Boolean)
+// 0x0000034A System.Void UnityEngine.RenderTextureDescriptor::set_useDynamicScale(System.Boolean)
 extern void RenderTextureDescriptor_set_useDynamicScale_m9335866C8754D51235D391E84F8972C4C518844A (void);
-// 0x0000034C System.Void UnityEngine.Cursor::SetCursor(UnityEngine.Texture2D,UnityEngine.Vector2,UnityEngine.CursorMode)
+// 0x0000034B System.Void UnityEngine.Cursor::SetCursor(UnityEngine.Texture2D,UnityEngine.Vector2,UnityEngine.CursorMode)
 extern void Cursor_SetCursor_m00781B5A9FDF84759E2D8869F08E6120062FCE86 (void);
-// 0x0000034D UnityEngine.CursorLockMode UnityEngine.Cursor::get_lockState()
+// 0x0000034C UnityEngine.CursorLockMode UnityEngine.Cursor::get_lockState()
 extern void Cursor_get_lockState_m9AD145AFB215DFEDA0074AC1F129EF02CCE5B632 (void);
-// 0x0000034E System.Void UnityEngine.Cursor::SetCursor_Injected(UnityEngine.Texture2D,UnityEngine.Vector2&,UnityEngine.CursorMode)
+// 0x0000034D System.Void UnityEngine.Cursor::SetCursor_Injected(UnityEngine.Texture2D,UnityEngine.Vector2&,UnityEngine.CursorMode)
 extern void Cursor_SetCursor_Injected_mCAFC0AE81FA6AE6C9575CA82E64AC48A94883CC8 (void);
-// 0x0000034F UnityEngine.ILogHandler UnityEngine.ILogger::get_logHandler()
-// 0x00000350 System.Boolean UnityEngine.ILogger::get_logEnabled()
-// 0x00000351 System.Void UnityEngine.ILogger::Log(UnityEngine.LogType,System.Object)
-// 0x00000352 System.Void UnityEngine.ILogger::Log(UnityEngine.LogType,System.Object,UnityEngine.Object)
-// 0x00000353 System.Void UnityEngine.ILogger::LogError(System.String,System.Object)
-// 0x00000354 System.Void UnityEngine.ILogger::LogFormat(UnityEngine.LogType,System.String,System.Object[])
-// 0x00000355 System.Void UnityEngine.ILogHandler::LogFormat(UnityEngine.LogType,UnityEngine.Object,System.String,System.Object[])
-// 0x00000356 System.Void UnityEngine.ILogHandler::LogException(System.Exception,UnityEngine.Object)
-// 0x00000357 System.Void UnityEngine.Logger::.ctor(UnityEngine.ILogHandler)
+// 0x0000034E UnityEngine.ILogHandler UnityEngine.ILogger::get_logHandler()
+// 0x0000034F System.Boolean UnityEngine.ILogger::get_logEnabled()
+// 0x00000350 System.Void UnityEngine.ILogger::Log(UnityEngine.LogType,System.Object)
+// 0x00000351 System.Void UnityEngine.ILogger::Log(UnityEngine.LogType,System.Object,UnityEngine.Object)
+// 0x00000352 System.Void UnityEngine.ILogger::LogError(System.String,System.Object)
+// 0x00000353 System.Void UnityEngine.ILogger::LogFormat(UnityEngine.LogType,System.String,System.Object[])
+// 0x00000354 System.Void UnityEngine.ILogHandler::LogFormat(UnityEngine.LogType,UnityEngine.Object,System.String,System.Object[])
+// 0x00000355 System.Void UnityEngine.ILogHandler::LogException(System.Exception,UnityEngine.Object)
+// 0x00000356 System.Void UnityEngine.Logger::.ctor(UnityEngine.ILogHandler)
 extern void Logger__ctor_m3155E21A68AA616431A260A3FCBB4B074DF6FAA2 (void);
-// 0x00000358 UnityEngine.ILogHandler UnityEngine.Logger::get_logHandler()
+// 0x00000357 UnityEngine.ILogHandler UnityEngine.Logger::get_logHandler()
 extern void Logger_get_logHandler_m4FAA2028695BD9FBA134E836AD52480984E82215 (void);
-// 0x00000359 System.Void UnityEngine.Logger::set_logHandler(UnityEngine.ILogHandler)
+// 0x00000358 System.Void UnityEngine.Logger::set_logHandler(UnityEngine.ILogHandler)
 extern void Logger_set_logHandler_mD2A80ADC7D4155C91B68EAE1FDBD7ECBF6DB49D3 (void);
-// 0x0000035A System.Boolean UnityEngine.Logger::get_logEnabled()
+// 0x00000359 System.Boolean UnityEngine.Logger::get_logEnabled()
 extern void Logger_get_logEnabled_m0A868820FAADBF477B46963F5050AFCBBC46AF0B (void);
-// 0x0000035B System.Void UnityEngine.Logger::set_logEnabled(System.Boolean)
+// 0x0000035A System.Void UnityEngine.Logger::set_logEnabled(System.Boolean)
 extern void Logger_set_logEnabled_m3FBDDB7D1C5D9854C0F32ED6F7AB0348F286F52E (void);
-// 0x0000035C UnityEngine.LogType UnityEngine.Logger::get_filterLogType()
+// 0x0000035B UnityEngine.LogType UnityEngine.Logger::get_filterLogType()
 extern void Logger_get_filterLogType_mCE9711AF596B77EAD158590247FA5FC855F54A54 (void);
-// 0x0000035D System.Void UnityEngine.Logger::set_filterLogType(UnityEngine.LogType)
+// 0x0000035C System.Void UnityEngine.Logger::set_filterLogType(UnityEngine.LogType)
 extern void Logger_set_filterLogType_m8EF119582F4975FE3D297EE71F9D3E1CFEA7AB74 (void);
-// 0x0000035E System.Boolean UnityEngine.Logger::IsLogTypeAllowed(UnityEngine.LogType)
+// 0x0000035D System.Boolean UnityEngine.Logger::IsLogTypeAllowed(UnityEngine.LogType)
 extern void Logger_IsLogTypeAllowed_mFE76B00210BF4431747A69A28A15EE2BF1A0D586 (void);
-// 0x0000035F System.String UnityEngine.Logger::GetString(System.Object)
+// 0x0000035E System.String UnityEngine.Logger::GetString(System.Object)
 extern void Logger_GetString_m2965E4936E7B1C763CE7A3FF6AACE9590DA7D7BE (void);
-// 0x00000360 System.Void UnityEngine.Logger::Log(UnityEngine.LogType,System.Object)
+// 0x0000035F System.Void UnityEngine.Logger::Log(UnityEngine.LogType,System.Object)
 extern void Logger_Log_mEA3D39763D610E92491AA479BA653ECFEE3E9E5C (void);
-// 0x00000361 System.Void UnityEngine.Logger::Log(UnityEngine.LogType,System.Object,UnityEngine.Object)
+// 0x00000360 System.Void UnityEngine.Logger::Log(UnityEngine.LogType,System.Object,UnityEngine.Object)
 extern void Logger_Log_mF8C7E8A8CC31E04732044D73D2CB551D7CCB8995 (void);
-// 0x00000362 System.Void UnityEngine.Logger::LogError(System.String,System.Object)
+// 0x00000361 System.Void UnityEngine.Logger::LogError(System.String,System.Object)
 extern void Logger_LogError_m4612980842D15256036F4EB16BADF13FD49F38F5 (void);
-// 0x00000363 System.Void UnityEngine.Logger::LogException(System.Exception,UnityEngine.Object)
+// 0x00000362 System.Void UnityEngine.Logger::LogException(System.Exception,UnityEngine.Object)
 extern void Logger_LogException_m591AF39F0886DA44666068EDBBD3CCF07623CFBB (void);
-// 0x00000364 System.Void UnityEngine.Logger::LogFormat(UnityEngine.LogType,System.String,System.Object[])
+// 0x00000363 System.Void UnityEngine.Logger::LogFormat(UnityEngine.LogType,System.String,System.Object[])
 extern void Logger_LogFormat_m5A31966B8AA13AC1FFEC1DED42F56FA966459093 (void);
-// 0x00000365 System.Void UnityEngine.Logger::LogFormat(UnityEngine.LogType,UnityEngine.Object,System.String,System.Object[])
+// 0x00000364 System.Void UnityEngine.Logger::LogFormat(UnityEngine.LogType,UnityEngine.Object,System.String,System.Object[])
 extern void Logger_LogFormat_m776A546E755F914039AB8591E23D08510308DB4C (void);
-// 0x00000366 System.Void UnityEngine.UnityLogWriter::WriteStringToUnityLog(System.String)
+// 0x00000365 System.Void UnityEngine.UnityLogWriter::WriteStringToUnityLog(System.String)
 extern void UnityLogWriter_WriteStringToUnityLog_mAB589270D6F989237C679A82F161BF18ADA41E40 (void);
-// 0x00000367 System.Void UnityEngine.UnityLogWriter::WriteStringToUnityLogImpl(System.String)
+// 0x00000366 System.Void UnityEngine.UnityLogWriter::WriteStringToUnityLogImpl(System.String)
 extern void UnityLogWriter_WriteStringToUnityLogImpl_m63EA15B35792BA856753DECCFE64D63C2BBC82B9 (void);
-// 0x00000368 System.Void UnityEngine.UnityLogWriter::Init()
+// 0x00000367 System.Void UnityEngine.UnityLogWriter::Init()
 extern void UnityLogWriter_Init_m1328674AE4A3285353CE1E146DC98A6CCC1469B9 (void);
-// 0x00000369 System.Text.Encoding UnityEngine.UnityLogWriter::get_Encoding()
+// 0x00000368 System.Text.Encoding UnityEngine.UnityLogWriter::get_Encoding()
 extern void UnityLogWriter_get_Encoding_m0EB47E3BA3F2BF687A0C189B692C649C8F1B60E7 (void);
-// 0x0000036A System.Void UnityEngine.UnityLogWriter::Write(System.Char)
+// 0x00000369 System.Void UnityEngine.UnityLogWriter::Write(System.Char)
 extern void UnityLogWriter_Write_m84C3CC2A39BCB227569A7CA862364347ED6D577B (void);
-// 0x0000036B System.Void UnityEngine.UnityLogWriter::Write(System.String)
+// 0x0000036A System.Void UnityEngine.UnityLogWriter::Write(System.String)
 extern void UnityLogWriter_Write_m0B8D2EBA5EE6845949F89ADEEC46770E14BD2EA5 (void);
-// 0x0000036C System.Void UnityEngine.UnityLogWriter::Write(System.Char[],System.Int32,System.Int32)
+// 0x0000036B System.Void UnityEngine.UnityLogWriter::Write(System.Char[],System.Int32,System.Int32)
 extern void UnityLogWriter_Write_mAF2FA56268554F3AA26CBA5754F0A4BB951BC61F (void);
-// 0x0000036D System.Void UnityEngine.UnityLogWriter::.ctor()
+// 0x0000036C System.Void UnityEngine.UnityLogWriter::.ctor()
 extern void UnityLogWriter__ctor_mEAC134C82FDBE3621F92519D6C163505BEFF6823 (void);
-// 0x0000036E System.Void UnityEngine.Color::.ctor(System.Single,System.Single,System.Single,System.Single)
+// 0x0000036D System.Void UnityEngine.Color::.ctor(System.Single,System.Single,System.Single,System.Single)
 extern void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C (void);
-// 0x0000036F System.Void UnityEngine.Color::.ctor(System.Single,System.Single,System.Single)
+// 0x0000036E System.Void UnityEngine.Color::.ctor(System.Single,System.Single,System.Single)
 extern void Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0 (void);
-// 0x00000370 System.String UnityEngine.Color::ToString()
+// 0x0000036F System.String UnityEngine.Color::ToString()
 extern void Color_ToString_m0018DE2184B3377CCA6FBD72D5D47886DC669147 (void);
-// 0x00000371 System.String UnityEngine.Color::ToString(System.String,System.IFormatProvider)
+// 0x00000370 System.String UnityEngine.Color::ToString(System.String,System.IFormatProvider)
 extern void Color_ToString_m70AEF3634C556F6AA01FC3236226C3D27C277229 (void);
-// 0x00000372 System.Int32 UnityEngine.Color::GetHashCode()
+// 0x00000371 System.Int32 UnityEngine.Color::GetHashCode()
 extern void Color_GetHashCode_m2981EEA1DEFE55254945D7D03BE64D4F56BA58D0 (void);
-// 0x00000373 System.Boolean UnityEngine.Color::Equals(System.Object)
+// 0x00000372 System.Boolean UnityEngine.Color::Equals(System.Object)
 extern void Color_Equals_m24E409BF329F25774C6577F18EFD3DE1253684D6 (void);
-// 0x00000374 System.Boolean UnityEngine.Color::Equals(UnityEngine.Color)
+// 0x00000373 System.Boolean UnityEngine.Color::Equals(UnityEngine.Color)
 extern void Color_Equals_mD297CAFFEBE9352C940873862FDF9A28F1F02435 (void);
-// 0x00000375 UnityEngine.Color UnityEngine.Color::op_Addition(UnityEngine.Color,UnityEngine.Color)
+// 0x00000374 UnityEngine.Color UnityEngine.Color::op_Addition(UnityEngine.Color,UnityEngine.Color)
 extern void Color_op_Addition_mA7A51CACA49ED8D23D3D9CA3A0092D32F657E053 (void);
-// 0x00000376 UnityEngine.Color UnityEngine.Color::op_Multiply(UnityEngine.Color,UnityEngine.Color)
+// 0x00000375 UnityEngine.Color UnityEngine.Color::op_Multiply(UnityEngine.Color,UnityEngine.Color)
 extern void Color_op_Multiply_mD0296202733CB2D5342FB7C82B48AEDA63036758 (void);
-// 0x00000377 UnityEngine.Color UnityEngine.Color::op_Multiply(UnityEngine.Color,System.Single)
+// 0x00000376 UnityEngine.Color UnityEngine.Color::op_Multiply(UnityEngine.Color,System.Single)
 extern void Color_op_Multiply_m379B20A820266ACF82A21425B9CAE8DCD773CFBB (void);
-// 0x00000378 System.Boolean UnityEngine.Color::op_Equality(UnityEngine.Color,UnityEngine.Color)
+// 0x00000377 System.Boolean UnityEngine.Color::op_Equality(UnityEngine.Color,UnityEngine.Color)
 extern void Color_op_Equality_mB2BDC39B0B367BA15AA8DF22F8CB0D02D20BDC71 (void);
-// 0x00000379 System.Boolean UnityEngine.Color::op_Inequality(UnityEngine.Color,UnityEngine.Color)
+// 0x00000378 System.Boolean UnityEngine.Color::op_Inequality(UnityEngine.Color,UnityEngine.Color)
 extern void Color_op_Inequality_mF1C733BA10E60B086AB950A71143678AE76C4D92 (void);
-// 0x0000037A UnityEngine.Color UnityEngine.Color::Lerp(UnityEngine.Color,UnityEngine.Color,System.Single)
+// 0x00000379 UnityEngine.Color UnityEngine.Color::Lerp(UnityEngine.Color,UnityEngine.Color,System.Single)
 extern void Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE (void);
-// 0x0000037B UnityEngine.Color UnityEngine.Color::LerpUnclamped(UnityEngine.Color,UnityEngine.Color,System.Single)
+// 0x0000037A UnityEngine.Color UnityEngine.Color::LerpUnclamped(UnityEngine.Color,UnityEngine.Color,System.Single)
 extern void Color_LerpUnclamped_m91027D026E64424B71959149B942F706FC16B1A2 (void);
-// 0x0000037C UnityEngine.Color UnityEngine.Color::RGBMultiplied(System.Single)
+// 0x0000037B UnityEngine.Color UnityEngine.Color::RGBMultiplied(System.Single)
 extern void Color_RGBMultiplied_m4B3BAE4310EA98451D608E0300331012AFFF1B01 (void);
-// 0x0000037D UnityEngine.Color UnityEngine.Color::get_red()
+// 0x0000037C UnityEngine.Color UnityEngine.Color::get_red()
 extern void Color_get_red_mA2E53E7173FDC97E68E335049AB0FAAEE43A844D (void);
-// 0x0000037E UnityEngine.Color UnityEngine.Color::get_green()
+// 0x0000037D UnityEngine.Color UnityEngine.Color::get_green()
 extern void Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF (void);
-// 0x0000037F UnityEngine.Color UnityEngine.Color::get_blue()
+// 0x0000037E UnityEngine.Color UnityEngine.Color::get_blue()
 extern void Color_get_blue_mF04A26CE61D6DA3C0D8B1C4720901B1028C7AB87 (void);
-// 0x00000380 UnityEngine.Color UnityEngine.Color::get_white()
+// 0x0000037F UnityEngine.Color UnityEngine.Color::get_white()
 extern void Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6 (void);
-// 0x00000381 UnityEngine.Color UnityEngine.Color::get_black()
+// 0x00000380 UnityEngine.Color UnityEngine.Color::get_black()
 extern void Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737 (void);
-// 0x00000382 UnityEngine.Color UnityEngine.Color::get_yellow()
+// 0x00000381 UnityEngine.Color UnityEngine.Color::get_yellow()
 extern void Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F (void);
-// 0x00000383 UnityEngine.Color UnityEngine.Color::get_grey()
+// 0x00000382 UnityEngine.Color UnityEngine.Color::get_grey()
 extern void Color_get_grey_m1CE6BEDA3EF8569E939F77A4B0231D9839864F92 (void);
-// 0x00000384 UnityEngine.Color UnityEngine.Color::get_clear()
+// 0x00000383 UnityEngine.Color UnityEngine.Color::get_clear()
 extern void Color_get_clear_m02E023A7D396B973288B3915F6F24FBF7E0DC81D (void);
-// 0x00000385 UnityEngine.Color UnityEngine.Color::get_linear()
+// 0x00000384 UnityEngine.Color UnityEngine.Color::get_linear()
 extern void Color_get_linear_m76EB88E15DA4E00D615DF33D1CEE51092683117C (void);
-// 0x00000386 System.Single UnityEngine.Color::get_maxColorComponent()
+// 0x00000385 System.Single UnityEngine.Color::get_maxColorComponent()
 extern void Color_get_maxColorComponent_m97D2940D48767ACC21D76F8CCEAD6898B722529C (void);
-// 0x00000387 UnityEngine.Vector4 UnityEngine.Color::op_Implicit(UnityEngine.Color)
+// 0x00000386 UnityEngine.Vector4 UnityEngine.Color::op_Implicit(UnityEngine.Color)
 extern void Color_op_Implicit_m9B3228DAFA8DC57A75DE00CBBF13ED4F1E7B01FF (void);
-// 0x00000388 UnityEngine.Color UnityEngine.Color::op_Implicit(UnityEngine.Vector4)
+// 0x00000387 UnityEngine.Color UnityEngine.Color::op_Implicit(UnityEngine.Vector4)
 extern void Color_op_Implicit_mA8CF4745D766F4F610E1BE0A1ED2F4E5FE5D734C (void);
-// 0x00000389 System.Void UnityEngine.Color32::.ctor(System.Byte,System.Byte,System.Byte,System.Byte)
+// 0x00000388 System.Void UnityEngine.Color32::.ctor(System.Byte,System.Byte,System.Byte,System.Byte)
 extern void Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E (void);
-// 0x0000038A UnityEngine.Color32 UnityEngine.Color32::op_Implicit(UnityEngine.Color)
+// 0x00000389 UnityEngine.Color32 UnityEngine.Color32::op_Implicit(UnityEngine.Color)
 extern void Color32_op_Implicit_m79AF5E0BDE9CE041CAC4D89CBFA66E71C6DD1B70 (void);
-// 0x0000038B UnityEngine.Color UnityEngine.Color32::op_Implicit(UnityEngine.Color32)
+// 0x0000038A UnityEngine.Color UnityEngine.Color32::op_Implicit(UnityEngine.Color32)
 extern void Color32_op_Implicit_m47CBB138122B400E0B1F4BFD7C30A6C2C00FCA3E (void);
-// 0x0000038C System.String UnityEngine.Color32::ToString()
+// 0x0000038B System.String UnityEngine.Color32::ToString()
 extern void Color32_ToString_mB1EFBF981F901A76ABF2FEA19EB290A2D8CAFC32 (void);
-// 0x0000038D System.String UnityEngine.Color32::ToString(System.String,System.IFormatProvider)
+// 0x0000038C System.String UnityEngine.Color32::ToString(System.String,System.IFormatProvider)
 extern void Color32_ToString_m263D34787852D176627FC2B910DFE9CABAF26696 (void);
-// 0x0000038E System.IntPtr UnityEngine.Gradient::Init()
+// 0x0000038D System.IntPtr UnityEngine.Gradient::Init()
 extern void Gradient_Init_m5BA62E19CAFB02B0EC3FEEF2247F0D7D79DB4A95 (void);
-// 0x0000038F System.Void UnityEngine.Gradient::Cleanup()
+// 0x0000038E System.Void UnityEngine.Gradient::Cleanup()
 extern void Gradient_Cleanup_m852D91204DE7A67197754BC5EEF35BBC340795E9 (void);
-// 0x00000390 System.Boolean UnityEngine.Gradient::Internal_Equals(System.IntPtr)
+// 0x0000038F System.Boolean UnityEngine.Gradient::Internal_Equals(System.IntPtr)
 extern void Gradient_Internal_Equals_m8499EFC381172FFC827366BE219C9CDA8A444D0C (void);
-// 0x00000391 System.Void UnityEngine.Gradient::.ctor()
+// 0x00000390 System.Void UnityEngine.Gradient::.ctor()
 extern void Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54 (void);
-// 0x00000392 System.Void UnityEngine.Gradient::Finalize()
+// 0x00000391 System.Void UnityEngine.Gradient::Finalize()
 extern void Gradient_Finalize_m69475357E7933E7692476BB6B8952E06EC4F23CC (void);
-// 0x00000393 System.Boolean UnityEngine.Gradient::Equals(System.Object)
+// 0x00000392 System.Boolean UnityEngine.Gradient::Equals(System.Object)
 extern void Gradient_Equals_m3CA73EEE2426924D75D835A69F00B9EB50D44294 (void);
-// 0x00000394 System.Boolean UnityEngine.Gradient::Equals(UnityEngine.Gradient)
+// 0x00000393 System.Boolean UnityEngine.Gradient::Equals(UnityEngine.Gradient)
 extern void Gradient_Equals_m77211B56445AB40DEF32AE890BD6B13E2410FB98 (void);
-// 0x00000395 System.Int32 UnityEngine.Gradient::GetHashCode()
+// 0x00000394 System.Int32 UnityEngine.Gradient::GetHashCode()
 extern void Gradient_GetHashCode_m031DD1B99829405A1654F69EC63CFF929139C94C (void);
-// 0x00000396 UnityEngine.Vector3 UnityEngine.Matrix4x4::GetLossyScale()
+// 0x00000395 UnityEngine.Vector3 UnityEngine.Matrix4x4::GetLossyScale()
 extern void Matrix4x4_GetLossyScale_m3C19D2C6746BB211C8CB02478A60EB2D71D10FC7 (void);
-// 0x00000397 UnityEngine.Vector3 UnityEngine.Matrix4x4::get_lossyScale()
+// 0x00000396 UnityEngine.Vector3 UnityEngine.Matrix4x4::get_lossyScale()
 extern void Matrix4x4_get_lossyScale_mFB3D4CF6408D710D607CA1D2AF94B2E4E0B57EB7 (void);
-// 0x00000398 UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::TRS(UnityEngine.Vector3,UnityEngine.Quaternion,UnityEngine.Vector3)
+// 0x00000397 UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::TRS(UnityEngine.Vector3,UnityEngine.Quaternion,UnityEngine.Vector3)
 extern void Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3 (void);
-// 0x00000399 System.Void UnityEngine.Matrix4x4::SetTRS(UnityEngine.Vector3,UnityEngine.Quaternion,UnityEngine.Vector3)
+// 0x00000398 System.Void UnityEngine.Matrix4x4::SetTRS(UnityEngine.Vector3,UnityEngine.Quaternion,UnityEngine.Vector3)
 extern void Matrix4x4_SetTRS_m8002A569FE81574DABE86044C8FF6F7C44DA21AA (void);
-// 0x0000039A System.Boolean UnityEngine.Matrix4x4::Inverse3DAffine(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4&)
+// 0x00000399 System.Boolean UnityEngine.Matrix4x4::Inverse3DAffine(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4&)
 extern void Matrix4x4_Inverse3DAffine_m7A7796EE699A2228A709611D11364541DE768AE6 (void);
-// 0x0000039B UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::Inverse(UnityEngine.Matrix4x4)
+// 0x0000039A UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::Inverse(UnityEngine.Matrix4x4)
 extern void Matrix4x4_Inverse_mFB2503F5D5FE76E7C56249700ED2E43DDA0F1939 (void);
-// 0x0000039C UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_inverse()
+// 0x0000039B UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_inverse()
 extern void Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD (void);
-// 0x0000039D System.Void UnityEngine.Matrix4x4::.ctor(UnityEngine.Vector4,UnityEngine.Vector4,UnityEngine.Vector4,UnityEngine.Vector4)
+// 0x0000039C System.Void UnityEngine.Matrix4x4::.ctor(UnityEngine.Vector4,UnityEngine.Vector4,UnityEngine.Vector4,UnityEngine.Vector4)
 extern void Matrix4x4__ctor_m6523044D700F15EC6BCD183633A329EE56AA8C99 (void);
-// 0x0000039E System.Int32 UnityEngine.Matrix4x4::GetHashCode()
+// 0x0000039D System.Int32 UnityEngine.Matrix4x4::GetHashCode()
 extern void Matrix4x4_GetHashCode_m313B1AF4FEA792BB7E4D1D239EBE3257F825914D (void);
-// 0x0000039F System.Boolean UnityEngine.Matrix4x4::Equals(System.Object)
+// 0x0000039E System.Boolean UnityEngine.Matrix4x4::Equals(System.Object)
 extern void Matrix4x4_Equals_m35CFC5F304BB40EFFE011B92AA87B77CD8FF8F74 (void);
-// 0x000003A0 System.Boolean UnityEngine.Matrix4x4::Equals(UnityEngine.Matrix4x4)
+// 0x0000039F System.Boolean UnityEngine.Matrix4x4::Equals(UnityEngine.Matrix4x4)
 extern void Matrix4x4_Equals_mDB0C4CCC58BE3E108F1A40BE8DBDCD62E284CC51 (void);
-// 0x000003A1 UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::op_Multiply(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)
+// 0x000003A0 UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::op_Multiply(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)
 extern void Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162 (void);
-// 0x000003A2 UnityEngine.Vector4 UnityEngine.Matrix4x4::GetColumn(System.Int32)
+// 0x000003A1 UnityEngine.Vector4 UnityEngine.Matrix4x4::GetColumn(System.Int32)
 extern void Matrix4x4_GetColumn_m5CE079D7A69DE70E3144BADD20A1651C73A8D118 (void);
-// 0x000003A3 UnityEngine.Vector4 UnityEngine.Matrix4x4::GetRow(System.Int32)
+// 0x000003A2 UnityEngine.Vector4 UnityEngine.Matrix4x4::GetRow(System.Int32)
 extern void Matrix4x4_GetRow_m59C6981300C6F6927BEA17C5D095B2AD29629E9F (void);
-// 0x000003A4 UnityEngine.Vector3 UnityEngine.Matrix4x4::MultiplyPoint(UnityEngine.Vector3)
+// 0x000003A3 UnityEngine.Vector3 UnityEngine.Matrix4x4::MultiplyPoint(UnityEngine.Vector3)
 extern void Matrix4x4_MultiplyPoint_m20E910B65693559BFDE99382472D8DD02C862E7E (void);
-// 0x000003A5 UnityEngine.Vector3 UnityEngine.Matrix4x4::MultiplyPoint3x4(UnityEngine.Vector3)
+// 0x000003A4 UnityEngine.Vector3 UnityEngine.Matrix4x4::MultiplyPoint3x4(UnityEngine.Vector3)
 extern void Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814 (void);
-// 0x000003A6 UnityEngine.Vector3 UnityEngine.Matrix4x4::MultiplyVector(UnityEngine.Vector3)
+// 0x000003A5 UnityEngine.Vector3 UnityEngine.Matrix4x4::MultiplyVector(UnityEngine.Vector3)
 extern void Matrix4x4_MultiplyVector_mFD12F86A473E90BBB0002149ABA3917B2A518937 (void);
-// 0x000003A7 UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()
+// 0x000003A6 UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()
 extern void Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56 (void);
-// 0x000003A8 System.String UnityEngine.Matrix4x4::ToString()
+// 0x000003A7 System.String UnityEngine.Matrix4x4::ToString()
 extern void Matrix4x4_ToString_mB310BE20B7CDE8AEA91D84FCA4E75BCACF7DFC86 (void);
-// 0x000003A9 System.String UnityEngine.Matrix4x4::ToString(System.String,System.IFormatProvider)
+// 0x000003A8 System.String UnityEngine.Matrix4x4::ToString(System.String,System.IFormatProvider)
 extern void Matrix4x4_ToString_mB8E1EFF14A37605ABA321708CC36021FFBCF84CF (void);
-// 0x000003AA System.Void UnityEngine.Matrix4x4::.cctor()
+// 0x000003A9 System.Void UnityEngine.Matrix4x4::.cctor()
 extern void Matrix4x4__cctor_mD8409F5527865C5B73AC1195893BD110330FDB92 (void);
-// 0x000003AB System.Void UnityEngine.Matrix4x4::GetLossyScale_Injected(UnityEngine.Matrix4x4&,UnityEngine.Vector3&)
+// 0x000003AA System.Void UnityEngine.Matrix4x4::GetLossyScale_Injected(UnityEngine.Matrix4x4&,UnityEngine.Vector3&)
 extern void Matrix4x4_GetLossyScale_Injected_mABC36BB3229BE212643B44F6B090C86CBF65D607 (void);
-// 0x000003AC System.Void UnityEngine.Matrix4x4::TRS_Injected(UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.Vector3&,UnityEngine.Matrix4x4&)
+// 0x000003AB System.Void UnityEngine.Matrix4x4::TRS_Injected(UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.Vector3&,UnityEngine.Matrix4x4&)
 extern void Matrix4x4_TRS_Injected_m5EF976A6FBB27DD3E44C0B51575EBEEF802EB6F1 (void);
-// 0x000003AD System.Boolean UnityEngine.Matrix4x4::Inverse3DAffine_Injected(UnityEngine.Matrix4x4&,UnityEngine.Matrix4x4&)
+// 0x000003AC System.Boolean UnityEngine.Matrix4x4::Inverse3DAffine_Injected(UnityEngine.Matrix4x4&,UnityEngine.Matrix4x4&)
 extern void Matrix4x4_Inverse3DAffine_Injected_mA108B0432274BE970746A528E27849AA6BD3EF05 (void);
-// 0x000003AE System.Void UnityEngine.Matrix4x4::Inverse_Injected(UnityEngine.Matrix4x4&,UnityEngine.Matrix4x4&)
+// 0x000003AD System.Void UnityEngine.Matrix4x4::Inverse_Injected(UnityEngine.Matrix4x4&,UnityEngine.Matrix4x4&)
 extern void Matrix4x4_Inverse_Injected_m666E1049EA37568CCC0C3636194F8A815E30DF66 (void);
-// 0x000003AF UnityEngine.Vector3 UnityEngine.Vector3::Lerp(UnityEngine.Vector3,UnityEngine.Vector3,System.Single)
+// 0x000003AE UnityEngine.Vector3 UnityEngine.Vector3::Lerp(UnityEngine.Vector3,UnityEngine.Vector3,System.Single)
 extern void Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8 (void);
-// 0x000003B0 UnityEngine.Vector3 UnityEngine.Vector3::LerpUnclamped(UnityEngine.Vector3,UnityEngine.Vector3,System.Single)
+// 0x000003AF UnityEngine.Vector3 UnityEngine.Vector3::LerpUnclamped(UnityEngine.Vector3,UnityEngine.Vector3,System.Single)
 extern void Vector3_LerpUnclamped_m4109A459C1DB823310A10B8B1E80CB6877418347 (void);
-// 0x000003B1 UnityEngine.Vector3 UnityEngine.Vector3::SmoothDamp(UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3&,System.Single)
+// 0x000003B0 UnityEngine.Vector3 UnityEngine.Vector3::SmoothDamp(UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3&,System.Single)
 extern void Vector3_SmoothDamp_mF673AC30464B7DF671A0556140EB6E9DD75827ED (void);
-// 0x000003B2 UnityEngine.Vector3 UnityEngine.Vector3::SmoothDamp(UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3&,System.Single,System.Single,System.Single)
+// 0x000003B1 UnityEngine.Vector3 UnityEngine.Vector3::SmoothDamp(UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3&,System.Single,System.Single,System.Single)
 extern void Vector3_SmoothDamp_mAF61EA22D4906BF87DD00A91FB4F6AC0C54C495A (void);
-// 0x000003B3 System.Single UnityEngine.Vector3::get_Item(System.Int32)
+// 0x000003B2 System.Single UnityEngine.Vector3::get_Item(System.Int32)
 extern void Vector3_get_Item_m163510BFC2F7BFAD1B601DC9F3606B799CF199F2 (void);
-// 0x000003B4 System.Void UnityEngine.Vector3::set_Item(System.Int32,System.Single)
+// 0x000003B3 System.Void UnityEngine.Vector3::set_Item(System.Int32,System.Single)
 extern void Vector3_set_Item_m79136861DEC5862CE7EC20AB3B0EF10A3957CEC3 (void);
-// 0x000003B5 System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)
+// 0x000003B4 System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)
 extern void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0 (void);
-// 0x000003B6 System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single)
+// 0x000003B5 System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single)
 extern void Vector3__ctor_m5F87930F9B0828E5652E2D9D01ED907C01122C86 (void);
-// 0x000003B7 UnityEngine.Vector3 UnityEngine.Vector3::Cross(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003B6 UnityEngine.Vector3 UnityEngine.Vector3::Cross(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_Cross_mF93A280558BCE756D13B6CC5DCD7DE8A43148987 (void);
-// 0x000003B8 System.Int32 UnityEngine.Vector3::GetHashCode()
+// 0x000003B7 System.Int32 UnityEngine.Vector3::GetHashCode()
 extern void Vector3_GetHashCode_mB08429DC931A85BD29CE11B9ABC77DE7E0E46327 (void);
-// 0x000003B9 System.Boolean UnityEngine.Vector3::Equals(System.Object)
+// 0x000003B8 System.Boolean UnityEngine.Vector3::Equals(System.Object)
 extern void Vector3_Equals_mB4BE43D5986864F5C22B919F2957E0309F10E3B4 (void);
-// 0x000003BA System.Boolean UnityEngine.Vector3::Equals(UnityEngine.Vector3)
+// 0x000003B9 System.Boolean UnityEngine.Vector3::Equals(UnityEngine.Vector3)
 extern void Vector3_Equals_mEDEAF86793D229455BBF9BA5B30DDF438D6CABC1 (void);
-// 0x000003BB UnityEngine.Vector3 UnityEngine.Vector3::Normalize(UnityEngine.Vector3)
+// 0x000003BA UnityEngine.Vector3 UnityEngine.Vector3::Normalize(UnityEngine.Vector3)
 extern void Vector3_Normalize_mEF8349CC39674236CFC694189AFD36E31F89AC8F (void);
-// 0x000003BC UnityEngine.Vector3 UnityEngine.Vector3::get_normalized()
+// 0x000003BB UnityEngine.Vector3 UnityEngine.Vector3::get_normalized()
 extern void Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07 (void);
-// 0x000003BD System.Single UnityEngine.Vector3::Dot(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003BC System.Single UnityEngine.Vector3::Dot(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52 (void);
-// 0x000003BE System.Single UnityEngine.Vector3::Distance(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003BD System.Single UnityEngine.Vector3::Distance(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9 (void);
-// 0x000003BF System.Single UnityEngine.Vector3::Magnitude(UnityEngine.Vector3)
+// 0x000003BE System.Single UnityEngine.Vector3::Magnitude(UnityEngine.Vector3)
 extern void Vector3_Magnitude_m21652D951393A3D7CE92CE40049A0E7F76544D1B (void);
-// 0x000003C0 System.Single UnityEngine.Vector3::get_magnitude()
+// 0x000003BF System.Single UnityEngine.Vector3::get_magnitude()
 extern void Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D (void);
-// 0x000003C1 System.Single UnityEngine.Vector3::get_sqrMagnitude()
+// 0x000003C0 System.Single UnityEngine.Vector3::get_sqrMagnitude()
 extern void Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8 (void);
-// 0x000003C2 UnityEngine.Vector3 UnityEngine.Vector3::Min(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003C1 UnityEngine.Vector3 UnityEngine.Vector3::Min(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_Min_m1CAC3499F14EA87366C0C3C1F501B4FB2863CDB4 (void);
-// 0x000003C3 UnityEngine.Vector3 UnityEngine.Vector3::Max(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003C2 UnityEngine.Vector3 UnityEngine.Vector3::Max(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_Max_m9B6D8FEE7F4CE32C0AAB682606FFBA59E1F37C74 (void);
-// 0x000003C4 UnityEngine.Vector3 UnityEngine.Vector3::get_zero()
+// 0x000003C3 UnityEngine.Vector3 UnityEngine.Vector3::get_zero()
 extern void Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39 (void);
-// 0x000003C5 UnityEngine.Vector3 UnityEngine.Vector3::get_one()
+// 0x000003C4 UnityEngine.Vector3 UnityEngine.Vector3::get_one()
 extern void Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02 (void);
-// 0x000003C6 UnityEngine.Vector3 UnityEngine.Vector3::get_forward()
+// 0x000003C5 UnityEngine.Vector3 UnityEngine.Vector3::get_forward()
 extern void Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A (void);
-// 0x000003C7 UnityEngine.Vector3 UnityEngine.Vector3::get_back()
+// 0x000003C6 UnityEngine.Vector3 UnityEngine.Vector3::get_back()
 extern void Vector3_get_back_mCA5A84170E8DE5CE38C0551B4CCAD647BF215E57 (void);
-// 0x000003C8 UnityEngine.Vector3 UnityEngine.Vector3::get_up()
+// 0x000003C7 UnityEngine.Vector3 UnityEngine.Vector3::get_up()
 extern void Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA (void);
-// 0x000003C9 UnityEngine.Vector3 UnityEngine.Vector3::get_down()
+// 0x000003C8 UnityEngine.Vector3 UnityEngine.Vector3::get_down()
 extern void Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599 (void);
-// 0x000003CA UnityEngine.Vector3 UnityEngine.Vector3::get_left()
+// 0x000003C9 UnityEngine.Vector3 UnityEngine.Vector3::get_left()
 extern void Vector3_get_left_m8C1116485A9E689760AEE1142F5977852278B7E1 (void);
-// 0x000003CB UnityEngine.Vector3 UnityEngine.Vector3::get_right()
+// 0x000003CA UnityEngine.Vector3 UnityEngine.Vector3::get_right()
 extern void Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0 (void);
-// 0x000003CC UnityEngine.Vector3 UnityEngine.Vector3::op_Addition(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003CB UnityEngine.Vector3 UnityEngine.Vector3::op_Addition(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067 (void);
-// 0x000003CD UnityEngine.Vector3 UnityEngine.Vector3::op_Subtraction(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003CC UnityEngine.Vector3 UnityEngine.Vector3::op_Subtraction(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828 (void);
-// 0x000003CE UnityEngine.Vector3 UnityEngine.Vector3::op_UnaryNegation(UnityEngine.Vector3)
+// 0x000003CD UnityEngine.Vector3 UnityEngine.Vector3::op_UnaryNegation(UnityEngine.Vector3)
 extern void Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915 (void);
-// 0x000003CF UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(UnityEngine.Vector3,System.Single)
+// 0x000003CE UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(UnityEngine.Vector3,System.Single)
 extern void Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353 (void);
-// 0x000003D0 UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(System.Single,UnityEngine.Vector3)
+// 0x000003CF UnityEngine.Vector3 UnityEngine.Vector3::op_Multiply(System.Single,UnityEngine.Vector3)
 extern void Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41 (void);
-// 0x000003D1 UnityEngine.Vector3 UnityEngine.Vector3::op_Division(UnityEngine.Vector3,System.Single)
+// 0x000003D0 UnityEngine.Vector3 UnityEngine.Vector3::op_Division(UnityEngine.Vector3,System.Single)
 extern void Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB (void);
-// 0x000003D2 System.Boolean UnityEngine.Vector3::op_Equality(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003D1 System.Boolean UnityEngine.Vector3::op_Equality(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479 (void);
-// 0x000003D3 System.Boolean UnityEngine.Vector3::op_Inequality(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003D2 System.Boolean UnityEngine.Vector3::op_Inequality(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF (void);
-// 0x000003D4 System.String UnityEngine.Vector3::ToString()
+// 0x000003D3 System.String UnityEngine.Vector3::ToString()
 extern void Vector3_ToString_m6C24B9F0382D25D75B05C606E127CD14660574EE (void);
-// 0x000003D5 System.String UnityEngine.Vector3::ToString(System.String,System.IFormatProvider)
+// 0x000003D4 System.String UnityEngine.Vector3::ToString(System.String,System.IFormatProvider)
 extern void Vector3_ToString_mA8DA39B6324392BB93203A4D4CB85AF87231CB62 (void);
-// 0x000003D6 System.Void UnityEngine.Vector3::.cctor()
+// 0x000003D5 System.Void UnityEngine.Vector3::.cctor()
 extern void Vector3__cctor_mBE529AB9D272468D923A964C5F2CE611422EADA8 (void);
-// 0x000003D7 UnityEngine.Quaternion UnityEngine.Quaternion::Inverse(UnityEngine.Quaternion)
+// 0x000003D6 UnityEngine.Quaternion UnityEngine.Quaternion::Inverse(UnityEngine.Quaternion)
 extern void Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512 (void);
-// 0x000003D8 UnityEngine.Quaternion UnityEngine.Quaternion::Lerp(UnityEngine.Quaternion,UnityEngine.Quaternion,System.Single)
+// 0x000003D7 UnityEngine.Quaternion UnityEngine.Quaternion::Lerp(UnityEngine.Quaternion,UnityEngine.Quaternion,System.Single)
 extern void Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D (void);
-// 0x000003D9 UnityEngine.Quaternion UnityEngine.Quaternion::Internal_FromEulerRad(UnityEngine.Vector3)
+// 0x000003D8 UnityEngine.Quaternion UnityEngine.Quaternion::Internal_FromEulerRad(UnityEngine.Vector3)
 extern void Quaternion_Internal_FromEulerRad_m66D4475341F53949471E6870FB5C5E4A5E9BA93E (void);
-// 0x000003DA UnityEngine.Vector3 UnityEngine.Quaternion::Internal_ToEulerRad(UnityEngine.Quaternion)
+// 0x000003D9 UnityEngine.Vector3 UnityEngine.Quaternion::Internal_ToEulerRad(UnityEngine.Quaternion)
 extern void Quaternion_Internal_ToEulerRad_m5BD0EEC543120C320DC77FCCDFD2CE2E6BD3F1A8 (void);
-// 0x000003DB UnityEngine.Quaternion UnityEngine.Quaternion::AngleAxis(System.Single,UnityEngine.Vector3)
+// 0x000003DA UnityEngine.Quaternion UnityEngine.Quaternion::AngleAxis(System.Single,UnityEngine.Vector3)
 extern void Quaternion_AngleAxis_mF37022977B297E63AA70D69EA1C4C922FF22CC80 (void);
-// 0x000003DC UnityEngine.Quaternion UnityEngine.Quaternion::LookRotation(UnityEngine.Vector3,UnityEngine.Vector3)
+// 0x000003DB UnityEngine.Quaternion UnityEngine.Quaternion::LookRotation(UnityEngine.Vector3,UnityEngine.Vector3)
 extern void Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307 (void);
-// 0x000003DD UnityEngine.Quaternion UnityEngine.Quaternion::LookRotation(UnityEngine.Vector3)
+// 0x000003DC UnityEngine.Quaternion UnityEngine.Quaternion::LookRotation(UnityEngine.Vector3)
 extern void Quaternion_LookRotation_mDB2CCA75B8E1AB98104F2A6E1A1EA57D0D1298D7 (void);
-// 0x000003DE System.Void UnityEngine.Quaternion::.ctor(System.Single,System.Single,System.Single,System.Single)
+// 0x000003DD System.Void UnityEngine.Quaternion::.ctor(System.Single,System.Single,System.Single,System.Single)
 extern void Quaternion__ctor_m868FD60AA65DD5A8AC0C5DEB0608381A8D85FCD8 (void);
-// 0x000003DF UnityEngine.Quaternion UnityEngine.Quaternion::get_identity()
+// 0x000003DE UnityEngine.Quaternion UnityEngine.Quaternion::get_identity()
 extern void Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5 (void);
-// 0x000003E0 UnityEngine.Quaternion UnityEngine.Quaternion::op_Multiply(UnityEngine.Quaternion,UnityEngine.Quaternion)
+// 0x000003DF UnityEngine.Quaternion UnityEngine.Quaternion::op_Multiply(UnityEngine.Quaternion,UnityEngine.Quaternion)
 extern void Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012 (void);
-// 0x000003E1 UnityEngine.Vector3 UnityEngine.Quaternion::op_Multiply(UnityEngine.Quaternion,UnityEngine.Vector3)
+// 0x000003E0 UnityEngine.Vector3 UnityEngine.Quaternion::op_Multiply(UnityEngine.Quaternion,UnityEngine.Vector3)
 extern void Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C (void);
-// 0x000003E2 System.Boolean UnityEngine.Quaternion::IsEqualUsingDot(System.Single)
+// 0x000003E1 System.Boolean UnityEngine.Quaternion::IsEqualUsingDot(System.Single)
 extern void Quaternion_IsEqualUsingDot_m9C672201C918C2D1E739F559DBE4406F95997CBD (void);
-// 0x000003E3 System.Boolean UnityEngine.Quaternion::op_Equality(UnityEngine.Quaternion,UnityEngine.Quaternion)
+// 0x000003E2 System.Boolean UnityEngine.Quaternion::op_Equality(UnityEngine.Quaternion,UnityEngine.Quaternion)
 extern void Quaternion_op_Equality_mE6F6B56FCED8478552BE02BBAF18C70B969217F9 (void);
-// 0x000003E4 System.Boolean UnityEngine.Quaternion::op_Inequality(UnityEngine.Quaternion,UnityEngine.Quaternion)
+// 0x000003E3 System.Boolean UnityEngine.Quaternion::op_Inequality(UnityEngine.Quaternion,UnityEngine.Quaternion)
 extern void Quaternion_op_Inequality_m4EC1EF263D0E42432A301F85CB52028D2973F5DA (void);
-// 0x000003E5 System.Single UnityEngine.Quaternion::Dot(UnityEngine.Quaternion,UnityEngine.Quaternion)
+// 0x000003E4 System.Single UnityEngine.Quaternion::Dot(UnityEngine.Quaternion,UnityEngine.Quaternion)
 extern void Quaternion_Dot_mF9D3BE33940A47979DADA7E81650AEB356D5D12B (void);
-// 0x000003E6 UnityEngine.Vector3 UnityEngine.Quaternion::Internal_MakePositive(UnityEngine.Vector3)
+// 0x000003E5 UnityEngine.Vector3 UnityEngine.Quaternion::Internal_MakePositive(UnityEngine.Vector3)
 extern void Quaternion_Internal_MakePositive_m73E2D01920CB0DFE661A55022C129E8617F0C9A8 (void);
-// 0x000003E7 UnityEngine.Vector3 UnityEngine.Quaternion::get_eulerAngles()
+// 0x000003E6 UnityEngine.Vector3 UnityEngine.Quaternion::get_eulerAngles()
 extern void Quaternion_get_eulerAngles_m2DB5158B5C3A71FD60FC8A6EE43D3AAA1CFED122 (void);
-// 0x000003E8 UnityEngine.Quaternion UnityEngine.Quaternion::Euler(System.Single,System.Single,System.Single)
+// 0x000003E7 UnityEngine.Quaternion UnityEngine.Quaternion::Euler(System.Single,System.Single,System.Single)
 extern void Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90 (void);
-// 0x000003E9 UnityEngine.Quaternion UnityEngine.Quaternion::Euler(UnityEngine.Vector3)
+// 0x000003E8 UnityEngine.Quaternion UnityEngine.Quaternion::Euler(UnityEngine.Vector3)
 extern void Quaternion_Euler_m5BCCC19216CFAD2426F15BC51A30421880D27B73 (void);
-// 0x000003EA System.Int32 UnityEngine.Quaternion::GetHashCode()
+// 0x000003E9 System.Int32 UnityEngine.Quaternion::GetHashCode()
 extern void Quaternion_GetHashCode_m5F55C34C98E437376595E722BE4EB8A70434F049 (void);
-// 0x000003EB System.Boolean UnityEngine.Quaternion::Equals(System.Object)
+// 0x000003EA System.Boolean UnityEngine.Quaternion::Equals(System.Object)
 extern void Quaternion_Equals_mCF93B00BA4FCDDE6100918451343DB9A0583A0A0 (void);
-// 0x000003EC System.Boolean UnityEngine.Quaternion::Equals(UnityEngine.Quaternion)
+// 0x000003EB System.Boolean UnityEngine.Quaternion::Equals(UnityEngine.Quaternion)
 extern void Quaternion_Equals_m25B95D8412B79CC7F8B34062BFAE662BD99578BE (void);
-// 0x000003ED System.String UnityEngine.Quaternion::ToString()
+// 0x000003EC System.String UnityEngine.Quaternion::ToString()
 extern void Quaternion_ToString_mC5BD5DEF60FCA4A38924462A5C4440ECFCF934C4 (void);
-// 0x000003EE System.String UnityEngine.Quaternion::ToString(System.String,System.IFormatProvider)
+// 0x000003ED System.String UnityEngine.Quaternion::ToString(System.String,System.IFormatProvider)
 extern void Quaternion_ToString_m9B592D577B3FDB892CA53ABF3457BC2EDE45DF8C (void);
-// 0x000003EF System.Void UnityEngine.Quaternion::.cctor()
+// 0x000003EE System.Void UnityEngine.Quaternion::.cctor()
 extern void Quaternion__cctor_m0C8018E54211DA5CFB4CF107C12EE466951F6575 (void);
-// 0x000003F0 System.Void UnityEngine.Quaternion::Inverse_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&)
+// 0x000003EF System.Void UnityEngine.Quaternion::Inverse_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&)
 extern void Quaternion_Inverse_Injected_m9BFD9E0A669FDB8227D7736F1B6E5795A97E4563 (void);
-// 0x000003F1 System.Void UnityEngine.Quaternion::Lerp_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&,System.Single,UnityEngine.Quaternion&)
+// 0x000003F0 System.Void UnityEngine.Quaternion::Lerp_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&,System.Single,UnityEngine.Quaternion&)
 extern void Quaternion_Lerp_Injected_m44A35E8B6ABF5D4615FF63C3FE9A6C08BA803267 (void);
-// 0x000003F2 System.Void UnityEngine.Quaternion::Internal_FromEulerRad_Injected(UnityEngine.Vector3&,UnityEngine.Quaternion&)
+// 0x000003F1 System.Void UnityEngine.Quaternion::Internal_FromEulerRad_Injected(UnityEngine.Vector3&,UnityEngine.Quaternion&)
 extern void Quaternion_Internal_FromEulerRad_Injected_m2C2420C918664E16478C6055D5ED421B15D812B8 (void);
-// 0x000003F3 System.Void UnityEngine.Quaternion::Internal_ToEulerRad_Injected(UnityEngine.Quaternion&,UnityEngine.Vector3&)
+// 0x000003F2 System.Void UnityEngine.Quaternion::Internal_ToEulerRad_Injected(UnityEngine.Quaternion&,UnityEngine.Vector3&)
 extern void Quaternion_Internal_ToEulerRad_Injected_m4A8CC0E644B64AF18702ED1BD03E3E487F2B7C40 (void);
-// 0x000003F4 System.Void UnityEngine.Quaternion::AngleAxis_Injected(System.Single,UnityEngine.Vector3&,UnityEngine.Quaternion&)
+// 0x000003F3 System.Void UnityEngine.Quaternion::AngleAxis_Injected(System.Single,UnityEngine.Vector3&,UnityEngine.Quaternion&)
 extern void Quaternion_AngleAxis_Injected_mA80506B6DBE241FF55113EA65838923C64BDFAC5 (void);
-// 0x000003F5 System.Void UnityEngine.Quaternion::LookRotation_Injected(UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Quaternion&)
+// 0x000003F4 System.Void UnityEngine.Quaternion::LookRotation_Injected(UnityEngine.Vector3&,UnityEngine.Vector3&,UnityEngine.Quaternion&)
 extern void Quaternion_LookRotation_Injected_mAAD0165DC4A6BD3B0903F1F0F13351F39680F4E2 (void);
-// 0x000003F6 System.Boolean UnityEngine.Mathf::IsPowerOfTwo(System.Int32)
+// 0x000003F5 System.Boolean UnityEngine.Mathf::IsPowerOfTwo(System.Int32)
 extern void Mathf_IsPowerOfTwo_m58172AEBE272F53FD34CC10641057847181E960A (void);
-// 0x000003F7 System.Int32 UnityEngine.Mathf::NextPowerOfTwo(System.Int32)
+// 0x000003F6 System.Int32 UnityEngine.Mathf::NextPowerOfTwo(System.Int32)
 extern void Mathf_NextPowerOfTwo_mA1CE7F3EEF9B0B07AB2D586C030ED236D578F485 (void);
-// 0x000003F8 System.Single UnityEngine.Mathf::GammaToLinearSpace(System.Single)
+// 0x000003F7 System.Single UnityEngine.Mathf::GammaToLinearSpace(System.Single)
 extern void Mathf_GammaToLinearSpace_mEF9E26BAD322E55448B286ABDCDF4A2CC236547F (void);
-// 0x000003F9 UnityEngine.Color UnityEngine.Mathf::CorrelatedColorTemperatureToRGB(System.Single)
+// 0x000003F8 UnityEngine.Color UnityEngine.Mathf::CorrelatedColorTemperatureToRGB(System.Single)
 extern void Mathf_CorrelatedColorTemperatureToRGB_m595A3D1E887CD42FE21CD2893D8E377B3F44153C (void);
-// 0x000003FA System.Single UnityEngine.Mathf::Sin(System.Single)
+// 0x000003F9 System.Single UnityEngine.Mathf::Sin(System.Single)
 extern void Mathf_Sin_m8498BAF996D13BEEE734F6D1B1BE4D7853BBF2C0 (void);
-// 0x000003FB System.Single UnityEngine.Mathf::Cos(System.Single)
+// 0x000003FA System.Single UnityEngine.Mathf::Cos(System.Single)
 extern void Mathf_Cos_mB9E0E085EE4433B820DC752E68B395A7C59014AA (void);
-// 0x000003FC System.Single UnityEngine.Mathf::Tan(System.Single)
+// 0x000003FB System.Single UnityEngine.Mathf::Tan(System.Single)
 extern void Mathf_Tan_m02B11ED38704291D448322E57D396F9FAB4EE5B7 (void);
-// 0x000003FD System.Single UnityEngine.Mathf::Asin(System.Single)
+// 0x000003FC System.Single UnityEngine.Mathf::Asin(System.Single)
 extern void Mathf_Asin_m42E3ACFD7F17FDD8277200B0291EC81CD8C0EB86 (void);
-// 0x000003FE System.Single UnityEngine.Mathf::Acos(System.Single)
+// 0x000003FD System.Single UnityEngine.Mathf::Acos(System.Single)
 extern void Mathf_Acos_m18B78367C77DC32AA04D2623FB860CF7DF587093 (void);
-// 0x000003FF System.Single UnityEngine.Mathf::Atan(System.Single)
+// 0x000003FE System.Single UnityEngine.Mathf::Atan(System.Single)
 extern void Mathf_Atan_m92C7BFD0B9C392FA72C8940EC4EA3F927907ABF5 (void);
-// 0x00000400 System.Single UnityEngine.Mathf::Atan2(System.Single,System.Single)
+// 0x000003FF System.Single UnityEngine.Mathf::Atan2(System.Single,System.Single)
 extern void Mathf_Atan2_m329EF9B5D191198E9FC08769FB0E1D27632192E3 (void);
-// 0x00000401 System.Single UnityEngine.Mathf::Sqrt(System.Single)
+// 0x00000400 System.Single UnityEngine.Mathf::Sqrt(System.Single)
 extern void Mathf_Sqrt_m42E8E54D522D4FA070A76AD1ED62BFFEEEB3317A (void);
-// 0x00000402 System.Single UnityEngine.Mathf::Abs(System.Single)
+// 0x00000401 System.Single UnityEngine.Mathf::Abs(System.Single)
 extern void Mathf_Abs_m4778EE107161FAC49E51E7BEF3F4A4FB2F02A715 (void);
-// 0x00000403 System.Int32 UnityEngine.Mathf::Abs(System.Int32)
+// 0x00000402 System.Int32 UnityEngine.Mathf::Abs(System.Int32)
 extern void Mathf_Abs_mD945EDDEA0D62D21BFDBAB7B1C0F18DFF1CEC905 (void);
-// 0x00000404 System.Single UnityEngine.Mathf::Min(System.Single,System.Single)
+// 0x00000403 System.Single UnityEngine.Mathf::Min(System.Single,System.Single)
 extern void Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4 (void);
-// 0x00000405 System.Int32 UnityEngine.Mathf::Min(System.Int32,System.Int32)
+// 0x00000404 System.Int32 UnityEngine.Mathf::Min(System.Int32,System.Int32)
 extern void Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB (void);
-// 0x00000406 System.Single UnityEngine.Mathf::Max(System.Single,System.Single)
+// 0x00000405 System.Single UnityEngine.Mathf::Max(System.Single,System.Single)
 extern void Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051 (void);
-// 0x00000407 System.Int32 UnityEngine.Mathf::Max(System.Int32,System.Int32)
+// 0x00000406 System.Int32 UnityEngine.Mathf::Max(System.Int32,System.Int32)
 extern void Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8 (void);
-// 0x00000408 System.Single UnityEngine.Mathf::Pow(System.Single,System.Single)
+// 0x00000407 System.Single UnityEngine.Mathf::Pow(System.Single,System.Single)
 extern void Mathf_Pow_m54654EC32D45E0679E06F367125EE3EE3BD086F1 (void);
-// 0x00000409 System.Single UnityEngine.Mathf::Log(System.Single,System.Single)
+// 0x00000408 System.Single UnityEngine.Mathf::Log(System.Single,System.Single)
 extern void Mathf_Log_m116F062EEBF1C53EC8D18C9B1748E999EF9424EF (void);
-// 0x0000040A System.Single UnityEngine.Mathf::Log10(System.Single)
+// 0x00000409 System.Single UnityEngine.Mathf::Log10(System.Single)
 extern void Mathf_Log10_m807D2F7C24B7A9BBB8C4E5633F1E8FDACFB267C2 (void);
-// 0x0000040B System.Single UnityEngine.Mathf::Ceil(System.Single)
+// 0x0000040A System.Single UnityEngine.Mathf::Ceil(System.Single)
 extern void Mathf_Ceil_mDEE98B3A54FB2F82B3783DB30ECB31E2015C57D9 (void);
-// 0x0000040C System.Single UnityEngine.Mathf::Floor(System.Single)
+// 0x0000040B System.Single UnityEngine.Mathf::Floor(System.Single)
 extern void Mathf_Floor_mF5A5487B496B3DE8196ADABC733E45A895F422AA (void);
-// 0x0000040D System.Single UnityEngine.Mathf::Round(System.Single)
+// 0x0000040C System.Single UnityEngine.Mathf::Round(System.Single)
 extern void Mathf_Round_m5C834461627B464609DF863457BB4ED2CD5FEA9E (void);
-// 0x0000040E System.Int32 UnityEngine.Mathf::CeilToInt(System.Single)
+// 0x0000040D System.Int32 UnityEngine.Mathf::CeilToInt(System.Single)
 extern void Mathf_CeilToInt_mF2BF9F4261B3431DC20E10A46CFEEED103C48963 (void);
-// 0x0000040F System.Int32 UnityEngine.Mathf::FloorToInt(System.Single)
+// 0x0000040E System.Int32 UnityEngine.Mathf::FloorToInt(System.Single)
 extern void Mathf_FloorToInt_m2A39AE881CAEE6B6A4B3BFEF9CA1ED40625F5AB7 (void);
-// 0x00000410 System.Int32 UnityEngine.Mathf::RoundToInt(System.Single)
+// 0x0000040F System.Int32 UnityEngine.Mathf::RoundToInt(System.Single)
 extern void Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B (void);
-// 0x00000411 System.Single UnityEngine.Mathf::Sign(System.Single)
+// 0x00000410 System.Single UnityEngine.Mathf::Sign(System.Single)
 extern void Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A (void);
-// 0x00000412 System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)
+// 0x00000411 System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)
 extern void Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF (void);
-// 0x00000413 System.Int32 UnityEngine.Mathf::Clamp(System.Int32,System.Int32,System.Int32)
+// 0x00000412 System.Int32 UnityEngine.Mathf::Clamp(System.Int32,System.Int32,System.Int32)
 extern void Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B (void);
-// 0x00000414 System.Single UnityEngine.Mathf::Clamp01(System.Single)
+// 0x00000413 System.Single UnityEngine.Mathf::Clamp01(System.Single)
 extern void Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14 (void);
-// 0x00000415 System.Single UnityEngine.Mathf::Lerp(System.Single,System.Single,System.Single)
+// 0x00000414 System.Single UnityEngine.Mathf::Lerp(System.Single,System.Single,System.Single)
 extern void Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5 (void);
-// 0x00000416 System.Single UnityEngine.Mathf::LerpUnclamped(System.Single,System.Single,System.Single)
+// 0x00000415 System.Single UnityEngine.Mathf::LerpUnclamped(System.Single,System.Single,System.Single)
 extern void Mathf_LerpUnclamped_mF35042F9D25A221BDD4B3FD6251224610AFC1F35 (void);
-// 0x00000417 System.Single UnityEngine.Mathf::SmoothStep(System.Single,System.Single,System.Single)
+// 0x00000416 System.Single UnityEngine.Mathf::SmoothStep(System.Single,System.Single,System.Single)
 extern void Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524 (void);
-// 0x00000418 System.Boolean UnityEngine.Mathf::Approximately(System.Single,System.Single)
+// 0x00000417 System.Boolean UnityEngine.Mathf::Approximately(System.Single,System.Single)
 extern void Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B (void);
-// 0x00000419 System.Single UnityEngine.Mathf::SmoothDamp(System.Single,System.Single,System.Single&,System.Single,System.Single,System.Single)
+// 0x00000418 System.Single UnityEngine.Mathf::SmoothDamp(System.Single,System.Single,System.Single&,System.Single,System.Single,System.Single)
 extern void Mathf_SmoothDamp_mBE7ABB6B59D198BE8ABE42942452CC7B813A5248 (void);
-// 0x0000041A System.Single UnityEngine.Mathf::Repeat(System.Single,System.Single)
+// 0x00000419 System.Single UnityEngine.Mathf::Repeat(System.Single,System.Single)
 extern void Mathf_Repeat_m6F1560A163481BB311D685294E1B463C3E4EB3BA (void);
-// 0x0000041B System.Single UnityEngine.Mathf::PingPong(System.Single,System.Single)
+// 0x0000041A System.Single UnityEngine.Mathf::PingPong(System.Single,System.Single)
 extern void Mathf_PingPong_mB1D6A10F386CE1EEA99DB69486DDA6DA531D799D (void);
-// 0x0000041C System.Single UnityEngine.Mathf::InverseLerp(System.Single,System.Single,System.Single)
+// 0x0000041B System.Single UnityEngine.Mathf::InverseLerp(System.Single,System.Single,System.Single)
 extern void Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D (void);
-// 0x0000041D System.Void UnityEngine.Mathf::.cctor()
+// 0x0000041C System.Void UnityEngine.Mathf::.cctor()
 extern void Mathf__cctor_m096B4CC2F751E87D1018F79D32E28182BDC5E652 (void);
-// 0x0000041E System.Void UnityEngine.Mathf::CorrelatedColorTemperatureToRGB_Injected(System.Single,UnityEngine.Color&)
+// 0x0000041D System.Void UnityEngine.Mathf::CorrelatedColorTemperatureToRGB_Injected(System.Single,UnityEngine.Color&)
 extern void Mathf_CorrelatedColorTemperatureToRGB_Injected_mE0B92B9F5833D54E73BCF44C715B98F4CAB74020 (void);
-// 0x0000041F System.Single UnityEngine.Vector2::get_Item(System.Int32)
+// 0x0000041E System.Single UnityEngine.Vector2::get_Item(System.Int32)
 extern void Vector2_get_Item_m18BC65BB0512B16A1F9C8BE4B83A3E7BBAD7064D (void);
-// 0x00000420 System.Void UnityEngine.Vector2::set_Item(System.Int32,System.Single)
+// 0x0000041F System.Void UnityEngine.Vector2::set_Item(System.Int32,System.Single)
 extern void Vector2_set_Item_mEF309880B9B3B370B542AABEB32256EEC589DD03 (void);
-// 0x00000421 System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)
+// 0x00000420 System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)
 extern void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548 (void);
-// 0x00000422 UnityEngine.Vector2 UnityEngine.Vector2::Lerp(UnityEngine.Vector2,UnityEngine.Vector2,System.Single)
+// 0x00000421 UnityEngine.Vector2 UnityEngine.Vector2::Lerp(UnityEngine.Vector2,UnityEngine.Vector2,System.Single)
 extern void Vector2_Lerp_m1A36103F7967F653A929556E26E6D052C298C00C (void);
-// 0x00000423 UnityEngine.Vector2 UnityEngine.Vector2::LerpUnclamped(UnityEngine.Vector2,UnityEngine.Vector2,System.Single)
+// 0x00000422 UnityEngine.Vector2 UnityEngine.Vector2::LerpUnclamped(UnityEngine.Vector2,UnityEngine.Vector2,System.Single)
 extern void Vector2_LerpUnclamped_mB0B50875D4509E21FF43F4D87610333D55E6A44F (void);
-// 0x00000424 UnityEngine.Vector2 UnityEngine.Vector2::Scale(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x00000423 UnityEngine.Vector2 UnityEngine.Vector2::Scale(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_Scale_m8D61A8D2272549F1EF41256F7E8A206C6500EA6C (void);
-// 0x00000425 System.Void UnityEngine.Vector2::Normalize()
+// 0x00000424 System.Void UnityEngine.Vector2::Normalize()
 extern void Vector2_Normalize_m56DABCAB5967DF37A6B96710477D3660D800C652 (void);
-// 0x00000426 UnityEngine.Vector2 UnityEngine.Vector2::get_normalized()
+// 0x00000425 UnityEngine.Vector2 UnityEngine.Vector2::get_normalized()
 extern void Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297 (void);
-// 0x00000427 System.String UnityEngine.Vector2::ToString()
+// 0x00000426 System.String UnityEngine.Vector2::ToString()
 extern void Vector2_ToString_mB47B29ECB21FA3A4ACEABEFA18077A5A6BBCCB27 (void);
-// 0x00000428 System.String UnityEngine.Vector2::ToString(System.String,System.IFormatProvider)
+// 0x00000427 System.String UnityEngine.Vector2::ToString(System.String,System.IFormatProvider)
 extern void Vector2_ToString_mC10F098442E56919947154402A77EDE28DC9B7BE (void);
-// 0x00000429 System.Int32 UnityEngine.Vector2::GetHashCode()
+// 0x00000428 System.Int32 UnityEngine.Vector2::GetHashCode()
 extern void Vector2_GetHashCode_mED8670C0E122B7ED0DAB4C3381ADFF04B75E0B03 (void);
-// 0x0000042A System.Boolean UnityEngine.Vector2::Equals(System.Object)
+// 0x00000429 System.Boolean UnityEngine.Vector2::Equals(System.Object)
 extern void Vector2_Equals_mA4E81D6FCE503DBD502BA499708344410F60DA4E (void);
-// 0x0000042B System.Boolean UnityEngine.Vector2::Equals(UnityEngine.Vector2)
+// 0x0000042A System.Boolean UnityEngine.Vector2::Equals(UnityEngine.Vector2)
 extern void Vector2_Equals_mDF84D5ED14E018609C6A9C9BAE016C1B33BCFF4C (void);
-// 0x0000042C UnityEngine.Vector2 UnityEngine.Vector2::Perpendicular(UnityEngine.Vector2)
+// 0x0000042B UnityEngine.Vector2 UnityEngine.Vector2::Perpendicular(UnityEngine.Vector2)
 extern void Vector2_Perpendicular_m5F6C34955CC79C7C680A0E2CBE87CB29571ED5F5 (void);
-// 0x0000042D System.Single UnityEngine.Vector2::Dot(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x0000042C System.Single UnityEngine.Vector2::Dot(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_Dot_mC1E68FDB4FB462A279A303C043B8FD0AC11C8458 (void);
-// 0x0000042E System.Single UnityEngine.Vector2::get_magnitude()
+// 0x0000042D System.Single UnityEngine.Vector2::get_magnitude()
 extern void Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE (void);
-// 0x0000042F System.Single UnityEngine.Vector2::get_sqrMagnitude()
+// 0x0000042E System.Single UnityEngine.Vector2::get_sqrMagnitude()
 extern void Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC (void);
-// 0x00000430 System.Single UnityEngine.Vector2::Angle(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x0000042F System.Single UnityEngine.Vector2::Angle(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_Angle_mD94AAEA690169FE5882D60F8489C8BF63300C221 (void);
-// 0x00000431 System.Single UnityEngine.Vector2::SignedAngle(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x00000430 System.Single UnityEngine.Vector2::SignedAngle(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_SignedAngle_mAE9940DA6BC6B2182BA95C299B2EC19967B7D438 (void);
-// 0x00000432 UnityEngine.Vector2 UnityEngine.Vector2::ClampMagnitude(UnityEngine.Vector2,System.Single)
+// 0x00000431 UnityEngine.Vector2 UnityEngine.Vector2::ClampMagnitude(UnityEngine.Vector2,System.Single)
 extern void Vector2_ClampMagnitude_m9BF093877BD11282C41088022FE4AE70A3A0ECA9 (void);
-// 0x00000433 UnityEngine.Vector2 UnityEngine.Vector2::Min(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x00000432 UnityEngine.Vector2 UnityEngine.Vector2::Min(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_Min_m2D222BC18ACD4F965981EC93451DDD1D7ADFDDA0 (void);
-// 0x00000434 UnityEngine.Vector2 UnityEngine.Vector2::Max(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x00000433 UnityEngine.Vector2 UnityEngine.Vector2::Max(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_Max_m1E906743ECA6478A2EDCCFECD9D509898F66152B (void);
-// 0x00000435 UnityEngine.Vector2 UnityEngine.Vector2::op_Addition(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x00000434 UnityEngine.Vector2 UnityEngine.Vector2::op_Addition(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE (void);
-// 0x00000436 UnityEngine.Vector2 UnityEngine.Vector2::op_Subtraction(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x00000435 UnityEngine.Vector2 UnityEngine.Vector2::op_Subtraction(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837 (void);
-// 0x00000437 UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x00000436 UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442 (void);
-// 0x00000438 UnityEngine.Vector2 UnityEngine.Vector2::op_Division(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x00000437 UnityEngine.Vector2 UnityEngine.Vector2::op_Division(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_op_Division_m707994C12D356E65E453CEE8F767E652B60911BF (void);
-// 0x00000439 UnityEngine.Vector2 UnityEngine.Vector2::op_UnaryNegation(UnityEngine.Vector2)
+// 0x00000438 UnityEngine.Vector2 UnityEngine.Vector2::op_UnaryNegation(UnityEngine.Vector2)
 extern void Vector2_op_UnaryNegation_mBA9FC53A2194EE3CC067A12D11879F695B34D6F9 (void);
-// 0x0000043A UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(UnityEngine.Vector2,System.Single)
+// 0x00000439 UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(UnityEngine.Vector2,System.Single)
 extern void Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE (void);
-// 0x0000043B UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(System.Single,UnityEngine.Vector2)
+// 0x0000043A UnityEngine.Vector2 UnityEngine.Vector2::op_Multiply(System.Single,UnityEngine.Vector2)
 extern void Vector2_op_Multiply_mC53581E703768BA2512A7C65283657C331994353 (void);
-// 0x0000043C UnityEngine.Vector2 UnityEngine.Vector2::op_Division(UnityEngine.Vector2,System.Single)
+// 0x0000043B UnityEngine.Vector2 UnityEngine.Vector2::op_Division(UnityEngine.Vector2,System.Single)
 extern void Vector2_op_Division_m57A2DCD71E0CE7420851D705D1951F9238902AAB (void);
-// 0x0000043D System.Boolean UnityEngine.Vector2::op_Equality(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x0000043C System.Boolean UnityEngine.Vector2::op_Equality(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_op_Equality_m6F2E069A50E787D131261E5CB25FC9E03F95B5E1 (void);
-// 0x0000043E System.Boolean UnityEngine.Vector2::op_Inequality(UnityEngine.Vector2,UnityEngine.Vector2)
+// 0x0000043D System.Boolean UnityEngine.Vector2::op_Inequality(UnityEngine.Vector2,UnityEngine.Vector2)
 extern void Vector2_op_Inequality_mBEA93B5A0E954FEFB863DC61CB209119980EC713 (void);
-// 0x0000043F UnityEngine.Vector2 UnityEngine.Vector2::op_Implicit(UnityEngine.Vector3)
+// 0x0000043E UnityEngine.Vector2 UnityEngine.Vector2::op_Implicit(UnityEngine.Vector3)
 extern void Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96 (void);
-// 0x00000440 UnityEngine.Vector3 UnityEngine.Vector2::op_Implicit(UnityEngine.Vector2)
+// 0x0000043F UnityEngine.Vector3 UnityEngine.Vector2::op_Implicit(UnityEngine.Vector2)
 extern void Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7 (void);
-// 0x00000441 UnityEngine.Vector2 UnityEngine.Vector2::get_zero()
+// 0x00000440 UnityEngine.Vector2 UnityEngine.Vector2::get_zero()
 extern void Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C (void);
-// 0x00000442 UnityEngine.Vector2 UnityEngine.Vector2::get_one()
+// 0x00000441 UnityEngine.Vector2 UnityEngine.Vector2::get_one()
 extern void Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB (void);
-// 0x00000443 UnityEngine.Vector2 UnityEngine.Vector2::get_up()
+// 0x00000442 UnityEngine.Vector2 UnityEngine.Vector2::get_up()
 extern void Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF (void);
-// 0x00000444 UnityEngine.Vector2 UnityEngine.Vector2::get_down()
+// 0x00000443 UnityEngine.Vector2 UnityEngine.Vector2::get_down()
 extern void Vector2_get_down_m7672D87B9C778FB2AEF7BB79758142D01166B493 (void);
-// 0x00000445 UnityEngine.Vector2 UnityEngine.Vector2::get_right()
+// 0x00000444 UnityEngine.Vector2 UnityEngine.Vector2::get_right()
 extern void Vector2_get_right_m99043ED6B3D5AEA5033313FE3DA9571F39D1B280 (void);
-// 0x00000446 UnityEngine.Vector2 UnityEngine.Vector2::get_negativeInfinity()
+// 0x00000445 UnityEngine.Vector2 UnityEngine.Vector2::get_negativeInfinity()
 extern void Vector2_get_negativeInfinity_mE3346BA420245D8529F57AAE8A28A3BB03C214C0 (void);
-// 0x00000447 System.Void UnityEngine.Vector2::.cctor()
+// 0x00000446 System.Void UnityEngine.Vector2::.cctor()
 extern void Vector2__cctor_m985790D0B5F5F80A0E3461F04F05BAB8CBAD0105 (void);
-// 0x00000448 System.Int32 UnityEngine.Vector2Int::get_x()
+// 0x00000447 System.Int32 UnityEngine.Vector2Int::get_x()
 extern void Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576 (void);
-// 0x00000449 System.Void UnityEngine.Vector2Int::set_x(System.Int32)
+// 0x00000448 System.Void UnityEngine.Vector2Int::set_x(System.Int32)
 extern void Vector2Int_set_x_m291ECF246536852F0B8EE049C4A3768E4999CDC8 (void);
-// 0x0000044A System.Int32 UnityEngine.Vector2Int::get_y()
+// 0x00000449 System.Int32 UnityEngine.Vector2Int::get_y()
 extern void Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3 (void);
-// 0x0000044B System.Void UnityEngine.Vector2Int::set_y(System.Int32)
+// 0x0000044A System.Void UnityEngine.Vector2Int::set_y(System.Int32)
 extern void Vector2Int_set_y_mF81881204EEE272BA409728C7EBFDE3A979DDF6A (void);
-// 0x0000044C System.Void UnityEngine.Vector2Int::.ctor(System.Int32,System.Int32)
+// 0x0000044B System.Void UnityEngine.Vector2Int::.ctor(System.Int32,System.Int32)
 extern void Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE (void);
-// 0x0000044D UnityEngine.Vector2 UnityEngine.Vector2Int::op_Implicit(UnityEngine.Vector2Int)
+// 0x0000044C UnityEngine.Vector2 UnityEngine.Vector2Int::op_Implicit(UnityEngine.Vector2Int)
 extern void Vector2Int_op_Implicit_m5B9FB268943E6CAB6E40E13D30BA49A9AC7D2059 (void);
-// 0x0000044E UnityEngine.Vector2Int UnityEngine.Vector2Int::FloorToInt(UnityEngine.Vector2)
+// 0x0000044D UnityEngine.Vector2Int UnityEngine.Vector2Int::FloorToInt(UnityEngine.Vector2)
 extern void Vector2Int_FloorToInt_m11F1E02A791A7C690228999EA6E9F84FB0DF56FD (void);
-// 0x0000044F System.Boolean UnityEngine.Vector2Int::op_Equality(UnityEngine.Vector2Int,UnityEngine.Vector2Int)
+// 0x0000044E System.Boolean UnityEngine.Vector2Int::op_Equality(UnityEngine.Vector2Int,UnityEngine.Vector2Int)
 extern void Vector2Int_op_Equality_mD80F6ED22EA1200C4F408440D02FE61388C7D6BA (void);
-// 0x00000450 System.Boolean UnityEngine.Vector2Int::Equals(System.Object)
+// 0x0000044F System.Boolean UnityEngine.Vector2Int::Equals(System.Object)
 extern void Vector2Int_Equals_m6D91EFAA6B3254334436BD262A4547EA08281BA3 (void);
-// 0x00000451 System.Boolean UnityEngine.Vector2Int::Equals(UnityEngine.Vector2Int)
+// 0x00000450 System.Boolean UnityEngine.Vector2Int::Equals(UnityEngine.Vector2Int)
 extern void Vector2Int_Equals_m32811BA0576C096D5EB5C0CFD8231478F17229A6 (void);
-// 0x00000452 System.Int32 UnityEngine.Vector2Int::GetHashCode()
+// 0x00000451 System.Int32 UnityEngine.Vector2Int::GetHashCode()
 extern void Vector2Int_GetHashCode_mA3B6135FA770AF0C171319B50D9B913657230EB7 (void);
-// 0x00000453 System.String UnityEngine.Vector2Int::ToString()
+// 0x00000452 System.String UnityEngine.Vector2Int::ToString()
 extern void Vector2Int_ToString_m6F7E9B9B45A473FED501EB8B8B25BA1FE26DD5D4 (void);
-// 0x00000454 System.String UnityEngine.Vector2Int::ToString(System.String,System.IFormatProvider)
+// 0x00000453 System.String UnityEngine.Vector2Int::ToString(System.String,System.IFormatProvider)
 extern void Vector2Int_ToString_m44BA6941AEF41076A39848B95DDEFEA88A094B5E (void);
-// 0x00000455 System.Void UnityEngine.Vector2Int::.cctor()
+// 0x00000454 System.Void UnityEngine.Vector2Int::.cctor()
 extern void Vector2Int__cctor_m1851D9EC457C9518497A216CC821CB4D27BAC2DD (void);
-// 0x00000456 System.Single UnityEngine.Vector4::get_Item(System.Int32)
+// 0x00000455 System.Single UnityEngine.Vector4::get_Item(System.Int32)
 extern void Vector4_get_Item_mB1D001A235857569E479FB799EF77C52391D19EF (void);
-// 0x00000457 System.Void UnityEngine.Vector4::set_Item(System.Int32,System.Single)
+// 0x00000456 System.Void UnityEngine.Vector4::set_Item(System.Int32,System.Single)
 extern void Vector4_set_Item_mF24782F861A16BB0436C2262FA916B4EE69998A6 (void);
-// 0x00000458 System.Void UnityEngine.Vector4::.ctor(System.Single,System.Single,System.Single,System.Single)
+// 0x00000457 System.Void UnityEngine.Vector4::.ctor(System.Single,System.Single,System.Single,System.Single)
 extern void Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813 (void);
-// 0x00000459 System.Int32 UnityEngine.Vector4::GetHashCode()
+// 0x00000458 System.Int32 UnityEngine.Vector4::GetHashCode()
 extern void Vector4_GetHashCode_m53F6FCA56A0051C9D1AB41AA3EAA2C86CDAA8B92 (void);
-// 0x0000045A System.Boolean UnityEngine.Vector4::Equals(System.Object)
+// 0x00000459 System.Boolean UnityEngine.Vector4::Equals(System.Object)
 extern void Vector4_Equals_mC2596CA0F441D25DE7A9419BE66A8FA2DA355CB9 (void);
-// 0x0000045B System.Boolean UnityEngine.Vector4::Equals(UnityEngine.Vector4)
+// 0x0000045A System.Boolean UnityEngine.Vector4::Equals(UnityEngine.Vector4)
 extern void Vector4_Equals_m73FAA65A1A565EE28D6C9385603829894B7D4392 (void);
-// 0x0000045C System.Single UnityEngine.Vector4::Dot(UnityEngine.Vector4,UnityEngine.Vector4)
+// 0x0000045B System.Single UnityEngine.Vector4::Dot(UnityEngine.Vector4,UnityEngine.Vector4)
 extern void Vector4_Dot_m40A3B2E258E53E4847583474E40AC29F68AF8BA3 (void);
-// 0x0000045D System.Single UnityEngine.Vector4::get_sqrMagnitude()
+// 0x0000045C System.Single UnityEngine.Vector4::get_sqrMagnitude()
 extern void Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C (void);
-// 0x0000045E UnityEngine.Vector4 UnityEngine.Vector4::get_zero()
+// 0x0000045D UnityEngine.Vector4 UnityEngine.Vector4::get_zero()
 extern void Vector4_get_zero_m3D61F5FA9483CD9C08977D9D8852FB448B4CE6D1 (void);
-// 0x0000045F UnityEngine.Vector4 UnityEngine.Vector4::op_Addition(UnityEngine.Vector4,UnityEngine.Vector4)
+// 0x0000045E UnityEngine.Vector4 UnityEngine.Vector4::op_Addition(UnityEngine.Vector4,UnityEngine.Vector4)
 extern void Vector4_op_Addition_m471A0C9B30316933F8CE430F17A7F8806ECA3EB9 (void);
-// 0x00000460 UnityEngine.Vector4 UnityEngine.Vector4::op_Multiply(UnityEngine.Vector4,System.Single)
+// 0x0000045F UnityEngine.Vector4 UnityEngine.Vector4::op_Multiply(UnityEngine.Vector4,System.Single)
 extern void Vector4_op_Multiply_m02FE150FD7366546FC19A36B6928512376BF64E8 (void);
-// 0x00000461 UnityEngine.Vector4 UnityEngine.Vector4::op_Division(UnityEngine.Vector4,System.Single)
+// 0x00000460 UnityEngine.Vector4 UnityEngine.Vector4::op_Division(UnityEngine.Vector4,System.Single)
 extern void Vector4_op_Division_m9B1B8692D50C864CFA585BDF97FB6FBC18967D90 (void);
-// 0x00000462 System.Boolean UnityEngine.Vector4::op_Equality(UnityEngine.Vector4,UnityEngine.Vector4)
+// 0x00000461 System.Boolean UnityEngine.Vector4::op_Equality(UnityEngine.Vector4,UnityEngine.Vector4)
 extern void Vector4_op_Equality_mCEA0E5F229F4AE8C55152F7A8F84345F24F52DC6 (void);
-// 0x00000463 System.Boolean UnityEngine.Vector4::op_Inequality(UnityEngine.Vector4,UnityEngine.Vector4)
+// 0x00000462 System.Boolean UnityEngine.Vector4::op_Inequality(UnityEngine.Vector4,UnityEngine.Vector4)
 extern void Vector4_op_Inequality_mD6A1C6E862F3EFB1B222A2DDCB7A7237042DE142 (void);
-// 0x00000464 UnityEngine.Vector4 UnityEngine.Vector4::op_Implicit(UnityEngine.Vector3)
+// 0x00000463 UnityEngine.Vector4 UnityEngine.Vector4::op_Implicit(UnityEngine.Vector3)
 extern void Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D (void);
-// 0x00000465 UnityEngine.Vector3 UnityEngine.Vector4::op_Implicit(UnityEngine.Vector4)
+// 0x00000464 UnityEngine.Vector3 UnityEngine.Vector4::op_Implicit(UnityEngine.Vector4)
 extern void Vector4_op_Implicit_m0217ADDC8CADDB93ACBABB17A50207698DAB0071 (void);
-// 0x00000466 UnityEngine.Vector4 UnityEngine.Vector4::op_Implicit(UnityEngine.Vector2)
+// 0x00000465 UnityEngine.Vector4 UnityEngine.Vector4::op_Implicit(UnityEngine.Vector2)
 extern void Vector4_op_Implicit_mB193CD8DA20DEB9E9F95CFEB5A2B1B9B3B7ECFEB (void);
-// 0x00000467 System.String UnityEngine.Vector4::ToString()
+// 0x00000466 System.String UnityEngine.Vector4::ToString()
 extern void Vector4_ToString_mFA0DDF34C1E394F75EF65E06764A1BE750E7F388 (void);
-// 0x00000468 System.String UnityEngine.Vector4::ToString(System.String,System.IFormatProvider)
+// 0x00000467 System.String UnityEngine.Vector4::ToString(System.String,System.IFormatProvider)
 extern void Vector4_ToString_m2BE67BEBBD3059C9CEE29BF34AD30E1D7057E914 (void);
-// 0x00000469 System.Void UnityEngine.Vector4::.cctor()
+// 0x00000468 System.Void UnityEngine.Vector4::.cctor()
 extern void Vector4__cctor_mE18131D0C5FFBF3305D29CB0F337057BF8CEB802 (void);
-// 0x0000046A System.Void UnityEngine.IPlayerEditorConnectionNative::Initialize()
-// 0x0000046B System.Void UnityEngine.IPlayerEditorConnectionNative::DisconnectAll()
-// 0x0000046C System.Void UnityEngine.IPlayerEditorConnectionNative::SendMessage(System.Guid,System.Byte[],System.Int32)
-// 0x0000046D System.Boolean UnityEngine.IPlayerEditorConnectionNative::TrySendMessage(System.Guid,System.Byte[],System.Int32)
-// 0x0000046E System.Void UnityEngine.IPlayerEditorConnectionNative::Poll()
-// 0x0000046F System.Void UnityEngine.IPlayerEditorConnectionNative::RegisterInternal(System.Guid)
-// 0x00000470 System.Void UnityEngine.IPlayerEditorConnectionNative::UnregisterInternal(System.Guid)
-// 0x00000471 System.Boolean UnityEngine.IPlayerEditorConnectionNative::IsConnected()
-// 0x00000472 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.SendMessage(System.Guid,System.Byte[],System.Int32)
+// 0x00000469 System.Void UnityEngine.IPlayerEditorConnectionNative::Initialize()
+// 0x0000046A System.Void UnityEngine.IPlayerEditorConnectionNative::DisconnectAll()
+// 0x0000046B System.Void UnityEngine.IPlayerEditorConnectionNative::SendMessage(System.Guid,System.Byte[],System.Int32)
+// 0x0000046C System.Boolean UnityEngine.IPlayerEditorConnectionNative::TrySendMessage(System.Guid,System.Byte[],System.Int32)
+// 0x0000046D System.Void UnityEngine.IPlayerEditorConnectionNative::Poll()
+// 0x0000046E System.Void UnityEngine.IPlayerEditorConnectionNative::RegisterInternal(System.Guid)
+// 0x0000046F System.Void UnityEngine.IPlayerEditorConnectionNative::UnregisterInternal(System.Guid)
+// 0x00000470 System.Boolean UnityEngine.IPlayerEditorConnectionNative::IsConnected()
+// 0x00000471 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.SendMessage(System.Guid,System.Byte[],System.Int32)
 extern void PlayerConnectionInternal_UnityEngine_IPlayerEditorConnectionNative_SendMessage_m561CA89041EBAFF52314B0D35F7335AF03690EE2 (void);
-// 0x00000473 System.Boolean UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.TrySendMessage(System.Guid,System.Byte[],System.Int32)
+// 0x00000472 System.Boolean UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.TrySendMessage(System.Guid,System.Byte[],System.Int32)
 extern void PlayerConnectionInternal_UnityEngine_IPlayerEditorConnectionNative_TrySendMessage_mD5B897823668810AC92B7A4DB37D2AC469B5AD92 (void);
-// 0x00000474 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.Poll()
+// 0x00000473 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.Poll()
 extern void PlayerConnectionInternal_UnityEngine_IPlayerEditorConnectionNative_Poll_m81154E92307248D79B91A1C1EA75BEF458573D02 (void);
-// 0x00000475 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.RegisterInternal(System.Guid)
+// 0x00000474 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.RegisterInternal(System.Guid)
 extern void PlayerConnectionInternal_UnityEngine_IPlayerEditorConnectionNative_RegisterInternal_m75ADFE89F806D7CCDA39F4BEB6E13F98789EC3A4 (void);
-// 0x00000476 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.UnregisterInternal(System.Guid)
+// 0x00000475 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.UnregisterInternal(System.Guid)
 extern void PlayerConnectionInternal_UnityEngine_IPlayerEditorConnectionNative_UnregisterInternal_m52F310CFE97694C751D5B1FEC47D42C544CB221B (void);
-// 0x00000477 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.Initialize()
+// 0x00000476 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.Initialize()
 extern void PlayerConnectionInternal_UnityEngine_IPlayerEditorConnectionNative_Initialize_m2DF230DCAD67005FD0517D836520E73944A6CF71 (void);
-// 0x00000478 System.Boolean UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.IsConnected()
+// 0x00000477 System.Boolean UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.IsConnected()
 extern void PlayerConnectionInternal_UnityEngine_IPlayerEditorConnectionNative_IsConnected_m6C83428E73F46078BA1407A17A69702BC8F34956 (void);
-// 0x00000479 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.DisconnectAll()
+// 0x00000478 System.Void UnityEngine.PlayerConnectionInternal::UnityEngine.IPlayerEditorConnectionNative.DisconnectAll()
 extern void PlayerConnectionInternal_UnityEngine_IPlayerEditorConnectionNative_DisconnectAll_m6143241C82774D473C8979A05BE0CE3ADAF37F98 (void);
-// 0x0000047A System.Boolean UnityEngine.PlayerConnectionInternal::IsConnected()
+// 0x00000479 System.Boolean UnityEngine.PlayerConnectionInternal::IsConnected()
 extern void PlayerConnectionInternal_IsConnected_mB791A845711EE6CEB671A7E103E5A04FD4F48398 (void);
-// 0x0000047B System.Void UnityEngine.PlayerConnectionInternal::Initialize()
+// 0x0000047A System.Void UnityEngine.PlayerConnectionInternal::Initialize()
 extern void PlayerConnectionInternal_Initialize_mCE19DC91D92DF51D2A41F389BDD32E959AC1718A (void);
-// 0x0000047C System.Void UnityEngine.PlayerConnectionInternal::RegisterInternal(System.String)
+// 0x0000047B System.Void UnityEngine.PlayerConnectionInternal::RegisterInternal(System.String)
 extern void PlayerConnectionInternal_RegisterInternal_m32D34DB4DDFEDEC14B79F692591E8C606F2F45C2 (void);
-// 0x0000047D System.Void UnityEngine.PlayerConnectionInternal::UnregisterInternal(System.String)
+// 0x0000047C System.Void UnityEngine.PlayerConnectionInternal::UnregisterInternal(System.String)
 extern void PlayerConnectionInternal_UnregisterInternal_m1289478D06B17D3EE7E0CF45DE0B93AD97D2BBD2 (void);
-// 0x0000047E System.Void UnityEngine.PlayerConnectionInternal::SendMessage(System.String,System.Byte[],System.Int32)
+// 0x0000047D System.Void UnityEngine.PlayerConnectionInternal::SendMessage(System.String,System.Byte[],System.Int32)
 extern void PlayerConnectionInternal_SendMessage_m7CD63211EED2FBC267D2FA47CBA8743CCB202620 (void);
-// 0x0000047F System.Boolean UnityEngine.PlayerConnectionInternal::TrySendMessage(System.String,System.Byte[],System.Int32)
+// 0x0000047E System.Boolean UnityEngine.PlayerConnectionInternal::TrySendMessage(System.String,System.Byte[],System.Int32)
 extern void PlayerConnectionInternal_TrySendMessage_m1181E4B71EB5AC3C5B885C875E3A59378E6E75D6 (void);
-// 0x00000480 System.Void UnityEngine.PlayerConnectionInternal::PollInternal()
+// 0x0000047F System.Void UnityEngine.PlayerConnectionInternal::PollInternal()
 extern void PlayerConnectionInternal_PollInternal_m8EF1E92D3DA699EB3BBB509820CB8B35EB3D2940 (void);
-// 0x00000481 System.Void UnityEngine.PlayerConnectionInternal::DisconnectAll()
+// 0x00000480 System.Void UnityEngine.PlayerConnectionInternal::DisconnectAll()
 extern void PlayerConnectionInternal_DisconnectAll_m48CA9F5E0FAA2FAB7A35838049289E063A78D6D8 (void);
-// 0x00000482 System.Void UnityEngine.PlayerConnectionInternal::.ctor()
+// 0x00000481 System.Void UnityEngine.PlayerConnectionInternal::.ctor()
 extern void PlayerConnectionInternal__ctor_m522FC54B8DAAD52F95A07B1CA9E5AF0E36B13F45 (void);
-// 0x00000483 System.Void UnityEngine.PlayerPrefsException::.ctor(System.String)
+// 0x00000482 System.Void UnityEngine.PlayerPrefsException::.ctor(System.String)
 extern void PlayerPrefsException__ctor_m89A0364957C9AD220773C847E9AD8D54FED067FB (void);
-// 0x00000484 System.Boolean UnityEngine.PlayerPrefs::TrySetInt(System.String,System.Int32)
+// 0x00000483 System.Boolean UnityEngine.PlayerPrefs::TrySetInt(System.String,System.Int32)
 extern void PlayerPrefs_TrySetInt_mDA9E314012D21BB1B5877C830E784F4E8D69BA3E (void);
-// 0x00000485 System.Boolean UnityEngine.PlayerPrefs::TrySetSetString(System.String,System.String)
+// 0x00000484 System.Boolean UnityEngine.PlayerPrefs::TrySetSetString(System.String,System.String)
 extern void PlayerPrefs_TrySetSetString_m801A5CB66F2C5AC8AE768B041E770FB08329C238 (void);
-// 0x00000486 System.Void UnityEngine.PlayerPrefs::SetInt(System.String,System.Int32)
+// 0x00000485 System.Void UnityEngine.PlayerPrefs::SetInt(System.String,System.Int32)
 extern void PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948 (void);
-// 0x00000487 System.Int32 UnityEngine.PlayerPrefs::GetInt(System.String,System.Int32)
+// 0x00000486 System.Int32 UnityEngine.PlayerPrefs::GetInt(System.String,System.Int32)
 extern void PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D (void);
-// 0x00000488 System.Void UnityEngine.PlayerPrefs::SetString(System.String,System.String)
+// 0x00000487 System.Void UnityEngine.PlayerPrefs::SetString(System.String,System.String)
 extern void PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256 (void);
-// 0x00000489 System.String UnityEngine.PlayerPrefs::GetString(System.String,System.String)
+// 0x00000488 System.String UnityEngine.PlayerPrefs::GetString(System.String,System.String)
 extern void PlayerPrefs_GetString_mE80FED64ACC3134149C8202FDDDE774C29CB0AF2 (void);
-// 0x0000048A System.Boolean UnityEngine.PlayerPrefs::HasKey(System.String)
+// 0x00000489 System.Boolean UnityEngine.PlayerPrefs::HasKey(System.String)
 extern void PlayerPrefs_HasKey_mCA5C64BBA6BF8B230BC3BC92B4761DD3B11D4668 (void);
-// 0x0000048B System.Void UnityEngine.PlayerPrefs::DeleteKey(System.String)
+// 0x0000048A System.Void UnityEngine.PlayerPrefs::DeleteKey(System.String)
 extern void PlayerPrefs_DeleteKey_mF3A7857B52DCEF4139843CD28716788624C2AD30 (void);
+// 0x0000048B System.Void UnityEngine.PlayerPrefs::Save()
+extern void PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE (void);
 // 0x0000048C System.Void UnityEngine.PropertyAttribute::.ctor()
 extern void PropertyAttribute__ctor_m19247686E165101F140615C7306DC2DA3953D97D (void);
 // 0x0000048D System.Void UnityEngine.TooltipAttribute::.ctor(System.String)
@@ -4412,7 +4412,6 @@ static Il2CppMethodPointer s_methodPointers[2205] =
 	Debug_Assert_mA460392021AC0A8210C9081E3C1C9652DBF32BF6,
 	Debug_LogAssertion_m71A412A496EAB476FFF6253618C706B2F1E4AFF0,
 	Debug_LogAssertionFormat_mBA7469D6C6033C5D45F9B7F2578BFDE7EF1DB578,
-	Debug_get_isDebugBuild_m9277C4A9591F7E1D8B76340B4CAE5EA33D63AF01,
 	Debug_CallOverridenDebugHandler_mB78E42B7792823F50830A325BB1CF50C45FEAA8B,
 	Debug_IsLoggingEnabled_mAB371F62AA458AC5D6CF25ACD58A1C951F3EFD01,
 	Debug__cctor_m9D586A54F5AF4804DA5FEC7549187109B05F7831,
@@ -5328,6 +5327,7 @@ static Il2CppMethodPointer s_methodPointers[2205] =
 	PlayerPrefs_GetString_mE80FED64ACC3134149C8202FDDDE774C29CB0AF2,
 	PlayerPrefs_HasKey_mCA5C64BBA6BF8B230BC3BC92B4761DD3B11D4668,
 	PlayerPrefs_DeleteKey_mF3A7857B52DCEF4139843CD28716788624C2AD30,
+	PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE,
 	PropertyAttribute__ctor_m19247686E165101F140615C7306DC2DA3953D97D,
 	TooltipAttribute__ctor_m9DA2380A6739B9D40E142C81E691BEBC7A79116F,
 	SpaceAttribute__ctor_mD1981FDED1C938017DBD5557E292408BC8F2618E,
@@ -6711,210 +6711,210 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[326] =
 	{ 0x06000014, AutoScope_Dispose_mED763F3F51261EF8FB79DB32CD06E0A3F6C40481_AdjustorThunk },
 	{ 0x0600007A, Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34_AdjustorThunk },
 	{ 0x0600007B, Keyframe_get_value_m53E6B7609086AAAA46E24BAF734EF08E16A3FD6C_AdjustorThunk },
-	{ 0x060000FC, Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_AdjustorThunk },
-	{ 0x060000FD, Bounds_GetHashCode_m59C79B529D33866FE45FEFC0C69FBD3B4AC7E172_AdjustorThunk },
-	{ 0x060000FE, Bounds_Equals_m93E0B9D24C73E57A6FABB9D312101D48183C88CC_AdjustorThunk },
-	{ 0x060000FF, Bounds_Equals_m615135524315743D29633C33B6C8B16B754266DB_AdjustorThunk },
-	{ 0x06000100, Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_AdjustorThunk },
-	{ 0x06000101, Bounds_set_center_m891869DD5B1BEEE2D17907BBFB7EB79AAE44884B_AdjustorThunk },
-	{ 0x06000102, Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_AdjustorThunk },
-	{ 0x06000103, Bounds_set_size_m950CFB68CDD1BF409E770509A38B958E1AE68128_AdjustorThunk },
-	{ 0x06000104, Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_AdjustorThunk },
-	{ 0x06000105, Bounds_set_extents_m09496358547B86A93EFE7BE6371E7A6FE937C46F_AdjustorThunk },
-	{ 0x06000106, Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_AdjustorThunk },
-	{ 0x06000107, Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_AdjustorThunk },
-	{ 0x0600010A, Bounds_SetMinMax_mB5F7DDF18EDB7F3F25FA6D2B36824F28978C540F_AdjustorThunk },
-	{ 0x0600010B, Bounds_Encapsulate_m1FCA57C58536ADB67B85A703470C6F5BFB837C2F_AdjustorThunk },
-	{ 0x0600010C, Bounds_ToString_m1BCCCC8C6455A77DE5C964968C33305EF7A4A0D2_AdjustorThunk },
-	{ 0x0600010D, Bounds_ToString_m085531A8E800327829FCD48DEA671A4A0B8D21CA_AdjustorThunk },
-	{ 0x0600010E, Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_AdjustorThunk },
-	{ 0x0600010F, Plane__ctor_m2BFB65EBFF51123791878684ECC375B99FAD10A2_AdjustorThunk },
-	{ 0x06000110, Plane__ctor_mBF36EDC369DE0EC29502B4C655CDBAFFB17BD863_AdjustorThunk },
-	{ 0x06000111, Plane_Raycast_mC6D25A732413A2694A75CB0F2F9E75DEDDA117F0_AdjustorThunk },
-	{ 0x06000112, Plane_ToString_mF0A98DAF2E4FA36A98B68F015A4DE507D8BB3B5A_AdjustorThunk },
-	{ 0x06000113, Plane_ToString_mE12B74C757E52A84BE921DF2E758A36E97A11DDA_AdjustorThunk },
-	{ 0x06000114, Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_AdjustorThunk },
-	{ 0x06000115, Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_AdjustorThunk },
-	{ 0x06000116, Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_AdjustorThunk },
-	{ 0x06000117, Ray_GetPoint_mAF4E1D38026156E6434EF2BED2420ED5236392AF_AdjustorThunk },
-	{ 0x06000118, Ray_ToString_m06274331D92120539B4C6E0D3747EE620DB468E5_AdjustorThunk },
-	{ 0x06000119, Ray_ToString_mA76F7B86876505F674F3E20C18C8258103622C10_AdjustorThunk },
-	{ 0x0600011A, Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_AdjustorThunk },
-	{ 0x0600011B, Rect__ctor_m503705FE0E4E413041E3CE7F09270489F401C675_AdjustorThunk },
-	{ 0x0600011E, Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_AdjustorThunk },
-	{ 0x0600011F, Rect_set_x_mAB91AB71898A20762BC66FD0723C4C739C4C3406_AdjustorThunk },
-	{ 0x06000120, Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_AdjustorThunk },
-	{ 0x06000121, Rect_set_y_mDE91F4B98A6E8623EFB1250FF6526D5DB5855629_AdjustorThunk },
-	{ 0x06000122, Rect_get_position_m9B7E583E67443B6F4280A676E644BB0B9E7C4E38_AdjustorThunk },
-	{ 0x06000123, Rect_set_position_m9CD8AA25A83A7A893429C0ED56C36641202C3F05_AdjustorThunk },
-	{ 0x06000124, Rect_get_center_mAA9A2E1F058B2C9F58E13CC4822F789F42975E5C_AdjustorThunk },
-	{ 0x06000125, Rect_get_min_mD0D1BABF9C955D2D9CCA86E257B0783ACDEE69AC_AdjustorThunk },
-	{ 0x06000126, Rect_set_min_m6557D7D73C6F115CA7C92E38C88EA9E95FC89253_AdjustorThunk },
-	{ 0x06000127, Rect_get_max_m60149158D9A01113214BB417AA48CEF774899167_AdjustorThunk },
-	{ 0x06000128, Rect_set_max_mAD2D6D5DC1F5A6E69A0A0BD7E34C209F91C381F0_AdjustorThunk },
-	{ 0x06000129, Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_AdjustorThunk },
-	{ 0x0600012A, Rect_set_width_m93B6217CF3EFF89F9B0C81F34D7345DE90B93E5A_AdjustorThunk },
-	{ 0x0600012B, Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_AdjustorThunk },
-	{ 0x0600012C, Rect_set_height_mD00038E6E06637137A5626CA8CD421924005BF03_AdjustorThunk },
-	{ 0x0600012D, Rect_get_size_mFB990FFC0FE0152179C8C74A59E4AC258CB44267_AdjustorThunk },
-	{ 0x0600012E, Rect_set_size_m346E4F7077E5A1C0F4E21966232CD726CB9E6BAA_AdjustorThunk },
-	{ 0x0600012F, Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_AdjustorThunk },
-	{ 0x06000130, Rect_set_xMin_mA873FCFAF9EABA46A026B73CA045192DF1946F19_AdjustorThunk },
-	{ 0x06000131, Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_AdjustorThunk },
-	{ 0x06000132, Rect_set_yMin_m9F780E509B9215A9E5826178CF664BD0E486D4EE_AdjustorThunk },
-	{ 0x06000133, Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_AdjustorThunk },
-	{ 0x06000134, Rect_set_xMax_m97C28D468455A6D19325D0D862E80A093240D49D_AdjustorThunk },
-	{ 0x06000135, Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_AdjustorThunk },
-	{ 0x06000136, Rect_set_yMax_mCF452040E0068A4B3CB15994C0B4B6AD4D78E04B_AdjustorThunk },
-	{ 0x06000137, Rect_Contains_mAB270D6B7E3B0009A50D142C569D63E8FE59F48B_AdjustorThunk },
-	{ 0x06000138, Rect_Contains_mB1160CD465F3E9616AA4EED72AFFD611BD8D2B6B_AdjustorThunk },
-	{ 0x0600013A, Rect_Overlaps_m5A540A24DAD3327006A3A2E209CC17992173B572_AdjustorThunk },
-	{ 0x0600013B, Rect_Overlaps_m3F0BA2C8BB81491978B21EB21C8A6D3BBED02E41_AdjustorThunk },
-	{ 0x0600013E, Rect_GetHashCode_m8E55539476EA6B7A6E0CEC5F980227CD15B778F1_AdjustorThunk },
-	{ 0x0600013F, Rect_Equals_mD7EB2046512E4A46524A7ED929F1C38A32C408F8_AdjustorThunk },
-	{ 0x06000140, Rect_Equals_mE725DE506D3F1DB92F58B876BDA42AACD4D991B5_AdjustorThunk },
-	{ 0x06000141, Rect_ToString_m7BF74645745862DA4751965D0899F94376F77F10_AdjustorThunk },
-	{ 0x06000142, Rect_ToString_mA9EB8EC6A2E940240E0D0ECFA103B9B7EFB3D532_AdjustorThunk },
-	{ 0x06000143, RectInt_get_x_mA1E7EF6DEAD2E900D7D56B7A3957C05081EBA9CA_AdjustorThunk },
-	{ 0x06000144, RectInt_set_x_m2D2F3A87E9899A29444DBDD0BB11CB19F13AA075_AdjustorThunk },
-	{ 0x06000145, RectInt_get_y_m440422264E6FCAA91E01F81486A78037AC29D878_AdjustorThunk },
-	{ 0x06000146, RectInt_set_y_m45D5C1D817698266BED66D41A705956A1571858D_AdjustorThunk },
-	{ 0x06000147, RectInt_get_width_m6B7B2FB764EAE83B7F63E7F77FA33973606761A7_AdjustorThunk },
-	{ 0x06000148, RectInt_set_width_mCD96AA9D096114147F8411A340CE4AD3476DCD4C_AdjustorThunk },
-	{ 0x06000149, RectInt_get_height_mE25FB938714942D7A3BA0B3C21BC5CB913D5709C_AdjustorThunk },
-	{ 0x0600014A, RectInt_set_height_m823A353A80B8B5180AEDF968A6E85B9D9B75C1C6_AdjustorThunk },
-	{ 0x0600014B, RectInt_get_xMin_mA5FB5AF1133380E080CF750D21327DE27EADEE1B_AdjustorThunk },
-	{ 0x0600014C, RectInt_get_yMin_m6914C2254158DF797E20E381626DC08A2700147B_AdjustorThunk },
-	{ 0x0600014D, RectInt_get_xMax_mBA05CE52847E3D3CB8295055706B3E0D4350E9F0_AdjustorThunk },
-	{ 0x0600014E, RectInt_get_yMax_mAE5D758A1241F7722F8FB9B46861583F76C8FE44_AdjustorThunk },
-	{ 0x0600014F, RectInt__ctor_m6E8B3A6C7EE11257A6B438E36274116FE39B5B42_AdjustorThunk },
-	{ 0x06000150, RectInt_Overlaps_m9E82E1C8BFDA3297221E5FDC8B8773AD3F50C4EE_AdjustorThunk },
-	{ 0x06000151, RectInt_ToString_m7EC8BB4830459B8CF5BF3032E9A526A6EE18D386_AdjustorThunk },
-	{ 0x06000152, RectInt_ToString_m7EAE8CA8D77B7D6DDD46B61D670C71046006B92F_AdjustorThunk },
-	{ 0x06000153, RectInt_Equals_mE9EA164664CA30C1C099EFB658D691F55A793B96_AdjustorThunk },
-	{ 0x060001B5, Resolution_get_width_mC55423852D453EEC0B66E692AA3E7F5DE772FB24_AdjustorThunk },
-	{ 0x060001B6, Resolution_get_height_mD46754FA3634CA816BE91D1610D1FEBDECCEBE5B_AdjustorThunk },
-	{ 0x060001B7, Resolution_ToString_m058CE120CC83F314D0C8D4A706F9AA068BC9CF34_AdjustorThunk },
-	{ 0x06000272, BoneWeight_get_weight0_m2BFE8C332832D2275A154F23FB7CB06E028E79E9_AdjustorThunk },
-	{ 0x06000273, BoneWeight_get_weight1_m75CB591158586145B4FC4AEC419211950EFA7504_AdjustorThunk },
-	{ 0x06000274, BoneWeight_get_weight2_m50F71FA90EAAF40F97E8EA595C49454D8D76845E_AdjustorThunk },
-	{ 0x06000275, BoneWeight_get_weight3_m56282055EABEAA7B36CB051706B03D5E1F724EF1_AdjustorThunk },
-	{ 0x06000276, BoneWeight_get_boneIndex0_m45EB0601DB11679A351C7F253558873C80F10612_AdjustorThunk },
-	{ 0x06000277, BoneWeight_get_boneIndex1_mEC07EAC4229FBEB80D0387EE94EE927FC4A8FE18_AdjustorThunk },
-	{ 0x06000278, BoneWeight_get_boneIndex2_m838DE1CFED71082282E00E4F83C24170B1D81310_AdjustorThunk },
-	{ 0x06000279, BoneWeight_get_boneIndex3_m9CA9ACCF8AFEE88EAFC99F6B29365447656F086F_AdjustorThunk },
-	{ 0x0600027A, BoneWeight_GetHashCode_m4CA57EADC0AF54EBBDCEDF4C243CE3E342ED52AA_AdjustorThunk },
-	{ 0x0600027B, BoneWeight_Equals_m854F30571680D394953146256B0245F294536B7B_AdjustorThunk },
-	{ 0x0600027C, BoneWeight_Equals_m467800572C1622A0B0133BEF7B248AEB2FD0C4EB_AdjustorThunk },
-	{ 0x0600032D, RenderTextureDescriptor_get_width_mB159E4EB08B23B19CCCFADB465864361FB840BFF_AdjustorThunk },
-	{ 0x0600032E, RenderTextureDescriptor_set_width_m3B2494007BFE3AD4D14403407C9B24F5045E7E10_AdjustorThunk },
-	{ 0x0600032F, RenderTextureDescriptor_get_height_m1006F9AA45029715C552C8A8C2F102F63D3A91EC_AdjustorThunk },
-	{ 0x06000330, RenderTextureDescriptor_set_height_m1FE41111472DAA9B5E80FFAF3445004D72A3CFA5_AdjustorThunk },
-	{ 0x06000331, RenderTextureDescriptor_get_msaaSamples_mFCC33643AFF2265C8305DCFD79ED8774A1A8FA22_AdjustorThunk },
-	{ 0x06000332, RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_AdjustorThunk },
-	{ 0x06000333, RenderTextureDescriptor_get_volumeDepth_m528818299E101F1B285B08BE12FAC2F9A871BA36_AdjustorThunk },
-	{ 0x06000334, RenderTextureDescriptor_set_volumeDepth_mEF9610D1C14182417A01B7243DEE6B559A13B34D_AdjustorThunk },
-	{ 0x06000335, RenderTextureDescriptor_set_mipCount_mDCC85ED7D97BD64A290A21DB91BC5CB1C4BA95EF_AdjustorThunk },
-	{ 0x06000336, RenderTextureDescriptor_get_graphicsFormat_m50F25A4F179EA318C8D3B0D8685F9C5F59F7DEC0_AdjustorThunk },
-	{ 0x06000337, RenderTextureDescriptor_set_graphicsFormat_m037DA25F9A8B956D830C7B7E5C6E258DC1133A13_AdjustorThunk },
-	{ 0x06000338, RenderTextureDescriptor_get_depthStencilFormat_m360929BE5BD10E9C3D8C936AA6B44B1D11C119CB_AdjustorThunk },
-	{ 0x06000339, RenderTextureDescriptor_set_depthStencilFormat_m7EC335006743B59AAD1895AD06B2DD74333F9A03_AdjustorThunk },
-	{ 0x0600033A, RenderTextureDescriptor_get_colorFormat_mF87FD5E3AC4688BBB921568003ED4A1FFB1614FF_AdjustorThunk },
-	{ 0x0600033B, RenderTextureDescriptor_set_sRGB_mAB7A494EE8C496C22B3BBBCB90488312D46F3429_AdjustorThunk },
-	{ 0x0600033C, RenderTextureDescriptor_get_depthBufferBits_mC095E36F9803B2E68E258C03E48ACD0B0E678953_AdjustorThunk },
-	{ 0x0600033D, RenderTextureDescriptor_set_depthBufferBits_mA3710C0D6E485BA6465B328CD8B1954F0E4C5819_AdjustorThunk },
-	{ 0x0600033E, RenderTextureDescriptor_get_dimension_mA23ABB2CA03249DCE3A21F5123524A825C33E31B_AdjustorThunk },
-	{ 0x0600033F, RenderTextureDescriptor_set_dimension_mCE9A4A08454BB2D9DFE3E505EC336FD480078F39_AdjustorThunk },
-	{ 0x06000340, RenderTextureDescriptor_get_shadowSamplingMode_mEDA5D0915E1DF2ED949612B291A20FABD278BF5B_AdjustorThunk },
-	{ 0x06000341, RenderTextureDescriptor_set_shadowSamplingMode_m4B4CE918DFFF1CC5E3AF981456E186F15FC5DB93_AdjustorThunk },
-	{ 0x06000342, RenderTextureDescriptor_set_vrUsage_m994CB3D4B250A70BE005D9FDFD24D868E07A52F0_AdjustorThunk },
-	{ 0x06000343, RenderTextureDescriptor_set_memoryless_m9ECE149930C0E2629A5CD9DA1CD0EA2A01FFE1B2_AdjustorThunk },
-	{ 0x06000344, RenderTextureDescriptor__ctor_mE27A3C225736C1F806C12A7C31C0DC66A0AFE61B_AdjustorThunk },
-	{ 0x06000345, RenderTextureDescriptor__ctor_m8E69D45FEC061CB27E5867FF2232D2782A0CEDBE_AdjustorThunk },
-	{ 0x06000346, RenderTextureDescriptor__ctor_mDD3012E2FDB89252972FC747D12BE628E6797965_AdjustorThunk },
-	{ 0x06000347, RenderTextureDescriptor__ctor_m8B0D32DC550540B5546891C2F6300F384D6FE692_AdjustorThunk },
-	{ 0x06000348, RenderTextureDescriptor__ctor_m8F8897C63F614AEA4348A95293C911C1293DA3A4_AdjustorThunk },
-	{ 0x06000349, RenderTextureDescriptor_SetOrClearRenderTextureCreationFlag_m4C08C7A3F715426EBECA2B983361908D097C6424_AdjustorThunk },
-	{ 0x0600034A, RenderTextureDescriptor_set_createdFromScript_mEE28DED1D3C20DA025A0C44E1C2A531685194F23_AdjustorThunk },
-	{ 0x0600034B, RenderTextureDescriptor_set_useDynamicScale_m9335866C8754D51235D391E84F8972C4C518844A_AdjustorThunk },
-	{ 0x0600036E, Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_AdjustorThunk },
-	{ 0x0600036F, Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_AdjustorThunk },
-	{ 0x06000370, Color_ToString_m0018DE2184B3377CCA6FBD72D5D47886DC669147_AdjustorThunk },
-	{ 0x06000371, Color_ToString_m70AEF3634C556F6AA01FC3236226C3D27C277229_AdjustorThunk },
-	{ 0x06000372, Color_GetHashCode_m2981EEA1DEFE55254945D7D03BE64D4F56BA58D0_AdjustorThunk },
-	{ 0x06000373, Color_Equals_m24E409BF329F25774C6577F18EFD3DE1253684D6_AdjustorThunk },
-	{ 0x06000374, Color_Equals_mD297CAFFEBE9352C940873862FDF9A28F1F02435_AdjustorThunk },
-	{ 0x0600037C, Color_RGBMultiplied_m4B3BAE4310EA98451D608E0300331012AFFF1B01_AdjustorThunk },
-	{ 0x06000385, Color_get_linear_m76EB88E15DA4E00D615DF33D1CEE51092683117C_AdjustorThunk },
-	{ 0x06000386, Color_get_maxColorComponent_m97D2940D48767ACC21D76F8CCEAD6898B722529C_AdjustorThunk },
-	{ 0x06000389, Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_AdjustorThunk },
-	{ 0x0600038C, Color32_ToString_mB1EFBF981F901A76ABF2FEA19EB290A2D8CAFC32_AdjustorThunk },
-	{ 0x0600038D, Color32_ToString_m263D34787852D176627FC2B910DFE9CABAF26696_AdjustorThunk },
-	{ 0x06000396, Matrix4x4_GetLossyScale_m3C19D2C6746BB211C8CB02478A60EB2D71D10FC7_AdjustorThunk },
-	{ 0x06000397, Matrix4x4_get_lossyScale_mFB3D4CF6408D710D607CA1D2AF94B2E4E0B57EB7_AdjustorThunk },
-	{ 0x06000399, Matrix4x4_SetTRS_m8002A569FE81574DABE86044C8FF6F7C44DA21AA_AdjustorThunk },
-	{ 0x0600039C, Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_AdjustorThunk },
-	{ 0x0600039D, Matrix4x4__ctor_m6523044D700F15EC6BCD183633A329EE56AA8C99_AdjustorThunk },
-	{ 0x0600039E, Matrix4x4_GetHashCode_m313B1AF4FEA792BB7E4D1D239EBE3257F825914D_AdjustorThunk },
-	{ 0x0600039F, Matrix4x4_Equals_m35CFC5F304BB40EFFE011B92AA87B77CD8FF8F74_AdjustorThunk },
-	{ 0x060003A0, Matrix4x4_Equals_mDB0C4CCC58BE3E108F1A40BE8DBDCD62E284CC51_AdjustorThunk },
-	{ 0x060003A2, Matrix4x4_GetColumn_m5CE079D7A69DE70E3144BADD20A1651C73A8D118_AdjustorThunk },
-	{ 0x060003A3, Matrix4x4_GetRow_m59C6981300C6F6927BEA17C5D095B2AD29629E9F_AdjustorThunk },
-	{ 0x060003A4, Matrix4x4_MultiplyPoint_m20E910B65693559BFDE99382472D8DD02C862E7E_AdjustorThunk },
-	{ 0x060003A5, Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_AdjustorThunk },
-	{ 0x060003A6, Matrix4x4_MultiplyVector_mFD12F86A473E90BBB0002149ABA3917B2A518937_AdjustorThunk },
-	{ 0x060003A8, Matrix4x4_ToString_mB310BE20B7CDE8AEA91D84FCA4E75BCACF7DFC86_AdjustorThunk },
-	{ 0x060003A9, Matrix4x4_ToString_mB8E1EFF14A37605ABA321708CC36021FFBCF84CF_AdjustorThunk },
-	{ 0x060003B3, Vector3_get_Item_m163510BFC2F7BFAD1B601DC9F3606B799CF199F2_AdjustorThunk },
-	{ 0x060003B4, Vector3_set_Item_m79136861DEC5862CE7EC20AB3B0EF10A3957CEC3_AdjustorThunk },
-	{ 0x060003B5, Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_AdjustorThunk },
-	{ 0x060003B6, Vector3__ctor_m5F87930F9B0828E5652E2D9D01ED907C01122C86_AdjustorThunk },
-	{ 0x060003B8, Vector3_GetHashCode_mB08429DC931A85BD29CE11B9ABC77DE7E0E46327_AdjustorThunk },
-	{ 0x060003B9, Vector3_Equals_mB4BE43D5986864F5C22B919F2957E0309F10E3B4_AdjustorThunk },
-	{ 0x060003BA, Vector3_Equals_mEDEAF86793D229455BBF9BA5B30DDF438D6CABC1_AdjustorThunk },
-	{ 0x060003BC, Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_AdjustorThunk },
-	{ 0x060003C0, Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_AdjustorThunk },
-	{ 0x060003C1, Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_AdjustorThunk },
-	{ 0x060003D4, Vector3_ToString_m6C24B9F0382D25D75B05C606E127CD14660574EE_AdjustorThunk },
-	{ 0x060003D5, Vector3_ToString_mA8DA39B6324392BB93203A4D4CB85AF87231CB62_AdjustorThunk },
-	{ 0x060003DE, Quaternion__ctor_m868FD60AA65DD5A8AC0C5DEB0608381A8D85FCD8_AdjustorThunk },
-	{ 0x060003E7, Quaternion_get_eulerAngles_m2DB5158B5C3A71FD60FC8A6EE43D3AAA1CFED122_AdjustorThunk },
-	{ 0x060003EA, Quaternion_GetHashCode_m5F55C34C98E437376595E722BE4EB8A70434F049_AdjustorThunk },
-	{ 0x060003EB, Quaternion_Equals_mCF93B00BA4FCDDE6100918451343DB9A0583A0A0_AdjustorThunk },
-	{ 0x060003EC, Quaternion_Equals_m25B95D8412B79CC7F8B34062BFAE662BD99578BE_AdjustorThunk },
-	{ 0x060003ED, Quaternion_ToString_mC5BD5DEF60FCA4A38924462A5C4440ECFCF934C4_AdjustorThunk },
-	{ 0x060003EE, Quaternion_ToString_m9B592D577B3FDB892CA53ABF3457BC2EDE45DF8C_AdjustorThunk },
-	{ 0x0600041F, Vector2_get_Item_m18BC65BB0512B16A1F9C8BE4B83A3E7BBAD7064D_AdjustorThunk },
-	{ 0x06000420, Vector2_set_Item_mEF309880B9B3B370B542AABEB32256EEC589DD03_AdjustorThunk },
-	{ 0x06000421, Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_AdjustorThunk },
-	{ 0x06000425, Vector2_Normalize_m56DABCAB5967DF37A6B96710477D3660D800C652_AdjustorThunk },
-	{ 0x06000426, Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_AdjustorThunk },
-	{ 0x06000427, Vector2_ToString_mB47B29ECB21FA3A4ACEABEFA18077A5A6BBCCB27_AdjustorThunk },
-	{ 0x06000428, Vector2_ToString_mC10F098442E56919947154402A77EDE28DC9B7BE_AdjustorThunk },
-	{ 0x06000429, Vector2_GetHashCode_mED8670C0E122B7ED0DAB4C3381ADFF04B75E0B03_AdjustorThunk },
-	{ 0x0600042A, Vector2_Equals_mA4E81D6FCE503DBD502BA499708344410F60DA4E_AdjustorThunk },
-	{ 0x0600042B, Vector2_Equals_mDF84D5ED14E018609C6A9C9BAE016C1B33BCFF4C_AdjustorThunk },
-	{ 0x0600042E, Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_AdjustorThunk },
-	{ 0x0600042F, Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_AdjustorThunk },
-	{ 0x06000448, Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_AdjustorThunk },
-	{ 0x06000449, Vector2Int_set_x_m291ECF246536852F0B8EE049C4A3768E4999CDC8_AdjustorThunk },
-	{ 0x0600044A, Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_AdjustorThunk },
-	{ 0x0600044B, Vector2Int_set_y_mF81881204EEE272BA409728C7EBFDE3A979DDF6A_AdjustorThunk },
-	{ 0x0600044C, Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_AdjustorThunk },
-	{ 0x06000450, Vector2Int_Equals_m6D91EFAA6B3254334436BD262A4547EA08281BA3_AdjustorThunk },
-	{ 0x06000451, Vector2Int_Equals_m32811BA0576C096D5EB5C0CFD8231478F17229A6_AdjustorThunk },
-	{ 0x06000452, Vector2Int_GetHashCode_mA3B6135FA770AF0C171319B50D9B913657230EB7_AdjustorThunk },
-	{ 0x06000453, Vector2Int_ToString_m6F7E9B9B45A473FED501EB8B8B25BA1FE26DD5D4_AdjustorThunk },
-	{ 0x06000454, Vector2Int_ToString_m44BA6941AEF41076A39848B95DDEFEA88A094B5E_AdjustorThunk },
-	{ 0x06000456, Vector4_get_Item_mB1D001A235857569E479FB799EF77C52391D19EF_AdjustorThunk },
-	{ 0x06000457, Vector4_set_Item_mF24782F861A16BB0436C2262FA916B4EE69998A6_AdjustorThunk },
-	{ 0x06000458, Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_AdjustorThunk },
-	{ 0x06000459, Vector4_GetHashCode_m53F6FCA56A0051C9D1AB41AA3EAA2C86CDAA8B92_AdjustorThunk },
-	{ 0x0600045A, Vector4_Equals_mC2596CA0F441D25DE7A9419BE66A8FA2DA355CB9_AdjustorThunk },
-	{ 0x0600045B, Vector4_Equals_m73FAA65A1A565EE28D6C9385603829894B7D4392_AdjustorThunk },
-	{ 0x0600045D, Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C_AdjustorThunk },
-	{ 0x06000467, Vector4_ToString_mFA0DDF34C1E394F75EF65E06764A1BE750E7F388_AdjustorThunk },
-	{ 0x06000468, Vector4_ToString_m2BE67BEBBD3059C9CEE29BF34AD30E1D7057E914_AdjustorThunk },
+	{ 0x060000FB, Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_AdjustorThunk },
+	{ 0x060000FC, Bounds_GetHashCode_m59C79B529D33866FE45FEFC0C69FBD3B4AC7E172_AdjustorThunk },
+	{ 0x060000FD, Bounds_Equals_m93E0B9D24C73E57A6FABB9D312101D48183C88CC_AdjustorThunk },
+	{ 0x060000FE, Bounds_Equals_m615135524315743D29633C33B6C8B16B754266DB_AdjustorThunk },
+	{ 0x060000FF, Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_AdjustorThunk },
+	{ 0x06000100, Bounds_set_center_m891869DD5B1BEEE2D17907BBFB7EB79AAE44884B_AdjustorThunk },
+	{ 0x06000101, Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_AdjustorThunk },
+	{ 0x06000102, Bounds_set_size_m950CFB68CDD1BF409E770509A38B958E1AE68128_AdjustorThunk },
+	{ 0x06000103, Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_AdjustorThunk },
+	{ 0x06000104, Bounds_set_extents_m09496358547B86A93EFE7BE6371E7A6FE937C46F_AdjustorThunk },
+	{ 0x06000105, Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_AdjustorThunk },
+	{ 0x06000106, Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_AdjustorThunk },
+	{ 0x06000109, Bounds_SetMinMax_mB5F7DDF18EDB7F3F25FA6D2B36824F28978C540F_AdjustorThunk },
+	{ 0x0600010A, Bounds_Encapsulate_m1FCA57C58536ADB67B85A703470C6F5BFB837C2F_AdjustorThunk },
+	{ 0x0600010B, Bounds_ToString_m1BCCCC8C6455A77DE5C964968C33305EF7A4A0D2_AdjustorThunk },
+	{ 0x0600010C, Bounds_ToString_m085531A8E800327829FCD48DEA671A4A0B8D21CA_AdjustorThunk },
+	{ 0x0600010D, Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_AdjustorThunk },
+	{ 0x0600010E, Plane__ctor_m2BFB65EBFF51123791878684ECC375B99FAD10A2_AdjustorThunk },
+	{ 0x0600010F, Plane__ctor_mBF36EDC369DE0EC29502B4C655CDBAFFB17BD863_AdjustorThunk },
+	{ 0x06000110, Plane_Raycast_mC6D25A732413A2694A75CB0F2F9E75DEDDA117F0_AdjustorThunk },
+	{ 0x06000111, Plane_ToString_mF0A98DAF2E4FA36A98B68F015A4DE507D8BB3B5A_AdjustorThunk },
+	{ 0x06000112, Plane_ToString_mE12B74C757E52A84BE921DF2E758A36E97A11DDA_AdjustorThunk },
+	{ 0x06000113, Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_AdjustorThunk },
+	{ 0x06000114, Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_AdjustorThunk },
+	{ 0x06000115, Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_AdjustorThunk },
+	{ 0x06000116, Ray_GetPoint_mAF4E1D38026156E6434EF2BED2420ED5236392AF_AdjustorThunk },
+	{ 0x06000117, Ray_ToString_m06274331D92120539B4C6E0D3747EE620DB468E5_AdjustorThunk },
+	{ 0x06000118, Ray_ToString_mA76F7B86876505F674F3E20C18C8258103622C10_AdjustorThunk },
+	{ 0x06000119, Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_AdjustorThunk },
+	{ 0x0600011A, Rect__ctor_m503705FE0E4E413041E3CE7F09270489F401C675_AdjustorThunk },
+	{ 0x0600011D, Rect_get_x_mB267B718E0D067F2BAE31BA477647FBF964916EB_AdjustorThunk },
+	{ 0x0600011E, Rect_set_x_mAB91AB71898A20762BC66FD0723C4C739C4C3406_AdjustorThunk },
+	{ 0x0600011F, Rect_get_y_mC733E8D49F3CE21B2A3D40A1B72D687F22C97F49_AdjustorThunk },
+	{ 0x06000120, Rect_set_y_mDE91F4B98A6E8623EFB1250FF6526D5DB5855629_AdjustorThunk },
+	{ 0x06000121, Rect_get_position_m9B7E583E67443B6F4280A676E644BB0B9E7C4E38_AdjustorThunk },
+	{ 0x06000122, Rect_set_position_m9CD8AA25A83A7A893429C0ED56C36641202C3F05_AdjustorThunk },
+	{ 0x06000123, Rect_get_center_mAA9A2E1F058B2C9F58E13CC4822F789F42975E5C_AdjustorThunk },
+	{ 0x06000124, Rect_get_min_mD0D1BABF9C955D2D9CCA86E257B0783ACDEE69AC_AdjustorThunk },
+	{ 0x06000125, Rect_set_min_m6557D7D73C6F115CA7C92E38C88EA9E95FC89253_AdjustorThunk },
+	{ 0x06000126, Rect_get_max_m60149158D9A01113214BB417AA48CEF774899167_AdjustorThunk },
+	{ 0x06000127, Rect_set_max_mAD2D6D5DC1F5A6E69A0A0BD7E34C209F91C381F0_AdjustorThunk },
+	{ 0x06000128, Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_AdjustorThunk },
+	{ 0x06000129, Rect_set_width_m93B6217CF3EFF89F9B0C81F34D7345DE90B93E5A_AdjustorThunk },
+	{ 0x0600012A, Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_AdjustorThunk },
+	{ 0x0600012B, Rect_set_height_mD00038E6E06637137A5626CA8CD421924005BF03_AdjustorThunk },
+	{ 0x0600012C, Rect_get_size_mFB990FFC0FE0152179C8C74A59E4AC258CB44267_AdjustorThunk },
+	{ 0x0600012D, Rect_set_size_m346E4F7077E5A1C0F4E21966232CD726CB9E6BAA_AdjustorThunk },
+	{ 0x0600012E, Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_AdjustorThunk },
+	{ 0x0600012F, Rect_set_xMin_mA873FCFAF9EABA46A026B73CA045192DF1946F19_AdjustorThunk },
+	{ 0x06000130, Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_AdjustorThunk },
+	{ 0x06000131, Rect_set_yMin_m9F780E509B9215A9E5826178CF664BD0E486D4EE_AdjustorThunk },
+	{ 0x06000132, Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_AdjustorThunk },
+	{ 0x06000133, Rect_set_xMax_m97C28D468455A6D19325D0D862E80A093240D49D_AdjustorThunk },
+	{ 0x06000134, Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_AdjustorThunk },
+	{ 0x06000135, Rect_set_yMax_mCF452040E0068A4B3CB15994C0B4B6AD4D78E04B_AdjustorThunk },
+	{ 0x06000136, Rect_Contains_mAB270D6B7E3B0009A50D142C569D63E8FE59F48B_AdjustorThunk },
+	{ 0x06000137, Rect_Contains_mB1160CD465F3E9616AA4EED72AFFD611BD8D2B6B_AdjustorThunk },
+	{ 0x06000139, Rect_Overlaps_m5A540A24DAD3327006A3A2E209CC17992173B572_AdjustorThunk },
+	{ 0x0600013A, Rect_Overlaps_m3F0BA2C8BB81491978B21EB21C8A6D3BBED02E41_AdjustorThunk },
+	{ 0x0600013D, Rect_GetHashCode_m8E55539476EA6B7A6E0CEC5F980227CD15B778F1_AdjustorThunk },
+	{ 0x0600013E, Rect_Equals_mD7EB2046512E4A46524A7ED929F1C38A32C408F8_AdjustorThunk },
+	{ 0x0600013F, Rect_Equals_mE725DE506D3F1DB92F58B876BDA42AACD4D991B5_AdjustorThunk },
+	{ 0x06000140, Rect_ToString_m7BF74645745862DA4751965D0899F94376F77F10_AdjustorThunk },
+	{ 0x06000141, Rect_ToString_mA9EB8EC6A2E940240E0D0ECFA103B9B7EFB3D532_AdjustorThunk },
+	{ 0x06000142, RectInt_get_x_mA1E7EF6DEAD2E900D7D56B7A3957C05081EBA9CA_AdjustorThunk },
+	{ 0x06000143, RectInt_set_x_m2D2F3A87E9899A29444DBDD0BB11CB19F13AA075_AdjustorThunk },
+	{ 0x06000144, RectInt_get_y_m440422264E6FCAA91E01F81486A78037AC29D878_AdjustorThunk },
+	{ 0x06000145, RectInt_set_y_m45D5C1D817698266BED66D41A705956A1571858D_AdjustorThunk },
+	{ 0x06000146, RectInt_get_width_m6B7B2FB764EAE83B7F63E7F77FA33973606761A7_AdjustorThunk },
+	{ 0x06000147, RectInt_set_width_mCD96AA9D096114147F8411A340CE4AD3476DCD4C_AdjustorThunk },
+	{ 0x06000148, RectInt_get_height_mE25FB938714942D7A3BA0B3C21BC5CB913D5709C_AdjustorThunk },
+	{ 0x06000149, RectInt_set_height_m823A353A80B8B5180AEDF968A6E85B9D9B75C1C6_AdjustorThunk },
+	{ 0x0600014A, RectInt_get_xMin_mA5FB5AF1133380E080CF750D21327DE27EADEE1B_AdjustorThunk },
+	{ 0x0600014B, RectInt_get_yMin_m6914C2254158DF797E20E381626DC08A2700147B_AdjustorThunk },
+	{ 0x0600014C, RectInt_get_xMax_mBA05CE52847E3D3CB8295055706B3E0D4350E9F0_AdjustorThunk },
+	{ 0x0600014D, RectInt_get_yMax_mAE5D758A1241F7722F8FB9B46861583F76C8FE44_AdjustorThunk },
+	{ 0x0600014E, RectInt__ctor_m6E8B3A6C7EE11257A6B438E36274116FE39B5B42_AdjustorThunk },
+	{ 0x0600014F, RectInt_Overlaps_m9E82E1C8BFDA3297221E5FDC8B8773AD3F50C4EE_AdjustorThunk },
+	{ 0x06000150, RectInt_ToString_m7EC8BB4830459B8CF5BF3032E9A526A6EE18D386_AdjustorThunk },
+	{ 0x06000151, RectInt_ToString_m7EAE8CA8D77B7D6DDD46B61D670C71046006B92F_AdjustorThunk },
+	{ 0x06000152, RectInt_Equals_mE9EA164664CA30C1C099EFB658D691F55A793B96_AdjustorThunk },
+	{ 0x060001B4, Resolution_get_width_mC55423852D453EEC0B66E692AA3E7F5DE772FB24_AdjustorThunk },
+	{ 0x060001B5, Resolution_get_height_mD46754FA3634CA816BE91D1610D1FEBDECCEBE5B_AdjustorThunk },
+	{ 0x060001B6, Resolution_ToString_m058CE120CC83F314D0C8D4A706F9AA068BC9CF34_AdjustorThunk },
+	{ 0x06000271, BoneWeight_get_weight0_m2BFE8C332832D2275A154F23FB7CB06E028E79E9_AdjustorThunk },
+	{ 0x06000272, BoneWeight_get_weight1_m75CB591158586145B4FC4AEC419211950EFA7504_AdjustorThunk },
+	{ 0x06000273, BoneWeight_get_weight2_m50F71FA90EAAF40F97E8EA595C49454D8D76845E_AdjustorThunk },
+	{ 0x06000274, BoneWeight_get_weight3_m56282055EABEAA7B36CB051706B03D5E1F724EF1_AdjustorThunk },
+	{ 0x06000275, BoneWeight_get_boneIndex0_m45EB0601DB11679A351C7F253558873C80F10612_AdjustorThunk },
+	{ 0x06000276, BoneWeight_get_boneIndex1_mEC07EAC4229FBEB80D0387EE94EE927FC4A8FE18_AdjustorThunk },
+	{ 0x06000277, BoneWeight_get_boneIndex2_m838DE1CFED71082282E00E4F83C24170B1D81310_AdjustorThunk },
+	{ 0x06000278, BoneWeight_get_boneIndex3_m9CA9ACCF8AFEE88EAFC99F6B29365447656F086F_AdjustorThunk },
+	{ 0x06000279, BoneWeight_GetHashCode_m4CA57EADC0AF54EBBDCEDF4C243CE3E342ED52AA_AdjustorThunk },
+	{ 0x0600027A, BoneWeight_Equals_m854F30571680D394953146256B0245F294536B7B_AdjustorThunk },
+	{ 0x0600027B, BoneWeight_Equals_m467800572C1622A0B0133BEF7B248AEB2FD0C4EB_AdjustorThunk },
+	{ 0x0600032C, RenderTextureDescriptor_get_width_mB159E4EB08B23B19CCCFADB465864361FB840BFF_AdjustorThunk },
+	{ 0x0600032D, RenderTextureDescriptor_set_width_m3B2494007BFE3AD4D14403407C9B24F5045E7E10_AdjustorThunk },
+	{ 0x0600032E, RenderTextureDescriptor_get_height_m1006F9AA45029715C552C8A8C2F102F63D3A91EC_AdjustorThunk },
+	{ 0x0600032F, RenderTextureDescriptor_set_height_m1FE41111472DAA9B5E80FFAF3445004D72A3CFA5_AdjustorThunk },
+	{ 0x06000330, RenderTextureDescriptor_get_msaaSamples_mFCC33643AFF2265C8305DCFD79ED8774A1A8FA22_AdjustorThunk },
+	{ 0x06000331, RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_AdjustorThunk },
+	{ 0x06000332, RenderTextureDescriptor_get_volumeDepth_m528818299E101F1B285B08BE12FAC2F9A871BA36_AdjustorThunk },
+	{ 0x06000333, RenderTextureDescriptor_set_volumeDepth_mEF9610D1C14182417A01B7243DEE6B559A13B34D_AdjustorThunk },
+	{ 0x06000334, RenderTextureDescriptor_set_mipCount_mDCC85ED7D97BD64A290A21DB91BC5CB1C4BA95EF_AdjustorThunk },
+	{ 0x06000335, RenderTextureDescriptor_get_graphicsFormat_m50F25A4F179EA318C8D3B0D8685F9C5F59F7DEC0_AdjustorThunk },
+	{ 0x06000336, RenderTextureDescriptor_set_graphicsFormat_m037DA25F9A8B956D830C7B7E5C6E258DC1133A13_AdjustorThunk },
+	{ 0x06000337, RenderTextureDescriptor_get_depthStencilFormat_m360929BE5BD10E9C3D8C936AA6B44B1D11C119CB_AdjustorThunk },
+	{ 0x06000338, RenderTextureDescriptor_set_depthStencilFormat_m7EC335006743B59AAD1895AD06B2DD74333F9A03_AdjustorThunk },
+	{ 0x06000339, RenderTextureDescriptor_get_colorFormat_mF87FD5E3AC4688BBB921568003ED4A1FFB1614FF_AdjustorThunk },
+	{ 0x0600033A, RenderTextureDescriptor_set_sRGB_mAB7A494EE8C496C22B3BBBCB90488312D46F3429_AdjustorThunk },
+	{ 0x0600033B, RenderTextureDescriptor_get_depthBufferBits_mC095E36F9803B2E68E258C03E48ACD0B0E678953_AdjustorThunk },
+	{ 0x0600033C, RenderTextureDescriptor_set_depthBufferBits_mA3710C0D6E485BA6465B328CD8B1954F0E4C5819_AdjustorThunk },
+	{ 0x0600033D, RenderTextureDescriptor_get_dimension_mA23ABB2CA03249DCE3A21F5123524A825C33E31B_AdjustorThunk },
+	{ 0x0600033E, RenderTextureDescriptor_set_dimension_mCE9A4A08454BB2D9DFE3E505EC336FD480078F39_AdjustorThunk },
+	{ 0x0600033F, RenderTextureDescriptor_get_shadowSamplingMode_mEDA5D0915E1DF2ED949612B291A20FABD278BF5B_AdjustorThunk },
+	{ 0x06000340, RenderTextureDescriptor_set_shadowSamplingMode_m4B4CE918DFFF1CC5E3AF981456E186F15FC5DB93_AdjustorThunk },
+	{ 0x06000341, RenderTextureDescriptor_set_vrUsage_m994CB3D4B250A70BE005D9FDFD24D868E07A52F0_AdjustorThunk },
+	{ 0x06000342, RenderTextureDescriptor_set_memoryless_m9ECE149930C0E2629A5CD9DA1CD0EA2A01FFE1B2_AdjustorThunk },
+	{ 0x06000343, RenderTextureDescriptor__ctor_mE27A3C225736C1F806C12A7C31C0DC66A0AFE61B_AdjustorThunk },
+	{ 0x06000344, RenderTextureDescriptor__ctor_m8E69D45FEC061CB27E5867FF2232D2782A0CEDBE_AdjustorThunk },
+	{ 0x06000345, RenderTextureDescriptor__ctor_mDD3012E2FDB89252972FC747D12BE628E6797965_AdjustorThunk },
+	{ 0x06000346, RenderTextureDescriptor__ctor_m8B0D32DC550540B5546891C2F6300F384D6FE692_AdjustorThunk },
+	{ 0x06000347, RenderTextureDescriptor__ctor_m8F8897C63F614AEA4348A95293C911C1293DA3A4_AdjustorThunk },
+	{ 0x06000348, RenderTextureDescriptor_SetOrClearRenderTextureCreationFlag_m4C08C7A3F715426EBECA2B983361908D097C6424_AdjustorThunk },
+	{ 0x06000349, RenderTextureDescriptor_set_createdFromScript_mEE28DED1D3C20DA025A0C44E1C2A531685194F23_AdjustorThunk },
+	{ 0x0600034A, RenderTextureDescriptor_set_useDynamicScale_m9335866C8754D51235D391E84F8972C4C518844A_AdjustorThunk },
+	{ 0x0600036D, Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_AdjustorThunk },
+	{ 0x0600036E, Color__ctor_mCD6889CDE39F18704CD6EA8E2EFBFA48BA3E13B0_AdjustorThunk },
+	{ 0x0600036F, Color_ToString_m0018DE2184B3377CCA6FBD72D5D47886DC669147_AdjustorThunk },
+	{ 0x06000370, Color_ToString_m70AEF3634C556F6AA01FC3236226C3D27C277229_AdjustorThunk },
+	{ 0x06000371, Color_GetHashCode_m2981EEA1DEFE55254945D7D03BE64D4F56BA58D0_AdjustorThunk },
+	{ 0x06000372, Color_Equals_m24E409BF329F25774C6577F18EFD3DE1253684D6_AdjustorThunk },
+	{ 0x06000373, Color_Equals_mD297CAFFEBE9352C940873862FDF9A28F1F02435_AdjustorThunk },
+	{ 0x0600037B, Color_RGBMultiplied_m4B3BAE4310EA98451D608E0300331012AFFF1B01_AdjustorThunk },
+	{ 0x06000384, Color_get_linear_m76EB88E15DA4E00D615DF33D1CEE51092683117C_AdjustorThunk },
+	{ 0x06000385, Color_get_maxColorComponent_m97D2940D48767ACC21D76F8CCEAD6898B722529C_AdjustorThunk },
+	{ 0x06000388, Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_AdjustorThunk },
+	{ 0x0600038B, Color32_ToString_mB1EFBF981F901A76ABF2FEA19EB290A2D8CAFC32_AdjustorThunk },
+	{ 0x0600038C, Color32_ToString_m263D34787852D176627FC2B910DFE9CABAF26696_AdjustorThunk },
+	{ 0x06000395, Matrix4x4_GetLossyScale_m3C19D2C6746BB211C8CB02478A60EB2D71D10FC7_AdjustorThunk },
+	{ 0x06000396, Matrix4x4_get_lossyScale_mFB3D4CF6408D710D607CA1D2AF94B2E4E0B57EB7_AdjustorThunk },
+	{ 0x06000398, Matrix4x4_SetTRS_m8002A569FE81574DABE86044C8FF6F7C44DA21AA_AdjustorThunk },
+	{ 0x0600039B, Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_AdjustorThunk },
+	{ 0x0600039C, Matrix4x4__ctor_m6523044D700F15EC6BCD183633A329EE56AA8C99_AdjustorThunk },
+	{ 0x0600039D, Matrix4x4_GetHashCode_m313B1AF4FEA792BB7E4D1D239EBE3257F825914D_AdjustorThunk },
+	{ 0x0600039E, Matrix4x4_Equals_m35CFC5F304BB40EFFE011B92AA87B77CD8FF8F74_AdjustorThunk },
+	{ 0x0600039F, Matrix4x4_Equals_mDB0C4CCC58BE3E108F1A40BE8DBDCD62E284CC51_AdjustorThunk },
+	{ 0x060003A1, Matrix4x4_GetColumn_m5CE079D7A69DE70E3144BADD20A1651C73A8D118_AdjustorThunk },
+	{ 0x060003A2, Matrix4x4_GetRow_m59C6981300C6F6927BEA17C5D095B2AD29629E9F_AdjustorThunk },
+	{ 0x060003A3, Matrix4x4_MultiplyPoint_m20E910B65693559BFDE99382472D8DD02C862E7E_AdjustorThunk },
+	{ 0x060003A4, Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_AdjustorThunk },
+	{ 0x060003A5, Matrix4x4_MultiplyVector_mFD12F86A473E90BBB0002149ABA3917B2A518937_AdjustorThunk },
+	{ 0x060003A7, Matrix4x4_ToString_mB310BE20B7CDE8AEA91D84FCA4E75BCACF7DFC86_AdjustorThunk },
+	{ 0x060003A8, Matrix4x4_ToString_mB8E1EFF14A37605ABA321708CC36021FFBCF84CF_AdjustorThunk },
+	{ 0x060003B2, Vector3_get_Item_m163510BFC2F7BFAD1B601DC9F3606B799CF199F2_AdjustorThunk },
+	{ 0x060003B3, Vector3_set_Item_m79136861DEC5862CE7EC20AB3B0EF10A3957CEC3_AdjustorThunk },
+	{ 0x060003B4, Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_AdjustorThunk },
+	{ 0x060003B5, Vector3__ctor_m5F87930F9B0828E5652E2D9D01ED907C01122C86_AdjustorThunk },
+	{ 0x060003B7, Vector3_GetHashCode_mB08429DC931A85BD29CE11B9ABC77DE7E0E46327_AdjustorThunk },
+	{ 0x060003B8, Vector3_Equals_mB4BE43D5986864F5C22B919F2957E0309F10E3B4_AdjustorThunk },
+	{ 0x060003B9, Vector3_Equals_mEDEAF86793D229455BBF9BA5B30DDF438D6CABC1_AdjustorThunk },
+	{ 0x060003BB, Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_AdjustorThunk },
+	{ 0x060003BF, Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_AdjustorThunk },
+	{ 0x060003C0, Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_AdjustorThunk },
+	{ 0x060003D3, Vector3_ToString_m6C24B9F0382D25D75B05C606E127CD14660574EE_AdjustorThunk },
+	{ 0x060003D4, Vector3_ToString_mA8DA39B6324392BB93203A4D4CB85AF87231CB62_AdjustorThunk },
+	{ 0x060003DD, Quaternion__ctor_m868FD60AA65DD5A8AC0C5DEB0608381A8D85FCD8_AdjustorThunk },
+	{ 0x060003E6, Quaternion_get_eulerAngles_m2DB5158B5C3A71FD60FC8A6EE43D3AAA1CFED122_AdjustorThunk },
+	{ 0x060003E9, Quaternion_GetHashCode_m5F55C34C98E437376595E722BE4EB8A70434F049_AdjustorThunk },
+	{ 0x060003EA, Quaternion_Equals_mCF93B00BA4FCDDE6100918451343DB9A0583A0A0_AdjustorThunk },
+	{ 0x060003EB, Quaternion_Equals_m25B95D8412B79CC7F8B34062BFAE662BD99578BE_AdjustorThunk },
+	{ 0x060003EC, Quaternion_ToString_mC5BD5DEF60FCA4A38924462A5C4440ECFCF934C4_AdjustorThunk },
+	{ 0x060003ED, Quaternion_ToString_m9B592D577B3FDB892CA53ABF3457BC2EDE45DF8C_AdjustorThunk },
+	{ 0x0600041E, Vector2_get_Item_m18BC65BB0512B16A1F9C8BE4B83A3E7BBAD7064D_AdjustorThunk },
+	{ 0x0600041F, Vector2_set_Item_mEF309880B9B3B370B542AABEB32256EEC589DD03_AdjustorThunk },
+	{ 0x06000420, Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_AdjustorThunk },
+	{ 0x06000424, Vector2_Normalize_m56DABCAB5967DF37A6B96710477D3660D800C652_AdjustorThunk },
+	{ 0x06000425, Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_AdjustorThunk },
+	{ 0x06000426, Vector2_ToString_mB47B29ECB21FA3A4ACEABEFA18077A5A6BBCCB27_AdjustorThunk },
+	{ 0x06000427, Vector2_ToString_mC10F098442E56919947154402A77EDE28DC9B7BE_AdjustorThunk },
+	{ 0x06000428, Vector2_GetHashCode_mED8670C0E122B7ED0DAB4C3381ADFF04B75E0B03_AdjustorThunk },
+	{ 0x06000429, Vector2_Equals_mA4E81D6FCE503DBD502BA499708344410F60DA4E_AdjustorThunk },
+	{ 0x0600042A, Vector2_Equals_mDF84D5ED14E018609C6A9C9BAE016C1B33BCFF4C_AdjustorThunk },
+	{ 0x0600042D, Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_AdjustorThunk },
+	{ 0x0600042E, Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_AdjustorThunk },
+	{ 0x06000447, Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_AdjustorThunk },
+	{ 0x06000448, Vector2Int_set_x_m291ECF246536852F0B8EE049C4A3768E4999CDC8_AdjustorThunk },
+	{ 0x06000449, Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_AdjustorThunk },
+	{ 0x0600044A, Vector2Int_set_y_mF81881204EEE272BA409728C7EBFDE3A979DDF6A_AdjustorThunk },
+	{ 0x0600044B, Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_AdjustorThunk },
+	{ 0x0600044F, Vector2Int_Equals_m6D91EFAA6B3254334436BD262A4547EA08281BA3_AdjustorThunk },
+	{ 0x06000450, Vector2Int_Equals_m32811BA0576C096D5EB5C0CFD8231478F17229A6_AdjustorThunk },
+	{ 0x06000451, Vector2Int_GetHashCode_mA3B6135FA770AF0C171319B50D9B913657230EB7_AdjustorThunk },
+	{ 0x06000452, Vector2Int_ToString_m6F7E9B9B45A473FED501EB8B8B25BA1FE26DD5D4_AdjustorThunk },
+	{ 0x06000453, Vector2Int_ToString_m44BA6941AEF41076A39848B95DDEFEA88A094B5E_AdjustorThunk },
+	{ 0x06000455, Vector4_get_Item_mB1D001A235857569E479FB799EF77C52391D19EF_AdjustorThunk },
+	{ 0x06000456, Vector4_set_Item_mF24782F861A16BB0436C2262FA916B4EE69998A6_AdjustorThunk },
+	{ 0x06000457, Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_AdjustorThunk },
+	{ 0x06000458, Vector4_GetHashCode_m53F6FCA56A0051C9D1AB41AA3EAA2C86CDAA8B92_AdjustorThunk },
+	{ 0x06000459, Vector4_Equals_mC2596CA0F441D25DE7A9419BE66A8FA2DA355CB9_AdjustorThunk },
+	{ 0x0600045A, Vector4_Equals_m73FAA65A1A565EE28D6C9385603829894B7D4392_AdjustorThunk },
+	{ 0x0600045C, Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C_AdjustorThunk },
+	{ 0x06000466, Vector4_ToString_mFA0DDF34C1E394F75EF65E06764A1BE750E7F388_AdjustorThunk },
+	{ 0x06000467, Vector4_ToString_m2BE67BEBBD3059C9CEE29BF34AD30E1D7057E914_AdjustorThunk },
 	{ 0x06000497, PropertyName__ctor_mFA341118B63F88B69464A6F1DF248B569686D778_AdjustorThunk },
 	{ 0x06000498, PropertyName__ctor_m9F28B1DA9CEDDEAA6663C795456B9F5E95CAE92F_AdjustorThunk },
 	{ 0x0600049B, PropertyName_GetHashCode_m7D4B878BA78625CDD78C9B045B5EADFDBF94C378_AdjustorThunk },
@@ -7028,38 +7028,38 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[326] =
 };
 static const int32_t s_InvokerIndices[2205] = 
 {
-	6401,
-	6401,
-	5106,
-	9715,
-	5079,
-	5106,
-	6276,
-	6401,
-	5205,
-	6276,
-	6276,
-	9682,
-	9461,
-	5106,
-	2889,
-	6401,
-	6401,
-	6479,
-	5082,
-	6401,
-	9303,
-	7466,
-	9525,
-	9525,
-	8546,
-	8850,
-	9715,
-	9715,
-	2855,
-	6401,
-	6401,
-	9715,
+	6410,
+	6410,
+	5114,
+	9728,
+	5087,
+	5114,
+	6285,
+	6410,
+	5214,
+	6285,
+	6285,
+	9695,
+	9474,
+	5114,
+	2894,
+	6410,
+	6410,
+	6488,
+	5090,
+	6410,
+	9313,
+	7476,
+	9538,
+	9538,
+	8556,
+	8860,
+	9728,
+	9728,
+	2860,
+	6410,
+	6410,
+	9728,
 	0,
 	0,
 	0,
@@ -7115,12 +7115,12 @@ static const int32_t s_InvokerIndices[2205] =
 	0,
 	0,
 	0,
-	6401,
-	6401,
-	6401,
-	6401,
-	6401,
-	6401,
+	6410,
+	6410,
+	6410,
+	6410,
+	6410,
+	6410,
 	0,
 	0,
 	0,
@@ -7128,476 +7128,475 @@ static const int32_t s_InvokerIndices[2205] =
 	0,
 	0,
 	0,
-	7713,
-	8764,
-	8071,
-	6796,
-	8071,
-	8075,
-	8765,
-	7821,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	6401,
-	6401,
-	9142,
-	2902,
-	6321,
-	9525,
-	9175,
-	3580,
-	6401,
-	4606,
-	6276,
-	5106,
-	5106,
-	6276,
-	5079,
-	5079,
-	5106,
-	6401,
-	3606,
-	3606,
-	6246,
-	9523,
-	9715,
-	9644,
-	9644,
-	9644,
-	9644,
-	9676,
-	9676,
-	9676,
-	9676,
-	9523,
-	9256,
-	9031,
-	9667,
-	9667,
-	9715,
-	7641,
-	9527,
-	9527,
-	9527,
-	9527,
-	9644,
-	9715,
-	9715,
-	9715,
-	9517,
-	9527,
-	9644,
-	2855,
-	6401,
-	2855,
-	1547,
-	9258,
-	5082,
-	6401,
-	6321,
-	6321,
-	5147,
-	6321,
-	5147,
-	6246,
-	6246,
-	6181,
-	6246,
-	5129,
-	6299,
-	6276,
-	6246,
-	2298,
-	2298,
-	2298,
-	4715,
-	4715,
-	4715,
-	4715,
-	2257,
-	2258,
-	4569,
-	9676,
-	9676,
-	6179,
-	9667,
-	9146,
-	9667,
-	9146,
-	6401,
-	9527,
-	9527,
-	9527,
-	9527,
-	4997,
-	4997,
-	4997,
-	1422,
-	1422,
-	1422,
-	2321,
-	1422,
-	2855,
-	5106,
-	8158,
-	2855,
-	5021,
-	8824,
-	9527,
-	7602,
-	8831,
+	7723,
+	8774,
+	8081,
+	6806,
+	8081,
+	8085,
+	8775,
+	7831,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	6410,
+	6410,
+	9152,
+	2907,
+	6330,
+	9538,
+	9185,
+	3585,
+	6410,
+	4612,
+	6285,
+	5114,
+	5114,
+	6285,
+	5087,
+	5087,
+	5114,
+	6410,
+	3611,
+	3611,
+	6255,
+	9536,
+	9728,
+	9657,
+	9657,
+	9657,
+	9657,
+	9689,
+	9689,
+	9689,
+	9689,
+	9536,
+	9266,
+	9041,
+	9680,
+	9680,
+	9728,
+	7651,
+	9540,
+	9540,
+	9540,
+	9540,
+	9657,
+	9728,
+	9728,
+	9728,
+	9530,
+	9540,
+	9657,
+	2860,
+	6410,
+	2860,
+	1550,
+	9268,
+	5090,
+	6410,
+	6330,
+	6330,
+	5155,
+	6330,
+	5155,
+	6255,
+	6255,
+	6190,
+	6255,
+	5137,
+	6308,
+	6285,
+	6255,
+	2302,
+	2302,
+	2302,
+	4721,
+	4721,
+	4721,
+	4721,
+	2261,
+	2262,
+	4575,
+	9689,
+	9689,
+	6188,
+	9680,
+	9156,
+	9680,
+	9156,
+	6410,
+	9540,
+	9540,
+	9540,
+	9540,
+	5005,
+	5005,
+	5005,
+	1424,
+	1424,
+	1424,
+	2325,
+	1424,
+	2860,
+	5114,
+	8168,
+	2860,
+	5029,
+	8834,
+	9540,
+	7612,
+	8841,
 	1031,
-	2859,
-	6401,
-	9676,
-	7826,
-	9527,
-	8831,
-	9527,
-	8831,
-	8831,
-	8166,
-	9527,
-	8831,
-	9527,
-	8831,
-	8831,
-	8166,
-	9517,
+	2864,
+	6410,
+	9689,
+	7836,
+	9540,
+	8841,
+	9540,
+	8841,
+	8841,
+	8176,
+	9540,
+	8841,
+	9540,
+	8841,
+	8841,
+	8176,
+	9530,
+	8781,
+	9540,
+	8841,
+	8342,
+	9657,
+	9728,
+	2943,
+	6255,
+	3611,
+	3519,
+	6402,
+	5221,
+	6402,
+	5221,
+	6402,
+	5221,
+	6402,
+	6402,
+	8285,
+	8285,
+	2943,
+	5221,
+	6285,
+	2246,
+	6402,
+	2943,
+	1595,
+	1786,
+	6285,
+	2246,
+	2943,
+	6402,
+	6402,
+	4720,
+	6285,
+	2246,
+	1133,
+	2939,
+	9705,
+	7547,
+	6330,
+	5155,
+	6330,
+	5155,
+	6400,
+	5219,
+	6400,
+	6400,
+	5219,
+	6400,
+	5219,
+	6330,
+	5155,
+	6330,
+	5155,
+	6400,
+	5219,
+	6330,
+	5155,
+	6330,
+	5155,
+	6330,
+	5155,
+	6330,
+	5155,
+	3729,
+	3731,
+	9322,
+	3634,
+	1789,
+	8360,
+	8360,
+	6255,
+	3611,
+	3634,
+	6285,
+	2246,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	6255,
+	6255,
+	6255,
+	1020,
+	3635,
+	6285,
+	2246,
+	3635,
+	6410,
+	2860,
+	6410,
+	1020,
+	6285,
+	2246,
+	6410,
+	9682,
+	9538,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	6255,
+	4582,
+	2325,
+	6410,
+	8867,
+	9531,
+	9539,
 	8771,
-	9527,
-	8831,
-	9644,
-	8332,
-	9644,
-	9715,
-	2938,
-	6246,
-	3606,
-	3514,
-	6393,
-	5212,
-	6393,
-	5212,
-	6393,
-	5212,
-	6393,
-	6393,
-	8275,
-	8275,
-	2938,
-	5212,
-	6276,
-	2242,
-	6393,
-	2938,
-	1592,
-	1782,
-	6276,
-	2242,
-	2938,
-	6393,
-	6393,
-	4714,
-	6276,
-	2242,
-	1131,
-	2934,
-	9692,
-	7537,
-	6321,
-	5147,
-	6321,
-	5147,
-	6391,
-	5210,
-	6391,
-	6391,
-	5210,
-	6391,
-	5210,
-	6321,
-	5147,
-	6321,
-	5147,
-	6391,
-	5210,
-	6321,
-	5147,
-	6321,
-	5147,
-	6321,
-	5147,
-	6321,
-	5147,
-	3723,
-	3725,
-	9312,
-	3629,
-	1785,
-	8350,
-	8350,
-	6246,
-	3606,
-	3629,
-	6276,
-	2242,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	6246,
-	6246,
-	6246,
-	1020,
-	3630,
-	6276,
-	2242,
-	3630,
-	6401,
-	2855,
-	6401,
-	1020,
-	6276,
-	2242,
-	6401,
-	9669,
-	9525,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	6246,
-	4576,
-	2321,
-	6401,
-	8857,
-	9518,
-	9526,
-	8761,
-	9516,
-	9516,
-	9715,
-	9715,
-	9527,
-	9527,
-	6401,
-	5082,
-	6246,
-	6246,
-	6246,
-	6246,
-	9508,
-	9676,
-	9527,
-	9715,
-	8123,
-	8123,
-	7304,
-	9715,
-	2855,
-	6401,
-	9667,
-	9667,
-	9702,
-	9667,
-	9667,
-	9697,
-	9644,
-	9516,
-	9667,
-	9715,
-	7182,
-	7169,
-	8831,
-	7182,
-	7630,
-	7630,
-	8831,
-	7649,
-	8166,
-	9527,
-	9715,
-	7105,
-	8185,
-	8185,
-	8847,
-	7609,
-	8121,
-	7670,
-	9518,
-	9526,
-	9526,
-	9715,
-	9715,
-	9715,
-	9526,
-	7670,
-	7670,
-	9523,
-	9715,
-	7594,
-	7594,
-	8105,
 	9529,
-	9516,
-	9516,
-	7593,
-	9516,
+	9529,
+	9728,
+	9728,
+	9540,
+	9540,
+	6410,
+	5090,
+	6255,
+	6255,
+	6255,
+	6255,
+	9521,
+	9689,
+	9540,
+	9728,
+	8133,
+	8133,
+	7314,
+	9728,
+	2860,
+	6410,
+	9680,
+	9680,
 	9715,
-	9715,
-	6246,
-	6246,
-	6276,
-	9667,
-	9667,
-	5147,
-	5079,
-	5106,
-	2629,
-	2682,
-	2604,
-	1490,
-	9669,
-	9525,
-	5008,
-	6401,
-	1490,
-	6401,
-	6401,
-	6401,
-	2629,
-	2682,
-	2604,
-	2604,
-	2532,
-	6178,
-	6276,
-	6276,
-	5106,
-	6179,
-	5008,
-	5079,
-	5008,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	6246,
-	6276,
-	5106,
-	6276,
-	5106,
-	4997,
-	9262,
-	9146,
-	9146,
-	6401,
-	8831,
-	8831,
-	9527,
-	5106,
-	5106,
-	5106,
-	5106,
-	5011,
-	6276,
-	4213,
-	3577,
-	3606,
-	5079,
-	5106,
-	5106,
-	6246,
-	1339,
-	2236,
-	3577,
-	5106,
-	6276,
-	5106,
-	6276,
-	5106,
-	6246,
-	2629,
-	2540,
-	2598,
-	2604,
-	4604,
-	3871,
-	4522,
-	2863,
-	2629,
-	2844,
-	2540,
-	2682,
-	2858,
-	2598,
-	2859,
-	2604,
-	4605,
-	4604,
-	3871,
-	4717,
+	9680,
+	9680,
+	9710,
+	9657,
+	9529,
+	9680,
+	9728,
+	7192,
+	7179,
+	8841,
+	7192,
+	7640,
+	7640,
+	8841,
+	7659,
+	8176,
+	9540,
+	9728,
+	7115,
+	8195,
+	8195,
+	8857,
+	7619,
+	8131,
+	7680,
+	9531,
+	9539,
+	9539,
+	9728,
+	9728,
+	9728,
+	9539,
+	7680,
+	7680,
+	9536,
+	9728,
+	7604,
+	7604,
+	8115,
+	9542,
+	9529,
+	9529,
+	7603,
+	9529,
+	9728,
+	9728,
+	6255,
+	6255,
+	6285,
+	9680,
+	9680,
+	5155,
+	5087,
+	5114,
+	2634,
+	2687,
+	2609,
+	1492,
+	9682,
+	9538,
+	5016,
+	6410,
+	1492,
+	6410,
+	6410,
+	6410,
+	2634,
+	2687,
+	2609,
+	2609,
+	2537,
+	6187,
+	6285,
+	6285,
+	5114,
+	6188,
+	5016,
+	5087,
+	5016,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	6255,
+	6285,
+	5114,
+	6285,
+	5114,
+	5005,
+	9272,
+	9156,
+	9156,
+	6410,
+	8841,
+	8841,
+	9540,
+	5114,
+	5114,
+	5114,
+	5114,
+	5019,
+	6285,
+	4219,
+	3582,
+	3611,
+	5087,
+	5114,
+	5114,
+	6255,
+	1341,
+	2240,
+	3582,
+	5114,
+	6285,
+	5114,
+	6285,
+	5114,
+	6255,
+	2634,
+	2545,
+	2603,
+	2609,
+	4610,
+	3877,
 	4528,
-	4522,
-	2532,
-	2532,
-	2532,
-	6246,
-	6321,
-	6181,
-	6321,
-	6179,
-	6321,
-	6321,
-	6321,
-	6259,
-	6246,
-	6321,
-	6276,
-	4997,
-	4997,
-	6401,
-	5106,
-	6401,
-	9527,
-	6401,
-	2224,
+	2868,
+	2634,
+	2849,
+	2545,
+	2687,
+	2863,
+	2603,
+	2864,
+	2609,
+	4611,
+	4610,
+	3877,
+	4723,
+	4534,
+	4528,
+	2537,
+	2537,
+	2537,
+	6255,
+	6330,
+	6190,
+	6330,
+	6188,
+	6330,
+	6330,
+	6330,
+	6268,
+	6255,
+	6330,
+	6285,
+	5005,
+	5005,
+	6410,
+	5114,
+	6410,
+	9540,
+	6410,
+	2228,
 	90,
-	5079,
-	3577,
+	5087,
+	3582,
 	91,
-	1327,
+	1329,
 	1022,
-	6179,
-	6246,
-	6246,
-	6178,
-	5007,
-	5008,
-	5079,
-	6401,
-	9142,
-	9142,
+	6188,
+	6255,
+	6255,
+	6187,
+	5015,
+	5016,
+	5087,
+	6410,
+	9152,
+	9152,
 	0,
 	0,
 	91,
@@ -7607,108 +7606,108 @@ static const int32_t s_InvokerIndices[2205] =
 	0,
 	0,
 	0,
-	6276,
-	5106,
-	6276,
-	5106,
-	6276,
-	5106,
-	5106,
-	5106,
-	6276,
-	5106,
-	5106,
-	1527,
-	1078,
-	5106,
-	1527,
-	1078,
-	5106,
-	1527,
-	1078,
-	5106,
-	1527,
-	1078,
+	6285,
+	5114,
+	6285,
+	5114,
+	6285,
+	5114,
+	5114,
+	5114,
+	6285,
+	5114,
+	5114,
+	1530,
+	1079,
+	5114,
+	1530,
+	1079,
+	5114,
+	1530,
+	1079,
+	5114,
+	1530,
+	1079,
 	0,
-	2604,
+	2609,
 	1029,
 	509,
 	0,
-	2604,
-	6401,
-	1711,
-	3577,
-	3577,
-	5106,
-	4522,
-	2224,
-	1481,
-	92,
-	2852,
-	1076,
-	260,
-	6401,
-	6401,
-	5079,
-	6401,
-	4997,
-	4997,
-	6321,
-	6321,
-	6321,
-	6321,
-	6246,
-	6246,
-	6246,
-	6246,
-	6246,
-	3606,
-	3513,
-	6401,
-	6246,
-	6246,
-	6246,
-	5079,
-	6246,
-	5079,
-	6179,
-	6246,
-	5079,
-	5079,
-	5079,
-	5079,
-	6246,
-	5079,
-	6391,
-	6246,
-	6246,
-	4171,
-	4213,
-	3577,
-	1713,
+	2609,
+	6410,
+	1714,
+	3582,
+	3582,
+	5114,
 	4528,
-	6276,
-	9715,
-	4997,
-	6246,
-	9676,
-	6603,
-	6633,
-	6179,
-	2336,
-	1713,
+	2228,
+	1483,
+	92,
+	2857,
+	1077,
+	260,
+	6410,
+	6410,
+	5087,
+	6410,
+	5005,
+	5005,
+	6330,
+	6330,
+	6330,
+	6330,
+	6255,
+	6255,
+	6255,
+	6255,
+	6255,
+	3611,
+	3518,
+	6410,
+	6255,
+	6255,
+	6255,
+	5087,
+	6255,
+	5087,
+	6188,
+	6255,
+	5087,
+	5087,
+	5087,
+	5087,
+	6255,
+	5087,
+	6400,
+	6255,
+	6255,
+	4177,
+	4219,
+	3582,
+	1716,
+	4534,
+	6285,
+	9728,
+	5005,
+	6255,
+	9689,
+	6612,
+	6643,
+	6188,
+	2340,
+	1716,
 	503,
 	622,
 	592,
-	1125,
+	1127,
 	308,
-	4455,
-	6388,
-	2852,
-	4522,
-	6276,
-	1185,
-	1185,
+	4461,
+	6397,
+	2857,
+	4528,
+	6285,
+	1187,
+	1187,
 	247,
 	1020,
 	1020,
@@ -7716,40 +7715,40 @@ static const int32_t s_InvokerIndices[2205] =
 	502,
 	499,
 	1018,
-	2580,
-	1480,
-	1916,
+	2585,
+	1482,
+	1920,
 	0,
 	0,
-	2336,
-	6401,
-	1713,
+	2340,
+	6410,
+	1716,
 	592,
-	1713,
+	1716,
 	592,
-	1125,
-	1569,
-	2852,
-	5106,
+	1127,
+	1572,
+	2857,
+	5114,
 	501,
 	507,
 	980,
-	6655,
-	6693,
-	6179,
-	1713,
-	1713,
-	1481,
-	1481,
-	1481,
+	6665,
+	6704,
+	6188,
+	1716,
+	1716,
+	1483,
+	1483,
+	1483,
 	1020,
 	1021,
 	1016,
-	1479,
-	9523,
-	6179,
-	6581,
-	6593,
+	1481,
+	9536,
+	6188,
+	6590,
+	6602,
 	504,
 	504,
 	246,
@@ -7757,55 +7756,55 @@ static const int32_t s_InvokerIndices[2205] =
 	247,
 	502,
 	244,
-	9523,
-	6179,
-	6602,
-	6632,
-	1185,
-	1185,
+	9536,
+	6188,
+	6611,
+	6642,
+	1187,
+	1187,
 	504,
 	504,
 	246,
 	245,
 	243,
 	502,
-	9523,
-	6179,
-	6654,
-	6692,
+	9536,
+	6188,
+	6664,
+	6703,
 	1020,
 	1020,
 	504,
 	502,
 	499,
 	1018,
-	9523,
-	6246,
-	5079,
-	6246,
-	5079,
-	5079,
-	5079,
-	9676,
-	9527,
-	9676,
-	9527,
-	6301,
-	6301,
-	5079,
-	6301,
-	6301,
-	6179,
-	6401,
-	5008,
-	9527,
-	5134,
-	6304,
-	9267,
-	9527,
-	6401,
-	5134,
-	5106,
+	9536,
+	6255,
+	5087,
+	6255,
+	5087,
+	5087,
+	5087,
+	9689,
+	9540,
+	9689,
+	9540,
+	6310,
+	6310,
+	5087,
+	6310,
+	6310,
+	6188,
+	6410,
+	5016,
+	9540,
+	5142,
+	6313,
+	9277,
+	9540,
+	6410,
+	5142,
+	5114,
 	1020,
 	1020,
 	504,
@@ -7813,67 +7812,67 @@ static const int32_t s_InvokerIndices[2205] =
 	1020,
 	504,
 	1020,
-	1481,
-	504,
-	246,
-	8484,
-	8484,
-	8484,
-	8483,
-	6304,
-	9531,
-	9142,
-	8484,
-	8484,
-	9267,
-	6612,
-	6582,
-	6613,
-	6662,
-	6753,
-	7020,
-	7485,
-	7930,
-	8560,
-	4997,
-	4997,
-	4997,
-	4997,
-	9240,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5008,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	5079,
-	5079,
-	1020,
+	1483,
 	504,
 	246,
+	8494,
+	8494,
+	8494,
+	8493,
+	6313,
+	9544,
+	9152,
+	8494,
+	8494,
+	9277,
+	6621,
+	6591,
+	6622,
+	6672,
+	6764,
+	7030,
+	7495,
+	7940,
+	8570,
+	5005,
+	5005,
+	5005,
+	5005,
+	9250,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5016,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	5087,
+	5087,
 	1020,
 	504,
-	2337,
-	5008,
-	5008,
-	8179,
-	9667,
-	8137,
+	246,
+	1020,
+	504,
+	2341,
+	5016,
+	5016,
+	8189,
+	9680,
+	8147,
 	0,
 	0,
 	0,
@@ -7882,427 +7881,428 @@ static const int32_t s_InvokerIndices[2205] =
 	0,
 	0,
 	0,
-	5106,
-	6276,
-	5106,
-	6179,
-	5008,
-	6246,
-	5079,
-	3577,
-	9262,
-	2604,
-	1491,
-	2859,
-	2859,
-	1491,
+	5114,
+	6285,
+	5114,
+	6188,
+	5016,
+	6255,
+	5087,
+	3582,
+	9272,
+	2609,
+	1493,
+	2864,
+	2864,
+	1493,
 	1031,
-	9527,
-	9527,
-	9715,
-	6276,
-	5205,
-	5106,
-	1527,
-	6401,
-	1131,
-	1574,
-	6276,
-	2242,
-	6246,
-	3606,
-	3520,
-	8408,
-	8408,
-	8409,
-	8279,
-	8279,
-	7786,
-	7786,
-	3873,
-	9646,
-	9646,
-	9646,
-	9646,
-	9646,
-	9646,
-	9646,
-	9646,
-	6181,
-	6321,
-	9510,
-	9052,
+	9540,
+	9540,
+	9728,
+	6285,
+	5214,
+	5114,
+	1530,
+	6410,
+	1133,
+	1577,
+	6285,
+	2246,
+	6255,
+	3611,
+	3525,
+	8418,
+	8418,
+	8419,
+	8289,
+	8289,
+	7796,
+	7796,
+	3879,
+	9659,
+	9659,
+	9659,
+	9659,
+	9659,
+	9659,
+	9659,
+	9659,
+	6190,
+	6330,
+	9523,
+	9062,
 	993,
-	9053,
-	9049,
-	6276,
-	2242,
-	9669,
-	6401,
-	3580,
-	6401,
-	6401,
-	3606,
-	3606,
-	6246,
-	6393,
-	6393,
-	7911,
-	1591,
-	8324,
-	9188,
-	6268,
-	1142,
-	6246,
-	3606,
-	3598,
-	8538,
-	4717,
-	4717,
-	4715,
-	4715,
-	4715,
-	9674,
-	6276,
-	2242,
-	9715,
-	8761,
-	7559,
-	8260,
-	8761,
-	8043,
-	8043,
-	7552,
-	6785,
-	4604,
-	2629,
-	1574,
-	2902,
-	8735,
-	6246,
-	3606,
-	3725,
-	9508,
-	6393,
-	8649,
-	8649,
-	9352,
-	6321,
-	6321,
-	8735,
-	8735,
-	9713,
-	9713,
-	9713,
-	9713,
-	9713,
-	9713,
-	9713,
-	9713,
-	8735,
-	8735,
-	9508,
-	8734,
-	8733,
-	8734,
-	8395,
-	8395,
-	6276,
-	2242,
-	9715,
-	9306,
-	7985,
-	9307,
-	9506,
-	8617,
-	8618,
-	9307,
-	1131,
-	9684,
-	8616,
-	8732,
-	9038,
-	8345,
-	8345,
-	8645,
-	9508,
-	6393,
-	7986,
-	9307,
-	6246,
-	3606,
-	3623,
-	6276,
-	2242,
-	9715,
-	8761,
-	7565,
-	8761,
-	8761,
-	8184,
-	8068,
-	9031,
-	9142,
-	9347,
-	9051,
-	9347,
-	9347,
-	9347,
-	9347,
-	9347,
-	9347,
-	8647,
-	9347,
-	9347,
-	9142,
-	8647,
-	8484,
-	8647,
-	8484,
-	8647,
-	8647,
-	9347,
-	9347,
-	9347,
-	9347,
-	9147,
-	9147,
-	9147,
-	9347,
-	8008,
-	7837,
-	9347,
-	8008,
-	8008,
-	8008,
+	9063,
+	9059,
+	6285,
+	2246,
+	9682,
+	6410,
+	3585,
+	6410,
+	6410,
+	3611,
+	3611,
+	6255,
+	6402,
+	6402,
+	7921,
+	1594,
+	8334,
+	9198,
+	6277,
+	1144,
+	6255,
+	3611,
+	3603,
+	8548,
+	4723,
+	4723,
+	4721,
+	4721,
+	4721,
+	9687,
+	6285,
+	2246,
+	9728,
+	8771,
+	7569,
+	8270,
+	8771,
+	8053,
+	8053,
+	7562,
+	6795,
+	4610,
+	2634,
+	1577,
+	2907,
+	8745,
+	6255,
+	3611,
+	3731,
+	9521,
+	6402,
+	8659,
+	8659,
+	9362,
+	6330,
+	6330,
+	8745,
+	8745,
+	9726,
+	9726,
+	9726,
+	9726,
+	9726,
+	9726,
+	9726,
+	9726,
+	8745,
+	8745,
+	9521,
+	8744,
+	8743,
+	8744,
+	8405,
+	8405,
+	6285,
+	2246,
+	9728,
+	9316,
+	7995,
+	9317,
+	9519,
+	8627,
+	8628,
+	9317,
+	1133,
+	9697,
+	8626,
+	8742,
+	9048,
 	8355,
-	6782,
-	8647,
-	8647,
-	8008,
-	9715,
-	8846,
-	4604,
-	2629,
-	2902,
-	8041,
-	8041,
-	8728,
-	6401,
-	6391,
-	6276,
-	2242,
-	6246,
-	3606,
-	3723,
-	9501,
-	8648,
-	6321,
-	6321,
-	8648,
-	8648,
-	8727,
-	8728,
-	8728,
-	8728,
-	8728,
-	8728,
-	8728,
-	9501,
-	8727,
-	8722,
-	8727,
-	8393,
-	8393,
-	9503,
-	9507,
-	9712,
-	9712,
-	9712,
-	9712,
-	9712,
-	9712,
-	9715,
-	6246,
-	5079,
-	6246,
-	5079,
-	2580,
-	9502,
-	9504,
-	8394,
-	3606,
-	3724,
-	6246,
-	6276,
-	2242,
-	9715,
-	4604,
-	2629,
-	1131,
-	6246,
-	3606,
-	3726,
-	8650,
-	6321,
-	9714,
+	8355,
+	8655,
+	9521,
+	6402,
+	7996,
+	9317,
+	6255,
+	3611,
+	3628,
+	6285,
+	2246,
+	9728,
+	8771,
+	7575,
+	8771,
+	8771,
+	8194,
+	8078,
+	9041,
+	9152,
+	9357,
+	9061,
+	9357,
+	9357,
+	9357,
+	9357,
+	9357,
+	9357,
+	8657,
+	9357,
+	9357,
+	9152,
+	8657,
+	8494,
+	8657,
+	8494,
+	8657,
+	8657,
+	9357,
+	9357,
+	9357,
+	9357,
+	9157,
+	9157,
+	9157,
+	9357,
+	8018,
+	7847,
+	9357,
+	8018,
+	8018,
+	8018,
+	8365,
+	6792,
+	8657,
+	8657,
+	8018,
+	9728,
+	8856,
+	4610,
+	2634,
+	2907,
+	8051,
+	8051,
 	8738,
+	6410,
+	6400,
+	6285,
+	2246,
+	6255,
+	3611,
+	3729,
+	9514,
+	8658,
+	6330,
+	6330,
+	8658,
+	8658,
 	8737,
+	8738,
+	8738,
+	8738,
+	8738,
+	8738,
+	8738,
+	9514,
 	8737,
-	8396,
-	8396,
-	9513,
-	9509,
-	9512,
-	6276,
-	2242,
-	9715,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	1446,
-	1177,
-	6401,
-	5060,
-	5060,
-	6401,
-	6179,
-	6401,
-	9644,
-	9715,
-	9527,
-	9527,
-	8164,
-	7765,
-	9715,
-	9715,
-	6401,
-	5106,
-	8330,
-	8332,
-	8824,
-	8495,
-	8831,
-	8582,
-	9034,
-	9527,
-	6401,
-	5106,
-	6401,
-	5147,
-	5106,
-	2902,
-	5147,
-	6401,
-	2580,
-	9304,
-	8816,
-	5106,
-	5120,
-	9035,
-	8344,
-	6246,
-	3606,
-	3622,
-	9304,
-	6276,
-	8647,
-	8484,
-	8484,
-	9262,
-	9262,
-	8582,
-	9676,
-	9676,
-	6401,
-	4528,
-	4528,
-	2242,
-	9715,
-	0,
-	9262,
-	0,
-	0,
-	8582,
-	8582,
-	0,
+	8732,
+	8737,
+	8403,
+	8403,
+	9516,
+	9520,
+	9725,
+	9725,
+	9725,
+	9725,
+	9725,
+	9725,
+	9728,
+	6255,
+	5087,
+	6255,
+	5087,
+	2585,
+	9515,
+	9517,
+	8404,
+	3611,
+	3730,
+	6255,
+	6285,
+	2246,
+	9728,
+	4610,
+	2634,
+	1133,
+	6255,
+	3611,
+	3732,
+	8660,
+	6330,
+	9727,
+	8748,
+	8747,
+	8747,
+	8406,
+	8406,
+	9526,
+	9522,
 	9525,
-	6179,
-	6401,
-	6401,
-	6401,
-	9262,
-	9262,
-	9146,
-	9146,
-	9146,
-	0,
-	9715,
-	6401,
-	5106,
-	2859,
-	5106,
-	2852,
-	6401,
-	6401,
-	6401,
-	5106,
-	5079,
-	6246,
-	6401,
-	6179,
-	5008,
-	6179,
-	6401,
-	9715,
-	6276,
-	6276,
-	4528,
-	2855,
-	0,
-	0,
-	2236,
+	6285,
+	2246,
+	9728,
 	0,
 	0,
 	0,
 	0,
 	0,
-	2236,
 	0,
 	0,
 	0,
-	0,
-	2859,
-	2859,
-	0,
-	0,
-	1547,
-	1547,
-	6401,
-	6401,
-	6401,
-	9525,
+	1448,
+	1179,
+	6410,
+	5068,
+	5068,
+	6410,
+	6188,
+	6410,
+	9657,
+	9728,
+	9540,
+	9540,
+	8174,
+	7775,
+	9728,
+	9728,
+	6410,
+	5114,
+	8340,
+	8342,
+	8834,
+	8505,
+	8841,
+	8592,
+	9044,
+	9540,
+	9728,
+	6410,
+	5114,
+	6410,
+	5155,
+	5114,
+	2907,
+	5155,
+	6410,
+	2585,
+	9314,
 	8826,
-	7961,
+	5114,
+	5128,
+	9045,
+	8354,
+	6255,
+	3611,
+	3627,
+	9314,
+	6285,
+	8657,
+	8494,
+	8494,
+	9272,
+	9272,
+	8592,
+	9689,
+	9689,
+	6410,
+	4534,
+	4534,
+	2246,
+	9728,
 	0,
-	6276,
-	6179,
-	6401,
-	6401,
-	6401,
-	6401,
-	0,
-	4528,
-	2855,
-	2236,
+	9272,
 	0,
 	0,
-	2236,
+	8592,
+	8592,
+	0,
+	9538,
+	6188,
+	6410,
+	6410,
+	6410,
+	9272,
+	9272,
+	9156,
+	9156,
+	9156,
+	0,
+	9728,
+	6410,
+	5114,
+	2864,
+	5114,
+	2857,
+	6410,
+	6410,
+	6410,
+	5114,
+	5087,
+	6255,
+	6410,
+	6188,
+	5016,
+	6188,
+	6410,
+	9728,
+	6285,
+	6285,
+	4534,
+	2860,
+	0,
+	0,
+	2240,
+	0,
+	0,
+	0,
+	0,
+	0,
+	2240,
+	0,
+	0,
+	0,
+	0,
+	2864,
+	2864,
+	0,
+	0,
+	1550,
+	1550,
+	6410,
+	6410,
+	6410,
+	9538,
+	8836,
+	7971,
+	0,
+	6285,
+	6188,
+	6410,
+	6410,
+	6410,
+	6410,
+	0,
+	4534,
+	2860,
+	2240,
+	0,
+	0,
+	2240,
 	0,
 	0,
 	218,
@@ -8313,926 +8313,926 @@ static const int32_t s_InvokerIndices[2205] =
 	0,
 	0,
 	0,
-	2855,
-	4528,
-	4528,
+	2860,
+	4534,
+	4534,
 	0,
-	6276,
-	6246,
-	5079,
-	5008,
-	6179,
-	6179,
-	1547,
-	5106,
-	6401,
-	2859,
-	8831,
-	9262,
-	9145,
-	9178,
-	6246,
-	5079,
-	9527,
-	7155,
-	7611,
-	8826,
-	6179,
-	6401,
-	2863,
-	1557,
-	5106,
-	3606,
-	4528,
-	2242,
-	4528,
-	4528,
-	5106,
-	5106,
-	5106,
-	6401,
-	6179,
-	5008,
-	9527,
-	9527,
-	9034,
-	7655,
-	8831,
-	8332,
-	9034,
-	2242,
-	4528,
-	5106,
-	5106,
-	6276,
-	6401,
-	0,
-	0,
-	9146,
-	0,
-	8824,
-	9262,
-	6246,
-	2580,
-	6401,
-	5079,
-	5079,
-	6401,
-	9262,
-	0,
-	9527,
-	8571,
-	9676,
-	9644,
-	6401,
-	9527,
-	9676,
-	8135,
-	9262,
-	9715,
-	6401,
-	5106,
+	6285,
+	6255,
+	5087,
+	5016,
+	6188,
+	6188,
+	1550,
+	5114,
+	6410,
 	2864,
-	6276,
-	6276,
-	6276,
-	9262,
-	9715,
-	9715,
-	8831,
-	8831,
-	8166,
-	6246,
-	6246,
-	3606,
-	9034,
-	8332,
-	9034,
-	6249,
-	6276,
-	5106,
-	7972,
-	7523,
-	9262,
-	7958,
+	8841,
+	9272,
+	9155,
+	9188,
+	6255,
+	5087,
+	9540,
+	7165,
+	7621,
+	8836,
+	6188,
+	6410,
+	2868,
+	1560,
+	5114,
+	3611,
+	4534,
+	2246,
+	4534,
+	4534,
+	5114,
+	5114,
+	5114,
+	6410,
+	6188,
+	5016,
+	9540,
+	9540,
+	9044,
+	7665,
+	8841,
+	8342,
+	9044,
+	2246,
+	4534,
+	5114,
+	5114,
+	6285,
+	6410,
 	0,
 	0,
-	0,
+	9156,
 	0,
 	8834,
-	9527,
-	8817,
-	9527,
-	8571,
-	9527,
-	6246,
-	5079,
+	9272,
+	6255,
+	2585,
+	6410,
+	5087,
+	5087,
+	6410,
+	9272,
+	0,
+	9540,
+	8581,
+	9689,
+	9657,
+	6410,
+	9540,
+	9689,
+	8145,
+	9272,
+	9728,
+	6410,
+	5114,
+	2869,
+	6285,
+	6285,
+	6285,
+	9272,
+	9728,
+	9728,
+	8841,
+	8841,
+	8176,
+	6255,
+	6255,
+	3611,
+	9044,
+	8342,
+	9044,
+	6258,
+	6285,
+	5114,
+	7982,
+	7533,
+	9272,
+	7968,
 	0,
 	0,
-	8831,
-	6276,
-	8332,
-	8332,
-	9667,
-	9262,
-	7958,
-	7972,
-	7514,
-	9262,
-	9262,
-	8831,
-	9256,
-	6401,
-	9715,
-	7944,
-	7502,
-	5079,
-	2852,
-	2859,
-	6401,
-	6401,
-	2859,
-	6276,
-	6401,
-	6179,
-	9715,
-	9715,
-	9032,
-	1550,
-	6401,
-	6401,
-	5147,
-	6321,
-	5147,
-	6179,
-	5147,
-	6401,
-	6401,
-	6401,
 	0,
 	0,
-	4237,
-	6401,
-	6401,
-	9667,
-	9034,
-	9031,
-	9667,
-	9667,
-	9667,
-	9031,
-	9667,
-	9667,
-	8309,
-	8484,
-	9142,
-	9702,
-	9702,
-	9702,
-	9702,
-	9702,
-	9702,
-	9702,
-	9525,
-	6401,
-	6401,
-	96,
-	7893,
-	9644,
-	9644,
-	9644,
-	6615,
-	7031,
-	6276,
-	5106,
-	9517,
-	6179,
-	5008,
-	6246,
-	5079,
-	6179,
-	6179,
-	6293,
-	5124,
-	8761,
-	8781,
-	1547,
-	6401,
-	9527,
-	9527,
-	6299,
-	6391,
-	5210,
-	6391,
-	5210,
-	6391,
-	5210,
-	6391,
-	5210,
-	6391,
-	5210,
-	5212,
-	6391,
-	5210,
-	6391,
-	5210,
-	5106,
-	5106,
-	2629,
-	9527,
-	6391,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	2855,
-	5106,
-	6401,
-	6393,
-	5212,
-	6393,
-	5212,
-	5212,
-	6393,
-	5212,
-	6291,
-	5121,
-	6291,
-	5121,
-	6393,
-	5212,
-	6276,
-	5106,
-	6276,
-	5106,
-	6276,
-	5106,
-	2842,
-	6268,
-	6268,
-	2937,
-	2936,
-	2936,
-	1574,
-	5106,
-	2938,
-	2938,
-	4715,
-	1392,
-	4715,
-	4715,
-	6246,
-	6401,
-	6401,
-	7958,
-	4528,
-	6393,
-	3606,
-	5008,
-	6276,
-	4522,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	4997,
-	2321,
-	2321,
-	2321,
-	2321,
-	2321,
-	4997,
-	5106,
-	6276,
-	6179,
-	6401,
-	6401,
-	5106,
-	5079,
-	6391,
-	5210,
-	5011,
-	4997,
-	4997,
-	4997,
-	6401,
-	6246,
-	6246,
-	6246,
-	6299,
-	6394,
-	6394,
-	6394,
-	7526,
-	6619,
-	6178,
-	6299,
-	6394,
-	6276,
-	6321,
-	6276,
-	6391,
-	6179,
-	6246,
-	6246,
-	6299,
-	6276,
-	6276,
-	6276,
-	2859,
-	7526,
-	6619,
-	6679,
-	6777,
-	7051,
-	7516,
-	7966,
-	4997,
-	4997,
-	4997,
-	4997,
-	7470,
-	6614,
-	4997,
-	4997,
-	4997,
-	4997,
-	7232,
-	7232,
-	9511,
-	9511,
-	9511,
-	9500,
-	6168,
-	6246,
-	6246,
-	6246,
-	0,
-	0,
-	0,
-	8330,
-	8651,
-	8150,
-	8150,
-	9034,
-	9527,
-	9527,
-	9527,
-	9527,
-	3606,
-	9527,
-	9527,
-	8831,
-	9715,
-	4861,
-	5079,
-	5079,
-	5079,
-	6401,
-	9676,
-	7856,
-	7858,
-	8817,
-	6691,
-	6401,
-	0,
-	0,
-	0,
-	0,
-	9676,
-	6179,
-	9676,
-	6401,
-	6276,
-	2356,
-	2356,
-	5106,
-	5106,
-	5106,
-	5106,
-	2356,
-	1702,
-	1701,
-	6401,
-	7616,
-	9523,
-	9523,
-	6401,
-	6401,
-	3606,
-	6401,
-	3606,
-	6401,
-	5106,
-	1446,
-	4518,
-	2356,
-	6401,
-	6401,
-	6401,
-	6226,
-	5060,
-	6401,
-	6401,
-	3606,
-	6401,
-	3606,
-	6401,
-	3606,
-	8831,
-	9517,
-	8771,
-	8771,
-	0,
-	0,
-	0,
-	8166,
-	0,
-	0,
-	0,
-	8166,
-	0,
-	0,
-	8831,
-	0,
-	0,
-	8831,
-	8781,
-	9715,
-	2859,
-	6276,
-	9262,
-	8582,
-	7958,
-	8571,
-	9243,
-	9262,
-	6276,
-	6276,
-	6246,
-	6321,
-	6276,
-	6179,
-	6401,
-	6401,
-	6401,
-	6401,
-	2859,
-	0,
-	0,
-	9034,
-	0,
-	5106,
-	5106,
-	2859,
-	5106,
-	5106,
-	6401,
-	1759,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	6276,
-	6276,
-	6276,
-	6246,
-	6276,
-	6179,
-	4528,
-	7961,
-	6401,
-	6401,
-	6401,
-	6401,
-	2859,
-	5106,
-	5106,
-	2859,
-	6401,
-	6276,
-	6401,
-	6401,
-	6401,
-	6401,
-	0,
-	0,
-	4528,
-	946,
-	6401,
-	6401,
-	5106,
-	2859,
-	6276,
-	6276,
-	7961,
-	2855,
-	6401,
-	6401,
-	5106,
-	2242,
-	2242,
-	9262,
-	6401,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	5106,
-	6401,
-	1004,
-	1004,
-	5106,
-	9031,
-	9031,
-	9142,
-	8783,
-	6246,
-	6179,
-	6179,
-	6246,
-	6276,
-	5106,
-	6246,
-	3606,
-	7499,
-	7495,
-	9676,
-	9676,
-	6401,
-	935,
-	4509,
-	9715,
-	9667,
-	9701,
-	9331,
-	7499,
-	9243,
-	9527,
-	9527,
-	8781,
-	8635,
 	8844,
-	9532,
-	8845,
-	9715,
-	9516,
-	8779,
-	5079,
-	6276,
-	2855,
-	6401,
+	9540,
+	8827,
+	9540,
+	8581,
+	9540,
+	6255,
+	5087,
 	0,
 	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	9715,
-	5106,
-	6276,
-	3606,
-	6246,
-	6401,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	6246,
-	5079,
-	1020,
-	6276,
-	6246,
-	3606,
-	3729,
-	6276,
-	6246,
-	3635,
-	3606,
-	9644,
-	9667,
-	9516,
-	9715,
-	142,
-	8135,
-	2855,
-	2202,
-	3587,
-	3606,
-	6246,
-	0,
-	1571,
-	2898,
-	2898,
-	1571,
-	6179,
-	5008,
-	6401,
-	5008,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	6276,
-	0,
-	6401,
-	6401,
-	6401,
-	9676,
-	9527,
-	9715,
-	9527,
-	9715,
-	9676,
-	8160,
-	9527,
-	9644,
-	9715,
-	2859,
-	5082,
-	5106,
-	3646,
-	3606,
-	6246,
-	9715,
-	8099,
-	5106,
-	3606,
-	3648,
-	6246,
-	5008,
-	5008,
-	5008,
-	5079,
-	5079,
-	5079,
-	5079,
-	5079,
-	5079,
-	5079,
-	5079,
-	3666,
-	3606,
-	6246,
-	9676,
-	9527,
-	6246,
-	6246,
-	6246,
-	6246,
-	6179,
-	6179,
-	6179,
-	6179,
-	6179,
-	9525,
-	9031,
-	8782,
-	9031,
-	8782,
-	8782,
-	8782,
-	9525,
-	9525,
-	9525,
-	9525,
-	6401,
-	9715,
-	9667,
-	9256,
-	6246,
-	6246,
-	6401,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	0,
-	9679,
-	5115,
-	6283,
-	3612,
-	9715,
-	0,
-	6199,
-	6276,
-	7659,
-	8826,
-	6401,
-	6401,
-	5113,
-	5113,
-	5113,
-	5113,
-	2885,
-	2885,
-	2885,
-	1568,
-	6276,
-	9715,
-	2855,
-	2255,
-	0,
+	8841,
+	6285,
+	8342,
+	8342,
 	9680,
-	8339,
-	3606,
-	3614,
-	6246,
-	8339,
-	6179,
-	6276,
-	9715,
-	9022,
-	9240,
-	5116,
-	6284,
-	3615,
-	9715,
-	9681,
-	6246,
-	8340,
-	3606,
-	3616,
-	8340,
-	9715,
-	6321,
-	5147,
-	6321,
-	5147,
-	6321,
-	5147,
-	8534,
-	9672,
-	2321,
-	2321,
-	2321,
-	2321,
-	2321,
-	5079,
-	9031,
-	9183,
-	9345,
-	9050,
-	8772,
-	8816,
-	8816,
-	8816,
-	8816,
-	8816,
-	8816,
-	9527,
-	9676,
-	9715,
-	8158,
-	9715,
-	2855,
-	2834,
-	9715,
-	6401,
-	2834,
-	6283,
-	3516,
-	6283,
-	3595,
-	6283,
-	3701,
-	6179,
-	6401,
-	5008,
-	9644,
-	9676,
-	6401,
+	9272,
+	7968,
+	7982,
+	7524,
+	9272,
+	9272,
+	8841,
+	9266,
+	6410,
+	9728,
+	7954,
+	7512,
+	5087,
+	2857,
+	2864,
+	6410,
+	6410,
+	2864,
+	6285,
+	6410,
+	6188,
+	9728,
+	9728,
+	9042,
+	1553,
+	6410,
+	6410,
+	5155,
+	6330,
+	5155,
+	6188,
+	5155,
+	6410,
+	6410,
+	6410,
 	0,
-	9527,
-	9676,
+	0,
+	4243,
+	6410,
+	6410,
+	9680,
+	9044,
+	9041,
+	9680,
+	9680,
+	9680,
+	9041,
+	9680,
+	9680,
+	8319,
+	8494,
+	9152,
 	9715,
 	9715,
-	6276,
-	5106,
-	4997,
-	6401,
-	8483,
-	8483,
-	8483,
-	8483,
-	8484,
-	9142,
-	9142,
-	9142,
-	8484,
-	9031,
-	9142,
-	9142,
-	9142,
-	9031,
-	8308,
-	9031,
-	9031,
-	9031,
-	9031,
-	9031,
 	9715,
+	9715,
+	9715,
+	9715,
+	9715,
+	9538,
+	6410,
+	6410,
+	96,
+	7903,
+	9657,
+	9657,
+	9657,
+	6624,
+	7041,
+	6285,
+	5114,
+	9530,
+	6188,
+	5016,
+	6255,
+	5087,
+	6188,
+	6188,
+	6302,
+	5132,
+	8771,
+	8791,
+	1550,
+	6410,
+	9540,
+	9540,
+	6308,
+	6400,
+	5219,
+	6400,
+	5219,
+	6400,
+	5219,
+	6400,
+	5219,
+	6400,
+	5219,
+	5221,
+	6400,
+	5219,
+	6400,
+	5219,
+	5114,
+	5114,
+	2634,
+	9540,
+	6400,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	2860,
+	5114,
+	6410,
+	6402,
+	5221,
+	6402,
+	5221,
+	5221,
+	6402,
+	5221,
+	6300,
+	5129,
+	6300,
+	5129,
+	6402,
+	5221,
+	6285,
+	5114,
+	6285,
+	5114,
+	6285,
+	5114,
+	2847,
+	6277,
+	6277,
+	2942,
+	2941,
+	2941,
+	1577,
+	5114,
+	2943,
+	2943,
+	4721,
+	1394,
+	4721,
+	4721,
+	6255,
+	6410,
+	6410,
+	7968,
+	4534,
+	6402,
+	3611,
+	5016,
+	6285,
+	4528,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	5005,
+	2325,
+	2325,
+	2325,
+	2325,
+	2325,
+	5005,
+	5114,
+	6285,
+	6188,
+	6410,
+	6410,
+	5114,
+	5087,
+	6400,
+	5219,
+	5019,
+	5005,
+	5005,
+	5005,
+	6410,
+	6255,
+	6255,
+	6255,
+	6308,
+	6403,
+	6403,
+	6403,
+	7536,
+	6629,
+	6187,
+	6308,
+	6403,
+	6285,
+	6330,
+	6285,
+	6400,
+	6188,
+	6255,
+	6255,
+	6308,
+	6285,
+	6285,
+	6285,
+	2864,
+	7536,
+	6629,
+	6690,
+	6787,
+	7061,
+	7526,
+	7976,
+	5005,
+	5005,
+	5005,
+	5005,
+	7480,
+	6623,
+	5005,
+	5005,
+	5005,
+	5005,
+	7242,
+	7242,
+	9524,
+	9524,
+	9524,
+	9513,
+	6177,
+	6255,
+	6255,
+	6255,
+	0,
+	0,
+	0,
+	8340,
+	8661,
+	8160,
+	8160,
+	9044,
+	9540,
+	9540,
+	9540,
+	9540,
+	3611,
+	9540,
+	9540,
+	8841,
+	9728,
+	4867,
+	5087,
+	5087,
+	5087,
+	6410,
+	9689,
+	7866,
+	7868,
+	8827,
+	6702,
+	6410,
+	0,
+	0,
+	0,
+	0,
+	9689,
+	6188,
+	9689,
+	6410,
+	6285,
+	2361,
+	2361,
+	5114,
+	5114,
+	5114,
+	5114,
+	2361,
+	1705,
+	1704,
+	6410,
+	7626,
+	9536,
+	9536,
+	6410,
+	6410,
+	3611,
+	6410,
+	3611,
+	6410,
+	5114,
+	1448,
+	4524,
+	2361,
+	6410,
+	6410,
+	6410,
+	6235,
+	5068,
+	6410,
+	6410,
+	3611,
+	6410,
+	3611,
+	6410,
+	3611,
+	8841,
+	9530,
+	8781,
+	8781,
+	0,
+	0,
+	0,
+	8176,
+	0,
+	0,
+	0,
+	8176,
+	0,
+	0,
+	8841,
+	0,
+	0,
+	8841,
+	8791,
+	9728,
+	2864,
+	6285,
+	9272,
+	8592,
+	7968,
+	8581,
+	9253,
+	9272,
+	6285,
+	6285,
+	6255,
+	6330,
+	6285,
+	6188,
+	6410,
+	6410,
+	6410,
+	6410,
+	2864,
+	0,
+	0,
+	9044,
+	0,
+	5114,
+	5114,
+	2864,
+	5114,
+	5114,
+	6410,
+	1763,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	6285,
+	6285,
+	6285,
+	6255,
+	6285,
+	6188,
+	4534,
+	7971,
+	6410,
+	6410,
+	6410,
+	6410,
+	2864,
+	5114,
+	5114,
+	2864,
+	6410,
+	6285,
+	6410,
+	6410,
+	6410,
+	6410,
+	0,
+	0,
+	4534,
+	946,
+	6410,
+	6410,
+	5114,
+	2864,
+	6285,
+	6285,
+	7971,
+	2860,
+	6410,
+	6410,
+	5114,
+	2246,
+	2246,
+	9272,
+	6410,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	5114,
+	6410,
+	1004,
+	1004,
+	5114,
+	9041,
+	9041,
+	9152,
+	8793,
+	6255,
+	6188,
+	6188,
+	6255,
+	6285,
+	5114,
+	6255,
+	3611,
+	7509,
+	7505,
+	9689,
+	9689,
+	6410,
+	935,
+	4515,
+	9728,
+	9680,
+	9714,
+	9341,
+	7509,
+	9253,
+	9540,
+	9540,
+	8791,
+	8645,
+	8854,
+	9545,
+	8855,
+	9728,
+	9529,
+	8789,
+	5087,
+	6285,
+	2860,
+	6410,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	9728,
+	5114,
+	6285,
+	3611,
+	6255,
+	6410,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	6255,
+	5087,
+	1020,
+	6285,
+	6255,
+	3611,
+	3735,
+	6285,
+	6255,
+	3640,
+	3611,
+	9657,
+	9680,
+	9529,
+	9728,
+	142,
+	8145,
+	2860,
+	2206,
+	3592,
+	3611,
+	6255,
+	0,
+	1574,
+	2903,
+	2903,
+	1574,
+	6188,
+	5016,
+	6410,
+	5016,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	6285,
+	0,
+	6410,
+	6410,
+	6410,
+	9689,
+	9540,
+	9728,
+	9540,
+	9728,
+	9689,
+	8170,
+	9540,
+	9657,
+	9728,
+	2864,
+	5090,
+	5114,
+	3651,
+	3611,
+	6255,
+	9728,
+	8109,
+	5114,
+	3611,
+	3653,
+	6255,
+	5016,
+	5016,
+	5016,
+	5087,
+	5087,
+	5087,
+	5087,
+	5087,
+	5087,
+	5087,
+	5087,
+	3671,
+	3611,
+	6255,
+	9689,
+	9540,
+	6255,
+	6255,
+	6255,
+	6255,
+	6188,
+	6188,
+	6188,
+	6188,
+	6188,
+	9538,
+	9041,
+	8792,
+	9041,
+	8792,
+	8792,
+	8792,
+	9538,
+	9538,
+	9538,
+	9538,
+	6410,
+	9728,
+	9680,
+	9266,
+	6255,
+	6255,
+	6410,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	9692,
+	5123,
+	6292,
+	3617,
+	9728,
+	0,
+	6208,
+	6285,
+	7669,
+	8836,
+	6410,
+	6410,
+	5121,
+	5121,
+	5121,
+	5121,
+	2890,
+	2890,
+	2890,
+	1571,
+	6285,
+	9728,
+	2860,
+	2259,
+	0,
+	9693,
+	8349,
+	3611,
+	3619,
+	6255,
+	8349,
+	6188,
+	6285,
+	9728,
+	9032,
+	9250,
+	5124,
+	6293,
+	3620,
+	9728,
+	9694,
+	6255,
+	8350,
+	3611,
+	3621,
+	8350,
+	9728,
+	6330,
+	5155,
+	6330,
+	5155,
+	6330,
+	5155,
+	8544,
+	9685,
+	2325,
+	2325,
+	2325,
+	2325,
+	2325,
+	5087,
+	9041,
+	9193,
+	9355,
+	9060,
+	8782,
+	8826,
+	8826,
+	8826,
+	8826,
+	8826,
+	8826,
+	9540,
+	9689,
+	9728,
+	8168,
+	9728,
+	2860,
+	2839,
+	9728,
+	6410,
+	2839,
+	6292,
+	3521,
+	6292,
+	3600,
+	6292,
+	3707,
+	6188,
+	6410,
+	5016,
+	9657,
+	9689,
+	6410,
+	0,
+	9540,
+	9689,
+	9728,
+	9728,
+	6285,
+	5114,
+	5005,
+	6410,
+	8493,
+	8493,
+	8493,
+	8493,
+	8494,
+	9152,
+	9152,
+	9152,
+	8494,
+	9041,
+	9152,
+	9152,
+	9152,
+	9041,
+	8318,
+	9041,
+	9041,
+	9041,
+	9041,
+	9041,
+	9728,
 };
 static const Il2CppTokenRangePair s_rgctxIndices[90] = 
 {
@@ -9260,16 +9260,16 @@ static const Il2CppTokenRangePair s_rgctxIndices[90] =
 	{ 0x06000070, { 53, 1 } },
 	{ 0x06000073, { 54, 1 } },
 	{ 0x06000074, { 55, 1 } },
-	{ 0x0600023B, { 56, 2 } },
-	{ 0x0600023C, { 58, 1 } },
-	{ 0x06000240, { 59, 1 } },
-	{ 0x06000241, { 60, 1 } },
-	{ 0x06000242, { 61, 1 } },
-	{ 0x06000243, { 62, 3 } },
-	{ 0x0600025A, { 65, 1 } },
-	{ 0x0600025E, { 66, 1 } },
-	{ 0x060002B4, { 67, 4 } },
-	{ 0x060002B5, { 71, 2 } },
+	{ 0x0600023A, { 56, 2 } },
+	{ 0x0600023B, { 58, 1 } },
+	{ 0x0600023F, { 59, 1 } },
+	{ 0x06000240, { 60, 1 } },
+	{ 0x06000241, { 61, 1 } },
+	{ 0x06000242, { 62, 3 } },
+	{ 0x06000259, { 65, 1 } },
+	{ 0x0600025D, { 66, 1 } },
+	{ 0x060002B3, { 67, 4 } },
+	{ 0x060002B4, { 71, 2 } },
 	{ 0x060004AD, { 73, 2 } },
 	{ 0x060004AF, { 75, 2 } },
 	{ 0x060004B0, { 77, 2 } },
@@ -9908,14 +9908,14 @@ static const Il2CppRGCTXDefinition s_rgctxValues[288] =
 };
 static TypeDefinitionIndex s_staticConstructorsToRunAtStartup[9] = 
 {
-	6478,
-	6638,
-	6639,
-	6640,
-	6641,
-	6642,
-	6643,
-	6644,
+	6511,
+	6671,
+	6672,
+	6673,
+	6674,
+	6675,
+	6676,
+	6677,
 	0,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_CoreModule_CodeGenModule;
