@@ -28,7 +28,10 @@ workflows:
       - name: Increment build number
         script: | 
           cd "$CM_BUILD_DIR/ios-export"
-          LATEST_BUILD_NUMBER=$(app-store-connect get-latest-app-store-build-number "$APP_STORE_APPLE_ID")
+          LATEST_BUILD_NUMBER=$(app-store-connect get-latest-build-number "$APP_STORE_APPLE_ID" --platform IOS --all-versions) || exit 1
+          case "$LATEST_BUILD_NUMBER" in
+            ''|*[!0-9]*) echo "Expected a numeric iOS build number from App Store Connect." >&2; exit 1 ;;
+          esac
           NEXT_BUILD_NUMBER=$(($LATEST_BUILD_NUMBER + 1))
           agvtool new-version -all "$NEXT_BUILD_NUMBER"
           /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $NEXT_BUILD_NUMBER" "$CM_BUILD_DIR/ios-export/Info.plist"
