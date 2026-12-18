@@ -9083,8 +9083,10 @@ struct U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB  : public RuntimeObject
 // PopupSizing/<>c__DisplayClass7_0
 struct U3CU3Ec__DisplayClass7_0_tB641CA81834823BC600E4EF52AC054832CF01FC8  : public RuntimeObject
 {
+	// UnityEngine.UIElements.VisualElement PopupSizing/<>c__DisplayClass7_0::rows
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___rows_0;
 	// UnityEngine.UIElements.DropdownField PopupSizing/<>c__DisplayClass7_0::field
-	DropdownField_t22F73D2AA73274F8D5F56F30B89C5D4289E41A62* ___field_0;
+	DropdownField_t22F73D2AA73274F8D5F56F30B89C5D4289E41A62* ___field_1;
 };
 
 // PopupSizing/<>c__DisplayClass8_0
@@ -36756,14 +36758,16 @@ struct U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields
 {
 	// PopupSizing/<>c PopupSizing/<>c::<>9
 	U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB* ___U3CU3E9_0;
+	// System.Action`1<UnityEngine.UIElements.VisualElement> PopupSizing/<>c::<>9__7_1
+	Action_1_t66B514BE877E216616DEDD40416127189FE16FA3* ___U3CU3E9__7_1_1;
 	// System.Action`1<UnityEngine.UIElements.Button> PopupSizing/<>c::<>9__8_4
-	Action_1_tCAF28538423F28F7EBCAD022C421AF5DACD2AEC2* ___U3CU3E9__8_4_1;
+	Action_1_tCAF28538423F28F7EBCAD022C421AF5DACD2AEC2* ___U3CU3E9__8_4_2;
 	// System.Func`2<UnityEngine.UIElements.TextField,UnityEngine.UIElements.StyleLength> PopupSizing/<>c::<>9__9_0
-	Func_2_t8775EB1FB0C7B6604FEA881AAB280A2FB2F37EA7* ___U3CU3E9__9_0_2;
+	Func_2_t8775EB1FB0C7B6604FEA881AAB280A2FB2F37EA7* ___U3CU3E9__9_0_3;
 	// System.Func`2<UnityEngine.UIElements.DropdownField,UnityEngine.UIElements.StyleLength> PopupSizing/<>c::<>9__9_1
-	Func_2_tC123D016F2675CC41DED51873BBE643C24D6921A* ___U3CU3E9__9_1_3;
+	Func_2_tC123D016F2675CC41DED51873BBE643C24D6921A* ___U3CU3E9__9_1_4;
 	// System.Action`1<UnityEngine.UIElements.TextElement> PopupSizing/<>c::<>9__9_2
-	Action_1_tAA601942DA1F02DC68374187924255901753AA25* ___U3CU3E9__9_2_4;
+	Action_1_tAA601942DA1F02DC68374187924255901753AA25* ___U3CU3E9__9_2_5;
 };
 
 // PopupSizing/<>c
@@ -49626,18 +49630,18 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4759[7] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4761[6] = 
 {
 	static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___root_0)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___card_1)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___scroll_2)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___minimumHeight_3)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___scheduled_4)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___disposed_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4762[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4762[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_tB641CA81834823BC600E4EF52AC054832CF01FC8, ___field_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4763[2] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_tB641CA81834823BC600E4EF52AC054832CF01FC8, ___rows_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_tB641CA81834823BC600E4EF52AC054832CF01FC8, ___field_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4763[6] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t31151E4C028B0848142A80D1D86DC92C56F57BB6, ___close_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t31151E4C028B0848142A80D1D86DC92C56F57BB6, ___reportType_1)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__7_1_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__8_4_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_1_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_2_5)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4764[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_tBAFC7355A8BE4D5397EF1F77528BDC9542EACF57, ___icon_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_tBAFC7355A8BE4D5397EF1F77528BDC9542EACF57, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4765[5] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t31151E4C028B0848142A80D1D86DC92C56F57BB6, ___close_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t31151E4C028B0848142A80D1D86DC92C56F57BB6, ___reportType_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4765[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__8_4_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_0_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_1_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_2_4)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_tBAFC7355A8BE4D5397EF1F77528BDC9542EACF57, ___icon_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_tBAFC7355A8BE4D5397EF1F77528BDC9542EACF57, ___CSU24U3CU3E8__locals1_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4766[5] = 
 {
 	0,0,0,0,static_cast<int32_t>(offsetof(PopupSizing_t854258200289A56422889E32A74E26AA63D1F7AB_StaticFields, ___bindings_4)),};
