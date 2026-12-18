@@ -10467,8 +10467,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaitForSeconds__ctor_m579F95BADEDBAB4B3A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VisualElement_ToggleInClassList_mFBAF8BB31A8F18676D515DC6C3AD18E03358BF51 (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, String_t* ___0_className, const RuntimeMethod* method) ;
 // System.Void AppManager::ResetupDatas()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AppManager_ResetupDatas_m2E1F6F246E5A67E7601D4396BFD06B5000A8A75A (AppManager_tD5155B839026DE8E1F63F8868048F9CF8B26ED0C* __this, const RuntimeMethod* method) ;
-// System.Void DeveloperEnvironment::Bind(UnityEngine.UIElements.VisualElement,MainScript)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeveloperEnvironment_Bind_m31ED986246E0391266A887F64945044AAC99C44C (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_root, MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___1_owner, const RuntimeMethod* method) ;
+// System.Void DeveloperEnvironment::Bind(UnityEngine.UIElements.VisualElement,MainScript,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeveloperEnvironment_Bind_mE92FBFDEB5863AA8653A6F30C1926F20B0C969BE (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___0_root, MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___1_owner, bool ___2_allowSwitch, const RuntimeMethod* method) ;
 // T UnityEngine.GameObject::GetComponent<AlerteManager>()
 inline AlerteManager_t7E58A28814E130ADDF0E0093D8BF81B1CBA805E2* GameObject_GetComponent_TisAlerteManager_t7E58A28814E130ADDF0E0093D8BF81B1CBA805E2_mBCF87B11B1B3B99429F8AD9E4938AB1FCE107C30 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
 {
@@ -20302,32 +20302,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AppManager_OnEnable_mF8AB0D4E350FC1D066D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* G_B2_0 = NULL;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* G_B2_1 = NULL;
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* G_B1_0 = NULL;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* G_B1_1 = NULL;
+	int32_t G_B3_0 = 0;
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* G_B3_1 = NULL;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* G_B3_2 = NULL;
 	{
 		// this.ResetupDatas();
 		AppManager_ResetupDatas_m2E1F6F246E5A67E7601D4396BFD06B5000A8A75A(__this, NULL);
-		// if (this is ConnexionManager || this is TableauDeBordManager)
-		if (((ConnexionManager_tDB0BFE9B0519A3E1CEAFD9E405D24A2675D1EF4E*)IsInstClass((RuntimeObject*)__this, ConnexionManager_tDB0BFE9B0519A3E1CEAFD9E405D24A2675D1EF4E_il2cpp_TypeInfo_var)))
-		{
-			goto IL_0016;
-		}
-	}
-	{
-		if (!((TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA*)IsInstClass((RuntimeObject*)__this, TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA_il2cpp_TypeInfo_var)))
-		{
-			goto IL_0027;
-		}
-	}
-
-IL_0016:
-	{
-		// DeveloperEnvironment.Bind(root, mainScript);
+		// DeveloperEnvironment.Bind(root, mainScript, this is ConnexionManager || this is TableauDeBordManager);
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = __this->___root_7;
 		MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* L_1 = __this->___mainScript_10;
-		DeveloperEnvironment_Bind_m31ED986246E0391266A887F64945044AAC99C44C(L_0, L_1, NULL);
+		G_B1_0 = L_1;
+		G_B1_1 = L_0;
+		if (((ConnexionManager_tDB0BFE9B0519A3E1CEAFD9E405D24A2675D1EF4E*)IsInstClass((RuntimeObject*)__this, ConnexionManager_tDB0BFE9B0519A3E1CEAFD9E405D24A2675D1EF4E_il2cpp_TypeInfo_var)))
+		{
+			G_B2_0 = L_1;
+			G_B2_1 = L_0;
+			goto IL_0025;
+		}
+	}
+	{
+		G_B3_0 = ((!(((RuntimeObject*)(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA*)((TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA*)IsInstClass((RuntimeObject*)__this, TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA_il2cpp_TypeInfo_var))) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		G_B3_1 = G_B1_0;
+		G_B3_2 = G_B1_1;
+		goto IL_0026;
 	}
 
-IL_0027:
+IL_0025:
 	{
+		G_B3_0 = 1;
+		G_B3_1 = G_B2_0;
+		G_B3_2 = G_B2_1;
+	}
+
+IL_0026:
+	{
+		DeveloperEnvironment_Bind_mE92FBFDEB5863AA8653A6F30C1926F20B0C969BE(G_B3_2, G_B3_1, (bool)G_B3_0, NULL);
 		// }
 		return;
 	}
