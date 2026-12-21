@@ -856,8 +856,6 @@ struct Predicate_1_t8E0E86D6C030878E04CAB3CFF080CA1A58DEC3AD;
 struct Predicate_1_t3DF891A23E5B03DF8C925A415CA29BCAFBCCEA42;
 // System.Predicate`1<Reponse>
 struct Predicate_1_tC1B065174C422E64D6D4F46F27D3D37E86D8F925;
-// System.Predicate`1<ServiceClient>
-struct Predicate_1_tB54B446ECF30F102BCA62B38CEE76B00461D96D3;
 // System.Collections.Generic.Queue`1<SyncConflictCore/ConflictMediaJob>
 struct Queue_1_tEDC9BD3FD75E6EC891C923C3A319462E423D0638;
 // System.Collections.Generic.Queue`1<TabletBackground/Timing>
@@ -1640,8 +1638,6 @@ struct ExceptionFilter_t742E726E2DE7CF8A3FF6DEFA287ECE0BA7459287;
 struct ExclusiveReference_t411F04D4CC440EB7399290027E1BBABEF4C28837;
 // System.Threading.ExecutionContext
 struct ExecutionContext_t9D6EDFD92F0B2D391751963E2D77A8B03CB81710;
-// System.Dynamic.ExpandoObject
-struct ExpandoObject_t74F67096810BE9395E3E97BB892A8EFA264A3012;
 // System.Linq.Expressions.Expression
 struct Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785;
 // System.Data.ExpressionNode
@@ -2186,6 +2182,8 @@ struct SymbolDocumentInfo_tA9A0448DE427113FDD3737FBAD9518461781A8B3;
 struct SymmetricAlgorithm_t8C631E4E7B9073CCBD856F8D559A62EB5616BBE8;
 // SyncBatchResult
 struct SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE;
+// SyncDeletedReportException
+struct SyncDeletedReportException_t61C5B4988B415A3BF9952AFCF16F49E0D7C7740A;
 // SyncProgressView
 struct SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC;
 // System.Threading.SynchronizationContext
@@ -2534,10 +2532,6 @@ struct DesignerOptionCollection_t3225F2FFCD6353E9BB2776DCDF27252F4E83374F;
 struct U3CU3Ec__DisplayClass7_0_tE33B8AF6A1AE84DF8726D3153AA7492A379DF001;
 // System.ComponentModel.EventHandlerList/ListEntry
 struct ListEntry_t79912EDFEB6393AED2E64F343D55531E643F4EAD;
-// System.Dynamic.ExpandoObject/ExpandoData
-struct ExpandoData_t82B13AAFF00D56FCEBF09B38052A91ADE30A19EA;
-// System.Dynamic.ExpandoObject/ValueCollection
-struct ValueCollection_tD1F51CD625B96F9BBD48505E7DE3709F73408F88;
 // System.Data.Index/IndexTree
 struct IndexTree_t5A9D1B6E4C2AF3B18E6CC799F1A38063EAA53887;
 // System.Net.LazyAsyncResult/ThreadContext
@@ -2626,8 +2620,8 @@ struct U3CU3Ec__DisplayClass9_0_tCC74962346A6AF61A6945C14B095C259D8CF8F89;
 struct Context_t350B2077E12ACB5CE89479357E0A55A207873FA2;
 // ReportTitleView/<>c__DisplayClass4_0
 struct U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57;
-// ReviewQueue/<>c__DisplayClass4_0
-struct U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC;
+// ReviewQueue/<>c__DisplayClass6_0
+struct U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F;
 // System.Net.ServicePointManager/SPKey
 struct SPKey_t3FD8B8DF5F452D3E34F29B5EC1AEC33370B1A6E5;
 // System.Net.ServicePointScheduler/AsyncManualResetEvent
@@ -2752,22 +2746,24 @@ struct U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85;
 struct U3CU3Ec__DisplayClass29_4_t343DB530B2A72513CE9AC7D739393D0ED0EA95E7;
 // TabletSyncClient/<>c__DisplayClass30_0
 struct U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206;
-// TabletSyncClient/<>c__DisplayClass31_0
-struct U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33;
 // TabletSyncClient/<>c__DisplayClass32_0
 struct U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D;
 // TabletSyncClient/<>c__DisplayClass33_0
 struct U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62;
-// TabletSyncClient/<>c__DisplayClass33_1
-struct U3CU3Ec__DisplayClass33_1_tD71E707F474BEEBCB5230F894CAEB4215A83AB84;
-// TabletSyncClient/<>c__DisplayClass33_2
-struct U3CU3Ec__DisplayClass33_2_t726D6FE65529FCC1FE84BD92B94321EEF2A07A49;
-// TabletSyncClient/<>c__DisplayClass33_3
-struct U3CU3Ec__DisplayClass33_3_tFF1B8FA6DB45393F3CDEBCAC9FD67013F2FD104E;
-// TabletSyncClient/<>c__DisplayClass33_4
-struct U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A;
-// TabletSyncClient/<>c__DisplayClass33_5
-struct U3CU3Ec__DisplayClass33_5_t9B263EBF2EE6F5EDCDABAB2B38EB9FC6E38A866C;
+// TabletSyncClient/<>c__DisplayClass34_0
+struct U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389;
+// TabletSyncClient/<>c__DisplayClass35_0
+struct U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23;
+// TabletSyncClient/<>c__DisplayClass35_1
+struct U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5;
+// TabletSyncClient/<>c__DisplayClass35_2
+struct U3CU3Ec__DisplayClass35_2_t9B00DC590EA56F5E7318C2E6746A098E4E80E24E;
+// TabletSyncClient/<>c__DisplayClass35_3
+struct U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB;
+// TabletSyncClient/<>c__DisplayClass35_4
+struct U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59;
+// TabletSyncClient/<>c__DisplayClass35_5
+struct U3CU3Ec__DisplayClass35_5_t2151E324DA095027D7AEE9C9245E5E118B723CF6;
 // TabletSyncContract/<>c__DisplayClass2_0
 struct U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511;
 // TabletSyncContract/CompletionExpectation
@@ -4981,44 +4977,46 @@ struct Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2  : public RuntimeObject
 	int32_t ___sync_pending_status_23;
 	// System.Boolean Rapport::sync_review_manual_only
 	bool ___sync_review_manual_only_24;
+	// System.Boolean Rapport::sync_save_incomplete
+	bool ___sync_save_incomplete_25;
 	// System.Int32 Rapport::id
-	int32_t ___id_25;
+	int32_t ___id_26;
 	// System.String Rapport::titre_fr
-	String_t* ___titre_fr_26;
+	String_t* ___titre_fr_27;
 	// System.String Rapport::type_titre_fr
-	String_t* ___type_titre_fr_27;
+	String_t* ___type_titre_fr_28;
 	// System.Boolean Rapport::est_bontravail
-	bool ___est_bontravail_28;
+	bool ___est_bontravail_29;
 	// System.Boolean Rapport::est_recommandation
-	bool ___est_recommandation_29;
+	bool ___est_recommandation_30;
 	// System.String Rapport::derniere_modification
-	String_t* ___derniere_modification_30;
+	String_t* ___derniere_modification_31;
 	// System.String Rapport::modifie_par
-	String_t* ___modifie_par_31;
+	String_t* ___modifie_par_32;
 	// System.Int32 Rapport::id_service_statut
-	int32_t ___id_service_statut_32;
+	int32_t ___id_service_statut_33;
 	// System.Int32 Rapport::id_service_statut_previous
-	int32_t ___id_service_statut_previous_33;
+	int32_t ___id_service_statut_previous_34;
 	// System.Int32 Rapport::modifie_par_id
-	int32_t ___modifie_par_id_34;
+	int32_t ___modifie_par_id_35;
 	// System.Int32 Rapport::step
-	int32_t ___step_35;
+	int32_t ___step_36;
 	// System.Int64 Rapport::last_mod
-	int64_t ___last_mod_36;
+	int64_t ___last_mod_37;
 	// System.String Rapport::statut
-	String_t* ___statut_37;
+	String_t* ___statut_38;
 	// System.String Rapport::abrevstatut
-	String_t* ___abrevstatut_38;
+	String_t* ___abrevstatut_39;
 	// System.Int32 Rapport::en_utilisation
-	int32_t ___en_utilisation_39;
+	int32_t ___en_utilisation_40;
 	// System.Collections.Generic.List`1<Note> Rapport::notes
-	List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* ___notes_40;
+	List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* ___notes_41;
 	// System.Int32 Rapport::id_service_rapport
-	int32_t ___id_service_rapport_41;
+	int32_t ___id_service_rapport_42;
 	// Section[] Rapport::sections
-	SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* ___sections_42;
+	SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* ___sections_43;
 	// System.Collections.Generic.List`1<PjTableau> Rapport::pj_tableau
-	List_1_t2A2B96598027F86C18DFF15D1EDC6FA185C1FDDF* ___pj_tableau_43;
+	List_1_t2A2B96598027F86C18DFF15D1EDC6FA185C1FDDF* ___pj_tableau_44;
 };
 
 // System.Collections.Specialized.ReadOnlyList
@@ -5212,14 +5210,16 @@ struct ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43  : public Runt
 	bool ___Success_2;
 	// System.Boolean ReportSyncResult::RemoteComplete
 	bool ___RemoteComplete_3;
+	// System.Boolean ReportSyncResult::Deleted
+	bool ___Deleted_4;
 	// System.String ReportSyncResult::Message
-	String_t* ___Message_4;
+	String_t* ___Message_5;
 	// System.Boolean ReportSyncResult::Conflict
-	bool ___Conflict_5;
+	bool ___Conflict_6;
 	// System.Int32 ReportSyncResult::ConfirmedStatusId
-	int32_t ___ConfirmedStatusId_6;
+	int32_t ___ConfirmedStatusId_7;
 	// System.Collections.Generic.List`1<MissingAttachmentInfo> ReportSyncResult::MissingAttachments
-	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___MissingAttachments_7;
+	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___MissingAttachments_8;
 };
 
 // ReportTitleView
@@ -5713,20 +5713,16 @@ struct SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC  : public Runt
 	Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* ___stepName_13;
 	// UnityEngine.UIElements.Label SyncProgressView::valueLabel
 	Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* ___valueLabel_14;
-	// UnityEngine.UIElements.Button SyncProgressView::cancel
-	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* ___cancel_15;
 	// System.String[] SyncProgressView::steps
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___steps_16;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___steps_15;
 	// System.Int32 SyncProgressView::current
-	int32_t ___current_17;
+	int32_t ___current_16;
 	// System.Int32 SyncProgressView::lastPercent
-	int32_t ___lastPercent_18;
+	int32_t ___lastPercent_17;
 	// System.Int32 SyncProgressView::lastFile
-	int32_t ___lastFile_19;
+	int32_t ___lastFile_18;
 	// System.Boolean SyncProgressView::moving
-	bool ___moving_20;
-	// System.Boolean SyncProgressView::cancelled
-	bool ___cancelled_21;
+	bool ___moving_19;
 };
 
 // Mono.SystemCertificateProvider
@@ -7789,19 +7785,6 @@ struct ListEntry_t79912EDFEB6393AED2E64F343D55531E643F4EAD  : public RuntimeObje
 	Delegate_t* ____handler_2;
 };
 
-// System.Dynamic.ExpandoObject/ValueCollection
-struct ValueCollection_tD1F51CD625B96F9BBD48505E7DE3709F73408F88  : public RuntimeObject
-{
-	// System.Dynamic.ExpandoObject System.Dynamic.ExpandoObject/ValueCollection::_expando
-	ExpandoObject_t74F67096810BE9395E3E97BB892A8EFA264A3012* ____expando_0;
-	// System.Int32 System.Dynamic.ExpandoObject/ValueCollection::_expandoVersion
-	int32_t ____expandoVersion_1;
-	// System.Int32 System.Dynamic.ExpandoObject/ValueCollection::_expandoCount
-	int32_t ____expandoCount_2;
-	// System.Dynamic.ExpandoObject/ExpandoData System.Dynamic.ExpandoObject/ValueCollection::_expandoData
-	ExpandoData_t82B13AAFF00D56FCEBF09B38052A91ADE30A19EA* ____expandoData_3;
-};
-
 // System.Net.FtpControlStream/<>c__DisplayClass31_0
 struct U3CU3Ec__DisplayClass31_0_t5AF210E8C8A968A4D36EE158747C05623DB6FD6E  : public RuntimeObject
 {
@@ -8038,19 +8021,6 @@ struct U3CU3Ec__DisplayClass19_0_tE903C2E7C00475AC8CFD4FE7E021C5A7E7273DAA  : pu
 {
 	// System.Exception ListeRapportsManager/<>c__DisplayClass19_0::failure
 	Exception_t* ___failure_0;
-};
-
-// ListeRapportsManager/<>c__DisplayClass23_0
-struct U3CU3Ec__DisplayClass23_0_tC22B051BA1B5483479E6454D44F0EC7D8FC46CC8  : public RuntimeObject
-{
-	// ListeRapportsManager ListeRapportsManager/<>c__DisplayClass23_0::<>4__this
-	ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3* ___U3CU3E4__this_0;
-	// System.String ListeRapportsManager/<>c__DisplayClass23_0::serviceId
-	String_t* ___serviceId_1;
-	// System.Int32 ListeRapportsManager/<>c__DisplayClass23_0::reportId
-	int32_t ___reportId_2;
-	// System.Predicate`1<ServiceClient> ListeRapportsManager/<>c__DisplayClass23_0::<>9__2
-	Predicate_1_tB54B446ECF30F102BCA62B38CEE76B00461D96D3* ___U3CU3E9__2_3;
 };
 
 // ListeRapportsManager/<>c__DisplayClass26_0
@@ -9260,8 +9230,10 @@ struct U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3  : pu
 {
 	// SyncBatchResult RapportManager/<>c__DisplayClass25_0::batch
 	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___batch_0;
-	// System.Action`1<SyncBatchResult> RapportManager/<>c__DisplayClass25_0::<>9__2
-	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___U3CU3E9__2_1;
+	// System.Int32 RapportManager/<>c__DisplayClass25_0::openReportId
+	int32_t ___openReportId_1;
+	// System.Action`1<SyncBatchResult> RapportManager/<>c__DisplayClass25_0::<>9__4
+	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___U3CU3E9__4_2;
 };
 
 // RapportManager/<>c__DisplayClass25_1
@@ -9299,22 +9271,24 @@ struct U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E 
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_3;
 	// System.Int32 RapportManager/<SaveCollectedReport>d__16::indexRapport
 	int32_t ___indexRapport_4;
-	// System.Int32 RapportManager/<SaveCollectedReport>d__16::emptyFields
-	int32_t ___emptyFields_5;
 	// System.Boolean RapportManager/<SaveCollectedReport>d__16::envoi
-	bool ___envoi_6;
+	bool ___envoi_5;
+	// System.Int32 RapportManager/<SaveCollectedReport>d__16::emptyFields
+	int32_t ___emptyFields_6;
+	// System.String RapportManager/<SaveCollectedReport>d__16::statusCode
+	String_t* ___statusCode_7;
 	// RapportManager/<>c__DisplayClass16_0 RapportManager/<SaveCollectedReport>d__16::<>8__1
-	U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936* ___U3CU3E8__1_7;
+	U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936* ___U3CU3E8__1_8;
 	// System.Int32 RapportManager/<SaveCollectedReport>d__16::indexClient
-	int32_t ___indexClient_8;
+	int32_t ___indexClient_9;
 	// System.Int32 RapportManager/<SaveCollectedReport>d__16::<actor>5__2
-	int32_t ___U3CactorU3E5__2_9;
+	int32_t ___U3CactorU3E5__2_10;
 	// System.String RapportManager/<SaveCollectedReport>d__16::<api>5__3
-	String_t* ___U3CapiU3E5__3_10;
+	String_t* ___U3CapiU3E5__3_11;
 	// System.Boolean RapportManager/<SaveCollectedReport>d__16::<cancelled>5__4
-	bool ___U3CcancelledU3E5__4_11;
+	bool ___U3CcancelledU3E5__4_12;
 	// Rapport RapportManager/<SaveCollectedReport>d__16::<requested>5__5
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___U3CrequestedU3E5__5_12;
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___U3CrequestedU3E5__5_13;
 };
 
 // RapportManager/<SaveNavigationDraft>d__19
@@ -9635,71 +9609,75 @@ struct U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867  : public RuntimeObject
 {
 };
 
-// ReviewQueue/<>c__DisplayClass0_0
-struct U3CU3Ec__DisplayClass0_0_t37259792FE8D7EBA4FAFAEE86F4329FCC2825F4A  : public RuntimeObject
+// ReviewQueue/<>c__DisplayClass1_0
+struct U3CU3Ec__DisplayClass1_0_tED5FBCA454BFD3E87B1C87FFDB4F8D50EBA41D6D  : public RuntimeObject
 {
-	// Rapport ReviewQueue/<>c__DisplayClass0_0::report
+	// Rapport ReviewQueue/<>c__DisplayClass1_0::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_0;
-	// System.Func`2<Statut,System.Boolean> ReviewQueue/<>c__DisplayClass0_0::<>9__1
-	Func_2_tDC5C597A047F9B46606A27C70C556890A6CF363B* ___U3CU3E9__1_1;
+	// System.String ReviewQueue/<>c__DisplayClass1_0::code
+	String_t* ___code_1;
+	// System.Func`2<Statut,System.Boolean> ReviewQueue/<>c__DisplayClass1_0::<>9__1
+	Func_2_tDC5C597A047F9B46606A27C70C556890A6CF363B* ___U3CU3E9__1_2;
 };
 
-// ReviewQueue/<>c__DisplayClass3_0
-struct U3CU3Ec__DisplayClass3_0_tD209226CF19A2E5F38D6FDE2A836B5F11A924A0D  : public RuntimeObject
+// ReviewQueue/<>c__DisplayClass5_0
+struct U3CU3Ec__DisplayClass5_0_tAFCAD9AD284296F18221216921B0B2F2325539FE  : public RuntimeObject
 {
-	// ServiceClient ReviewQueue/<>c__DisplayClass3_0::service
+	// ServiceClient ReviewQueue/<>c__DisplayClass5_0::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_0;
 };
 
-// ReviewQueue/<>c__DisplayClass4_0
-struct U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC  : public RuntimeObject
+// ReviewQueue/<>c__DisplayClass6_0
+struct U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F  : public RuntimeObject
 {
-	// MainScript ReviewQueue/<>c__DisplayClass4_0::owner
+	// MainScript ReviewQueue/<>c__DisplayClass6_0::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_0;
-	// System.Int32 ReviewQueue/<>c__DisplayClass4_0::employee
+	// System.Int32 ReviewQueue/<>c__DisplayClass6_0::employee
 	int32_t ___employee_1;
-	// System.String ReviewQueue/<>c__DisplayClass4_0::api
+	// System.String ReviewQueue/<>c__DisplayClass6_0::api
 	String_t* ___api_2;
-	// System.Collections.Generic.List`1<ServiceClient> ReviewQueue/<>c__DisplayClass4_0::services
+	// System.Collections.Generic.List`1<ServiceClient> ReviewQueue/<>c__DisplayClass6_0::services
 	List_1_t44AE1E098C20DCB6502FBFF0DC2FCB3A908D8F53* ___services_3;
-	// System.String ReviewQueue/<>c__DisplayClass4_0::token
+	// System.String ReviewQueue/<>c__DisplayClass6_0::token
 	String_t* ___token_4;
-	// SyncBatchResult ReviewQueue/<>c__DisplayClass4_0::batch
+	// SyncBatchResult ReviewQueue/<>c__DisplayClass6_0::batch
 	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___batch_5;
-	// System.Action`1<SyncBatchResult> ReviewQueue/<>c__DisplayClass4_0::<>9__4
+	// System.Action`1<SyncBatchResult> ReviewQueue/<>c__DisplayClass6_0::<>9__4
 	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___U3CU3E9__4_6;
 };
 
-// ReviewQueue/<>c__DisplayClass4_1
-struct U3CU3Ec__DisplayClass4_1_t46F62ADF0AD551B5D64ABCAE2DFEDA3078E4BA1E  : public RuntimeObject
+// ReviewQueue/<>c__DisplayClass6_1
+struct U3CU3Ec__DisplayClass6_1_t0F6F5BF3643E387216A2F1AF6001C4EB95A7EE18  : public RuntimeObject
 {
-	// ServiceClient ReviewQueue/<>c__DisplayClass4_1::service
+	// ServiceClient ReviewQueue/<>c__DisplayClass6_1::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_0;
 };
 
-// ReviewQueue/<Resume>d__4
-struct U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4  : public RuntimeObject
+// ReviewQueue/<Resume>d__6
+struct U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397  : public RuntimeObject
 {
-	// System.Int32 ReviewQueue/<Resume>d__4::<>1__state
+	// System.Int32 ReviewQueue/<Resume>d__6::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object ReviewQueue/<Resume>d__4::<>2__current
+	// System.Object ReviewQueue/<Resume>d__6::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// MainScript ReviewQueue/<Resume>d__4::owner
+	// MainScript ReviewQueue/<Resume>d__6::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_2;
-	// System.Func`1<System.Boolean> ReviewQueue/<Resume>d__4::idle
+	// System.Func`1<System.Boolean> ReviewQueue/<Resume>d__6::idle
 	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___idle_3;
-	// ReviewQueue/<>c__DisplayClass4_0 ReviewQueue/<Resume>d__4::<>8__1
-	U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC* ___U3CU3E8__1_4;
-	// System.Action ReviewQueue/<Resume>d__4::begin
+	// ReviewQueue/<>c__DisplayClass6_0 ReviewQueue/<Resume>d__6::<>8__1
+	U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F* ___U3CU3E8__1_4;
+	// System.Action ReviewQueue/<Resume>d__6::begin
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___begin_5;
-	// System.Action`1<SyncBatchResult> ReviewQueue/<Resume>d__4::finish
+	// System.Action`1<SyncBatchResult> ReviewQueue/<Resume>d__6::finish
 	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___finish_6;
-	// System.Int32 ReviewQueue/<Resume>d__4::<i>5__2
+	// System.Int32 ReviewQueue/<Resume>d__6::<i>5__2
 	int32_t ___U3CiU3E5__2_7;
-	// ServiceClient ReviewQueue/<Resume>d__4::<service>5__3
+	// ServiceClient ReviewQueue/<Resume>d__6::<service>5__3
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___U3CserviceU3E5__3_8;
-	// System.Int32 ReviewQueue/<Resume>d__4::<j>5__4
-	int32_t ___U3CjU3E5__4_9;
+	// Rapport[] ReviewQueue/<Resume>d__6::<>7__wrap3
+	RapportU5BU5D_t389AE0AA323AC3F97640FE49A24D144C010203AF* ___U3CU3E7__wrap3_9;
+	// System.Int32 ReviewQueue/<Resume>d__6::<>7__wrap4
+	int32_t ___U3CU3E7__wrap4_10;
 };
 
 // UnityEngine.UIElements.ScheduledItem/<>c
@@ -10682,15 +10660,6 @@ struct U3CU3Ec__DisplayClass0_0_tFE99D10808F4B79B2EF6AE274B50DF0613F80A7E  : pub
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_0;
 };
 
-// SyncProgressView/<>c__DisplayClass24_0
-struct U3CU3Ec__DisplayClass24_0_tF6B1C99B775722411E30A10BE4BA5FBA9B9E1861  : public RuntimeObject
-{
-	// SyncProgressView SyncProgressView/<>c__DisplayClass24_0::<>4__this
-	SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC* ___U3CU3E4__this_0;
-	// System.Action SyncProgressView/<>c__DisplayClass24_0::onCancel
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___onCancel_1;
-};
-
 // TableRowAssociations/<>c
 struct U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035  : public RuntimeObject
 {
@@ -11127,12 +11096,14 @@ struct U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A  : pu
 	int32_t ___actor_1;
 	// System.String TabletSyncClient/<>c__DisplayClass29_0::server
 	String_t* ___server_2;
-	// System.Boolean TabletSyncClient/<>c__DisplayClass29_0::pendingOnly
-	bool ___pendingOnly_3;
+	// System.Int32 TabletSyncClient/<>c__DisplayClass29_0::client
+	int32_t ___client_3;
 	// ServiceClient TabletSyncClient/<>c__DisplayClass29_0::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_4;
+	// System.Boolean TabletSyncClient/<>c__DisplayClass29_0::pendingOnly
+	bool ___pendingOnly_5;
 	// System.Func`1<System.Boolean> TabletSyncClient/<>c__DisplayClass29_0::<>9__5
-	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___U3CU3E9__5_5;
+	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___U3CU3E9__5_6;
 };
 
 // TabletSyncClient/<>c__DisplayClass29_1
@@ -11175,134 +11146,138 @@ struct U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85  : pu
 // TabletSyncClient/<>c__DisplayClass29_4
 struct U3CU3Ec__DisplayClass29_4_t343DB530B2A72513CE9AC7D739393D0ED0EA95E7  : public RuntimeObject
 {
-	// System.String TabletSyncClient/<>c__DisplayClass29_4::cacheError
-	String_t* ___cacheError_0;
+	// System.Exception TabletSyncClient/<>c__DisplayClass29_4::cacheError
+	Exception_t* ___cacheError_0;
 };
 
 // TabletSyncClient/<>c__DisplayClass30_0
 struct U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206  : public RuntimeObject
 {
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass30_0::review
-	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___review_0;
-	// MainScript TabletSyncClient/<>c__DisplayClass30_0::owner
-	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_1;
-	// System.String TabletSyncClient/<>c__DisplayClass30_0::token
-	String_t* ___token_2;
-	// ServiceClient TabletSyncClient/<>c__DisplayClass30_0::service
-	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_3;
 	// Rapport TabletSyncClient/<>c__DisplayClass30_0::report
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_4;
-};
-
-// TabletSyncClient/<>c__DisplayClass31_0
-struct U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33  : public RuntimeObject
-{
-	// AttachmentJournal/StorageContext TabletSyncClient/<>c__DisplayClass31_0::storage
-	StorageContext_t22CFB67551BA58343FC3DBC947482031F6936D9F* ___storage_0;
-	// ServiceClient TabletSyncClient/<>c__DisplayClass31_0::metadata
-	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___metadata_1;
-	// Rapport TabletSyncClient/<>c__DisplayClass31_0::snapshot
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___snapshot_2;
-	// System.Collections.Generic.List`1<MissingAttachmentInfo> TabletSyncClient/<>c__DisplayClass31_0::missing
-	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___missing_3;
-	// System.Exception TabletSyncClient/<>c__DisplayClass31_0::failure
-	Exception_t* ___failure_4;
-	// System.Func`1<System.Collections.Generic.List`1<MissingAttachmentInfo>> TabletSyncClient/<>c__DisplayClass31_0::<>9__4
-	Func_1_tFF4E97CC1A6C945C1087F8C44F50DA806997038A* ___U3CU3E9__4_5;
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_0;
+	// System.Int32 TabletSyncClient/<>c__DisplayClass30_0::index
+	int32_t ___index_1;
+	// System.Exception TabletSyncClient/<>c__DisplayClass30_0::failure
+	Exception_t* ___failure_2;
 };
 
 // TabletSyncClient/<>c__DisplayClass32_0
 struct U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D  : public RuntimeObject
 {
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass32_0::receipt
-	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___receipt_0;
-	// System.String TabletSyncClient/<>c__DisplayClass32_0::error
-	String_t* ___error_1;
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass32_0::review
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___review_0;
+	// MainScript TabletSyncClient/<>c__DisplayClass32_0::owner
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_1;
+	// System.String TabletSyncClient/<>c__DisplayClass32_0::token
+	String_t* ___token_2;
+	// ServiceClient TabletSyncClient/<>c__DisplayClass32_0::service
+	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_3;
+	// Rapport TabletSyncClient/<>c__DisplayClass32_0::report
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_4;
 };
 
 // TabletSyncClient/<>c__DisplayClass33_0
 struct U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62  : public RuntimeObject
 {
-	// MainScript TabletSyncClient/<>c__DisplayClass33_0::owner
+	// AttachmentJournal/StorageContext TabletSyncClient/<>c__DisplayClass33_0::storage
+	StorageContext_t22CFB67551BA58343FC3DBC947482031F6936D9F* ___storage_0;
+	// ServiceClient TabletSyncClient/<>c__DisplayClass33_0::metadata
+	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___metadata_1;
+	// Rapport TabletSyncClient/<>c__DisplayClass33_0::snapshot
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___snapshot_2;
+	// System.Collections.Generic.List`1<MissingAttachmentInfo> TabletSyncClient/<>c__DisplayClass33_0::missing
+	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___missing_3;
+	// System.Exception TabletSyncClient/<>c__DisplayClass33_0::failure
+	Exception_t* ___failure_4;
+	// System.Func`1<System.Collections.Generic.List`1<MissingAttachmentInfo>> TabletSyncClient/<>c__DisplayClass33_0::<>9__5
+	Func_1_tFF4E97CC1A6C945C1087F8C44F50DA806997038A* ___U3CU3E9__5_5;
+};
+
+// TabletSyncClient/<>c__DisplayClass34_0
+struct U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389  : public RuntimeObject
+{
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass34_0::receipt
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___receipt_0;
+	// System.String TabletSyncClient/<>c__DisplayClass34_0::error
+	String_t* ___error_1;
+};
+
+// TabletSyncClient/<>c__DisplayClass35_0
+struct U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23  : public RuntimeObject
+{
+	// MainScript TabletSyncClient/<>c__DisplayClass35_0::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_0;
-	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass33_0::prepared
+	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass35_0::prepared
 	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___prepared_1;
-	// Rapport TabletSyncClient/<>c__DisplayClass33_0::report
+	// Rapport TabletSyncClient/<>c__DisplayClass35_0::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
-	// System.String TabletSyncClient/<>c__DisplayClass33_0::jsonSpool
+	// System.String TabletSyncClient/<>c__DisplayClass35_0::jsonSpool
 	String_t* ___jsonSpool_3;
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass33_0::acknowledgement
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass35_0::acknowledgement
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___acknowledgement_4;
-	// System.String TabletSyncClient/<>c__DisplayClass33_0::error
+	// System.String TabletSyncClient/<>c__DisplayClass35_0::error
 	String_t* ___error_5;
-	// TabletSyncContract/CompletionExpectation TabletSyncClient/<>c__DisplayClass33_0::completion
+	// TabletSyncContract/CompletionExpectation TabletSyncClient/<>c__DisplayClass35_0::completion
 	CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C* ___completion_6;
-	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass33_0::finalSnapshot
+	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass35_0::finalSnapshot
 	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___finalSnapshot_7;
-	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass33_0::completedSnapshot
+	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass35_0::completedSnapshot
 	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___completedSnapshot_8;
-	// System.Func`1<System.Boolean> TabletSyncClient/<>c__DisplayClass33_0::<>9__19
+	// System.Func`1<System.Boolean> TabletSyncClient/<>c__DisplayClass35_0::<>9__19
 	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___U3CU3E9__19_9;
-	// System.Action`2<Newtonsoft.Json.Linq.JToken,System.String> TabletSyncClient/<>c__DisplayClass33_0::<>9__20
+	// System.Action`2<Newtonsoft.Json.Linq.JToken,System.String> TabletSyncClient/<>c__DisplayClass35_0::<>9__20
 	Action_2_t3880D255137BC000C14FEB45EE4BCFAA4901ECAB* ___U3CU3E9__20_10;
 };
 
-// TabletSyncClient/<>c__DisplayClass33_1
-struct U3CU3Ec__DisplayClass33_1_tD71E707F474BEEBCB5230F894CAEB4215A83AB84  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass35_1
+struct U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5  : public RuntimeObject
 {
-	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass33_1::current
+	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass35_1::current
 	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___current_0;
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass33_1::check
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass35_1::check
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___check_1;
 };
 
-// TabletSyncClient/<>c__DisplayClass33_2
-struct U3CU3Ec__DisplayClass33_2_t726D6FE65529FCC1FE84BD92B94321EEF2A07A49  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass35_2
+struct U3CU3Ec__DisplayClass35_2_t9B00DC590EA56F5E7318C2E6746A098E4E80E24E  : public RuntimeObject
 {
-	// System.Exception TabletSyncClient/<>c__DisplayClass33_2::persistenceFailure
+	// System.Exception TabletSyncClient/<>c__DisplayClass35_2::persistenceFailure
 	Exception_t* ___persistenceFailure_0;
 };
 
-// TabletSyncClient/<>c__DisplayClass33_3
-struct U3CU3Ec__DisplayClass33_3_tFF1B8FA6DB45393F3CDEBCAC9FD67013F2FD104E  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass35_3
+struct U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<>c__DisplayClass33_3::fileNumber
+	// System.Int32 TabletSyncClient/<>c__DisplayClass35_3::fileNumber
 	int32_t ___fileNumber_0;
-	// TabletSyncClient/<>c__DisplayClass33_0 TabletSyncClient/<>c__DisplayClass33_3::CS$<>8__locals1
-	U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62* ___CSU24U3CU3E8__locals1_1;
-	// System.Action`1<System.Single> TabletSyncClient/<>c__DisplayClass33_3::<>9__21
+	// TabletSyncClient/<>c__DisplayClass35_0 TabletSyncClient/<>c__DisplayClass35_3::CS$<>8__locals1
+	U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23* ___CSU24U3CU3E8__locals1_1;
+	// System.Action`1<System.Single> TabletSyncClient/<>c__DisplayClass35_3::<>9__21
 	Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* ___U3CU3E9__21_2;
 };
 
-// TabletSyncClient/<>c__DisplayClass33_4
-struct U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass35_4
+struct U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59  : public RuntimeObject
 {
-	// System.String TabletSyncClient/<>c__DisplayClass33_4::path
+	// System.String TabletSyncClient/<>c__DisplayClass35_4::path
 	String_t* ___path_0;
-	// System.String TabletSyncClient/<>c__DisplayClass33_4::expectedHash
+	// System.String TabletSyncClient/<>c__DisplayClass35_4::expectedHash
 	String_t* ___expectedHash_1;
-	// System.String TabletSyncClient/<>c__DisplayClass33_4::saveId
+	// System.String TabletSyncClient/<>c__DisplayClass35_4::saveId
 	String_t* ___saveId_2;
-	// System.String TabletSyncClient/<>c__DisplayClass33_4::clientId
+	// System.String TabletSyncClient/<>c__DisplayClass35_4::clientId
 	String_t* ___clientId_3;
-	// System.String TabletSyncClient/<>c__DisplayClass33_4::spool
+	// System.String TabletSyncClient/<>c__DisplayClass35_4::spool
 	String_t* ___spool_4;
-	// System.String TabletSyncClient/<>c__DisplayClass33_4::boundary
+	// System.String TabletSyncClient/<>c__DisplayClass35_4::boundary
 	String_t* ___boundary_5;
 };
 
-// TabletSyncClient/<>c__DisplayClass33_5
-struct U3CU3Ec__DisplayClass33_5_t9B263EBF2EE6F5EDCDABAB2B38EB9FC6E38A866C  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass35_5
+struct U3CU3Ec__DisplayClass35_5_t2151E324DA095027D7AEE9C9245E5E118B723CF6  : public RuntimeObject
 {
-	// System.Exception TabletSyncClient/<>c__DisplayClass33_5::completionSaveFailure
+	// System.Exception TabletSyncClient/<>c__DisplayClass35_5::completionSaveFailure
 	Exception_t* ___completionSaveFailure_0;
-};
-
-// TabletSyncClient/<>c__DisplayClass8_0
-struct U3CU3Ec__DisplayClass8_0_tA563CCFCF2BC6375AD29B823B2CC75B25E60A0D4  : public RuntimeObject
-{
-	// MainScript TabletSyncClient/<>c__DisplayClass8_0::owner
-	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_0;
 };
 
 // TabletSyncClient/<Guard>d__25
@@ -11322,24 +11297,35 @@ struct U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B  : public Runt
 	Stack_1_tCCF0E342E1E3E67D3A5E29186184FCC97134D9AB* ___U3CstackU3E5__2_5;
 };
 
-// TabletSyncClient/<PrefetchConflict>d__30
-struct U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992  : public RuntimeObject
+// TabletSyncClient/<PersistRemoval>d__31
+struct U3CPersistRemovalU3Ed__31_t4B5026E323E8456ECB021CA62A9C45CE01606AD4  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<PrefetchConflict>d__30::<>1__state
+	// System.Int32 TabletSyncClient/<PersistRemoval>d__31::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<PrefetchConflict>d__30::<>2__current
+	// System.Object TabletSyncClient/<PersistRemoval>d__31::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// MainScript TabletSyncClient/<PrefetchConflict>d__30::owner
+	// ServiceClient TabletSyncClient/<PersistRemoval>d__31::snapshot
+	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___snapshot_2;
+};
+
+// TabletSyncClient/<PrefetchConflict>d__32
+struct U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E  : public RuntimeObject
+{
+	// System.Int32 TabletSyncClient/<PrefetchConflict>d__32::<>1__state
+	int32_t ___U3CU3E1__state_0;
+	// System.Object TabletSyncClient/<PrefetchConflict>d__32::<>2__current
+	RuntimeObject* ___U3CU3E2__current_1;
+	// MainScript TabletSyncClient/<PrefetchConflict>d__32::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_2;
-	// System.String TabletSyncClient/<PrefetchConflict>d__30::token
+	// System.String TabletSyncClient/<PrefetchConflict>d__32::token
 	String_t* ___token_3;
-	// ServiceClient TabletSyncClient/<PrefetchConflict>d__30::service
+	// ServiceClient TabletSyncClient/<PrefetchConflict>d__32::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_4;
-	// Rapport TabletSyncClient/<PrefetchConflict>d__30::report
+	// Rapport TabletSyncClient/<PrefetchConflict>d__32::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_5;
-	// TabletSyncClient/<>c__DisplayClass30_0 TabletSyncClient/<PrefetchConflict>d__30::<>8__1
-	U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206* ___U3CU3E8__1_6;
-	// System.Collections.Generic.List`1<System.Action> TabletSyncClient/<PrefetchConflict>d__30::mediaJobs
+	// TabletSyncClient/<>c__DisplayClass32_0 TabletSyncClient/<PrefetchConflict>d__32::<>8__1
+	U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D* ___U3CU3E8__1_6;
+	// System.Collections.Generic.List`1<System.Action> TabletSyncClient/<PrefetchConflict>d__32::mediaJobs
 	List_1_tDB72209F35D56F62A287633F9450978E90B90987* ___mediaJobs_7;
 };
 
@@ -11354,6 +11340,31 @@ struct U3CRemoveCachedServiceAsyncU3Ed__20_t2263EB82CCFC9108EFD5593040F3822AD66B
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_2;
 	// TabletSyncClient/<>c__DisplayClass20_0 TabletSyncClient/<RemoveCachedServiceAsync>d__20::<>8__1
 	U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F* ___U3CU3E8__1_3;
+};
+
+// TabletSyncClient/<RemoveConfirmed>d__30
+struct U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2  : public RuntimeObject
+{
+	// System.Int32 TabletSyncClient/<RemoveConfirmed>d__30::<>1__state
+	int32_t ___U3CU3E1__state_0;
+	// System.Object TabletSyncClient/<RemoveConfirmed>d__30::<>2__current
+	RuntimeObject* ___U3CU3E2__current_1;
+	// Rapport TabletSyncClient/<RemoveConfirmed>d__30::report
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
+	// SyncBatchResult TabletSyncClient/<RemoveConfirmed>d__30::batch
+	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___batch_3;
+	// ServiceClient TabletSyncClient/<RemoveConfirmed>d__30::service
+	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_4;
+	// SyncDeletedReportException TabletSyncClient/<RemoveConfirmed>d__30::deletion
+	SyncDeletedReportException_t61C5B4988B415A3BF9952AFCF16F49E0D7C7740A* ___deletion_5;
+	// TabletSyncClient/<>c__DisplayClass30_0 TabletSyncClient/<RemoveConfirmed>d__30::<>8__1
+	U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206* ___U3CU3E8__1_6;
+	// MainScript TabletSyncClient/<RemoveConfirmed>d__30::owner
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_7;
+	// ReportSyncResult TabletSyncClient/<RemoveConfirmed>d__30::<result>5__2
+	ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* ___U3CresultU3E5__2_8;
+	// Rapport[] TabletSyncClient/<RemoveConfirmed>d__30::<remaining>5__3
+	RapportU5BU5D_t389AE0AA323AC3F97640FE49A24D144C010203AF* ___U3CremainingU3E5__3_9;
 };
 
 // TabletSyncClient/<Request>d__24
@@ -11377,106 +11388,106 @@ struct U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579  : public Ru
 	String_t* ___U3CerrorU3E5__3_7;
 };
 
-// TabletSyncClient/<ResumeAcceptedBaseline>d__32
-struct U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F  : public RuntimeObject
+// TabletSyncClient/<ResumeAcceptedBaseline>d__34
+struct U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<ResumeAcceptedBaseline>d__32::<>1__state
+	// System.Int32 TabletSyncClient/<ResumeAcceptedBaseline>d__34::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<ResumeAcceptedBaseline>d__32::<>2__current
+	// System.Object TabletSyncClient/<ResumeAcceptedBaseline>d__34::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// Rapport TabletSyncClient/<ResumeAcceptedBaseline>d__32::report
+	// Rapport TabletSyncClient/<ResumeAcceptedBaseline>d__34::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
-	// ServiceClient TabletSyncClient/<ResumeAcceptedBaseline>d__32::service
+	// ServiceClient TabletSyncClient/<ResumeAcceptedBaseline>d__34::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_3;
-	// MainScript TabletSyncClient/<ResumeAcceptedBaseline>d__32::owner
+	// MainScript TabletSyncClient/<ResumeAcceptedBaseline>d__34::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_4;
-	// System.String TabletSyncClient/<ResumeAcceptedBaseline>d__32::token
+	// System.String TabletSyncClient/<ResumeAcceptedBaseline>d__34::token
 	String_t* ___token_5;
-	// TabletSyncClient/<>c__DisplayClass32_0 TabletSyncClient/<ResumeAcceptedBaseline>d__32::<>8__1
-	U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D* ___U3CU3E8__1_6;
-	// System.String TabletSyncClient/<ResumeAcceptedBaseline>d__32::<hash>5__2
+	// TabletSyncClient/<>c__DisplayClass34_0 TabletSyncClient/<ResumeAcceptedBaseline>d__34::<>8__1
+	U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389* ___U3CU3E8__1_6;
+	// System.String TabletSyncClient/<ResumeAcceptedBaseline>d__34::<hash>5__2
 	String_t* ___U3ChashU3E5__2_7;
-	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<ResumeAcceptedBaseline>d__32::<request>5__3
+	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<ResumeAcceptedBaseline>d__34::<request>5__3
 	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___U3CrequestU3E5__3_8;
 };
 
-// TabletSyncClient/<SendAvailableReport>d__31
-struct U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606  : public RuntimeObject
+// TabletSyncClient/<SendAvailableReport>d__33
+struct U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<SendAvailableReport>d__31::<>1__state
+	// System.Int32 TabletSyncClient/<SendAvailableReport>d__33::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<SendAvailableReport>d__31::<>2__current
+	// System.Object TabletSyncClient/<SendAvailableReport>d__33::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// Rapport TabletSyncClient/<SendAvailableReport>d__31::report
+	// Rapport TabletSyncClient/<SendAvailableReport>d__33::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
-	// MainScript TabletSyncClient/<SendAvailableReport>d__31::owner
+	// MainScript TabletSyncClient/<SendAvailableReport>d__33::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_3;
-	// System.String TabletSyncClient/<SendAvailableReport>d__31::token
+	// System.String TabletSyncClient/<SendAvailableReport>d__33::token
 	String_t* ___token_4;
-	// ServiceClient TabletSyncClient/<SendAvailableReport>d__31::service
+	// ServiceClient TabletSyncClient/<SendAvailableReport>d__33::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_5;
-	// System.Action`1<ReportSyncResult> TabletSyncClient/<SendAvailableReport>d__31::callback
+	// System.Action`1<ReportSyncResult> TabletSyncClient/<SendAvailableReport>d__33::callback
 	Action_1_tA1EC1C85A758F528167F8850DCA99AC3D1E2D5F7* ___callback_6;
-	// System.Action`1<System.Int32> TabletSyncClient/<SendAvailableReport>d__31::statusConfirmed
+	// System.Action`1<System.Int32> TabletSyncClient/<SendAvailableReport>d__33::statusConfirmed
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___statusConfirmed_7;
-	// TabletSyncClient/<>c__DisplayClass31_0 TabletSyncClient/<SendAvailableReport>d__31::<>8__1
-	U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33* ___U3CU3E8__1_8;
-	// System.Boolean TabletSyncClient/<SendAvailableReport>d__31::requireAllFiles
+	// TabletSyncClient/<>c__DisplayClass33_0 TabletSyncClient/<SendAvailableReport>d__33::<>8__1
+	U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62* ___U3CU3E8__1_8;
+	// System.Boolean TabletSyncClient/<SendAvailableReport>d__33::requireAllFiles
 	bool ___requireAllFiles_9;
-	// System.Int32 TabletSyncClient/<SendAvailableReport>d__31::<attempt>5__2
+	// System.Int32 TabletSyncClient/<SendAvailableReport>d__33::<attempt>5__2
 	int32_t ___U3CattemptU3E5__2_10;
 };
 
-// TabletSyncClient/<SendReport>d__33
-struct U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC  : public RuntimeObject
+// TabletSyncClient/<SendReport>d__35
+struct U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<SendReport>d__33::<>1__state
+	// System.Int32 TabletSyncClient/<SendReport>d__35::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<SendReport>d__33::<>2__current
+	// System.Object TabletSyncClient/<SendReport>d__35::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// MainScript TabletSyncClient/<SendReport>d__33::owner
+	// MainScript TabletSyncClient/<SendReport>d__35::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_2;
-	// Rapport TabletSyncClient/<SendReport>d__33::report
+	// Rapport TabletSyncClient/<SendReport>d__35::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_3;
-	// ServiceClient TabletSyncClient/<SendReport>d__33::service
+	// ServiceClient TabletSyncClient/<SendReport>d__35::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_4;
-	// TabletSyncClient/<>c__DisplayClass33_1 TabletSyncClient/<SendReport>d__33::<>8__1
-	U3CU3Ec__DisplayClass33_1_tD71E707F474BEEBCB5230F894CAEB4215A83AB84* ___U3CU3E8__1_5;
-	// TabletSyncClient/<>c__DisplayClass33_0 TabletSyncClient/<SendReport>d__33::<>8__2
-	U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62* ___U3CU3E8__2_6;
-	// System.String TabletSyncClient/<SendReport>d__33::token
+	// TabletSyncClient/<>c__DisplayClass35_1 TabletSyncClient/<SendReport>d__35::<>8__1
+	U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5* ___U3CU3E8__1_5;
+	// TabletSyncClient/<>c__DisplayClass35_0 TabletSyncClient/<SendReport>d__35::<>8__2
+	U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23* ___U3CU3E8__2_6;
+	// System.String TabletSyncClient/<SendReport>d__35::token
 	String_t* ___token_7;
-	// System.Action`1<ReportSyncResult> TabletSyncClient/<SendReport>d__33::callback
+	// System.Action`1<ReportSyncResult> TabletSyncClient/<SendReport>d__35::callback
 	Action_1_tA1EC1C85A758F528167F8850DCA99AC3D1E2D5F7* ___callback_8;
-	// TabletSyncClient/<>c__DisplayClass33_2 TabletSyncClient/<SendReport>d__33::<>8__3
-	U3CU3Ec__DisplayClass33_2_t726D6FE65529FCC1FE84BD92B94321EEF2A07A49* ___U3CU3E8__3_9;
-	// TabletSyncClient/<>c__DisplayClass33_3 TabletSyncClient/<SendReport>d__33::<>8__4
-	U3CU3Ec__DisplayClass33_3_tFF1B8FA6DB45393F3CDEBCAC9FD67013F2FD104E* ___U3CU3E8__4_10;
-	// TabletSyncClient/<>c__DisplayClass33_4 TabletSyncClient/<SendReport>d__33::<>8__5
-	U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A* ___U3CU3E8__5_11;
-	// System.Action`1<System.Int32> TabletSyncClient/<SendReport>d__33::statusConfirmed
+	// TabletSyncClient/<>c__DisplayClass35_2 TabletSyncClient/<SendReport>d__35::<>8__3
+	U3CU3Ec__DisplayClass35_2_t9B00DC590EA56F5E7318C2E6746A098E4E80E24E* ___U3CU3E8__3_9;
+	// TabletSyncClient/<>c__DisplayClass35_3 TabletSyncClient/<SendReport>d__35::<>8__4
+	U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB* ___U3CU3E8__4_10;
+	// TabletSyncClient/<>c__DisplayClass35_4 TabletSyncClient/<SendReport>d__35::<>8__5
+	U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59* ___U3CU3E8__5_11;
+	// System.Action`1<System.Int32> TabletSyncClient/<SendReport>d__35::statusConfirmed
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___statusConfirmed_12;
-	// TabletSyncClient/<>c__DisplayClass33_5 TabletSyncClient/<SendReport>d__33::<>8__6
-	U3CU3Ec__DisplayClass33_5_t9B263EBF2EE6F5EDCDABAB2B38EB9FC6E38A866C* ___U3CU3E8__6_13;
-	// System.String TabletSyncClient/<SendReport>d__33::<logicalHash>5__2
+	// TabletSyncClient/<>c__DisplayClass35_5 TabletSyncClient/<SendReport>d__35::<>8__6
+	U3CU3Ec__DisplayClass35_5_t2151E324DA095027D7AEE9C9245E5E118B723CF6* ___U3CU3E8__6_13;
+	// System.String TabletSyncClient/<SendReport>d__35::<logicalHash>5__2
 	String_t* ___U3ClogicalHashU3E5__2_14;
-	// System.String TabletSyncClient/<SendReport>d__33::<payloadHash>5__3
+	// System.String TabletSyncClient/<SendReport>d__35::<payloadHash>5__3
 	String_t* ___U3CpayloadHashU3E5__3_15;
-	// System.String TabletSyncClient/<SendReport>d__33::<acknowledgedPayload>5__4
+	// System.String TabletSyncClient/<SendReport>d__35::<acknowledgedPayload>5__4
 	String_t* ___U3CacknowledgedPayloadU3E5__4_16;
-	// System.Boolean TabletSyncClient/<SendReport>d__33::<completedSave>5__5
+	// System.Boolean TabletSyncClient/<SendReport>d__35::<completedSave>5__5
 	bool ___U3CcompletedSaveU3E5__5_17;
-	// System.String TabletSyncClient/<SendReport>d__33::<currentHash>5__6
+	// System.String TabletSyncClient/<SendReport>d__35::<currentHash>5__6
 	String_t* ___U3CcurrentHashU3E5__6_18;
-	// System.String TabletSyncClient/<SendReport>d__33::<previousPayload>5__7
+	// System.String TabletSyncClient/<SendReport>d__35::<previousPayload>5__7
 	String_t* ___U3CpreviousPayloadU3E5__7_19;
-	// System.Boolean TabletSyncClient/<SendReport>d__33::<saved>5__8
+	// System.Boolean TabletSyncClient/<SendReport>d__35::<saved>5__8
 	bool ___U3CsavedU3E5__8_20;
-	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<SendReport>d__33::<request>5__9
+	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<SendReport>d__35::<request>5__9
 	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___U3CrequestU3E5__9_21;
-	// System.Collections.Generic.IEnumerator`1<Newtonsoft.Json.Linq.JToken> TabletSyncClient/<SendReport>d__33::<>7__wrap9
+	// System.Collections.Generic.IEnumerator`1<Newtonsoft.Json.Linq.JToken> TabletSyncClient/<SendReport>d__35::<>7__wrap9
 	RuntimeObject* ___U3CU3E7__wrap9_22;
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<SendReport>d__33::<file>5__11
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<SendReport>d__35::<file>5__11
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___U3CfileU3E5__11_23;
 };
 
@@ -12226,21 +12237,6 @@ struct XmlNodeIdentety_tE9FABD8AD66EABA03F76B44DBB4A1B8B37F091EB  : public Runti
 	String_t* ___LocalName_0;
 	// System.String System.Data.XmlToDatasetMap/XmlNodeIdentety::NamespaceURI
 	String_t* ___NamespaceURI_1;
-};
-
-// System.Dynamic.ExpandoObject/ValueCollection/<GetEnumerator>d__15
-struct U3CGetEnumeratorU3Ed__15_t3186C940506C77587B61B7C3A4D1DC600AC95F7B  : public RuntimeObject
-{
-	// System.Int32 System.Dynamic.ExpandoObject/ValueCollection/<GetEnumerator>d__15::<>1__state
-	int32_t ___U3CU3E1__state_0;
-	// System.Object System.Dynamic.ExpandoObject/ValueCollection/<GetEnumerator>d__15::<>2__current
-	RuntimeObject* ___U3CU3E2__current_1;
-	// System.Dynamic.ExpandoObject/ValueCollection System.Dynamic.ExpandoObject/ValueCollection/<GetEnumerator>d__15::<>4__this
-	ValueCollection_tD1F51CD625B96F9BBD48505E7DE3709F73408F88* ___U3CU3E4__this_2;
-	// System.Dynamic.ExpandoObject/ExpandoData System.Dynamic.ExpandoObject/ValueCollection/<GetEnumerator>d__15::<data>5__2
-	ExpandoData_t82B13AAFF00D56FCEBF09B38052A91ADE30A19EA* ___U3CdataU3E5__2_3;
-	// System.Int32 System.Dynamic.ExpandoObject/ValueCollection/<GetEnumerator>d__15::<i>5__3
-	int32_t ___U3CiU3E5__3_4;
 };
 
 // MissingReportModal/Session/<>c
@@ -21622,12 +21618,10 @@ struct U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC  : public Ru
 	String_t* ___U3CopenServiceIdU3E5__5_12;
 	// System.String RapportManager/<RunSync>d__25::<openContainer>5__6
 	String_t* ___U3CopenContainerU3E5__6_13;
-	// System.Int32 RapportManager/<RunSync>d__25::<openReportId>5__7
-	int32_t ___U3CopenReportIdU3E5__7_14;
-	// ServiceClient[] RapportManager/<RunSync>d__25::<services>5__8
-	ServiceClientU5BU5D_t21FEE7F4B5E38F0914100C63547BF0BA909D6249* ___U3CservicesU3E5__8_15;
-	// System.Int32 RapportManager/<RunSync>d__25::<i>5__9
-	int32_t ___U3CiU3E5__9_16;
+	// ServiceClient[] RapportManager/<RunSync>d__25::<services>5__7
+	ServiceClientU5BU5D_t21FEE7F4B5E38F0914100C63547BF0BA909D6249* ___U3CservicesU3E5__7_14;
+	// System.Int32 RapportManager/<RunSync>d__25::<i>5__8
+	int32_t ___U3CiU3E5__8_15;
 };
 
 // RapportManager/<RunSyncSafely>d__24
@@ -30356,6 +30350,15 @@ struct SyncConflictException_t5D5EAE1B13B2F84F278F87C7CB94F764E1BB2AF8  : public
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___Details_18;
 };
 
+// SyncDeletedReportException
+struct SyncDeletedReportException_t61C5B4988B415A3BF9952AFCF16F49E0D7C7740A  : public IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910
+{
+	// System.String SyncDeletedReportException::ServiceId
+	String_t* ___ServiceId_18;
+	// System.Int32 SyncDeletedReportException::ReportId
+	int32_t ___ReportId_19;
+};
+
 // SyncMissingReportException
 struct SyncMissingReportException_t88134D2580F7AB69C1353F275F7476067BDE7ED0  : public IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910
 {
@@ -36138,10 +36141,6 @@ struct U3CU3Ec_t17CEE07174B310B1FC3E267C7FE9F046ED9EB6E1_StaticFields
 
 // System.ComponentModel.EventHandlerList/ListEntry
 
-// System.Dynamic.ExpandoObject/ValueCollection
-
-// System.Dynamic.ExpandoObject/ValueCollection
-
 // System.Net.FtpControlStream/<>c__DisplayClass31_0
 
 // System.Net.FtpControlStream/<>c__DisplayClass31_0
@@ -36285,10 +36284,6 @@ struct U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields
 // ListeRapportsManager/<>c__DisplayClass19_0
 
 // ListeRapportsManager/<>c__DisplayClass19_0
-
-// ListeRapportsManager/<>c__DisplayClass23_0
-
-// ListeRapportsManager/<>c__DisplayClass23_0
 
 // ListeRapportsManager/<>c__DisplayClass26_0
 
@@ -36797,8 +36792,10 @@ struct U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields
 {
 	// RapportManager/<>c RapportManager/<>c::<>9
 	U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E* ___U3CU3E9_0;
-	// System.Action`1<System.Exception> RapportManager/<>c::<>9__25_1
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ___U3CU3E9__25_1_1;
+	// System.Action`1<System.Exception> RapportManager/<>c::<>9__25_3
+	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ___U3CU3E9__25_3_1;
+	// System.Func`2<ReportSyncResult,System.Boolean> RapportManager/<>c::<>9__25_1
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__25_1_2;
 };
 
 // RapportManager/<>c
@@ -37044,33 +37041,33 @@ struct U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields
 {
 	// ReviewQueue/<>c ReviewQueue/<>c::<>9
 	U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867* ___U3CU3E9_0;
-	// System.Func`2<ServiceClient,System.Boolean> ReviewQueue/<>c::<>9__3_0
-	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__3_0_1;
-	// System.Func`2<ServiceClient,System.Int32> ReviewQueue/<>c::<>9__4_2
-	Func_2_t202980D71E41712B89E84490EEA1852ABE172CB6* ___U3CU3E9__4_2_2;
+	// System.Func`2<ServiceClient,System.Boolean> ReviewQueue/<>c::<>9__5_0
+	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__5_0_1;
+	// System.Func`2<ServiceClient,System.Int32> ReviewQueue/<>c::<>9__6_2
+	Func_2_t202980D71E41712B89E84490EEA1852ABE172CB6* ___U3CU3E9__6_2_2;
 };
 
 // ReviewQueue/<>c
 
-// ReviewQueue/<>c__DisplayClass0_0
+// ReviewQueue/<>c__DisplayClass1_0
 
-// ReviewQueue/<>c__DisplayClass0_0
+// ReviewQueue/<>c__DisplayClass1_0
 
-// ReviewQueue/<>c__DisplayClass3_0
+// ReviewQueue/<>c__DisplayClass5_0
 
-// ReviewQueue/<>c__DisplayClass3_0
+// ReviewQueue/<>c__DisplayClass5_0
 
-// ReviewQueue/<>c__DisplayClass4_0
+// ReviewQueue/<>c__DisplayClass6_0
 
-// ReviewQueue/<>c__DisplayClass4_0
+// ReviewQueue/<>c__DisplayClass6_0
 
-// ReviewQueue/<>c__DisplayClass4_1
+// ReviewQueue/<>c__DisplayClass6_1
 
-// ReviewQueue/<>c__DisplayClass4_1
+// ReviewQueue/<>c__DisplayClass6_1
 
-// ReviewQueue/<Resume>d__4
+// ReviewQueue/<Resume>d__6
 
-// ReviewQueue/<Resume>d__4
+// ReviewQueue/<Resume>d__6
 
 // UnityEngine.UIElements.ScheduledItem/<>c
 struct U3CU3Ec_t3CF708FC25BE6D8EEE08659F0CB8C9E5E666D18A_StaticFields
@@ -37219,16 +37216,24 @@ struct U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields
 	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__2_0_1;
 	// System.Func`2<ReportSyncResult,System.Boolean> SyncBatchResult/<>c::<>9__4_0
 	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__4_0_2;
-	// System.Func`2<ReportSyncResult,System.String> SyncBatchResult/<>c::<>9__6_0
-	Func_2_tAFB23E1F515DECCD592CBDD8A38A103264742A8B* ___U3CU3E9__6_0_3;
-	// System.Func`2<ReportSyncResult,System.Collections.Generic.IEnumerable`1<MissingAttachmentInfo>> SyncBatchResult/<>c::<>9__6_1
-	Func_2_tA1B67A4CD4F9F278B4317EDD4434CC3ADD194718* ___U3CU3E9__6_1_4;
-	// System.Func`2<ReportSyncResult,System.String> SyncBatchResult/<>c::<>9__6_2
-	Func_2_tAFB23E1F515DECCD592CBDD8A38A103264742A8B* ___U3CU3E9__6_2_5;
-	// System.Func`2<ReportSyncResult,System.Boolean> SyncBatchResult/<>c::<>9__6_3
-	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__6_3_6;
-	// System.Func`2<ReportSyncResult,System.Collections.Generic.IEnumerable`1<MissingAttachmentInfo>> SyncBatchResult/<>c::<>9__6_4
-	Func_2_tA1B67A4CD4F9F278B4317EDD4434CC3ADD194718* ___U3CU3E9__6_4_7;
+	// System.Func`2<ReportSyncResult,System.Boolean> SyncBatchResult/<>c::<>9__6_0
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__6_0_3;
+	// System.Func`2<ReportSyncResult,System.Boolean> SyncBatchResult/<>c::<>9__6_6
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__6_6_4;
+	// System.Func`2<ReportSyncResult,System.Boolean> SyncBatchResult/<>c::<>9__6_7
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__6_7_5;
+	// System.Func`2<ReportSyncResult,System.String> SyncBatchResult/<>c::<>9__6_8
+	Func_2_tAFB23E1F515DECCD592CBDD8A38A103264742A8B* ___U3CU3E9__6_8_6;
+	// System.Func`2<ReportSyncResult,System.String> SyncBatchResult/<>c::<>9__6_1
+	Func_2_tAFB23E1F515DECCD592CBDD8A38A103264742A8B* ___U3CU3E9__6_1_7;
+	// System.Func`2<ReportSyncResult,System.Collections.Generic.IEnumerable`1<MissingAttachmentInfo>> SyncBatchResult/<>c::<>9__6_2
+	Func_2_tA1B67A4CD4F9F278B4317EDD4434CC3ADD194718* ___U3CU3E9__6_2_8;
+	// System.Func`2<ReportSyncResult,System.String> SyncBatchResult/<>c::<>9__6_3
+	Func_2_tAFB23E1F515DECCD592CBDD8A38A103264742A8B* ___U3CU3E9__6_3_9;
+	// System.Func`2<ReportSyncResult,System.Boolean> SyncBatchResult/<>c::<>9__6_4
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__6_4_10;
+	// System.Func`2<ReportSyncResult,System.Collections.Generic.IEnumerable`1<MissingAttachmentInfo>> SyncBatchResult/<>c::<>9__6_5
+	Func_2_tA1B67A4CD4F9F278B4317EDD4434CC3ADD194718* ___U3CU3E9__6_5_11;
 };
 
 // SyncBatchResult/<>c
@@ -37574,10 +37579,6 @@ struct U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields
 
 // SyncConflictModal/<>c__DisplayClass0_0
 
-// SyncProgressView/<>c__DisplayClass24_0
-
-// SyncProgressView/<>c__DisplayClass24_0
-
 // TableRowAssociations/<>c
 struct U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields
 {
@@ -37634,18 +37635,16 @@ struct U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___U3CU3E9__28_1_6;
 	// System.Func`2<Rapport,System.Boolean> TableauDeBordManager/<>c::<>9__33_0
 	Func_2_tF22CD0FB78512AECD92F1F08994A826ABCEB8118* ___U3CU3E9__33_0_7;
-	// System.Func`2<Rapport,System.Boolean> TableauDeBordManager/<>c::<>9__33_2
-	Func_2_tF22CD0FB78512AECD92F1F08994A826ABCEB8118* ___U3CU3E9__33_2_8;
 	// System.Func`2<PjTableau,PjTableau> TableauDeBordManager/<>c::<>9__37_0
-	Func_2_tCCC70E2CE41B89FB6290FEAD83F25818BB9907F1* ___U3CU3E9__37_0_9;
+	Func_2_tCCC70E2CE41B89FB6290FEAD83F25818BB9907F1* ___U3CU3E9__37_0_8;
 	// System.Func`2<Parametre,System.String> TableauDeBordManager/<>c::<>9__39_0
-	Func_2_tC4164D68E015A51EFBC438750E3F0F150A78CAD0* ___U3CU3E9__39_0_10;
+	Func_2_tC4164D68E015A51EFBC438750E3F0F150A78CAD0* ___U3CU3E9__39_0_9;
 	// System.Func`2<ServiceClient,System.Boolean> TableauDeBordManager/<>c::<>9__42_0
-	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__42_0_11;
+	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__42_0_10;
 	// System.Func`2<ServiceClient,System.Boolean> TableauDeBordManager/<>c::<>9__42_1
-	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__42_1_12;
+	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__42_1_11;
 	// System.Func`2<ServiceClient,System.Boolean> TableauDeBordManager/<>c::<>9__42_2
-	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__42_2_13;
+	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__42_2_12;
 };
 
 // TableauDeBordManager/<>c
@@ -37792,14 +37791,16 @@ struct U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields
 	Func_2_tF22CD0FB78512AECD92F1F08994A826ABCEB8118* ___U3CU3E9__15_0_1;
 	// System.Action`1<System.Exception> TabletSyncClient/<>c::<>9__29_9
 	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ___U3CU3E9__29_9_2;
-	// System.Action`1<MissingAttachmentInfo> TabletSyncClient/<>c::<>9__31_2
-	Action_1_t0DBAE4E89D4CC70443ADE1AC8A83A4156849F91D* ___U3CU3E9__31_2_3;
-	// System.Action`1<System.Boolean> TabletSyncClient/<>c::<>9__33_5
-	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___U3CU3E9__33_5_4;
-	// System.Action`1<System.Single> TabletSyncClient/<>c::<>9__33_16
-	Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* ___U3CU3E9__33_16_5;
-	// System.Action`1<System.Boolean> TabletSyncClient/<>c::<>9__33_18
-	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___U3CU3E9__33_18_6;
+	// System.Action`1<Newtonsoft.Json.Linq.JObject> TabletSyncClient/<>c::<>9__33_0
+	Action_1_tCB836D797B953CF353359CF7437BC640226B9F85* ___U3CU3E9__33_0_3;
+	// System.Action`1<MissingAttachmentInfo> TabletSyncClient/<>c::<>9__33_3
+	Action_1_t0DBAE4E89D4CC70443ADE1AC8A83A4156849F91D* ___U3CU3E9__33_3_4;
+	// System.Action`1<System.Boolean> TabletSyncClient/<>c::<>9__35_5
+	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___U3CU3E9__35_5_5;
+	// System.Action`1<System.Single> TabletSyncClient/<>c::<>9__35_16
+	Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* ___U3CU3E9__35_16_6;
+	// System.Action`1<System.Boolean> TabletSyncClient/<>c::<>9__35_18
+	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___U3CU3E9__35_18_7;
 };
 
 // TabletSyncClient/<>c
@@ -37844,10 +37845,6 @@ struct U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields
 
 // TabletSyncClient/<>c__DisplayClass30_0
 
-// TabletSyncClient/<>c__DisplayClass31_0
-
-// TabletSyncClient/<>c__DisplayClass31_0
-
 // TabletSyncClient/<>c__DisplayClass32_0
 
 // TabletSyncClient/<>c__DisplayClass32_0
@@ -37856,57 +37853,69 @@ struct U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields
 
 // TabletSyncClient/<>c__DisplayClass33_0
 
-// TabletSyncClient/<>c__DisplayClass33_1
+// TabletSyncClient/<>c__DisplayClass34_0
 
-// TabletSyncClient/<>c__DisplayClass33_1
+// TabletSyncClient/<>c__DisplayClass34_0
 
-// TabletSyncClient/<>c__DisplayClass33_2
+// TabletSyncClient/<>c__DisplayClass35_0
 
-// TabletSyncClient/<>c__DisplayClass33_2
+// TabletSyncClient/<>c__DisplayClass35_0
 
-// TabletSyncClient/<>c__DisplayClass33_3
+// TabletSyncClient/<>c__DisplayClass35_1
 
-// TabletSyncClient/<>c__DisplayClass33_3
+// TabletSyncClient/<>c__DisplayClass35_1
 
-// TabletSyncClient/<>c__DisplayClass33_4
+// TabletSyncClient/<>c__DisplayClass35_2
 
-// TabletSyncClient/<>c__DisplayClass33_4
+// TabletSyncClient/<>c__DisplayClass35_2
 
-// TabletSyncClient/<>c__DisplayClass33_5
+// TabletSyncClient/<>c__DisplayClass35_3
 
-// TabletSyncClient/<>c__DisplayClass33_5
+// TabletSyncClient/<>c__DisplayClass35_3
 
-// TabletSyncClient/<>c__DisplayClass8_0
+// TabletSyncClient/<>c__DisplayClass35_4
 
-// TabletSyncClient/<>c__DisplayClass8_0
+// TabletSyncClient/<>c__DisplayClass35_4
+
+// TabletSyncClient/<>c__DisplayClass35_5
+
+// TabletSyncClient/<>c__DisplayClass35_5
 
 // TabletSyncClient/<Guard>d__25
 
 // TabletSyncClient/<Guard>d__25
 
-// TabletSyncClient/<PrefetchConflict>d__30
+// TabletSyncClient/<PersistRemoval>d__31
 
-// TabletSyncClient/<PrefetchConflict>d__30
+// TabletSyncClient/<PersistRemoval>d__31
+
+// TabletSyncClient/<PrefetchConflict>d__32
+
+// TabletSyncClient/<PrefetchConflict>d__32
 
 // TabletSyncClient/<RemoveCachedServiceAsync>d__20
 
 // TabletSyncClient/<RemoveCachedServiceAsync>d__20
 
-// TabletSyncClient/<Request>d__24
+// TabletSyncClient/<RemoveConfirmed>d__30
+
+// TabletSyncClient/<RemoveConfirmed>d__30
 
 // TabletSyncClient/<Request>d__24
 
-// TabletSyncClient/<ResumeAcceptedBaseline>d__32
+// TabletSyncClient/<Request>d__24
 
-// TabletSyncClient/<ResumeAcceptedBaseline>d__32
+// TabletSyncClient/<ResumeAcceptedBaseline>d__34
 
-// TabletSyncClient/<SendAvailableReport>d__31
+// TabletSyncClient/<ResumeAcceptedBaseline>d__34
 
-// TabletSyncClient/<SendAvailableReport>d__31
+// TabletSyncClient/<SendAvailableReport>d__33
 
-// TabletSyncClient/<SendReport>d__33
+// TabletSyncClient/<SendAvailableReport>d__33
 
-// TabletSyncClient/<SendReport>d__33
+// TabletSyncClient/<SendReport>d__35
+
+// TabletSyncClient/<SendReport>d__35
 
 // TabletSyncClient/<SendTitle>d__27
 
@@ -38336,10 +38345,6 @@ struct U3CU3Ec_tE2088BFFB3965E1B3121AE9CDD6CF126495D6407_StaticFields
 
 // System.Data.XmlToDatasetMap/XmlNodeIdentety
 
-// System.Dynamic.ExpandoObject/ValueCollection/<GetEnumerator>d__15
-
-// System.Dynamic.ExpandoObject/ValueCollection/<GetEnumerator>d__15
-
 // MissingReportModal/Session/<>c
 struct U3CU3Ec_t8E528AAF30CCEE8FAAFE4784E848DA8C0EE89D3F_StaticFields
 {
@@ -38445,8 +38450,8 @@ struct U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields
 {
 	// SyncConflictModal/Session/<>c SyncConflictModal/Session/<>c::<>9
 	U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969* ___U3CU3E9_0;
-	// System.Func`2<ReportSyncResult,System.Boolean> SyncConflictModal/Session/<>c::<>9__40_2
-	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__40_2_1;
+	// System.Func`2<ReportSyncResult,System.Boolean> SyncConflictModal/Session/<>c::<>9__40_1
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__40_1_1;
 };
 
 // SyncConflictModal/Session/<>c
@@ -44782,6 +44787,10 @@ struct ShaderInfoStorageRGBAFloat_t29BD6EE6A6A7D74694E055EFFF58F4E170667D27_Stat
 
 // SyncConflictException
 
+// SyncDeletedReportException
+
+// SyncDeletedReportException
+
 // SyncMissingReportException
 
 // SyncMissingReportException
@@ -49285,1998 +49294,1998 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4639[4] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4640[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9__21_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9__21_1_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9__23_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9__28_1_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9__30_0_5)),static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9__30_1_6)),static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9__30_2_7)),static_cast<int32_t>(offsetof(U3CU3Ec_t0DBD4F6121EA51CC534811CA341CBDDE588023D5_StaticFields, ___U3CU3E9__32_0_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4641[4] = 
-{
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass23_0_tC22B051BA1B5483479E6454D44F0EC7D8FC46CC8, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass23_0_tC22B051BA1B5483479E6454D44F0EC7D8FC46CC8, ___serviceId_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass23_0_tC22B051BA1B5483479E6454D44F0EC7D8FC46CC8, ___reportId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass23_0_tC22B051BA1B5483479E6454D44F0EC7D8FC46CC8, ___U3CU3E9__2_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4642[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4641[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass26_0_tC6C214EE83A7C28AC64F2C2611E911DAE852F190, ___serviceId_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass26_0_tC6C214EE83A7C28AC64F2C2611E911DAE852F190, ___reportId_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4643[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4642[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass27_0_t33D0AA1CA52F3E951030CA6DD323EB235B2F1B50, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass27_0_t33D0AA1CA52F3E951030CA6DD323EB235B2F1B50, ___index_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4644[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4643[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass28_0_t4CA06EFD4A25059A399EA66407767E6D83AD1721, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass28_0_t4CA06EFD4A25059A399EA66407767E6D83AD1721, ___type_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4645[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4644[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_t1551EC524DABD601A4F9EE55684CC039D09CA805, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_t1551EC524DABD601A4F9EE55684CC039D09CA805, ___missing_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4646[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4645[14] = 
 {
 	static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___header_14)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___listeRapports_15)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___detailsRapport_16)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___noteInterne_17)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___bonDeTravail_18)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___couleurAlterne_19)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___prev_index_report_20)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___prev_index_client_21)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___templateRapportLigne_22)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___templateBtnNoteInterne_23)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___UINoteInterne_24)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___UIAlerteAJoutRapport_25)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___bonDeTravailRapport_26)),static_cast<int32_t>(offsetof(ListeRapportsManager_tE7026E2C6CEE4A97B8BE8742A4F7C2D2315738E3, ___toBeRemoved_27)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4647[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4646[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass46_0_t10A05DE61B4956D8D29A49AA495B9EF94A29CC45, ___champ_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4648[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4647[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass47_0_t30515507BA1AD0C2C8A9E719FD045191520B6099, ___recovered_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4649[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4648[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t6731F19D69A5346B6AC9BDC3E858BB7A44BF0D70_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t6731F19D69A5346B6AC9BDC3E858BB7A44BF0D70_StaticFields, ___U3CU3E9__47_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t6731F19D69A5346B6AC9BDC3E858BB7A44BF0D70_StaticFields, ___U3CU3E9__49_0_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t6731F19D69A5346B6AC9BDC3E858BB7A44BF0D70_StaticFields, ___U3CU3E9__80_1_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t6731F19D69A5346B6AC9BDC3E858BB7A44BF0D70_StaticFields, ___U3CU3E9__89_3_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4650[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4649[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass48_0_tD55BDAAD8CFDF9DF3284150E70166D51DAE07746, ___storage_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass48_0_tD55BDAAD8CFDF9DF3284150E70166D51DAE07746, ___U3CU3E4__this_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass48_0_tD55BDAAD8CFDF9DF3284150E70166D51DAE07746, ___U3CU3E9__2_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4651[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4650[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass48_1_t5E77E5E2E2F3BE116999EE69A4A1D86BC65F1DEE, ___loaded_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4652[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4651[10] = 
 {
 	static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___U3CU3E8__2_4)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___cleanup_5)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___downloadAttachments_6)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___U3CactorU3E5__2_7)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___U3CapiU3E5__3_8)),static_cast<int32_t>(offsetof(U3CchargementListeRapportAsyncU3Ed__48_t18CE66C21983F767EDC383D7341F5AFEF5C27DC8, ___U3CidentityU3E5__4_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4653[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4652[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CsaveServicesAsyncU3Ed__63_tA3AB985561353A0563616A1A92434CC3FABC7B11, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CsaveServicesAsyncU3Ed__63_tA3AB985561353A0563616A1A92434CC3FABC7B11, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CsaveServicesAsyncU3Ed__63_tA3AB985561353A0563616A1A92434CC3FABC7B11, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CsaveServicesAsyncU3Ed__63_tA3AB985561353A0563616A1A92434CC3FABC7B11, ___U3CactorU3E5__2_3)),static_cast<int32_t>(offsetof(U3CsaveServicesAsyncU3Ed__63_tA3AB985561353A0563616A1A92434CC3FABC7B11, ___U3CapiU3E5__3_4)),static_cast<int32_t>(offsetof(U3CsaveServicesAsyncU3Ed__63_tA3AB985561353A0563616A1A92434CC3FABC7B11, ___U3CU3E7__wrap3_5)),static_cast<int32_t>(offsetof(U3CsaveServicesAsyncU3Ed__63_tA3AB985561353A0563616A1A92434CC3FABC7B11, ___U3CU3E7__wrap4_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4654[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4653[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass74_0_t9B216EFE512A0DAA7704B6ED874BF24A959932D2, ___callback_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4655[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4654[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CgetTokenU3Ed__74_tA0A2C833CD4FFC80B13FBAD0F11CEB7F704C3B9A, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CgetTokenU3Ed__74_tA0A2C833CD4FFC80B13FBAD0F11CEB7F704C3B9A, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CgetTokenU3Ed__74_tA0A2C833CD4FFC80B13FBAD0F11CEB7F704C3B9A, ___callback_2)),static_cast<int32_t>(offsetof(U3CgetTokenU3Ed__74_tA0A2C833CD4FFC80B13FBAD0F11CEB7F704C3B9A, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CgetTokenU3Ed__74_tA0A2C833CD4FFC80B13FBAD0F11CEB7F704C3B9A, ___U3CrequestU3E5__2_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4656[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4655[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__75_tB774A9E092687EC0A1AFAF892D58C974D8CBD924, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__75_tB774A9E092687EC0A1AFAF892D58C974D8CBD924, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__75_tB774A9E092687EC0A1AFAF892D58C974D8CBD924, ___id_service_rapport_2)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__75_tB774A9E092687EC0A1AFAF892D58C974D8CBD924, ___code_3)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__75_tB774A9E092687EC0A1AFAF892D58C974D8CBD924, ___U3CU3E4__this_4)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__75_tB774A9E092687EC0A1AFAF892D58C974D8CBD924, ___token_5)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__75_tB774A9E092687EC0A1AFAF892D58C974D8CBD924, ___id_employe_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4657[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4656[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__76_tBDDE7E6AA942A8A30B97F637ED4492E846A8FD1D, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__76_tBDDE7E6AA942A8A30B97F637ED4492E846A8FD1D, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__76_tBDDE7E6AA942A8A30B97F637ED4492E846A8FD1D, ___id_service_rapport_2)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__76_tBDDE7E6AA942A8A30B97F637ED4492E846A8FD1D, ___id_statut_3)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__76_tBDDE7E6AA942A8A30B97F637ED4492E846A8FD1D, ___U3CU3E4__this_4)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__76_tBDDE7E6AA942A8A30B97F637ED4492E846A8FD1D, ___token_5)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__76_tBDDE7E6AA942A8A30B97F637ED4492E846A8FD1D, ___id_employe_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4658[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4657[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass77_0_t175DC90CB7576B20BE670C75298767D8C48AB3FC, ___id_service_rapport_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass77_0_t175DC90CB7576B20BE670C75298767D8C48AB3FC, ___service_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass77_0_t175DC90CB7576B20BE670C75298767D8C48AB3FC, ___target_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass77_0_t175DC90CB7576B20BE670C75298767D8C48AB3FC, ___conflictToSave_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass77_0_t175DC90CB7576B20BE670C75298767D8C48AB3FC, ___U3CU3E4__this_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass77_0_t175DC90CB7576B20BE670C75298767D8C48AB3FC, ___U3CU3E9__4_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4659[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4658[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__77_t6E13DDF2AD2006B520D34BA165C35C7B84E0FB78, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__77_t6E13DDF2AD2006B520D34BA165C35C7B84E0FB78, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__77_t6E13DDF2AD2006B520D34BA165C35C7B84E0FB78, ___id_service_rapport_2)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__77_t6E13DDF2AD2006B520D34BA165C35C7B84E0FB78, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__77_t6E13DDF2AD2006B520D34BA165C35C7B84E0FB78, ___newStatut_4)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__77_t6E13DDF2AD2006B520D34BA165C35C7B84E0FB78, ___token_5)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__77_t6E13DDF2AD2006B520D34BA165C35C7B84E0FB78, ___id_employe_6)),static_cast<int32_t>(offsetof(U3CupdateStatutU3Ed__77_t6E13DDF2AD2006B520D34BA165C35C7B84E0FB78, ___U3CU3E8__1_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4660[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4659[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CEnvoiRapportU3Ed__78_t2CB3B245158A8B6C774F2DDE7BCD042619E88A00, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CEnvoiRapportU3Ed__78_t2CB3B245158A8B6C774F2DDE7BCD042619E88A00, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CEnvoiRapportU3Ed__78_t2CB3B245158A8B6C774F2DDE7BCD042619E88A00, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CEnvoiRapportU3Ed__78_t2CB3B245158A8B6C774F2DDE7BCD042619E88A00, ___token_3)),static_cast<int32_t>(offsetof(U3CEnvoiRapportU3Ed__78_t2CB3B245158A8B6C774F2DDE7BCD042619E88A00, ___indexcl_4)),static_cast<int32_t>(offsetof(U3CEnvoiRapportU3Ed__78_t2CB3B245158A8B6C774F2DDE7BCD042619E88A00, ___indexrap_5)),static_cast<int32_t>(offsetof(U3CEnvoiRapportU3Ed__78_t2CB3B245158A8B6C774F2DDE7BCD042619E88A00, ___envoiPj_6)),static_cast<int32_t>(offsetof(U3CEnvoiRapportU3Ed__78_t2CB3B245158A8B6C774F2DDE7BCD042619E88A00, ___callback_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4661[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4660[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass80_0_t7B915153AA5F5717EE45E65DC18DFC8B9B08E0EE, ___idServiceRapport_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4662[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4661[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CobtenirListeListeTypeRapportsU3Ed__83_t2E574085A680353455842089790AA7A871F8AD93, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CobtenirListeListeTypeRapportsU3Ed__83_t2E574085A680353455842089790AA7A871F8AD93, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CobtenirListeListeTypeRapportsU3Ed__83_t2E574085A680353455842089790AA7A871F8AD93, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CobtenirListeListeTypeRapportsU3Ed__83_t2E574085A680353455842089790AA7A871F8AD93, ___U3CapiurlU3E5__2_3)),static_cast<int32_t>(offsetof(U3CobtenirListeListeTypeRapportsU3Ed__83_t2E574085A680353455842089790AA7A871F8AD93, ___U3CwebRequestU3E5__3_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4663[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4662[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass87_0_tECB57BBC925B52E65F0862EE23DD65FBF6761BE8, ___icon_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4664[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4663[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CobtenirListeIconesU3Ed__87_t1EF9430DBF631261578D340B710FC518E3F2D0A9, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CobtenirListeIconesU3Ed__87_t1EF9430DBF631261578D340B710FC518E3F2D0A9, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CobtenirListeIconesU3Ed__87_t1EF9430DBF631261578D340B710FC518E3F2D0A9, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CobtenirListeIconesU3Ed__87_t1EF9430DBF631261578D340B710FC518E3F2D0A9, ___U3CapiurlU3E5__2_3)),static_cast<int32_t>(offsetof(U3CobtenirListeIconesU3Ed__87_t1EF9430DBF631261578D340B710FC518E3F2D0A9, ___U3CwebRequestU3E5__3_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4665[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4664[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass88_0_t4292CC37EE5CB3493D4AFA6037C1723497138725, ___json_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4666[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4665[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass88_1_t09831723CA32BD891EBBB0CA87156CB9E53010BD, ___old_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4667[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4666[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass89_0_tA7D0149845C02DD23A475FEA93B16B1947888962, ___destination_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass89_0_tA7D0149845C02DD23A475FEA93B16B1947888962, ___snapshot_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass89_0_tA7D0149845C02DD23A475FEA93B16B1947888962, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass89_0_tA7D0149845C02DD23A475FEA93B16B1947888962, ___api_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4668[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4667[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass89_1_t188CC2D7C4530060411DF2AB45A36626F7DAAA4D, ___bytes_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4669[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4668[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass89_2_t7816ABF5B442515984642A9741D4E0A34A15292D, ___icon_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4670[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4669[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass89_3_t30352EDE2FA6F776509D16C8B7DCB14A132CA320, ___icon_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4671[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4670[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CsaveIconesToFileAsyncU3Ed__89_t96685EBEC1D8A0E9F315702009DA0A4BF759A515, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CsaveIconesToFileAsyncU3Ed__89_t96685EBEC1D8A0E9F315702009DA0A4BF759A515, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CsaveIconesToFileAsyncU3Ed__89_t96685EBEC1D8A0E9F315702009DA0A4BF759A515, ___U3CU3E4__this_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4672[31] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4671[31] = 
 {
 	static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___loadedCacheIdentity_4)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___dashboardServiceCommit_5)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___dashboardRefreshActive_6)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___activeServicePersistenceBatches_7)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___activeAttachmentDownloaders_8)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___serviceGraphGeneration_9)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___goAlerte_10)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___goChargement_11)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___listeServices_12)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___lstTypesSystemes_13)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___lstRapportsPossibles_14)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___token_15)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___pwdapi_16)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___apiurl_17)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___userapi_18)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___themeColor_19)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___pageActuelle_20)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___chargerIcones_21)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___clientSelectionne_22)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___U3CSyncInProgressU3Ek__BackingField_23)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___U3CSyncCancelRequestedU3Ek__BackingField_24)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___rapportSelectionne_25)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___utilisateurConnecte_26)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___bonTravailSelectionne_27)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___chargerListeRapports_28)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___loadingItems_29)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___iconesDessin_30)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___debug_31)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___debug_internet_32)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___config_33)),static_cast<int32_t>(offsetof(MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF, ___U3CEnvironmentNameU3Ek__BackingField_34)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4673[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4672[1] = 
 {
 	static_cast<int32_t>(offsetof(ListeTypes_t9903B4BD201C1C054182E730D887C7E2989DC966, ___lstTypesSystemes_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4674[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4673[2] = 
 {
 	static_cast<int32_t>(offsetof(typeSysteme_t4BEC83E2742CF909B6F049E7BC04C9FCD036170F, ___id_0)),static_cast<int32_t>(offsetof(typeSysteme_t4BEC83E2742CF909B6F049E7BC04C9FCD036170F, ___titre_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4675[16] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4674[16] = 
 {
 	static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___nomFichier_0)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___id_service_1)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___cache_employee_id_2)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___cache_account_scope_3)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___cache_owner_schema_version_4)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___num_appel_5)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___bon_libre_6)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___infos_batiment_7)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___statut_tech_8)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___statut_list_9)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___abrevstatut_tech_10)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___client_11)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___rapports_12)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___techniciens_13)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___typesDonnee_14)),static_cast<int32_t>(offsetof(ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D, ___pieces_jointes_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4676[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4675[2] = 
 {
 	static_cast<int32_t>(offsetof(StepStatut_tB62858FDA2D1EE4E9A282DFEBAC8F3E9B499E072, ___step_0)),static_cast<int32_t>(offsetof(StepStatut_tB62858FDA2D1EE4E9A282DFEBAC8F3E9B499E072, ___liste_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4677[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4676[8] = 
 {
 	static_cast<int32_t>(offsetof(Statut_t94B09B516A050666C15171FD74BE65CDBC5EFEB7, ___id_0)),static_cast<int32_t>(offsetof(Statut_t94B09B516A050666C15171FD74BE65CDBC5EFEB7, ___titre_fr_1)),static_cast<int32_t>(offsetof(Statut_t94B09B516A050666C15171FD74BE65CDBC5EFEB7, ___abrev_fr_2)),static_cast<int32_t>(offsetof(Statut_t94B09B516A050666C15171FD74BE65CDBC5EFEB7, ___afficher_3)),static_cast<int32_t>(offsetof(Statut_t94B09B516A050666C15171FD74BE65CDBC5EFEB7, ___ordre_4)),static_cast<int32_t>(offsetof(Statut_t94B09B516A050666C15171FD74BE65CDBC5EFEB7, ___en_utilisation_5)),static_cast<int32_t>(offsetof(Statut_t94B09B516A050666C15171FD74BE65CDBC5EFEB7, ___above_used_6)),static_cast<int32_t>(offsetof(Statut_t94B09B516A050666C15171FD74BE65CDBC5EFEB7, ___step_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4678[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4677[3] = 
 {
 	static_cast<int32_t>(offsetof(TypeDonnee_t327813B35AB71130080569ACD168334ED2D397B1, ___name_0)),static_cast<int32_t>(offsetof(TypeDonnee_t327813B35AB71130080569ACD168334ED2D397B1, ___type_1)),static_cast<int32_t>(offsetof(TypeDonnee_t327813B35AB71130080569ACD168334ED2D397B1, ___items_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4679[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4678[3] = 
 {
 	static_cast<int32_t>(offsetof(DonneeItem_tD2FCA3F71F3C39832D7DF6D067CCD6BDC3F6DA9C, ___id_0)),static_cast<int32_t>(offsetof(DonneeItem_tD2FCA3F71F3C39832D7DF6D067CCD6BDC3F6DA9C, ___titre_1)),static_cast<int32_t>(offsetof(DonneeItem_tD2FCA3F71F3C39832D7DF6D067CCD6BDC3F6DA9C, ___actif_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4680[11] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4679[11] = 
 {
 	static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___id_0)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___nom_entreprise_1)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___courriel_2)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___telephone_3)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___titre_visite_fr_4)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___date_visite_5)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___note_interne_6)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___adresse_7)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___cp_8)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___care_of_9)),static_cast<int32_t>(offsetof(Client_t733365C872686A6CDE2EAF9FF1A2570997083D7E, ___debut_contrat_10)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4681[44] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4680[45] = 
 {
-	static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_server_missing_0)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_recovery_creation_id_1)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_recovery_report_id_2)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_recovery_source_id_3)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_recovery_error_4)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_title_original_5)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_title_expected_6)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_title_remote_7)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_base_version_8)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_actor_id_9)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_conflict_10)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_resolution_11)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_resolution_version_12)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_resolution_hash_13)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_row_change_id_14)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_pending_15)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_state_16)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_error_17)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_id_18)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_payload_19)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_local_hash_20)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_remote_confirmed_21)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_missing_attachments_22)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_pending_status_23)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_review_manual_only_24)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___id_25)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___titre_fr_26)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___type_titre_fr_27)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___est_bontravail_28)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___est_recommandation_29)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___derniere_modification_30)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___modifie_par_31)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___id_service_statut_32)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___id_service_statut_previous_33)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___modifie_par_id_34)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___step_35)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___last_mod_36)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___statut_37)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___abrevstatut_38)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___en_utilisation_39)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___notes_40)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___id_service_rapport_41)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sections_42)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___pj_tableau_43)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4682[6] = 
+	static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_server_missing_0)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_recovery_creation_id_1)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_recovery_report_id_2)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_recovery_source_id_3)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_recovery_error_4)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_title_original_5)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_title_expected_6)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_title_remote_7)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_base_version_8)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_actor_id_9)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_conflict_10)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_resolution_11)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_resolution_version_12)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_resolution_hash_13)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_row_change_id_14)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_pending_15)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_state_16)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_error_17)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_id_18)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_payload_19)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_local_hash_20)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_remote_confirmed_21)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_missing_attachments_22)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_pending_status_23)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_review_manual_only_24)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sync_save_incomplete_25)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___id_26)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___titre_fr_27)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___type_titre_fr_28)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___est_bontravail_29)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___est_recommandation_30)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___derniere_modification_31)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___modifie_par_32)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___id_service_statut_33)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___id_service_statut_previous_34)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___modifie_par_id_35)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___step_36)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___last_mod_37)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___statut_38)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___abrevstatut_39)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___en_utilisation_40)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___notes_41)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___id_service_rapport_42)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___sections_43)),static_cast<int32_t>(offsetof(Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2, ___pj_tableau_44)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4681[6] = 
 {
 	static_cast<int32_t>(offsetof(PjTableau_t73359227D599B909A65F958E57D3DCA0382ABA8D, ___id_0)),static_cast<int32_t>(offsetof(PjTableau_t73359227D599B909A65F958E57D3DCA0382ABA8D, ___id_service_rapport_1)),static_cast<int32_t>(offsetof(PjTableau_t73359227D599B909A65F958E57D3DCA0382ABA8D, ___id_champ_2)),static_cast<int32_t>(offsetof(PjTableau_t73359227D599B909A65F958E57D3DCA0382ABA8D, ___no_ligne_3)),static_cast<int32_t>(offsetof(PjTableau_t73359227D599B909A65F958E57D3DCA0382ABA8D, ___ligne_parent_4)),static_cast<int32_t>(offsetof(PjTableau_t73359227D599B909A65F958E57D3DCA0382ABA8D, ___champ_parent_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4683[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4682[8] = 
 {
 	static_cast<int32_t>(offsetof(Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9, ___id_0)),static_cast<int32_t>(offsetof(Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9, ___id_formulaire_1)),static_cast<int32_t>(offsetof(Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9, ___titre_fr_2)),static_cast<int32_t>(offsetof(Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9, ___ordre_3)),static_cast<int32_t>(offsetof(Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9, ___parametres_4)),static_cast<int32_t>(offsetof(Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9, ___champs_5)),static_cast<int32_t>(offsetof(Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9, ___notes_6)),static_cast<int32_t>(offsetof(Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9, ___keep_disposition_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4684[43] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4683[43] = 
 {
 	static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___selecteur_trait_0)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___taille_1)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___type_donnees_2)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___prochain_sous_tableau_3)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___est_recommandation_4)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___est_date_5)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___date_automatique_6)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___note_interne_7)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___disable_add_8)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___nb_lignes_tbl_9)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___texte_format_10)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___texte_alignement_11)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___associated_file_12)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___hauteur_spacing_13)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___prefixes_14)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___disabled_col_15)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___afficher_titre_colones_16)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___alignement_reponse_17)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___autofill_service_18)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___changer_page_19)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___est_service_refuse_20)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___marge_21)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___nb_lignes_22)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___numeroter_lignes_23)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___options_meme_hauteur_24)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___seul_page_25)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___soulignement_reponse_26)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___titre_pdf_27)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___editable_28)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___hide_empty_29)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___auto_list_30)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___largeur_31)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___largeur_pdf_32)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___texte_alignement_table_33)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___add_to_table_34)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___colonne_a_copier_35)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___colonne_destination_36)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___affecter_valeur_37)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___valeur_source_38)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___valeur_destination_39)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___min_40)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___max_41)),static_cast<int32_t>(offsetof(Parametre_tD66492969FD6D0B3E3E7AF0075994E8F6C2432EA, ___step_42)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4685[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4684[5] = 
 {
 	static_cast<int32_t>(offsetof(Utilisateur_t399C56C6363780D4DA5137388DCAEB935ACB902E, ___id_0)),static_cast<int32_t>(offsetof(Utilisateur_t399C56C6363780D4DA5137388DCAEB935ACB902E, ___nom_1)),static_cast<int32_t>(offsetof(Utilisateur_t399C56C6363780D4DA5137388DCAEB935ACB902E, ___nom_complet_2)),static_cast<int32_t>(offsetof(Utilisateur_t399C56C6363780D4DA5137388DCAEB935ACB902E, ___mdp_3)),static_cast<int32_t>(offsetof(Utilisateur_t399C56C6363780D4DA5137388DCAEB935ACB902E, ___token_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4686[16] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4685[16] = 
 {
 	static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___id_0)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___id_section_1)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___titre_fr_2)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___texte_fr_3)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___placeholder_fr_4)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___type_5)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___required_6)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___largeur_block_7)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___params_visuel_8)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___ordre_9)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___parametres_10)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___fichierAssocie_11)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___options_12)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___reponses_13)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___notes_14)),static_cast<int32_t>(offsetof(Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8, ___listeItems_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4687[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4686[4] = 
 {
 	static_cast<int32_t>(offsetof(Item_tFAF77888D49883A321EB596A7D93CB5615D37E95, ___id_0)),static_cast<int32_t>(offsetof(Item_tFAF77888D49883A321EB596A7D93CB5615D37E95, ___titre_1)),static_cast<int32_t>(offsetof(Item_tFAF77888D49883A321EB596A7D93CB5615D37E95, ___quantite_2)),static_cast<int32_t>(offsetof(Item_tFAF77888D49883A321EB596A7D93CB5615D37E95, ___noserie_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4688[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4687[4] = 
 {
 	static_cast<int32_t>(offsetof(CDatas_t4ACC98AEFE7E65002BED4FEC2EABA7D6559E6572, ___titre_0)),static_cast<int32_t>(offsetof(CDatas_t4ACC98AEFE7E65002BED4FEC2EABA7D6559E6572, ___type_1)),static_cast<int32_t>(offsetof(CDatas_t4ACC98AEFE7E65002BED4FEC2EABA7D6559E6572, ___valeur_2)),static_cast<int32_t>(offsetof(CDatas_t4ACC98AEFE7E65002BED4FEC2EABA7D6559E6572, ___largeur_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4689[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4688[8] = 
 {
 	static_cast<int32_t>(offsetof(Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6, ___id_0)),static_cast<int32_t>(offsetof(Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6, ___id_champ_1)),static_cast<int32_t>(offsetof(Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6, ___ordre_2)),static_cast<int32_t>(offsetof(Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6, ___titre_fr_3)),static_cast<int32_t>(offsetof(Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6, ___direction_4)),static_cast<int32_t>(offsetof(Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6, ___autre_5)),static_cast<int32_t>(offsetof(Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6, ___parametres_6)),static_cast<int32_t>(offsetof(Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6, ___id_temporaire_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4690[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4689[6] = 
 {
 	static_cast<int32_t>(offsetof(Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B, ___id_champ_0)),static_cast<int32_t>(offsetof(Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B, ___id_ligne_1)),static_cast<int32_t>(offsetof(Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B, ___id_champ_parent_2)),static_cast<int32_t>(offsetof(Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B, ___id_ligne_parent_3)),static_cast<int32_t>(offsetof(Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B, ___reponse_4)),static_cast<int32_t>(offsetof(Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B, ___reponse_autre_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4691[12] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4690[12] = 
 {
 	static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___sync_file_id_0)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___sync_server_file_id_1)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___id_2)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___id_champ_3)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___id_section_4)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___id_option_5)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___ligne_6)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___ligne_parent_7)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___champ_parent_8)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___fichier_9)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___fichierTexteHL_10)),static_cast<int32_t>(offsetof(Note_tA2285A184DB020998838A4973465183177E99DE1, ___texte_11)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4692[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4691[8] = 
 {
 	static_cast<int32_t>(offsetof(PieceJointe_t9949CFCAF865772221881C9F92E4D8B19F28A67B, ___id_0)),static_cast<int32_t>(offsetof(PieceJointe_t9949CFCAF865772221881C9F92E4D8B19F28A67B, ___id_entite_1)),static_cast<int32_t>(offsetof(PieceJointe_t9949CFCAF865772221881C9F92E4D8B19F28A67B, ___entite_2)),static_cast<int32_t>(offsetof(PieceJointe_t9949CFCAF865772221881C9F92E4D8B19F28A67B, ___id_parent_3)),static_cast<int32_t>(offsetof(PieceJointe_t9949CFCAF865772221881C9F92E4D8B19F28A67B, ___chemin_4)),static_cast<int32_t>(offsetof(PieceJointe_t9949CFCAF865772221881C9F92E4D8B19F28A67B, ___fichier_5)),static_cast<int32_t>(offsetof(PieceJointe_t9949CFCAF865772221881C9F92E4D8B19F28A67B, ___last_mod_6)),static_cast<int32_t>(offsetof(PieceJointe_t9949CFCAF865772221881C9F92E4D8B19F28A67B, ___downloaded_file_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4693[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4692[5] = 
 {
 	static_cast<int32_t>(offsetof(IconeDessin_t5560CC62C722921B31C39E4AE7D03A85EB51361A, ___classe_0)),static_cast<int32_t>(offsetof(IconeDessin_t5560CC62C722921B31C39E4AE7D03A85EB51361A, ___type_1)),static_cast<int32_t>(offsetof(IconeDessin_t5560CC62C722921B31C39E4AE7D03A85EB51361A, ___hauteur_2)),static_cast<int32_t>(offsetof(IconeDessin_t5560CC62C722921B31C39E4AE7D03A85EB51361A, ___largeur_3)),static_cast<int32_t>(offsetof(IconeDessin_t5560CC62C722921B31C39E4AE7D03A85EB51361A, ___icone_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4694[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4693[4] = 
 {
 	static_cast<int32_t>(offsetof(JsonAPI_tC49BA9963B3008D96E1BFAB9177EE1A556A8D240, ___code_0)),static_cast<int32_t>(offsetof(JsonAPI_tC49BA9963B3008D96E1BFAB9177EE1A556A8D240, ___content_1)),static_cast<int32_t>(offsetof(JsonAPI_tC49BA9963B3008D96E1BFAB9177EE1A556A8D240, ___message_2)),static_cast<int32_t>(offsetof(JsonAPI_tC49BA9963B3008D96E1BFAB9177EE1A556A8D240, ___debug_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4695[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4694[1] = 
 {
 	0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4697[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4696[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_t807C860AF3B9CF1DB702322B6DC8E2F5C2E0646A, ___name_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4698[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4697[7] = 
 {
 	0,0,static_cast<int32_t>(offsetof(EnvironmentSettings_t959F933DA5DB1D853EC067A5D4A11D0BA4E30A51, ___name_2)),static_cast<int32_t>(offsetof(EnvironmentSettings_t959F933DA5DB1D853EC067A5D4A11D0BA4E30A51, ___apiurl_3)),static_cast<int32_t>(offsetof(EnvironmentSettings_t959F933DA5DB1D853EC067A5D4A11D0BA4E30A51, ___userapi_4)),static_cast<int32_t>(offsetof(EnvironmentSettings_t959F933DA5DB1D853EC067A5D4A11D0BA4E30A51, ___pwdapi_5)),static_cast<int32_t>(offsetof(EnvironmentSettings_t959F933DA5DB1D853EC067A5D4A11D0BA4E30A51, ___themeColor_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4699[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4698[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CpushAndUpdateU3Ed__8_t2AC5A6B0565936847D488D5F64C5AA2118160492, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CpushAndUpdateU3Ed__8_t2AC5A6B0565936847D488D5F64C5AA2118160492, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CpushAndUpdateU3Ed__8_t2AC5A6B0565936847D488D5F64C5AA2118160492, ___U3CU3E4__this_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4700[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4699[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t7A2878A9987C4ED3436E20E6677CE4BF286FFA2E, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t7A2878A9987C4ED3436E20E6677CE4BF286FFA2E, ___evt_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4701[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4700[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_tE73E3F64F3D39A9897D81EB0427C7D4B1EB2F0AF, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_tE73E3F64F3D39A9897D81EB0427C7D4B1EB2F0AF, ___evt_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4702[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4701[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass12_0_t0882C78D19AB887226DD9D3561BDCEB677693BA2, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass12_0_t0882C78D19AB887226DD9D3561BDCEB677693BA2, ___evt_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4703[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4702[5] = 
 {
 	static_cast<int32_t>(offsetof(MenuManager_t34C8EA4F128D811DE986BE56D7938F2720BA7B16, ___btnDashboard_14)),static_cast<int32_t>(offsetof(MenuManager_t34C8EA4F128D811DE986BE56D7938F2720BA7B16, ___btnDetailsService_15)),static_cast<int32_t>(offsetof(MenuManager_t34C8EA4F128D811DE986BE56D7938F2720BA7B16, ___btnListeRapports_16)),static_cast<int32_t>(offsetof(MenuManager_t34C8EA4F128D811DE986BE56D7938F2720BA7B16, ___goConnexion_17)),static_cast<int32_t>(offsetof(MenuManager_t34C8EA4F128D811DE986BE56D7938F2720BA7B16, ___goAlerteAjout_18)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4704[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4703[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t97C28174C01C323D8BD91852D5224966B5C6EE19, ___item_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t97C28174C01C323D8BD91852D5224966B5C6EE19, ___U3CU3E9__15_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4705[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4704[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_1_t5B0E5C1A4389FCBC3841E0A7BAF36A5B1DC16E23, ___root_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_1_t5B0E5C1A4389FCBC3841E0A7BAF36A5B1DC16E23, ___path_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_1_t5B0E5C1A4389FCBC3841E0A7BAF36A5B1DC16E23, ___present_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_1_t5B0E5C1A4389FCBC3841E0A7BAF36A5B1DC16E23, ___storage_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_1_t5B0E5C1A4389FCBC3841E0A7BAF36A5B1DC16E23, ___note_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_1_t5B0E5C1A4389FCBC3841E0A7BAF36A5B1DC16E23, ___warning_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_1_t5B0E5C1A4389FCBC3841E0A7BAF36A5B1DC16E23, ___failure_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_1_t5B0E5C1A4389FCBC3841E0A7BAF36A5B1DC16E23, ___CSU24U3CU3E8__locals1_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4706[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4705[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tBA5249EC54ADFD1309F3C053ECD824DAE8B12335_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tBA5249EC54ADFD1309F3C053ECD824DAE8B12335_StaticFields, ___U3CU3E9__0_10_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tBA5249EC54ADFD1309F3C053ECD824DAE8B12335_StaticFields, ___U3CU3E9__0_11_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4707[22] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4706[22] = 
 {
 	static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___owner_2)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___selected_3)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___removed_4)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CU3E8__1_5)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CactorU3E5__2_6)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CapiU3E5__3_7)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CU3E7__wrap3_8)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CU3E7__wrap4_9)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CserviceU3E5__6_10)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CreportU3E5__7_11)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CnotesU3E5__8_12)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CrevisionU3E5__9_13)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CindexU3E5__10_14)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CpendingU3E5__11_15)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CconfirmedU3E5__12_16)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CstateU3E5__13_17)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CerrorU3E5__14_18)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CpreviousWarningsU3E5__15_19)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CdrawingU3E5__16_20)),static_cast<int32_t>(offsetof(U3CRemoveU3Ed__0_tB736E85A1D048DBF74935DFEE3041E4504D10A10, ___U3CanswersU3E5__17_21)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4709[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4708[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_0_tFD27F18B64B4CC8E57BD3331D76DCC880B5B67C2, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_0_tFD27F18B64B4CC8E57BD3331D76DCC880B5B67C2, ___button_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_0_tFD27F18B64B4CC8E57BD3331D76DCC880B5B67C2, ___action_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4710[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4709[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_tBE71AF3134E23EBEF788CB32F8F6B7AC146F18A4, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_tBE71AF3134E23EBEF788CB32F8F6B7AC146F18A4, ___report_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4711[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4710[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t8E528AAF30CCEE8FAAFE4784E848DA8C0EE89D3F_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t8E528AAF30CCEE8FAAFE4784E848DA8C0EE89D3F_StaticFields, ___U3CU3E9__20_2_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4712[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4711[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_0_t4B944A32C92C24F296BF71187C8C8D46F6C905A8, ___dashboard_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4713[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4712[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CWorkU3Ed__22_t4BC137B06624C45EC44002BDED00CE77366F70D6, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CWorkU3Ed__22_t4BC137B06624C45EC44002BDED00CE77366F70D6, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CWorkU3Ed__22_t4BC137B06624C45EC44002BDED00CE77366F70D6, ___deleting_2)),static_cast<int32_t>(offsetof(U3CWorkU3Ed__22_t4BC137B06624C45EC44002BDED00CE77366F70D6, ___U3CU3E4__this_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4714[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4713[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass23_0_t04B5F417F12F4CFB1ACEDD9D3B24FA6795B04D45, ___failure_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass23_0_t04B5F417F12F4CFB1ACEDD9D3B24FA6795B04D45, ___U3CU3E4__this_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4715[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4714[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CRunU3Ed__23_t2468B0AF5C520B56B88F7D48532E32F14A2A1D71, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRunU3Ed__23_t2468B0AF5C520B56B88F7D48532E32F14A2A1D71, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRunU3Ed__23_t2468B0AF5C520B56B88F7D48532E32F14A2A1D71, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CRunU3Ed__23_t2468B0AF5C520B56B88F7D48532E32F14A2A1D71, ___deleting_3)),static_cast<int32_t>(offsetof(U3CRunU3Ed__23_t2468B0AF5C520B56B88F7D48532E32F14A2A1D71, ___U3CU3E8__1_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4716[16] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4715[16] = 
 {
 	static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___owner_0)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___alert_1)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___root_2)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___original_3)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___panel_4)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___footer_5)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___serviceId_6)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___api_7)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___sourceId_8)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___actor_9)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___scroll_10)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___closed_11)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___busy_12)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___confirmDelete_13)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___error_14)),static_cast<int32_t>(offsetof(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976, ___previousVisibility_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4718[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4717[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t8958547204A6CE0ED5DEBE372CCE63F82941027B, ___serviceId_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t8958547204A6CE0ED5DEBE372CCE63F82941027B, ___reportId_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4719[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4718[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass1_0_t0EFD65196E88BED36F64BB46F1E24BABA5610449, ___id_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4720[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4719[10] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__2_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__3_0_2)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__9_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__9_2_4)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__9_7_5)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__9_4_6)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__10_1_7)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__10_4_8)),static_cast<int32_t>(offsetof(U3CU3Ec_tA5773DC12D09C08584E121543037CA63998018BE_StaticFields, ___U3CU3E9__10_5_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4721[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4720[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tB940CFFEF7F7E95231A6882B86C2E8A8A3FC7D4D, ___source_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4722[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4721[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CDeleteLocalAsyncU3Ed__7_t66A04FA55348FF9F327FA1881FDADCB77FA0DD82, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CDeleteLocalAsyncU3Ed__7_t66A04FA55348FF9F327FA1881FDADCB77FA0DD82, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CDeleteLocalAsyncU3Ed__7_t66A04FA55348FF9F327FA1881FDADCB77FA0DD82, ___owner_2)),static_cast<int32_t>(offsetof(U3CDeleteLocalAsyncU3Ed__7_t66A04FA55348FF9F327FA1881FDADCB77FA0DD82, ___serviceId_3)),static_cast<int32_t>(offsetof(U3CDeleteLocalAsyncU3Ed__7_t66A04FA55348FF9F327FA1881FDADCB77FA0DD82, ___reportId_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4723[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4722[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t198B3696DF4AC63E8FA0CDFC969FAE26BB08528E, ___source_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4724[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4723[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CRemoveAsyncU3Ed__8_tC49E95C2DA71BCB8161FAFCB0F67128E12DBEEE3, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRemoveAsyncU3Ed__8_tC49E95C2DA71BCB8161FAFCB0F67128E12DBEEE3, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRemoveAsyncU3Ed__8_tC49E95C2DA71BCB8161FAFCB0F67128E12DBEEE3, ___source_2)),static_cast<int32_t>(offsetof(U3CRemoveAsyncU3Ed__8_tC49E95C2DA71BCB8161FAFCB0F67128E12DBEEE3, ___service_3)),static_cast<int32_t>(offsetof(U3CRemoveAsyncU3Ed__8_tC49E95C2DA71BCB8161FAFCB0F67128E12DBEEE3, ___U3CU3E8__1_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4725[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4724[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t6A3EFD8E11423205E533806C8D67BCE27D66395D, ___fields_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t6A3EFD8E11423205E533806C8D67BCE27D66395D, ___U3CU3E9__8_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4726[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4725[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_1_t309058813A7842B4C2133566E51D738A63257C2F, ___name_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4727[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4726[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_2_t75FC4E8B67D55D25CA792BCBD2AAB1786A213DC0, ___section_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_2_t75FC4E8B67D55D25CA792BCBD2AAB1786A213DC0, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4728[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4727[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t16B5868A8F8501EA09F7E7FCBD302D03827A9296, ___section_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4729[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4728[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_1_t0AE601E2682AC5BA8A7E717D76459F956EA895CC, ___field_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4730[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4729[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_2_t7242CB970F09076EA764EECA6E40E365C314A01B, ___editable_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4731[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4730[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t954EAD528D334118F65CA6C11CD633FD5E7A05F7, ___refreshError_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t954EAD528D334118F65CA6C11CD633FD5E7A05F7, ___source_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t954EAD528D334118F65CA6C11CD633FD5E7A05F7, ___token_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t954EAD528D334118F65CA6C11CD633FD5E7A05F7, ___target_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4732[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4731[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_1_t12D2974471BC3D3FC2FF9394C56D7BEC4CAFF796, ___receipt_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_1_t12D2974471BC3D3FC2FF9394C56D7BEC4CAFF796, ___error_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4733[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4732[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_2_t8633350DA38BB448FF26B1E03A0260C828B340B9, ___copy_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_2_t8633350DA38BB448FF26B1E03A0260C828B340B9, ___failure_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_2_t8633350DA38BB448FF26B1E03A0260C828B340B9, ___CSU24U3CU3E8__locals1_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4734[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4733[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_3_t28627CE75B668EB35D6FC0A14D60B8C30B8A722B, ___result_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4735[13] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4734[13] = 
 {
 	static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___owner_2)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___serviceId_4)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___sourceId_5)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___refresh_6)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CU3E8__2_7)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CU3E8__3_8)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CU3E8__4_9)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CserviceU3E5__2_10)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CrequestU3E5__3_11)),static_cast<int32_t>(offsetof(U3CRecreateU3Ed__11_t6AC046254AFA059A799FE2359DB5A245E92A99D1, ___U3CbeforeU3E5__4_12)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4737[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4736[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_t85112C59E696A43BAFBFF4B283CC87D656EA0182, ___row_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_t85112C59E696A43BAFBFF4B283CC87D656EA0182, ___field_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_t85112C59E696A43BAFBFF4B283CC87D656EA0182, ___line_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_t85112C59E696A43BAFBFF4B283CC87D656EA0182, ___parentLine_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_t85112C59E696A43BAFBFF4B283CC87D656EA0182, ___parentField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4738[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4737[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CRebuildPopupContentU3Ed__37_t049F3D133E41876ED09E68C3AA5A1E3F93381088, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRebuildPopupContentU3Ed__37_t049F3D133E41876ED09E68C3AA5A1E3F93381088, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRebuildPopupContentU3Ed__37_t049F3D133E41876ED09E68C3AA5A1E3F93381088, ___U3CU3E4__this_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4739[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4738[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_t36E0A2CA6B24E4456756E4DB6F64B33566421F4B, ___note_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_t36E0A2CA6B24E4456756E4DB6F64B33566421F4B, ___U3CU3E4__this_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4740[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4739[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_1_t52CEAF864A6C8411B3179B52198213472D745030, ___original_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_1_t52CEAF864A6C8411B3179B52198213472D745030, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4741[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4740[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_2_tE7066FD5ED9E1CDA98B81D6DC54B3517CDC59003, ___done_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_2_tE7066FD5ED9E1CDA98B81D6DC54B3517CDC59003, ___CSU24U3CU3E8__locals2_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4742[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4741[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CSetPopupContentU3Ed__39_tC57B544D91C5B77CBA12096CF5FD782F69A00B8D, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSetPopupContentU3Ed__39_tC57B544D91C5B77CBA12096CF5FD782F69A00B8D, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSetPopupContentU3Ed__39_tC57B544D91C5B77CBA12096CF5FD782F69A00B8D, ___U3CU3E4__this_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4743[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4742[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass42_0_tAFB82F9ABB351D0D35B5AD113C154CBECAE40B87, ___restored_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass42_0_tAFB82F9ABB351D0D35B5AD113C154CBECAE40B87, ___reportRoot_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass42_0_tAFB82F9ABB351D0D35B5AD113C154CBECAE40B87, ___reportVisibility_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass42_0_tAFB82F9ABB351D0D35B5AD113C154CBECAE40B87, ___notesRoot_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass42_0_tAFB82F9ABB351D0D35B5AD113C154CBECAE40B87, ___notesVisibility_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4744[26] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4743[26] = 
 {
 	static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ____section_4)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ____filterTableLineNotes_5)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ____fieldNameContext_6)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ____rowAddress_7)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ____ligne_8)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ____ligneParent_9)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ____champParent_10)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___couleurAlterne_11)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___microActif_12)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___mainScript_13)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___scroller_14)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___popupBuild_15)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___oldScroll_16)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___txtFChanger_17)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___oldTxtFChanger_18)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___UIVideo_19)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___UICamera_20)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___UIRapport_21)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___UIChargement_22)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___btnFermer_23)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___root_24)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___popup_content_25)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___popup_container_26)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___popup_type_notes_27)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___recording_28)),static_cast<int32_t>(offsetof(NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A, ___recordedSeconds_29)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4746[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4745[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___card_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___text_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___edit_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___title_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___body_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___icon_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___caption_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___kind_7)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tA4A78171AE94480D3D001203B7C5CE75D3EE8459, ___remove_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4747[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4746[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_1_t9043E27AEFF33ED15C55CE795842ABB6AB5BE85A, ___width_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_1_t9043E27AEFF33ED15C55CE795842ABB6AB5BE85A, ___twoLines_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4748[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4747[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t22E8B9065DCAE8763D6607D35DEBBD091BBE7D27, ___preview_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t22E8B9065DCAE8763D6607D35DEBBD091BBE7D27, ___icon_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t22E8B9065DCAE8763D6607D35DEBBD091BBE7D27, ___scroll_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t22E8B9065DCAE8763D6607D35DEBBD091BBE7D27, ___job_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t22E8B9065DCAE8763D6607D35DEBBD091BBE7D27, ___file_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t22E8B9065DCAE8763D6607D35DEBBD091BBE7D27, ___kind_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t22E8B9065DCAE8763D6607D35DEBBD091BBE7D27, ___caption_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t22E8B9065DCAE8763D6607D35DEBBD091BBE7D27, ___title_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4749[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4748[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t8FCF9AEACCCD27BA72782C1B9280D2FD37B53592, ___shade_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t8FCF9AEACCCD27BA72782C1B9280D2FD37B53592, ___card_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t8FCF9AEACCCD27BA72782C1B9280D2FD37B53592, ___field_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t8FCF9AEACCCD27BA72782C1B9280D2FD37B53592, ___confirm_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t8FCF9AEACCCD27BA72782C1B9280D2FD37B53592, ___text_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t8FCF9AEACCCD27BA72782C1B9280D2FD37B53592, ___actions_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t8FCF9AEACCCD27BA72782C1B9280D2FD37B53592, ___message_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t8FCF9AEACCCD27BA72782C1B9280D2FD37B53592, ___save_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4750[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4749[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t1C06EB2152C4CC7748B52777E36B287ED36C7811, ___shade_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t1C06EB2152C4CC7748B52777E36B287ED36C7811, ___card_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t1C06EB2152C4CC7748B52777E36B287ED36C7811, ___icon_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t1C06EB2152C4CC7748B52777E36B287ED36C7811, ___remove_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4751[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4750[1] = 
 {
 	static_cast<int32_t>(offsetof(NotesPopupView_t7641A6C7F70457C12644BB2BE8E9863BF051047E_StaticFields, ___frame_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4752[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4751[3] = 
 {
 	0,0,static_cast<int32_t>(offsetof(PermissionRationaleDialog_t29C2F4BD108C52141445DAC9E9D592EBA03AE25F, ___windowOpen_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4753[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4752[9] = 
 {
 	static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___goLstRapport_4)),static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___goNotes_5)),static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___goRapport_6)),static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___background_7)),static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___fit_8)),static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___montrerArriere_9)),static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___nomChamp_10)),static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___ownedImage_11)),static_cast<int32_t>(offsetof(PhotoViewer_t53782B85C9BA0C954B6D920DFCC7FBBEF2F919E8, ___ReturnToReport_12)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4754[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4753[5] = 
 {
 	static_cast<int32_t>(offsetof(ActiveDownload_t152E60B2D774ABA4A3EA46E507638BC713BF0BB9, ___File_0)),static_cast<int32_t>(offsetof(ActiveDownload_t152E60B2D774ABA4A3EA46E507638BC713BF0BB9, ___Request_1)),static_cast<int32_t>(offsetof(ActiveDownload_t152E60B2D774ABA4A3EA46E507638BC713BF0BB9, ___Operation_2)),static_cast<int32_t>(offsetof(ActiveDownload_t152E60B2D774ABA4A3EA46E507638BC713BF0BB9, ___Destination_3)),static_cast<int32_t>(offsetof(ActiveDownload_t152E60B2D774ABA4A3EA46E507638BC713BF0BB9, ___Identity_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4755[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4754[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3CdownloadAllFilesU3Eg__workU7C1U3Ed_t43720B3D30C256984D85A54AB0F857CA5F0DF5FB, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CU3CdownloadAllFilesU3Eg__workU7C1U3Ed_t43720B3D30C256984D85A54AB0F857CA5F0DF5FB, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CU3CdownloadAllFilesU3Eg__workU7C1U3Ed_t43720B3D30C256984D85A54AB0F857CA5F0DF5FB, ___U3CU3E4__this_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4756[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4755[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t21BEB12F878CD979E6AFACDF7CD29615435F7D66, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t21BEB12F878CD979E6AFACDF7CD29615435F7D66, ___api_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t21BEB12F878CD979E6AFACDF7CD29615435F7D66, ___sharedIcons_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t21BEB12F878CD979E6AFACDF7CD29615435F7D66, ___actor_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t21BEB12F878CD979E6AFACDF7CD29615435F7D66, ___failed_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t21BEB12F878CD979E6AFACDF7CD29615435F7D66, ___changed_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4757[12] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4756[12] = 
 {
 	static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___recorded_3)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___cancelled_4)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___failed_5)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CcurrentCollectionU3E5__2_6)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CcurrentGenerationU3E5__3_7)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CcurrentByIdentityU3E5__4_8)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CpendingU3E5__5_9)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CactiveU3E5__6_10)),static_cast<int32_t>(offsetof(U3CDownloadAllU3Ed__10_t9F42F4C93218EA8FB02D4176B54F58B15A6588D1, ___U3CnextU3E5__7_11)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4758[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4757[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t35AC9684384F3665F4C499B9EEFECB92F3E71E0C_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t35AC9684384F3665F4C499B9EEFECB92F3E71E0C_StaticFields, ___U3CU3E9__12_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t35AC9684384F3665F4C499B9EEFECB92F3E71E0C_StaticFields, ___U3CU3E9__12_1_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t35AC9684384F3665F4C499B9EEFECB92F3E71E0C_StaticFields, ___U3CU3E9__12_2_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t35AC9684384F3665F4C499B9EEFECB92F3E71E0C_StaticFields, ___U3CU3E9__12_3_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4759[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4758[7] = 
 {
 	0,static_cast<int32_t>(offsetof(PjDownlader_t0B8071EF6AE4290EE805EF1FC058EA8468E9DA02, ___fichiers_1)),static_cast<int32_t>(offsetof(PjDownlader_t0B8071EF6AE4290EE805EF1FC058EA8468E9DA02, ___mainScript_2)),static_cast<int32_t>(offsetof(PjDownlader_t0B8071EF6AE4290EE805EF1FC058EA8468E9DA02, ___folder_3)),static_cast<int32_t>(offsetof(PjDownlader_t0B8071EF6AE4290EE805EF1FC058EA8468E9DA02, ___callback_4)),static_cast<int32_t>(offsetof(PjDownlader_t0B8071EF6AE4290EE805EF1FC058EA8468E9DA02, ___persist_5)),static_cast<int32_t>(offsetof(PjDownlader_t0B8071EF6AE4290EE805EF1FC058EA8468E9DA02, ___started_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4761[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4760[6] = 
 {
 	static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___root_0)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___card_1)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___scroll_2)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___minimumHeight_3)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___scheduled_4)),static_cast<int32_t>(offsetof(Binding_t49D314E5920B1FC49F0DA326E08821699936164D, ___disposed_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4762[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4761[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_tB641CA81834823BC600E4EF52AC054832CF01FC8, ___rows_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_tB641CA81834823BC600E4EF52AC054832CF01FC8, ___field_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4763[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4762[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__7_1_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__8_4_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_1_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t61E7B0307A73C19D260129B7812128BBAEE858AB_StaticFields, ___U3CU3E9__9_2_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4764[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4763[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t31151E4C028B0848142A80D1D86DC92C56F57BB6, ___close_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_t31151E4C028B0848142A80D1D86DC92C56F57BB6, ___reportType_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4765[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4764[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_tBAFC7355A8BE4D5397EF1F77528BDC9542EACF57, ___icon_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_tBAFC7355A8BE4D5397EF1F77528BDC9542EACF57, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4766[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4765[5] = 
 {
 	0,0,0,0,static_cast<int32_t>(offsetof(PopupSizing_t854258200289A56422889E32A74E26AA63D1F7AB_StaticFields, ___bindings_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4767[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4766[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675, ___immediateRename_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675, ___started_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675, ___result_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675, ___failure_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4768[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4767[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CResumeReviewsU3Ed__14_t1CD067CDC447CB15BF675E5865499FF51DAAAE49, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CResumeReviewsU3Ed__14_t1CD067CDC447CB15BF675E5865499FF51DAAAE49, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CResumeReviewsU3Ed__14_t1CD067CDC447CB15BF675E5865499FF51DAAAE49, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CResumeReviewsU3Ed__14_t1CD067CDC447CB15BF675E5865499FF51DAAAE49, ___immediateRename_3)),static_cast<int32_t>(offsetof(U3CResumeReviewsU3Ed__14_t1CD067CDC447CB15BF675E5865499FF51DAAAE49, ___U3CU3E8__1_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4769[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4768[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass15_0_t6FC241050EBE03512572E0788D091B49BDEEDAA2, ___champL_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4770[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4769[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass15_1_t25D243BD7E973CCE9CA07041F5783EDC614BFDEC, ___x_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4771[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4770[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936, ___failure_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4772[13] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4771[14] = 
 {
-	static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___service_3)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___indexRapport_4)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___emptyFields_5)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___envoi_6)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CU3E8__1_7)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___indexClient_8)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CactorU3E5__2_9)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CapiU3E5__3_10)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CcancelledU3E5__4_11)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CrequestedU3E5__5_12)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4773[1] = 
+	static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___service_3)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___indexRapport_4)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___envoi_5)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___emptyFields_6)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___statusCode_7)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CU3E8__1_8)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___indexClient_9)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CactorU3E5__2_10)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CapiU3E5__3_11)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CcancelledU3E5__4_12)),static_cast<int32_t>(offsetof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E, ___U3CrequestedU3E5__5_13)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4772[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_0_tE18EAE17708D33EFC94A4D17635570EFBDA4B00F, ___failure_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4774[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4773[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___afterSave_4)),static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___U3CactorU3E5__2_5)),static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___U3CapiU3E5__3_6)),static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___U3CeditorU3E5__4_7)),static_cast<int32_t>(offsetof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90, ___U3CserviceU3E5__5_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4775[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4774[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass21_0_tAC27EDF4258777DD4A7E18E92C4379512339E4C3, ___champL_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4776[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4775[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass21_1_tB9A9B6687A6CE9E12BCCE1B258EC8ADCCDBCCCA5, ___answer_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4777[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4776[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_0_t9CB7855F509DEBDA1D073CEB6369755435FA54CA, ___infos_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4778[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4777[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_1_t8729F175BB4EE243F68CFAE247A5BD3245A7293E, ___infos_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4779[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4778[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_2_t2BD5AC8D754A0100265A2855325E802768AC6C11, ___nomChamp_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4780[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4779[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_3_tE6ECA27F3836299B4E5522BE2F63D27DAEE16445, ___infosNom_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_3_tE6ECA27F3836299B4E5522BE2F63D27DAEE16445, ___txtValeurRadio_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4781[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4780[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_4_t3D6357154D0B72FFB00DD3985A4B44E81FCE6214, ___valeurDropD_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4782[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4781[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_5_t9C4720C2BBB1919DAC524A93F169D6020C4026D6, ___infos_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4783[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4782[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_6_tC289E7C834043975457533C5F2EBD77132F477C8, ___opt_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4784[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4783[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CSynchroniserU3Ed__23_t50F362E924F9A412C2C7F9317B7F133630222EA3, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSynchroniserU3Ed__23_t50F362E924F9A412C2C7F9317B7F133630222EA3, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSynchroniserU3Ed__23_t50F362E924F9A412C2C7F9317B7F133630222EA3, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CSynchroniserU3Ed__23_t50F362E924F9A412C2C7F9317B7F133630222EA3, ___offsetService_3)),static_cast<int32_t>(offsetof(U3CSynchroniserU3Ed__23_t50F362E924F9A412C2C7F9317B7F133630222EA3, ___callback_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4785[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4784[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_0_t0D324008EE335DC988D8E085FBAFC00517EE323A, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_0_t0D324008EE335DC988D8E085FBAFC00517EE323A, ___callback_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4786[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4785[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1, ___callback_3)),static_cast<int32_t>(offsetof(U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1, ___serviceOffset_4)),static_cast<int32_t>(offsetof(U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1, ___reportIndex_5)),static_cast<int32_t>(offsetof(U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1, ___showList_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4787[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4786[3] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3, ___batch_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3, ___U3CU3E9__2_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4788[1] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3, ___batch_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3, ___openReportId_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3, ___U3CU3E9__4_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4787[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass25_1_t49487C3E83560435957BEF74C023E90C8C5A3B3A, ___token_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4789[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4788[3] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields, ___U3CU3E9__25_1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4790[17] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields, ___U3CU3E9__25_3_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields, ___U3CU3E9__25_1_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4789[16] = 
 {
-	static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___callback_3)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___serviceOffset_4)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___reportIndex_5)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E8__2_7)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___showList_8)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CsubmittedReportIdU3E5__2_9)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CrequestedStatusU3E5__3_10)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CopenWindowU3E5__4_11)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CopenServiceIdU3E5__5_12)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CopenContainerU3E5__6_13)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CopenReportIdU3E5__7_14)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CservicesU3E5__8_15)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CiU3E5__9_16)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4791[10] = 
+	static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___callback_3)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___serviceOffset_4)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___reportIndex_5)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CU3E8__2_7)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___showList_8)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CsubmittedReportIdU3E5__2_9)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CrequestedStatusU3E5__3_10)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CopenWindowU3E5__4_11)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CopenServiceIdU3E5__5_12)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CopenContainerU3E5__6_13)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CservicesU3E5__7_14)),static_cast<int32_t>(offsetof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC, ___U3CiU3E5__8_15)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4790[10] = 
 {
 	static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___mainScript_4)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___indexClientListe_5)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___nbrChampsVides_6)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___syncBusy_7)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___uiChargement_8)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___templateAlerte_9)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___UIPostEnregistrement_10)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___nextReviewCheck_11)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___checkingReviews_12)),static_cast<int32_t>(offsetof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F, ___reviewsPaused_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4792[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4791[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CPrepareAsyncU3Ed__8_t26FC40D29026240A5B6DE1A60D510DFF1D3B51A8, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CPrepareAsyncU3Ed__8_t26FC40D29026240A5B6DE1A60D510DFF1D3B51A8, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CPrepareAsyncU3Ed__8_t26FC40D29026240A5B6DE1A60D510DFF1D3B51A8, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CPrepareAsyncU3Ed__8_t26FC40D29026240A5B6DE1A60D510DFF1D3B51A8, ___captureDraft_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4793[11] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4792[11] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___storage_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___originalService_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___reportId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___note_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___scope_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___intent_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___path_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___converted_7)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___source_8)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___U3CU3E4__this_9)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86, ___U3CU3E9__7_10)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4794[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4793[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_1_t00D756F95ED1B753FE92A36915BE14F3709D2C30, ___cancellation_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_1_t00D756F95ED1B753FE92A36915BE14F3709D2C30, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4795[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4794[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t29F99EFB35598DC2DF99DE43C24E6817A55341F8_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t29F99EFB35598DC2DF99DE43C24E6817A55341F8_StaticFields, ___U3CU3E9__9_3_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t29F99EFB35598DC2DF99DE43C24E6817A55341F8_StaticFields, ___U3CU3E9__9_6_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4796[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4795[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833, ___source_2)),static_cast<int32_t>(offsetof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833, ___convertImage_4)),static_cast<int32_t>(offsetof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833, ___folder_5)),static_cast<int32_t>(offsetof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833, ___U3CU3E8__1_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4797[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4796[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass12_0_t36F0CB8D7A59DEE4C8739A8A564C0696503AA56B, ___source_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4798[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4797[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass13_0_t9DFDDA421DDBB2D382EB348771C604637D682917, ___bytes_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4799[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4798[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_0_t4924F3430673E2999907D9AE0C6531940E79C119, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_0_t4924F3430673E2999907D9AE0C6531940E79C119, ___bytes_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_0_t4924F3430673E2999907D9AE0C6531940E79C119, ___row_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_0_t4924F3430673E2999907D9AE0C6531940E79C119, ___column_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4800[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4799[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_1_t99530295F802C6F9A0E03FCFB70F6DCCA32EC88F, ___system_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_1_t99530295F802C6F9A0E03FCFB70F6DCCA32EC88F, ___field_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass17_1_t99530295F802C6F9A0E03FCFB70F6DCCA32EC88F, ___CSU24U3CU3E8__locals1_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4801[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4800[7] = 
 {
 	static_cast<int32_t>(offsetof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2, ___owner_0)),static_cast<int32_t>(offsetof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2, ___service_1)),static_cast<int32_t>(offsetof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2, ___report_2)),static_cast<int32_t>(offsetof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2, ___actor_3)),static_cast<int32_t>(offsetof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2, ___sectionScoped_4)),static_cast<int32_t>(offsetof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2, ___association_5)),static_cast<int32_t>(offsetof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2, ___rowRemoved_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4802[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4801[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t3BA5B919079C049508B3ED42D3FD437B283C22DF, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t3BA5B919079C049508B3ED42D3FD437B283C22DF, ___actor_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t3BA5B919079C049508B3ED42D3FD437B283C22DF, ___api_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t3BA5B919079C049508B3ED42D3FD437B283C22DF, ___failure_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4803[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4802[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504, ___owner_2)),static_cast<int32_t>(offsetof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504, ___work_3)),static_cast<int32_t>(offsetof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504, ___U3CU3E8__1_4)),static_cast<int32_t>(offsetof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504, ___failed_5)),static_cast<int32_t>(offsetof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504, ___completed_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4804[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4803[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA_StaticFields, ___U3CU3E9__4_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA_StaticFields, ___U3CU3E9__8_4_2)),static_cast<int32_t>(offsetof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA_StaticFields, ___U3CU3E9__10_1_3)),static_cast<int32_t>(offsetof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA_StaticFields, ___U3CU3E9__16_0_4)),static_cast<int32_t>(offsetof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA_StaticFields, ___U3CU3E9__16_1_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4805[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4804[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_t5109CD1B9746504A35895C8455046B331E555F45, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_t5109CD1B9746504A35895C8455046B331E555F45, ___U3CU3E9__0_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4806[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4805[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t8C5AA99980E7ED624D9954BEEC24DC57EE978B60, ___recovery_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4807[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4806[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E, ___primary_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E, ___originalHash_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E, ___failure_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E, ___snapshot_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E, ___storage_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E, ___path_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E, ___backupFailure_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4808[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4807[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_t9ABB0F1463619F223433211BFCA8961FE0255B01, ___recovery_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_t9ABB0F1463619F223433211BFCA8961FE0255B01, ___CSU24U3CU3E8__locals1_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_1_t9ABB0F1463619F223433211BFCA8961FE0255B01, ___U3CU3E9__7_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4809[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4808[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CSaveAsyncU3Ed__8_t6876AB1E748AAF7138C7907658FF6B585F0DAB17, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSaveAsyncU3Ed__8_t6876AB1E748AAF7138C7907658FF6B585F0DAB17, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSaveAsyncU3Ed__8_t6876AB1E748AAF7138C7907658FF6B585F0DAB17, ___owner_2)),static_cast<int32_t>(offsetof(U3CSaveAsyncU3Ed__8_t6876AB1E748AAF7138C7907658FF6B585F0DAB17, ___report_3)),static_cast<int32_t>(offsetof(U3CSaveAsyncU3Ed__8_t6876AB1E748AAF7138C7907658FF6B585F0DAB17, ___service_4)),static_cast<int32_t>(offsetof(U3CSaveAsyncU3Ed__8_t6876AB1E748AAF7138C7907658FF6B585F0DAB17, ___U3CU3E8__1_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4810[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4809[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_tCC74962346A6AF61A6945C14B095C259D8CF8F89, ___note_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4811[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4810[10] = 
 {
 	static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___note_2)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___owner_3)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___value_4)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___original_5)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___U3CreportU3E5__2_7)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___U3CpreviousU3E5__3_8)),static_cast<int32_t>(offsetof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D, ___U3CsavedU3E5__4_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4812[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4811[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t33236D5E7117FE8A993556B3D5B2A5C28B399478, ___note_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4813[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4812[1] = 
 {
 	static_cast<int32_t>(offsetof(ReportAttachmentStore_tBDE4E9E4B9BDE1AB90D3BC5303735D5AFD330951_StaticFields, ___captures_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4814[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4813[8] = 
 {
 	static_cast<int32_t>(offsetof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC, ____report_container_4)),static_cast<int32_t>(offsetof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC, ____report_index_5)),static_cast<int32_t>(offsetof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC, ____local_report_6)),static_cast<int32_t>(offsetof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC, ____root_7)),static_cast<int32_t>(offsetof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC, ____grey_8)),static_cast<int32_t>(offsetof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC, ____red_9)),static_cast<int32_t>(offsetof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC, ___UIChargement_10)),static_cast<int32_t>(offsetof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC, ___templateSection_11)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4815[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4814[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t24D7FC14531B6E10101456588787FCDD4CEE6ECC, ___bytes_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4816[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4815[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tF3A84FEBC61A4F8DD76AD27ED9AB4561459F440D, ___path_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tF3A84FEBC61A4F8DD76AD27ED9AB4561459F440D, ___bytes_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tF3A84FEBC61A4F8DD76AD27ED9AB4561459F440D, ___U3CU3E9__2_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4817[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4816[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t3A02E75BB62CF2ACF1737DC91C6145E0BBC8DB86_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t3A02E75BB62CF2ACF1737DC91C6145E0BBC8DB86_StaticFields, ___U3CU3E9__8_1_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t3A02E75BB62CF2ACF1737DC91C6145E0BBC8DB86_StaticFields, ___U3CU3E9__9_1_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4818[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4817[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_tE60B296DD12B26C5EF5465676CA1CA0D2E95F6EA, ___path_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4819[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4818[5] = 
 {
 	static_cast<int32_t>(offsetof(ReportCreationRequest_t2888EE559769805A8699668B4A4F23B0A479E4D6, ___id_0)),static_cast<int32_t>(offsetof(ReportCreationRequest_t2888EE559769805A8699668B4A4F23B0A479E4D6, ___service_id_1)),static_cast<int32_t>(offsetof(ReportCreationRequest_t2888EE559769805A8699668B4A4F23B0A479E4D6, ___template_id_2)),static_cast<int32_t>(offsetof(ReportCreationRequest_t2888EE559769805A8699668B4A4F23B0A479E4D6, ___title_3)),static_cast<int32_t>(offsetof(ReportCreationRequest_t2888EE559769805A8699668B4A4F23B0A479E4D6, ___report_id_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4820[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4819[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t37E2D8B1F055EF302EA2CBE1BAAA2270271312F8, ___label_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4821[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4820[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t76597ADFB22B640564DE434C4A191604C5B2712C_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t76597ADFB22B640564DE434C4A191604C5B2712C_StaticFields, ___U3CU3E9__3_1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4822[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4821[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___card_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___save_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___popup_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___error_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___body_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___field_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___title_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___remote_7)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57, ___U3CU3E9__5_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4823[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4822[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_1_t4A7E30AF83634DAFCA51C68254FBCDD86407C94C, ___choices_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4824[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4823[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_2_t2A33E164ABE3A80942C93B42CA160C7BCF9ECED4, ___name_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_2_t2A33E164ABE3A80942C93B42CA160C7BCF9ECED4, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4825[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4824[2] = 
 {
 	static_cast<int32_t>(offsetof(ReportTitleView_tABA78DE5FA9971DBD99765A119104B8E5815305E_StaticFields, ___Blue_0)),static_cast<int32_t>(offsetof(ReportTitleView_tABA78DE5FA9971DBD99765A119104B8E5815305E_StaticFields, ___Ink_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4826[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4825[3] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t37259792FE8D7EBA4FAFAEE86F4329FCC2825F4A, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t37259792FE8D7EBA4FAFAEE86F4329FCC2825F4A, ___U3CU3E9__1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4827[1] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass1_0_tED5FBCA454BFD3E87B1C87FFDB4F8D50EBA41D6D, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass1_0_tED5FBCA454BFD3E87B1C87FFDB4F8D50EBA41D6D, ___code_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass1_0_tED5FBCA454BFD3E87B1C87FFDB4F8D50EBA41D6D, ___U3CU3E9__1_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4826[1] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_tD209226CF19A2E5F38D6FDE2A836B5F11A924A0D, ___service_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4828[3] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tAFCAD9AD284296F18221216921B0B2F2325539FE, ___service_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4827[3] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields, ___U3CU3E9__3_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields, ___U3CU3E9__4_2_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4829[7] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields, ___U3CU3E9__5_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields, ___U3CU3E9__6_2_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4828[7] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC, ___employee_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC, ___api_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC, ___services_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC, ___token_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC, ___batch_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t091CA3F745F2053068B94BE01AA109B604046EAC, ___U3CU3E9__4_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4830[1] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F, ___employee_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F, ___api_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F, ___services_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F, ___token_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F, ___batch_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F, ___U3CU3E9__4_6)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4829[1] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_1_t46F62ADF0AD551B5D64ABCAE2DFEDA3078E4BA1E, ___service_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4831[10] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_1_t0F6F5BF3643E387216A2F1AF6001C4EB95A7EE18, ___service_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4830[11] = 
 {
-	static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___owner_2)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___idle_3)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___U3CU3E8__1_4)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___begin_5)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___finish_6)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___U3CiU3E5__2_7)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___U3CserviceU3E5__3_8)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__4_tCC8B4D884B6453642AEEEECC38E0327D5D78FBD4, ___U3CjU3E5__4_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4833[4] = 
+	static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___owner_2)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___idle_3)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___U3CU3E8__1_4)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___begin_5)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___finish_6)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___U3CiU3E5__2_7)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___U3CserviceU3E5__3_8)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___U3CU3E7__wrap3_9)),static_cast<int32_t>(offsetof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397, ___U3CU3E7__wrap4_10)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4832[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass13_0_tB00121412096563374CC3B5C77A0B96DDF6F9B16, ___ticket_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass13_0_tB00121412096563374CC3B5C77A0B96DDF6F9B16, ___U3CU3E4__this_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass13_0_tB00121412096563374CC3B5C77A0B96DDF6F9B16, ___panel_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass13_0_tB00121412096563374CC3B5C77A0B96DDF6F9B16, ___acceptedOrigin_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4834[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4833[8] = 
 {
 	static_cast<int32_t>(offsetof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D, ___input_0)),static_cast<int32_t>(offsetof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D, ___open_1)),static_cast<int32_t>(offsetof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D, ___gesture_2)),static_cast<int32_t>(offsetof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D, ___scrollViews_3)),static_cast<int32_t>(offsetof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D, ___scrollOffsets_4)),static_cast<int32_t>(offsetof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D, ___root_5)),static_cast<int32_t>(offsetof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D, ___inputOrigin_6)),static_cast<int32_t>(offsetof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D, ___generation_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4835[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4834[7] = 
 {
 	static_cast<int32_t>(offsetof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64, ___Owner_0)),static_cast<int32_t>(offsetof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64, ___Token_1)),static_cast<int32_t>(offsetof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64, ___Identity_2)),static_cast<int32_t>(offsetof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64, ___Key_3)),static_cast<int32_t>(offsetof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64, ___ServerVersion_4)),static_cast<int32_t>(offsetof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64, ___Service_5)),static_cast<int32_t>(offsetof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64, ___Report_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4837[12] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4836[12] = 
 {
 	static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___LocalAnswers_0)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___ServerAnswers_1)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___DifferentAnswers_2)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___LocalAttachments_3)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___ServerAttachments_4)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___DifferentFields_5)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___LocalModified_6)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___ServerModified_7)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___LocalStatus_8)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___ServerStatus_9)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___BuildingDiffers_10)),static_cast<int32_t>(offsetof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604, ___FormChanged_11)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4838[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4837[3] = 
 {
 	static_cast<int32_t>(offsetof(CachedReview_t1F3C1F06D868587A410397BB3013A3AC415C33ED, ___Ready_0)),static_cast<int32_t>(offsetof(CachedReview_t1F3C1F06D868587A410397BB3013A3AC415C33ED, ___Review_1)),static_cast<int32_t>(offsetof(CachedReview_t1F3C1F06D868587A410397BB3013A3AC415C33ED, ___Service_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4839[53] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4838[53] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__10_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__10_1_2)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__13_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__13_1_4)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__13_2_5)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__13_3_6)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__13_4_7)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__13_5_8)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__14_0_9)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__14_1_10)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__14_2_11)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__14_3_12)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__14_4_13)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__16_0_14)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__16_1_15)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__19_1_16)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__19_2_17)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__19_3_18)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__19_4_19)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__19_5_20)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__19_6_21)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__19_7_22)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__19_8_23)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__21_0_24)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__21_1_25)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__21_2_26)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__21_4_27)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__21_5_28)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__21_6_29)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__32_1_30)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__36_2_31)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__38_1_32)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__42_1_33)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__43_1_34)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__44_2_35)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__51_0_36)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__51_1_37)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__51_2_38)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__52_0_39)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__52_3_40)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__52_6_41)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__52_8_42)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__52_10_43)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__57_0_44)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__57_1_45)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__61_1_46)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__61_3_47)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__61_4_48)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__61_2_49)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__61_0_50)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__62_2_51)),static_cast<int32_t>(offsetof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields, ___U3CU3E9__65_3_52)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4840[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4839[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t20ECE056E190F9BA8735F2CC27644C119ABE5155, ___response_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t20ECE056E190F9BA8735F2CC27644C119ABE5155, ___error_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4841[13] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4840[13] = 
 {
 	static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___action_2)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___service_3)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___report_4)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___version_5)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___status_6)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___actor_7)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___owner_8)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___token_9)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___U3CU3E8__1_10)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___done_11)),static_cast<int32_t>(offsetof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723, ___U3CrequestU3E5__2_12)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4842[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4841[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass13_0_tBD7AA14738C0CFE42CA5A3695AE4AC94F385324A, ___file_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4843[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4842[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass16_0_t2F1EE8B41F2D9AC1E1EC247E4FCB55F3BC64233B, ___option_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4844[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4843[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_0_t357B4A60B6019B63B8D89DF618AD60A9B464B754, ___localAnswers_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_0_t357B4A60B6019B63B8D89DF618AD60A9B464B754, ___serverAnswers_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4845[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4844[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass21_0_tCC1F879D0DCEC3AA0E1ACA1CE93657C45D877B12, ___answer_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4846[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4845[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357, ___path_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357, ___root_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357, ___identity_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357, ___snapshot_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357, ___target_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357, ___result_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357, ___owner_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4847[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4846[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F, ___report_2)),static_cast<int32_t>(offsetof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F, ___owner_3)),static_cast<int32_t>(offsetof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F, ___service_4)),static_cast<int32_t>(offsetof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F, ___U3CU3E8__1_5)),static_cast<int32_t>(offsetof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F, ___completed_6)),static_cast<int32_t>(offsetof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F, ___U3CrevisionU3E5__2_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4848[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4847[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_t45B3D024CB0DF01C00E25E6A3150890EEA134EA1, ___file_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4849[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4848[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t4FDF9EECE91B6E0C28DA364A58EACF1337B71754, ___path_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t4FDF9EECE91B6E0C28DA364A58EACF1337B71754, ___size_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t4FDF9EECE91B6E0C28DA364A58EACF1337B71754, ___hash_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4850[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4849[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC, ___snapshot_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC, ___target_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC, ___comparison_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC, ___path_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC, ___identity_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC, ___storage_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4851[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4850[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132, ___path_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132, ___identity_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132, ___serviceId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132, ___reportId_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132, ___comparison_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132, ___snapshot_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132, ___mediaReady_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132, ___storage_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4852[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4851[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20, ___path_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20, ___identity_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20, ___serviceId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20, ___reportId_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20, ___mediaReady_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20, ___review_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20, ___remote_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4853[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4852[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass39_1_tAB7F0C828CB8A9E7A69F03A86961005583994174, ___record_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4854[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4853[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass42_0_t098A1832C41C47159998F0A2843002FF684709A9, ___startedVersion_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4855[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4854[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CProcessMediaQueueU3Ed__42_t84E41837C4477B965A8632C0E5EA44058A67CCF9, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CProcessMediaQueueU3Ed__42_t84E41837C4477B965A8632C0E5EA44058A67CCF9, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CProcessMediaQueueU3Ed__42_t84E41837C4477B965A8632C0E5EA44058A67CCF9, ___U3CU3E8__1_2)),static_cast<int32_t>(offsetof(U3CProcessMediaQueueU3Ed__42_t84E41837C4477B965A8632C0E5EA44058A67CCF9, ___U3CactiveU3E5__2_3)),static_cast<int32_t>(offsetof(U3CProcessMediaQueueU3Ed__42_t84E41837C4477B965A8632C0E5EA44058A67CCF9, ___U3CactiveRoutineU3E5__3_4)),static_cast<int32_t>(offsetof(U3CProcessMediaQueueU3Ed__42_t84E41837C4477B965A8632C0E5EA44058A67CCF9, ___U3CownerU3E5__4_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4856[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4855[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass43_0_tDF8BCE926FD3C39EA0A938BB920E5E1FCB71B991, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass43_0_tDF8BCE926FD3C39EA0A938BB920E5E1FCB71B991, ___identity_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass43_0_tDF8BCE926FD3C39EA0A938BB920E5E1FCB71B991, ___service_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass43_0_tDF8BCE926FD3C39EA0A938BB920E5E1FCB71B991, ___report_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4857[11] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4856[11] = 
 {
 	static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___owner_2)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___identity_3)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___service_4)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___report_5)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___startedVersion_7)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___token_8)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___key_9)),static_cast<int32_t>(offsetof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF, ___U3CavailableU3E5__2_10)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4858[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4857[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_0_t09BA9B980503E768103B9208DE6A4BF74124B2C6, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_0_t09BA9B980503E768103B9208DE6A4BF74124B2C6, ___mayContinue_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4859[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4858[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_1_t8C637E3A76B8422975AC3FA0D230F574CE987998, ___file_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4860[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4859[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_2_t2FFFCA0318C00E4681B4AC5BC1F56CBC3E540094, ___note_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4861[17] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4860[17] = 
 {
 	static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___owner_2)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___mayContinue_3)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___service_4)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___report_5)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___review_6)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CU3E8__1_7)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___token_8)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CU3E8__2_9)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CcancelledU3E5__2_10)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CremoteU3E5__3_11)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CstagedU3E5__4_12)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CU3E7__wrap4_13)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CdestinationU3E5__6_14)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CrequestU3E5__7_15)),static_cast<int32_t>(offsetof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5, ___U3CoperationU3E5__8_16)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4862[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4861[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD, ___storage_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD, ___paths_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD, ___path_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD, ___identity_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD, ___serviceId_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD, ___reportId_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD, ___comparison_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD, ___snapshot_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4863[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4862[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_1_tE672897A68960FCD1D15BB1DD0B9C979C8F31142, ___published_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_1_tE672897A68960FCD1D15BB1DD0B9C979C8F31142, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4864[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4863[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CWaitForPublicationU3Ed__46_t3F743888B0CBA5C5151DA603241B58A56973193E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CWaitForPublicationU3Ed__46_t3F743888B0CBA5C5151DA603241B58A56973193E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CWaitForPublicationU3Ed__46_t3F743888B0CBA5C5151DA603241B58A56973193E, ___task_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4865[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4864[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass47_0_tEC14EC9C68A60C2E7F7D22E388AD13F5C9B8260C, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass47_0_tEC14EC9C68A60C2E7F7D22E388AD13F5C9B8260C, ___service_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass47_0_tEC14EC9C68A60C2E7F7D22E388AD13F5C9B8260C, ___report_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4866[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4865[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass48_0_tB072B3FF1869D1C6FFA17EA153D12764B91F941C, ___report_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4867[11] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4866[11] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___source_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___original_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___comparison_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___cached_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___actor_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___identity_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___folder_7)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___replacement_8)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___owner_9)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B, ___U3CU3E9__4_10)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4868[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4867[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___report_2)),static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___owner_3)),static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___service_4)),static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___remote_5)),static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___review_6)),static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___U3CU3E8__1_7)),static_cast<int32_t>(offsetof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73, ___U3CrevisionU3E5__2_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4869[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4868[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass52_0_tA21E3EB5EFFB67523388026C1144334DE7D4D61A, ___original_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4870[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4869[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass52_1_t75931CCE5F35AFAE11E0B9975BDB54C038660DFC, ___warning_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4871[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4870[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass52_2_t6328DE4D416BEC8292C058DBC47F4B9FC3B9A436, ___field_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass52_2_t6328DE4D416BEC8292C058DBC47F4B9FC3B9A436, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4872[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4871[10] = 
 {
 	static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___owner_2)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___local_3)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___cachedRemote_4)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___report_5)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___token_6)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___review_7)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___U3CidentityU3E5__2_8)),static_cast<int32_t>(offsetof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD, ___U3CbeforeU3E5__3_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4873[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4872[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass54_0_t8C3BD0258385E2DA2A4112AD04C3D9337366251A, ___check_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4874[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4873[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4, ___owner_2)),static_cast<int32_t>(offsetof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4, ___token_3)),static_cast<int32_t>(offsetof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4, ___local_4)),static_cast<int32_t>(offsetof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4, ___report_5)),static_cast<int32_t>(offsetof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4, ___review_6)),static_cast<int32_t>(offsetof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4, ___U3CU3E8__1_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4875[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4874[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass56_0_tE2B6D879059330F1AA1FFAF85752564FD64BA526, ___archive_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4876[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4875[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass59_0_t30EEA5E43F00CE4F9CAFB83BD1D8DB24581DB56E, ___archive_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass59_0_t30EEA5E43F00CE4F9CAFB83BD1D8DB24581DB56E, ___saved_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass59_0_t30EEA5E43F00CE4F9CAFB83BD1D8DB24581DB56E, ___report_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4877[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4876[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass60_0_t1443131E1A2DFB744240A80F2AEAE7AD23B532E8, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass60_0_t1443131E1A2DFB744240A80F2AEAE7AD23B532E8, ___service_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass60_0_t1443131E1A2DFB744240A80F2AEAE7AD23B532E8, ___report_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4878[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4877[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___snapshot_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___target_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___comparison_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___actor_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___identity_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___folder_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___owner_7)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675, ___U3CU3E9__4_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4879[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4878[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___report_2)),static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___owner_3)),static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___service_4)),static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___review_5)),static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___completed_7)),static_cast<int32_t>(offsetof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029, ___U3CrevisionU3E5__2_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4880[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4879[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA, ___owner_2)),static_cast<int32_t>(offsetof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA, ___previous_3)),static_cast<int32_t>(offsetof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA, ___replacement_4)),static_cast<int32_t>(offsetof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA, ___U3CindexU3E5__2_5)),static_cast<int32_t>(offsetof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA, ___U3CidentityU3E5__3_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4881[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4880[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass65_0_tA1EFF438F6A3243EDE852CD6F3FCE3BE52994AD6, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass65_0_tA1EFF438F6A3243EDE852CD6F3FCE3BE52994AD6, ___U3CU3E9__1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4882[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4881[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass65_1_t0F54AFE6C3FCB32376F8F3A1CC80A4E19BDF0BC2, ___check_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4883[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4882[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass65_2_tB370B4CE8086A5F6813385B05C3FEB8D859BBCFE, ___file_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4884[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4883[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass65_3_t943A91316D680EDCE8EA70A774EF83E8685A81A8, ___note_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4885[19] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4884[19] = 
 {
 	static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___owner_2)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___local_3)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___report_4)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___review_5)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___token_7)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CU3E8__2_8)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CU3E8__3_9)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CidentityU3E5__2_10)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CremoteU3E5__3_11)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CbeforeU3E5__4_12)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CstagedU3E5__5_13)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CpublishedU3E5__6_14)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CU3E7__wrap6_15)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CdestinationU3E5__8_16)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CrequestU3E5__9_17)),static_cast<int32_t>(offsetof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1, ___U3CoperationU3E5__10_18)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4886[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4885[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass66_0_t204C04738BC54B130FF2C16C72D47597D619B856, ___target_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4887[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4886[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass68_0_t8FDC883A8DB61CD2DB792BF8C1D9A2668CF8A5BA, ___reportId_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4888[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4887[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass68_1_t3DD32F2F02D1EFA99781D3EB2DE407146D579994, ___piece_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4889[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4888[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F, ___result_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F, ___owner_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4890[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4889[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass70_1_t3E84FD4C996749ED49BF3A8D61818DC42CE214B3, ___prepared_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4891[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4890[10] = 
 {
 	static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___owner_2)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___token_3)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___service_4)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___report_5)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___status_6)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___actor_7)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___U3CU3E8__1_8)),static_cast<int32_t>(offsetof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C, ___U3CU3E8__2_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4892[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4891[6] = 
 {
 	static_cast<int32_t>(offsetof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3_StaticFields, ___mediaJobs_0)),static_cast<int32_t>(offsetof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3_StaticFields, ___mediaQueue_1)),static_cast<int32_t>(offsetof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3_StaticFields, ___mediaQueueRunning_2)),static_cast<int32_t>(offsetof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3_StaticFields, ___mediaQueueOwner_3)),static_cast<int32_t>(offsetof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3_StaticFields, ___mediaQueueCoroutine_4)),static_cast<int32_t>(offsetof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3_StaticFields, ___mediaQueueRoutine_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4893[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4892[2] = 
 {
 	static_cast<int32_t>(offsetof(ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831, ___Service_0)),static_cast<int32_t>(offsetof(ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831, ___Report_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4894[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4893[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass37_0_t7DFBA9DBE79BA15316588648E64F9FCA89D06C66, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass37_0_t7DFBA9DBE79BA15316588648E64F9FCA89D06C66, ___key_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass37_0_t7DFBA9DBE79BA15316588648E64F9FCA89D06C66, ___choice_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4895[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4894[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields, ___U3CU3E9__40_2_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4896[6] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields, ___U3CU3E9__40_1_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4895[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E, ___service_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E, ___report_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E, ___conflictToSave_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E, ___U3CU3E9__2_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E, ___U3CU3E9__3_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4897[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4896[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563, ___service_3)),static_cast<int32_t>(offsetof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563, ___report_4)),static_cast<int32_t>(offsetof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563, ___action_5)),static_cast<int32_t>(offsetof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563, ___U3CU3E8__1_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4898[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4897[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass45_0_t41FB031C1970BB72AFC10601134BD48C0D481A7C, ___token_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4899[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4898[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CTokenU3Ed__45_tAC7D1631536D684B671D56DC118BEB312E00BE8C, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CTokenU3Ed__45_tAC7D1631536D684B671D56DC118BEB312E00BE8C, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CTokenU3Ed__45_tAC7D1631536D684B671D56DC118BEB312E00BE8C, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CTokenU3Ed__45_tAC7D1631536D684B671D56DC118BEB312E00BE8C, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CTokenU3Ed__45_tAC7D1631536D684B671D56DC118BEB312E00BE8C, ___done_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4900[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4899[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass46_0_t7B14311E812A5314ACEE08F4D104ED18EBCC30A0, ___token_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4901[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4900[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass46_1_t2FD68F6A30B4C31C16B424325E6DBACC499A5FFD, ___failure_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4902[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4901[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65, ___U3CU3E8__2_4)),static_cast<int32_t>(offsetof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65, ___U3CfailuresU3E5__2_5)),static_cast<int32_t>(offsetof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65, ___U3CU3E7__wrap2_6)),static_cast<int32_t>(offsetof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65, ___U3CtargetU3E5__4_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4903[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4902[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass47_0_t3C7CBE398B273B02B3AB5B07FA5DB351A7A13AED, ___response_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4904[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4903[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7, ___service_3)),static_cast<int32_t>(offsetof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7, ___report_4)),static_cast<int32_t>(offsetof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7, ___token_5)),static_cast<int32_t>(offsetof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7, ___U3CkeyU3E5__2_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4905[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4904[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_0_t194CEB84952A4A874CA363BBB0CC5CE0D5724069, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_0_t194CEB84952A4A874CA363BBB0CC5CE0D5724069, ___changedReviews_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_0_t194CEB84952A4A874CA363BBB0CC5CE0D5724069, ___outcomes_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_0_t194CEB84952A4A874CA363BBB0CC5CE0D5724069, ___U3CU3E9__10_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_0_t194CEB84952A4A874CA363BBB0CC5CE0D5724069, ___U3CU3E9__11_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4906[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4905[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_1_t2B78F35A255B777BBB73940472DDA59F8FDC33CC, ___target_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_1_t2B78F35A255B777BBB73940472DDA59F8FDC33CC, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4907[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4906[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F, ___failure_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F, ___service_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F, ___report_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F, ___changedService_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F, ___CSU24U3CU3E8__locals2_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F, ___U3CU3E9__7_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F, ___U3CU3E9__8_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4908[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4907[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass50_3_tF1D71A4822463C842134CC3C3F3F2714F8BFD1A9, ___token_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4909[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4908[14] = 
 {
 	static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E8__2_4)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E8__3_5)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CactionSucceededU3E5__2_6)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3ClocalModelChangedU3E5__3_7)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CallSucceededU3E5__4_8)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E7__wrap4_9)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E7__wrap5_10)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CselectedActionU3E5__7_11)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CU3E7__wrap7_12)),static_cast<int32_t>(offsetof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239, ___U3CchangedU3E5__9_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4910[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4909[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass51_0_t172EEDB831CC9923CECC226DE5131066FE2F7641, ___service_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass51_0_t172EEDB831CC9923CECC226DE5131066FE2F7641, ___report_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass51_0_t172EEDB831CC9923CECC226DE5131066FE2F7641, ___reportId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass51_0_t172EEDB831CC9923CECC226DE5131066FE2F7641, ___token_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass51_0_t172EEDB831CC9923CECC226DE5131066FE2F7641, ___result_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass51_0_t172EEDB831CC9923CECC226DE5131066FE2F7641, ___U3CU3E9__4_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4911[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4910[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2, ___service_2)),static_cast<int32_t>(offsetof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2, ___report_3)),static_cast<int32_t>(offsetof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2, ___U3CU3E4__this_4)),static_cast<int32_t>(offsetof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2, ___U3CU3E8__1_5)),static_cast<int32_t>(offsetof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2, ___U3CerrorU3E5__2_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4912[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4911[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass52_0_tA5FE79DFC41F803FBEF09F87D59C9D498ED60608, ___cache_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass52_0_tA5FE79DFC41F803FBEF09F87D59C9D498ED60608, ___token_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4913[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4912[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C, ___service_3)),static_cast<int32_t>(offsetof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C, ___report_4)),static_cast<int32_t>(offsetof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C, ___U3CU3E8__1_5)),static_cast<int32_t>(offsetof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C, ___U3CreviewU3E5__2_6)),static_cast<int32_t>(offsetof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C, ___U3CcachedServiceU3E5__3_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4914[28] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4913[28] = 
 {
 	static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___owner_0)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___alert_1)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___original_2)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___batch_3)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___scopedService_4)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___scopedReport_5)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___panel_6)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___footer_7)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___choiceButtons_8)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___applyButton_9)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___reviews_10)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___reviewedLocals_11)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___choices_12)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___closed_13)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___busy_14)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___closeAfterApply_15)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___applyingChoices_16)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___refreshRequested_17)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___refreshChanged_18)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___loadingWindow_19)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___hiddenAlertRoot_20)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___previousAlertVisibility_21)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___status_22)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___actor_23)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___server_24)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___openServiceId_25)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___openContainer_26)),static_cast<int32_t>(offsetof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6, ___openReportId_27)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4915[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4914[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_tFE99D10808F4B79B2EF6AE274B50DF0613F80A7E, ___owner_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4916[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4915[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA, ___message_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA, ___batch_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA, ___scopedService_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA, ___scopedReport_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA, ___refreshOpenReport_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA, ___editContainer_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA, ___editReportId_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4918[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4917[20] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_0_tF6B1C99B775722411E30A10BE4BA5FBA9B9E1861, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_0_tF6B1C99B775722411E30A10BE4BA5FBA9B9E1861, ___onCancel_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4919[22] = 
-{
-	static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Ink_0)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Muted_1)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Active_2)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Done_3)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Track_4)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___card_5)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___root_6)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___segments_7)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___track_8)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___fill_9)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___title_10)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___detail_11)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___counter_12)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___stepName_13)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___valueLabel_14)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___cancel_15)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___steps_16)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___current_17)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___lastPercent_18)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___lastFile_19)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___moving_20)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___cancelled_21)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4920[4] = 
+	static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Ink_0)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Muted_1)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Active_2)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Done_3)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields, ___Track_4)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___card_5)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___root_6)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___segments_7)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___track_8)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___fill_9)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___title_10)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___detail_11)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___counter_12)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___stepName_13)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___valueLabel_14)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___steps_15)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___current_16)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___lastPercent_17)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___lastFile_18)),static_cast<int32_t>(offsetof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC, ___moving_19)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4918[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CLoadCacheAndRefreshU3Ed__19_t7D4D6A24D8527937028A68D4FBDA18F2C8D01C5C, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CLoadCacheAndRefreshU3Ed__19_t7D4D6A24D8527937028A68D4FBDA18F2C8D01C5C, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CLoadCacheAndRefreshU3Ed__19_t7D4D6A24D8527937028A68D4FBDA18F2C8D01C5C, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CLoadCacheAndRefreshU3Ed__19_t7D4D6A24D8527937028A68D4FBDA18F2C8D01C5C, ___U3ConlineU3E5__2_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4921[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4919[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass22_0_tCD61F2048C622428321516DB4435CCB05093B867, ___reloadError_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4922[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4920[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CReconcileAfterInterruptedCommitU3Ed__22_t9780A133215A1BA749A21EEE93AD448E1D4A06C5, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CReconcileAfterInterruptedCommitU3Ed__22_t9780A133215A1BA749A21EEE93AD448E1D4A06C5, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CReconcileAfterInterruptedCommitU3Ed__22_t9780A133215A1BA749A21EEE93AD448E1D4A06C5, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CReconcileAfterInterruptedCommitU3Ed__22_t9780A133215A1BA749A21EEE93AD448E1D4A06C5, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CReconcileAfterInterruptedCommitU3Ed__22_t9780A133215A1BA749A21EEE93AD448E1D4A06C5, ___error_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4923[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4921[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_0_tDDF839717CC383EB597BEB7B15054ADD8B7CA233, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_0_tDDF839717CC383EB597BEB7B15054ADD8B7CA233, ___stagingRoot_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_0_tDDF839717CC383EB597BEB7B15054ADD8B7CA233, ___refreshStorage_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_0_tDDF839717CC383EB597BEB7B15054ADD8B7CA233, ___snapshot_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4924[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4922[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_1_t2D814F94C30CC284561FEA0FEE35354D6A36E226, ___response_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4925[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4923[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_2_t95748689261FDC44AF418FB5C46B8E7375ADFB4C, ___id_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_2_t95748689261FDC44AF418FB5C46B8E7375ADFB4C, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4926[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4924[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_3_t27E9660F63928DB6DF9E2E90D0FC4C72081DF197, ___service_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_3_t27E9660F63928DB6DF9E2E90D0FC4C72081DF197, ___stagePath_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_3_t27E9660F63928DB6DF9E2E90D0FC4C72081DF197, ___serviceSnapshot_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_3_t27E9660F63928DB6DF9E2E90D0FC4C72081DF197, ___CSU24U3CU3E8__locals2_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_3_t27E9660F63928DB6DF9E2E90D0FC4C72081DF197, ___U3CU3E9__12_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4927[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4925[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_4_t563BDD243BEB0758BAB83C3EE4F4E71153279C72, ___key_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4928[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4926[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_5_tADCD2DA4AAEB2FAE98E7999B44F60B42D91A5D9E, ___selectedServiceId_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_5_tADCD2DA4AAEB2FAE98E7999B44F60B42D91A5D9E, ___selectedReportId_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_5_tADCD2DA4AAEB2FAE98E7999B44F60B42D91A5D9E, ___selectedWorkOrderId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_5_tADCD2DA4AAEB2FAE98E7999B44F60B42D91A5D9E, ___CSU24U3CU3E8__locals3_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4929[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4927[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_6_tA23DC6617AC1A59167B7DA4F5F7B9C9DE3961BD4, ___key_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4930[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4928[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_7_tB760F33E5E4F6EC2C7DB48950E2E6586EDCF691F, ___service_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4931[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4929[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_8_t3AA908D5E2488CDDCCC42DBCB07A6377DCD95959, ___stagePath_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_8_t3AA908D5E2488CDDCCC42DBCB07A6377DCD95959, ___service_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_8_t3AA908D5E2488CDDCCC42DBCB07A6377DCD95959, ___key_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_8_t3AA908D5E2488CDDCCC42DBCB07A6377DCD95959, ___CSU24U3CU3E8__locals4_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_8_t3AA908D5E2488CDDCCC42DBCB07A6377DCD95959, ___U3CU3E9__22_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4932[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4930[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass24_9_t494C4E74B6345C6408CC92171FE3D0EF3C89B949, ___service_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4933[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4931[13] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_2_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_11_2)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_4_3)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_5_4)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_21_5)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__28_1_6)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__33_0_7)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__33_2_8)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__37_0_9)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__39_0_10)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__42_0_11)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__42_1_12)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__42_2_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4934[28] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_2_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_11_2)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_4_3)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_5_4)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__24_21_5)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__28_1_6)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__33_0_7)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__37_0_8)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__39_0_9)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__42_0_10)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__42_1_11)),static_cast<int32_t>(offsetof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields, ___U3CU3E9__42_2_12)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4932[28] = 
 {
 	static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E8__2_4)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E8__3_5)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E8__4_6)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E8__5_7)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CrefreshEmployeeU3E5__2_8)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CrefreshApiU3E5__3_9)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CrefreshServiceListU3E5__4_10)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CidsU3E5__5_11)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CpageU3E5__6_12)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CstagedPathsU3E5__7_13)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CsourcesU3E5__8_14)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CversionsU3E5__9_15)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CresetsU3E5__10_16)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CdetailsLoadedU3E5__11_17)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CremovedU3E5__12_18)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CremovedVersionsU3E5__13_19)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CsavedU3E5__14_20)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CchangesU3E5__15_21)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E7__wrap15_22)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CsourceU3E5__17_23)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CsourceRevisionU3E5__18_24)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CidU3E5__19_25)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E7__wrap19_26)),static_cast<int32_t>(offsetof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4, ___U3CU3E7__wrap20_27)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4935[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4933[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass28_0_t310D46E8E8011CAE1ECCA59957799B8D2549E941, ___directory_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4936[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4934[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9, ___relativeUrl_3)),static_cast<int32_t>(offsetof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9, ___received_4)),static_cast<int32_t>(offsetof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9, ___U3CrequestU3E5__2_5)),static_cast<int32_t>(offsetof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9, ___U3CoperationU3E5__3_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4937[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4935[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tEEEEA616F6F064B81B54348D1913CA24D7FF49E6, ___completed_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tEEEEA616F6F064B81B54348D1913CA24D7FF49E6, ___U3CU3E4__this_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4938[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4936[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_tD2B4AED236014B0911F14C59231F892A71FBFECF, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_tD2B4AED236014B0911F14C59231F892A71FBFECF, ___service_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4939[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4937[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___id_4)),static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___U3CactorU3E5__2_5)),static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___U3CapiU3E5__3_6)),static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___U3CresetsU3E5__4_7)),static_cast<int32_t>(offsetof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E, ___U3CU3E7__wrap4_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4940[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4938[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428, ___response_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428, ___id_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428, ___snapshot_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428, ___actor_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428, ___rootPath_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428, ___pendingResets_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428, ___merged_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4941[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4939[10] = 
 {
 	static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___id_2)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___U3CU3E8__1_4)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___resets_5)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___received_6)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___U3CcachedU3E5__2_7)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___U3ClocalRevisionU3E5__3_8)),static_cast<int32_t>(offsetof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92, ___U3CapiU3E5__4_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4942[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4940[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t52BDC637939DD75479B8C03A426A4624707D2BEB, ___reportId_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4943[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4941[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_1_t634FF13430451DA572F6801859C311625C39EA5B, ___id_rapport_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4944[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4942[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_2_t20EC555DE0DAF874C738FC124DA534B6AD30B26B, ___newPJ_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4945[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4943[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass37_0_tC4CAEC0CEAE920D09A13D99B29220E04E5E5606E, ___tgtSection_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4946[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4944[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass37_1_tC4317DD936DEF338BFFB4D1E56856025F8F7A015, ___tgtChamp_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4947[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4945[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass37_2_t42EA13FF2C70A487DFE6681EE9926B14A84E285C, ___tgtOption_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4948[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4946[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CresetStatutU3Ed__40_tB63EE19027FBA09774537A5CA024BB50191BF0ED, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CresetStatutU3Ed__40_tB63EE19027FBA09774537A5CA024BB50191BF0ED, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CresetStatutU3Ed__40_tB63EE19027FBA09774537A5CA024BB50191BF0ED, ___id_2)),static_cast<int32_t>(offsetof(U3CresetStatutU3Ed__40_tB63EE19027FBA09774537A5CA024BB50191BF0ED, ___U3CU3E4__this_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4949[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4947[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass42_0_t1EFDFBFAB545FD7B313D4BA8A1A72AA636900FF3, ___item_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4950[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4948[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass42_1_t922F1513C61E5B534C27E3C4A19F4A6C52669B77, ___item_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4951[18] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4949[18] = 
 {
 	static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___noServices_14)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___listeProjets_15)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___listeProjetsLibres_16)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___listeServicesAttentes_17)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___token_18)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___refresh_19)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___activeRequest_20)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___leaving_21)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___refreshCancelled_22)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___refreshCommitInProgress_23)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___refreshNeedsReconcile_24)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___reconciliationInProgress_25)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___dashboardRefreshLockHeld_26)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___refreshActor_27)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___refreshApi_28)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___refreshStagingDirectory_29)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___refreshProgress_30)),static_cast<int32_t>(offsetof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA, ___myTreeAssetMember_31)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4952[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4950[6] = 
 {
 	static_cast<int32_t>(offsetof(TableRowAddress_t91CC1FB3AD27A0D8F038F0813535503D4A20CE89, ___Section_0)),static_cast<int32_t>(offsetof(TableRowAddress_t91CC1FB3AD27A0D8F038F0813535503D4A20CE89, ___Field_1)),static_cast<int32_t>(offsetof(TableRowAddress_t91CC1FB3AD27A0D8F038F0813535503D4A20CE89, ___Line_2)),static_cast<int32_t>(offsetof(TableRowAddress_t91CC1FB3AD27A0D8F038F0813535503D4A20CE89, ___ParentLine_3)),static_cast<int32_t>(offsetof(TableRowAddress_t91CC1FB3AD27A0D8F038F0813535503D4A20CE89, ___ParentField_4)),static_cast<int32_t>(offsetof(TableRowAddress_t91CC1FB3AD27A0D8F038F0813535503D4A20CE89, ___Deleted_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4953[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4951[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t999D9D3D5025D6A58A3C7FAC2F0B90866A4E20B3, ___field_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t999D9D3D5025D6A58A3C7FAC2F0B90866A4E20B3, ___line_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t999D9D3D5025D6A58A3C7FAC2F0B90866A4E20B3, ___parentLine_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass0_0_t999D9D3D5025D6A58A3C7FAC2F0B90866A4E20B3, ___parentField_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4954[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4952[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass1_0_t94DBFB77905CCA92BE3D3C5FD6738C6C47D2818A, ___parentField_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass1_0_t94DBFB77905CCA92BE3D3C5FD6738C6C47D2818A, ___parentLine_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4955[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4953[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9__1_1_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9__1_2_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9__2_5_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9__2_0_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9__2_1_5)),static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9__2_2_6)),static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9__2_6_7)),static_cast<int32_t>(offsetof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields, ___U3CU3E9__2_8_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4956[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4954[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t39111A061C5B0CC491DD6C7BAF16FD61443CA29B, ___removed_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t39111A061C5B0CC491DD6C7BAF16FD61443CA29B, ___deleted_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t39111A061C5B0CC491DD6C7BAF16FD61443CA29B, ___U3CU3E9__7_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4958[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4956[4] = 
 {
 	static_cast<int32_t>(offsetof(Timing_t45C889AFFB64156157DA16B281F9F62D6D4C8BAC, ___Stage_0)),static_cast<int32_t>(offsetof(Timing_t45C889AFFB64156157DA16B281F9F62D6D4C8BAC, ___QueueMilliseconds_1)),static_cast<int32_t>(offsetof(Timing_t45C889AFFB64156157DA16B281F9F62D6D4C8BAC, ___WorkMilliseconds_2)),static_cast<int32_t>(offsetof(Timing_t45C889AFFB64156157DA16B281F9F62D6D4C8BAC, ___ThreadId_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4959[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4957[4] = 
 {
 	0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4958[2] = 
+{
+	0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4959[1] = 
+{
+	0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4960[2] = 
 {
 	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4961[1] = 
-{
-	0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4962[2] = 
-{
-	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4963[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4961[9] = 
 {
 	0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4964[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4962[6] = 
 {
 	static_cast<int32_t>(offsetof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24_StaticFields, ___queueGate_0)),static_cast<int32_t>(offsetof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24_StaticFields, ___tail_1)),static_cast<int32_t>(offsetof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24_StaticFields, ___pending_2)),static_cast<int32_t>(offsetof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24_StaticFields, ___recent_3)),0,static_cast<int32_t>(offsetof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24_StaticFields, ___Measured_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4967[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4965[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_tBE8765AD3006CA960BF2F2A28AB2E4B18A092D15, ___fast_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4968[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4966[1] = 
 {
 	static_cast<int32_t>(offsetof(TabletSnapshot_t62EEDC28BD7605946772C164D940545048E86871_StaticFields, ___fields_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4969[1] = 
-{
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass8_0_tA563CCFCF2BC6375AD29B823B2CC75B25E60A0D4, ___owner_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4970[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4967[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_tF58EC216CB915A37E28B54C4C1D9DB5DC5ECE47E, ___context_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_tF58EC216CB915A37E28B54C4C1D9DB5DC5ECE47E, ___snapshot_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_tF58EC216CB915A37E28B54C4C1D9DB5DC5ECE47E, ___revision_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_tF58EC216CB915A37E28B54C4C1D9DB5DC5ECE47E, ___destination_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_tF58EC216CB915A37E28B54C4C1D9DB5DC5ECE47E, ___service_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass14_0_tF58EC216CB915A37E28B54C4C1D9DB5DC5ECE47E, ___U3CU3E9__2_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4971[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4968[8] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__15_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__29_9_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__31_2_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__33_5_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__33_16_5)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__33_18_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4972[7] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__15_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__29_9_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__33_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__33_3_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__35_5_5)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__35_16_6)),static_cast<int32_t>(offsetof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields, ___U3CU3E9__35_18_7)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4969[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F, ___started_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F, ___path_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F, ___revision_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F, ___storage_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F, ___removedSnapshot_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F, ___deleted_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F, ___U3CU3E9__2_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4973[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4970[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CRemoveCachedServiceAsyncU3Ed__20_t2263EB82CCFC9108EFD5593040F3822AD66B6B21, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRemoveCachedServiceAsyncU3Ed__20_t2263EB82CCFC9108EFD5593040F3822AD66B6B21, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRemoveCachedServiceAsyncU3Ed__20_t2263EB82CCFC9108EFD5593040F3822AD66B6B21, ___service_2)),static_cast<int32_t>(offsetof(U3CRemoveCachedServiceAsyncU3Ed__20_t2263EB82CCFC9108EFD5593040F3822AD66B6B21, ___U3CU3E8__1_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4974[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4971[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass23_0_t30143F62546AC687CB6035D04ECA946AA91B0F05, ___panel_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4975[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4972[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579, ___owner_2)),static_cast<int32_t>(offsetof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579, ___callback_3)),static_cast<int32_t>(offsetof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579, ___request_4)),static_cast<int32_t>(offsetof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579, ___transfer_5)),static_cast<int32_t>(offsetof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579, ___U3CoperationU3E5__2_6)),static_cast<int32_t>(offsetof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579, ___U3CerrorU3E5__3_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4976[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4973[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B, ___routine_2)),static_cast<int32_t>(offsetof(U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B, ___cancelled_3)),static_cast<int32_t>(offsetof(U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B, ___failure_4)),static_cast<int32_t>(offsetof(U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B, ___U3CstackU3E5__2_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4977[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4974[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass27_0_tE54C3D49DE48F52AF7598691FB07D69F5617CDC7, ___reply_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass27_0_tE54C3D49DE48F52AF7598691FB07D69F5617CDC7, ___error_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4978[15] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4975[15] = 
 {
 	static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___report_2)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___owner_3)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___token_4)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___service_5)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CtitleU3E5__2_7)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CemployeeU3E5__3_8)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CapiU3E5__4_9)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CoriginalU3E5__5_10)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CexpectedU3E5__6_11)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CtitleOnlyU3E5__7_12)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CstoredU3E5__8_13)),static_cast<int32_t>(offsetof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51, ___U3CrequestU3E5__9_14)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4979[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4976[7] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___actor_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___server_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___pendingOnly_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___service_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___U3CU3E9__5_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4980[5] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___actor_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___server_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___client_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___service_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___pendingOnly_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A, ___U3CU3E9__5_6)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4977[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4, ___result_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4, ___confirmedStatus_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4, ___reportFailure_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4, ___CSU24U3CU3E8__locals1_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4981[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4978[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_2_t38DEF4BEC54EB14587EBDBBEE4179BA62E4ACAFB, ___storageError_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4982[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4979[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85, ___storage_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85, ___metadata_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85, ___check_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85, ___missing_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85, ___U3CU3E9__10_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4983[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4980[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass29_4_t343DB530B2A72513CE9AC7D739393D0ED0EA95E7, ___cacheError_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4984[19] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4981[19] = 
 {
 	static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___owner_2)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___pendingOnly_3)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___clientIndex_4)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___reportIndex_5)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___sendAttachments_6)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___callback_7)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E8__1_8)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___token_9)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___requireAllFiles_10)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E8__2_11)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E8__3_12)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E8__4_13)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E8__5_14)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CbatchU3E5__2_15)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CmediaJobsU3E5__3_16)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E7__wrap3_17)),static_cast<int32_t>(offsetof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675, ___U3CU3E7__wrap4_18)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4982[3] = 
+{
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206, ___report_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206, ___index_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206, ___failure_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4983[10] = 
+{
+	static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___report_2)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___batch_3)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___service_4)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___deletion_5)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___owner_7)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___U3CresultU3E5__2_8)),static_cast<int32_t>(offsetof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2, ___U3CremainingU3E5__3_9)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4984[3] = 
+{
+	static_cast<int32_t>(offsetof(U3CPersistRemovalU3Ed__31_t4B5026E323E8456ECB021CA62A9C45CE01606AD4, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CPersistRemovalU3Ed__31_t4B5026E323E8456ECB021CA62A9C45CE01606AD4, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CPersistRemovalU3Ed__31_t4B5026E323E8456ECB021CA62A9C45CE01606AD4, ___snapshot_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4985[5] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206, ___review_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206, ___token_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206, ___service_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206, ___report_4)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D, ___review_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D, ___token_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D, ___service_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D, ___report_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4986[8] = 
 {
-	static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992, ___owner_2)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992, ___token_3)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992, ___service_4)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992, ___report_5)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__30_t2605016ECAFBFD30426713CD438458B8901DB992, ___mediaJobs_7)),};
+	static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E, ___owner_2)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E, ___token_3)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E, ___service_4)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E, ___report_5)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E, ___mediaJobs_7)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4987[6] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33, ___storage_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33, ___metadata_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33, ___snapshot_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33, ___missing_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33, ___failure_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33, ___U3CU3E9__4_5)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___storage_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___metadata_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___snapshot_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___missing_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___failure_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___U3CU3E9__5_5)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4988[11] = 
 {
-	static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___report_2)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___owner_3)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___token_4)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___service_5)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___callback_6)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___statusConfirmed_7)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___U3CU3E8__1_8)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___requireAllFiles_9)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__31_tE670E69857623F2F374BB23638C6D8C654F5A606, ___U3CattemptU3E5__2_10)),};
+	static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___report_2)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___owner_3)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___token_4)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___service_5)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___callback_6)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___statusConfirmed_7)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___U3CU3E8__1_8)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___requireAllFiles_9)),static_cast<int32_t>(offsetof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC, ___U3CattemptU3E5__2_10)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4989[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D, ___receipt_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D, ___error_1)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389, ___receipt_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389, ___error_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4990[9] = 
 {
-	static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___report_2)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___service_3)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___owner_4)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___token_5)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___U3ChashU3E5__2_7)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__32_tD69C7008F0CE97A37B54725FCED9BD96269EBC5F, ___U3CrequestU3E5__3_8)),};
+	static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___report_2)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___service_3)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___owner_4)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___token_5)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___U3CU3E8__1_6)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___U3ChashU3E5__2_7)),static_cast<int32_t>(offsetof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742, ___U3CrequestU3E5__3_8)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4991[11] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___prepared_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___report_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___jsonSpool_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___acknowledgement_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___error_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___completion_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___finalSnapshot_7)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___completedSnapshot_8)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___U3CU3E9__19_9)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62, ___U3CU3E9__20_10)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___prepared_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___report_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___jsonSpool_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___acknowledgement_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___error_5)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___completion_6)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___finalSnapshot_7)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___completedSnapshot_8)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___U3CU3E9__19_9)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23, ___U3CU3E9__20_10)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4992[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_1_tD71E707F474BEEBCB5230F894CAEB4215A83AB84, ___current_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_1_tD71E707F474BEEBCB5230F894CAEB4215A83AB84, ___check_1)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5, ___current_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5, ___check_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4993[1] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_2_t726D6FE65529FCC1FE84BD92B94321EEF2A07A49, ___persistenceFailure_0)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_2_t9B00DC590EA56F5E7318C2E6746A098E4E80E24E, ___persistenceFailure_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4994[3] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_3_tFF1B8FA6DB45393F3CDEBCAC9FD67013F2FD104E, ___fileNumber_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_3_tFF1B8FA6DB45393F3CDEBCAC9FD67013F2FD104E, ___CSU24U3CU3E8__locals1_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_3_tFF1B8FA6DB45393F3CDEBCAC9FD67013F2FD104E, ___U3CU3E9__21_2)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB, ___fileNumber_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB, ___CSU24U3CU3E8__locals1_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB, ___U3CU3E9__21_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4995[6] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A, ___path_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A, ___expectedHash_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A, ___saveId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A, ___clientId_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A, ___spool_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_4_tF48E0F04B0BB1C1F337ECDB4CB374380BDFCCA2A, ___boundary_5)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59, ___path_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59, ___expectedHash_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59, ___saveId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59, ___clientId_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59, ___spool_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59, ___boundary_5)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4996[1] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_5_t9B263EBF2EE6F5EDCDABAB2B38EB9FC6E38A866C, ___completionSaveFailure_0)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass35_5_t2151E324DA095027D7AEE9C9245E5E118B723CF6, ___completionSaveFailure_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4997[24] = 
 {
-	static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___owner_2)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___report_3)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___service_4)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E8__1_5)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E8__2_6)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___token_7)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___callback_8)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E8__3_9)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E8__4_10)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E8__5_11)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___statusConfirmed_12)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E8__6_13)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3ClogicalHashU3E5__2_14)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CpayloadHashU3E5__3_15)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CacknowledgedPayloadU3E5__4_16)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CcompletedSaveU3E5__5_17)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CcurrentHashU3E5__6_18)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CpreviousPayloadU3E5__7_19)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CsavedU3E5__8_20)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CrequestU3E5__9_21)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CU3E7__wrap9_22)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__33_t73F49420A976F37C2F7E0BAEE29E724CE58A3CEC, ___U3CfileU3E5__11_23)),};
+	static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___owner_2)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___report_3)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___service_4)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E8__1_5)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E8__2_6)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___token_7)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___callback_8)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E8__3_9)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E8__4_10)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E8__5_11)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___statusConfirmed_12)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E8__6_13)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3ClogicalHashU3E5__2_14)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CpayloadHashU3E5__3_15)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CacknowledgedPayloadU3E5__4_16)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CcompletedSaveU3E5__5_17)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CcurrentHashU3E5__6_18)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CpreviousPayloadU3E5__7_19)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CsavedU3E5__8_20)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CrequestU3E5__9_21)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CU3E7__wrap9_22)),static_cast<int32_t>(offsetof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F, ___U3CfileU3E5__11_23)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4998[8] = 
 {
 	static_cast<int32_t>(offsetof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields, ___progress_0)),static_cast<int32_t>(offsetof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields, ___reportNumber_1)),static_cast<int32_t>(offsetof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields, ___reportTotal_2)),static_cast<int32_t>(offsetof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields, ___saveRevision_3)),static_cast<int32_t>(offsetof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields, ___revisionGate_4)),static_cast<int32_t>(offsetof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields, ___requestedRevisions_5)),static_cast<int32_t>(offsetof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields, ___removedServices_6)),static_cast<int32_t>(offsetof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields, ___committedRevisions_7)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable4999[1] = 
 {
 	static_cast<int32_t>(offsetof(SyncMissingReportException_t88134D2580F7AB69C1353F275F7476067BDE7ED0, ___Details_18)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5000[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5000[2] = 
 {
-	static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___ReportId_0)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Title_1)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Success_2)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___RemoteComplete_3)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Message_4)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Conflict_5)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___ConfirmedStatusId_6)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___MissingAttachments_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5001[1] = 
+	static_cast<int32_t>(offsetof(SyncDeletedReportException_t61C5B4988B415A3BF9952AFCF16F49E0D7C7740A, ___ServiceId_18)),static_cast<int32_t>(offsetof(SyncDeletedReportException_t61C5B4988B415A3BF9952AFCF16F49E0D7C7740A, ___ReportId_19)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5001[9] = 
+{
+	static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___ReportId_0)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Title_1)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Success_2)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___RemoteComplete_3)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Deleted_4)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Message_5)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___Conflict_6)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___ConfirmedStatusId_7)),static_cast<int32_t>(offsetof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43, ___MissingAttachments_8)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5002[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass1_0_tF8511892D5377E29A6F55FDDCC37B405559EA14E, ___item_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5002[3] = 
-{
-	static_cast<int32_t>(offsetof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8_StaticFields, ___U3CU3E9__1_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8_StaticFields, ___U3CU3E9__2_1_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5003[3] = 
 {
+	static_cast<int32_t>(offsetof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8_StaticFields, ___U3CU3E9__1_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8_StaticFields, ___U3CU3E9__2_1_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5004[3] = 
+{
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass18_0_t283BFF518BC516D516FDA58274D6D8C4D1689812, ___note_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass18_0_t283BFF518BC516D516FDA58274D6D8C4D1689812, ___U3CU3E9__0_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass18_0_t283BFF518BC516D516FDA58274D6D8C4D1689812, ___U3CU3E9__1_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5004[15] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5005[15] = 
 {
 	static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___ServiceId_0)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___FileId_1)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___StoredPath_2)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___FileName_3)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___ReportTitle_4)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___Location_5)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___ReportId_6)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___SectionId_7)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___FieldId_8)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___Line_9)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___ParentLine_10)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___ParentField_11)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___OptionId_12)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___ContainerSection_13)),static_cast<int32_t>(offsetof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67, ___ContainerField_14)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5005[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5006[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t03B4ED4B35A2557C5ECE711BEFA47DED584106B3_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t03B4ED4B35A2557C5ECE711BEFA47DED584106B3_StaticFields, ___U3CU3E9__1_0_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5006[1] = 
-{
-	static_cast<int32_t>(offsetof(MissingAttachmentsException_tD998AF8912A8D07C71E24EFB14E063EBB54A312A, ___Attachments_20)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5007[1] = 
 {
-	static_cast<int32_t>(offsetof(SyncConflictException_t5D5EAE1B13B2F84F278F87C7CB94F764E1BB2AF8, ___Details_18)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5008[8] = 
+	static_cast<int32_t>(offsetof(MissingAttachmentsException_tD998AF8912A8D07C71E24EFB14E063EBB54A312A, ___Attachments_20)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5008[1] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__2_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__4_0_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_1_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_2_5)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_3_6)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_4_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5009[2] = 
+	static_cast<int32_t>(offsetof(SyncConflictException_t5D5EAE1B13B2F84F278F87C7CB94F764E1BB2AF8, ___Details_18)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5009[12] = 
+{
+	static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__2_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__4_0_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_6_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_7_5)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_8_6)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_1_7)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_2_8)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_3_9)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_4_10)),static_cast<int32_t>(offsetof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields, ___U3CU3E9__6_5_11)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5010[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_t6C6ED62A10F3E8589B1152881160225E33A12480, ___reportId_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_t6C6ED62A10F3E8589B1152881160225E33A12480, ___requestedStatus_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5010[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5011[1] = 
 {
 	static_cast<int32_t>(offsetof(SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE, ___Reports_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5011[3] = 
-{
-	static_cast<int32_t>(offsetof(CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C, ___Files_0)),static_cast<int32_t>(offsetof(CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C, ___DesiredStatus_1)),static_cast<int32_t>(offsetof(CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C, ___RowChangeId_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5012[3] = 
 {
+	static_cast<int32_t>(offsetof(CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C, ___Files_0)),static_cast<int32_t>(offsetof(CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C, ___DesiredStatus_1)),static_cast<int32_t>(offsetof(CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C, ___RowChangeId_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5013[3] = 
+{
 	static_cast<int32_t>(offsetof(PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21, ___LogicalHash_0)),static_cast<int32_t>(offsetof(PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21, ___Json_1)),static_cast<int32_t>(offsetof(PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21, ___MatchesPending_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5013[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5014[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511, ___storage_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511, ___metadata_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511, ___snapshot_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511, ___comparePending_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511, ___includeJson_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5014[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5015[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_1_t90EB75ADEBD5E7BB526C522A66CC1ABF61FA1CED, ___cancellation_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_1_t90EB75ADEBD5E7BB526C522A66CC1ABF61FA1CED, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5015[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5016[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t69E338BF4D3CBE338E68698A593E5212CE20B024, ___boundary_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t69E338BF4D3CBE338E68698A593E5212CE20B024, ___saveId_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t69E338BF4D3CBE338E68698A593E5212CE20B024, ___clientId_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t69E338BF4D3CBE338E68698A593E5212CE20B024, ___source_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t69E338BF4D3CBE338E68698A593E5212CE20B024, ___cancellation_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t69E338BF4D3CBE338E68698A593E5212CE20B024, ___expectedHash_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5016[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5017[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_1_t24CD4E6284C56D6E20C2CFB0160C21DB05A0E124, ___output_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5017[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5018[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t9386DC2AB821077FD117578FFB5E505AF08A336B, ___cancellation_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t9386DC2AB821077FD117578FFB5E505AF08A336B, ___syncId_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass4_0_t9386DC2AB821077FD117578FFB5E505AF08A336B, ___payload_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5018[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5019[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass12_0_t88A25596A078E9F8418689A616130F0396D7A4A5, ___file_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5019[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5020[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields, ___U3CU3E9__14_1_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields, ___U3CU3E9__14_0_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields, ___U3CU3E9__16_0_3)),static_cast<int32_t>(offsetof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields, ___U3CU3E9__19_1_4)),static_cast<int32_t>(offsetof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields, ___U3CU3E9__19_4_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5020[1] = 
-{
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_0_tB63FE83386C53A358015C941F3A09A79A66723FA, ___report_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5021[1] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_1_t590A9F14FF3818A30D43D1C168A367892F72898D, ___row_0)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_0_tB63FE83386C53A358015C941F3A09A79A66723FA, ___report_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5022[1] = 
 {
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_1_t590A9F14FF3818A30D43D1C168A367892F72898D, ___row_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5023[1] = 
+{
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass19_2_t11A8CCD8B1BBE8421380BD7B3BC12873F808DED9, ___ids_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5024[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5025[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t3DCC32584F1959FE92134DA5294E2F9979B7F02B_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t3DCC32584F1959FE92134DA5294E2F9979B7F02B_StaticFields, ___U3CU3E9__2_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t3DCC32584F1959FE92134DA5294E2F9979B7F02B_StaticFields, ___U3CU3E9__5_0_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5025[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5026[1] = 
 {
 	static_cast<int32_t>(offsetof(TabletAttachmentPaths_t896F9C12247FD257B276F13765F19378060DB747_StaticFields, ___folders_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5027[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5028[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_tD199659377C7DCA969454D01E80252289E18F342, ___today_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5028[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5029[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tE96A6AE87CD1E512454DC3E46644DE5ED7425E1D_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tE96A6AE87CD1E512454DC3E46644DE5ED7425E1D_StaticFields, ___U3CU3E9__9_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tE96A6AE87CD1E512454DC3E46644DE5ED7425E1D_StaticFields, ___U3CU3E9__9_2_2)),static_cast<int32_t>(offsetof(U3CU3Ec_tE96A6AE87CD1E512454DC3E46644DE5ED7425E1D_StaticFields, ___U3CU3E9__31_0_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5030[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5031[2] = 
 {
 	static_cast<int32_t>(offsetof(NoteParams_t5B692A90B616009FE3D6EB92910ED2C85DB50385, ___neededGO_0)),static_cast<int32_t>(offsetof(NoteParams_t5B692A90B616009FE3D6EB92910ED2C85DB50385, ___texte_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5031[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5032[1] = 
 {
 	static_cast<int32_t>(offsetof(VideoManagerApp_t7CF0204FC57070E4A398DFBC1B8EE88B261362E3, ___goRapport_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5032[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5033[3] = 
 {
 	static_cast<int32_t>(offsetof(U3Cprepare_videoU3Ed__12_tFE12D7111F862EC1A5A7758828A96BE3D4A3B8D1, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3Cprepare_videoU3Ed__12_tFE12D7111F862EC1A5A7758828A96BE3D4A3B8D1, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3Cprepare_videoU3Ed__12_tFE12D7111F862EC1A5A7758828A96BE3D4A3B8D1, ___U3CU3E4__this_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5033[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5034[9] = 
 {
 	static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___videoURL_4)),static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___GOCanva_5)),static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___goLstRapport_6)),static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___goNotes_7)),static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___goChargement_8)),static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___UIRapport_9)),static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___ReturnToReport_10)),static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___rectTransform_11)),static_cast<int32_t>(offsetof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA, ___videoPlayer_12)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5034[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5035[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t67C4B0CE8A6C68B3E687A267F16351113315F378, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t67C4B0CE8A6C68B3E687A267F16351113315F378, ___captureDraft_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t67C4B0CE8A6C68B3E687A267F16351113315F378, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t67C4B0CE8A6C68B3E687A267F16351113315F378, ___U3CU3E9__3_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_0_t67C4B0CE8A6C68B3E687A267F16351113315F378, ___U3CU3E9__5_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5035[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5036[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_1_tB6F6627F1FE01D70D6153DBD46777F9B7BA386F3, ___context_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_1_tB6F6627F1FE01D70D6153DBD46777F9B7BA386F3, ___CSU24U3CU3E8__locals1_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_1_tB6F6627F1FE01D70D6153DBD46777F9B7BA386F3, ___U3CU3E9__2_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass2_1_tB6F6627F1FE01D70D6153DBD46777F9B7BA386F3, ___U3CU3E9__4_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5036[2] = 
-{
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t572198240F1546B9513A101285FF0382A5AD3B41, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t572198240F1546B9513A101285FF0382A5AD3B41, ___owner_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5037[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_1_tC90F386EAB5AD2338B0232EF3406B1BB88918422, ___context_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_1_tC90F386EAB5AD2338B0232EF3406B1BB88918422, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5038[3] = 
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t572198240F1546B9513A101285FF0382A5AD3B41, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_0_t572198240F1546B9513A101285FF0382A5AD3B41, ___owner_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5038[2] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tF87AA3E604BD73F819D7235500F3A3932FA76121, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tF87AA3E604BD73F819D7235500F3A3932FA76121, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tF87AA3E604BD73F819D7235500F3A3932FA76121, ___context_2)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_1_tC90F386EAB5AD2338B0232EF3406B1BB88918422, ___context_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass3_1_tC90F386EAB5AD2338B0232EF3406B1BB88918422, ___CSU24U3CU3E8__locals1_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5039[3] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tBFFB9CDF42749C0DE9721FB93D7E6D7D825FC99E, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tBFFB9CDF42749C0DE9721FB93D7E6D7D825FC99E, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tBFFB9CDF42749C0DE9721FB93D7E6D7D825FC99E, ___context_2)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tF87AA3E604BD73F819D7235500F3A3932FA76121, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tF87AA3E604BD73F819D7235500F3A3932FA76121, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass5_0_tF87AA3E604BD73F819D7235500F3A3932FA76121, ___context_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5040[3] = 
 {
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tBFFB9CDF42749C0DE9721FB93D7E6D7D825FC99E, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tBFFB9CDF42749C0DE9721FB93D7E6D7D825FC99E, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tBFFB9CDF42749C0DE9721FB93D7E6D7D825FC99E, ___context_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5041[3] = 
+{
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t587587512B80722DBB3DBA2C5456D90092566586, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t587587512B80722DBB3DBA2C5456D90092566586, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t587587512B80722DBB3DBA2C5456D90092566586, ___context_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5041[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5042[2] = 
 {
 	static_cast<int32_t>(offsetof(VideoRecording_tF9BDBE286EFA7F9DE6C9B5051F1657BAB17F49B0, ___nomChamp_4)),static_cast<int32_t>(offsetof(VideoRecording_tF9BDBE286EFA7F9DE6C9B5051F1657BAB17F49B0, ___recording_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5042[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5043[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_t164CE2EA5C300D17C343DE6A23605223D8AE336D, ___owner_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_t164CE2EA5C300D17C343DE6A23605223D8AE336D, ___captureDraft_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_t164CE2EA5C300D17C343DE6A23605223D8AE336D, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_t164CE2EA5C300D17C343DE6A23605223D8AE336D, ___maxSize_3)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_t164CE2EA5C300D17C343DE6A23605223D8AE336D, ___U3CU3E9__3_4)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_t164CE2EA5C300D17C343DE6A23605223D8AE336D, ___U3CU3E9__5_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5043[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5044[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_1_t09CC0FF74E46439CDAE3A88CB67DA07E96EBB36A, ___context_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_1_t09CC0FF74E46439CDAE3A88CB67DA07E96EBB36A, ___CSU24U3CU3E8__locals1_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_1_t09CC0FF74E46439CDAE3A88CB67DA07E96EBB36A, ___U3CU3E9__2_2)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_1_t09CC0FF74E46439CDAE3A88CB67DA07E96EBB36A, ___U3CU3E9__4_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5044[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5045[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t76A9325C1A56E1CD6814EB8F334895904A29A195, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t76A9325C1A56E1CD6814EB8F334895904A29A195, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_0_t76A9325C1A56E1CD6814EB8F334895904A29A195, ___maxSize_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5045[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5046[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_1_tA95C075BA18B5AB0D1B3B4268EA33643FB8D0B7E, ___context_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass7_1_tA95C075BA18B5AB0D1B3B4268EA33643FB8D0B7E, ___CSU24U3CU3E8__locals1_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5046[3] = 
-{
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t453693DE45AA81A77BAC149549CA1BCEDDACA096, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t453693DE45AA81A77BAC149549CA1BCEDDACA096, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t453693DE45AA81A77BAC149549CA1BCEDDACA096, ___context_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5047[3] = 
 {
-	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t4006F915C22260DC75F37EA163C7018815E7F750, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t4006F915C22260DC75F37EA163C7018815E7F750, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t4006F915C22260DC75F37EA163C7018815E7F750, ___context_2)),};
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t453693DE45AA81A77BAC149549CA1BCEDDACA096, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t453693DE45AA81A77BAC149549CA1BCEDDACA096, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass9_0_t453693DE45AA81A77BAC149549CA1BCEDDACA096, ___context_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5048[3] = 
 {
+	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t4006F915C22260DC75F37EA163C7018815E7F750, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t4006F915C22260DC75F37EA163C7018815E7F750, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t4006F915C22260DC75F37EA163C7018815E7F750, ___context_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5049[3] = 
+{
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t3FF0098811169CA4451206163439547F826FD58E, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t3FF0098811169CA4451206163439547F826FD58E, ___owner_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass11_0_t3FF0098811169CA4451206163439547F826FD58E, ___context_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5049[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5050[6] = 
 {
 	static_cast<int32_t>(offsetof(WebCamPhotoCamera_t9012ECCDB28660ED206FDE043EBBF32F914995F8, ___goRapport_4)),static_cast<int32_t>(offsetof(WebCamPhotoCamera_t9012ECCDB28660ED206FDE043EBBF32F914995F8, ___UICamera_5)),static_cast<int32_t>(offsetof(WebCamPhotoCamera_t9012ECCDB28660ED206FDE043EBBF32F914995F8, ___background_6)),static_cast<int32_t>(offsetof(WebCamPhotoCamera_t9012ECCDB28660ED206FDE043EBBF32F914995F8, ___fit_7)),static_cast<int32_t>(offsetof(WebCamPhotoCamera_t9012ECCDB28660ED206FDE043EBBF32F914995F8, ___montrerArriere_8)),static_cast<int32_t>(offsetof(WebCamPhotoCamera_t9012ECCDB28660ED206FDE043EBBF32F914995F8, ___nomChamp_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5050[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5051[2] = 
 {
 	static_cast<int32_t>(offsetof(VideoManager_tD52415921BDBDAFDF573E5FAA3CCFD7F996CD991, ___player_4)),static_cast<int32_t>(offsetof(VideoManager_tD52415921BDBDAFDF573E5FAA3CCFD7F996CD991, ___progress_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5051[3] = 
-{
-	static_cast<int32_t>(offsetof(ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15, ___ChatInputField_4)),static_cast<int32_t>(offsetof(ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15, ___ChatDisplayOutput_5)),static_cast<int32_t>(offsetof(ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15, ___ChatScrollbar_6)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5052[3] = 
 {
+	static_cast<int32_t>(offsetof(ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15, ___ChatInputField_4)),static_cast<int32_t>(offsetof(ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15, ___ChatDisplayOutput_5)),static_cast<int32_t>(offsetof(ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15, ___ChatScrollbar_6)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5053[3] = 
+{
 	static_cast<int32_t>(offsetof(DropdownSample_tCE5EBEBD2E880BDC4DF110CCD08388269E021100, ___text_4)),static_cast<int32_t>(offsetof(DropdownSample_tCE5EBEBD2E880BDC4DF110CCD08388269E021100, ___dropdownWithoutPlaceholder_5)),static_cast<int32_t>(offsetof(DropdownSample_tCE5EBEBD2E880BDC4DF110CCD08388269E021100, ___dropdownWithPlaceholder_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5053[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5054[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t7AF0F1ABA8D3AE9575A02603D2DC2137FA816557, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t7AF0F1ABA8D3AE9575A02603D2DC2137FA816557, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t7AF0F1ABA8D3AE9575A02603D2DC2137FA816557, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t7AF0F1ABA8D3AE9575A02603D2DC2137FA816557, ___U3CmatrixU3E5__2_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5054[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5055[3] = 
 {
 	static_cast<int32_t>(offsetof(EnvMapAnimator_tFBDB01D5863979E446E8FF4A3A9C1EA6933D38DB, ___RotationSpeeds_4)),static_cast<int32_t>(offsetof(EnvMapAnimator_tFBDB01D5863979E446E8FF4A3A9C1EA6933D38DB, ___m_textMeshPro_5)),static_cast<int32_t>(offsetof(EnvMapAnimator_tFBDB01D5863979E446E8FF4A3A9C1EA6933D38DB, ___m_material_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5062[12] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5063[12] = 
 {
 	static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_OnCharacterSelection_4)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_OnSpriteSelection_5)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_OnWordSelection_6)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_OnLineSelection_7)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_OnLinkSelection_8)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_TextComponent_9)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_Camera_10)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_Canvas_11)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_selectedLink_12)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_lastCharIndex_13)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_lastWordIndex_14)),static_cast<int32_t>(offsetof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333, ___m_lastLineIndex_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5063[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5064[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CStartU3Ed__10_tB81FF4C98E539AF1EEA095D6A6C11409A26E7819, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CStartU3Ed__10_tB81FF4C98E539AF1EEA095D6A6C11409A26E7819, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CStartU3Ed__10_tB81FF4C98E539AF1EEA095D6A6C11409A26E7819, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CStartU3Ed__10_tB81FF4C98E539AF1EEA095D6A6C11409A26E7819, ___U3CiU3E5__2_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5064[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5065[10] = 
 {
 	static_cast<int32_t>(offsetof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D, ___BenchmarkType_4)),static_cast<int32_t>(offsetof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D, ___TMProFont_5)),static_cast<int32_t>(offsetof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D, ___TextMeshFont_6)),static_cast<int32_t>(offsetof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D, ___m_textMeshPro_7)),static_cast<int32_t>(offsetof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D, ___m_textContainer_8)),static_cast<int32_t>(offsetof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D, ___m_textMesh_9)),0,0,static_cast<int32_t>(offsetof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D, ___m_material01_12)),static_cast<int32_t>(offsetof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D, ___m_material02_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5065[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5066[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CStartU3Ed__10_t06713955D554742C727996BE112A81AD0BCF3D00, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CStartU3Ed__10_t06713955D554742C727996BE112A81AD0BCF3D00, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CStartU3Ed__10_t06713955D554742C727996BE112A81AD0BCF3D00, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CStartU3Ed__10_t06713955D554742C727996BE112A81AD0BCF3D00, ___U3CiU3E5__2_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5066[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5067[10] = 
 {
 	static_cast<int32_t>(offsetof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7, ___BenchmarkType_4)),static_cast<int32_t>(offsetof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7, ___canvas_5)),static_cast<int32_t>(offsetof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7, ___TMProFont_6)),static_cast<int32_t>(offsetof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7, ___TextMeshFont_7)),static_cast<int32_t>(offsetof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7, ___m_textMeshPro_8)),static_cast<int32_t>(offsetof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7, ___m_textMesh_9)),0,0,static_cast<int32_t>(offsetof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7, ___m_material01_12)),static_cast<int32_t>(offsetof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7, ___m_material02_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5067[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5068[4] = 
 {
 	static_cast<int32_t>(offsetof(Benchmark02_t4F19F4C449CC8F7FAAED31A6C1D03F4192B3C7E8, ___SpawnType_4)),static_cast<int32_t>(offsetof(Benchmark02_t4F19F4C449CC8F7FAAED31A6C1D03F4192B3C7E8, ___NumberOfNPC_5)),static_cast<int32_t>(offsetof(Benchmark02_t4F19F4C449CC8F7FAAED31A6C1D03F4192B3C7E8, ___IsTextObjectScaleStatic_6)),static_cast<int32_t>(offsetof(Benchmark02_t4F19F4C449CC8F7FAAED31A6C1D03F4192B3C7E8, ___floatingText_Script_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5068[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5069[6] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5069[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5070[3] = 
 {
 	static_cast<int32_t>(offsetof(Benchmark03_t20465BC4BB859B19BA37877E83DC8946576C359D, ___NumberOfSamples_4)),static_cast<int32_t>(offsetof(Benchmark03_t20465BC4BB859B19BA37877E83DC8946576C359D, ___Benchmark_5)),static_cast<int32_t>(offsetof(Benchmark03_t20465BC4BB859B19BA37877E83DC8946576C359D, ___SourceFont_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5070[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5071[5] = 
 {
 	static_cast<int32_t>(offsetof(Benchmark04_t10F8FE01330047EC5B83FE59EE23381CD2BE2F01, ___SpawnType_4)),static_cast<int32_t>(offsetof(Benchmark04_t10F8FE01330047EC5B83FE59EE23381CD2BE2F01, ___MinPointSize_5)),static_cast<int32_t>(offsetof(Benchmark04_t10F8FE01330047EC5B83FE59EE23381CD2BE2F01, ___MaxPointSize_6)),static_cast<int32_t>(offsetof(Benchmark04_t10F8FE01330047EC5B83FE59EE23381CD2BE2F01, ___Steps_7)),static_cast<int32_t>(offsetof(Benchmark04_t10F8FE01330047EC5B83FE59EE23381CD2BE2F01, ___m_Transform_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5071[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5072[4] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5072[25] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5073[25] = 
 {
 	static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___cameraTransform_4)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___dummyTarget_5)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___CameraTarget_6)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___FollowDistance_7)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___MaxFollowDistance_8)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___MinFollowDistance_9)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___ElevationAngle_10)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___MaxElevationAngle_11)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___MinElevationAngle_12)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___OrbitalAngle_13)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___CameraMode_14)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___MovementSmoothing_15)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___RotationSmoothing_16)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___previousSmoothing_17)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___MovementSmoothingValue_18)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___RotationSmoothingValue_19)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___MoveSensitivity_20)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___currentVelocity_21)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___desiredPosition_22)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___mouseX_23)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___mouseY_24)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___moveVector_25)),static_cast<int32_t>(offsetof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8, ___mouseWheel_26)),0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5073[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5074[4] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5074[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5075[10] = 
 {
 	static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___SpinSpeed_4)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___RotationRange_5)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___m_transform_6)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___m_time_7)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___m_prevPOS_8)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___m_initial_Rotation_9)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___m_initial_Position_10)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___m_lightColor_11)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___frames_12)),static_cast<int32_t>(offsetof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B, ___Motion_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5075[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5076[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CAnimatePropertiesU3Ed__6_tF5A2F267919D456EDB1730E0AF6F8776728475FB, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CAnimatePropertiesU3Ed__6_tF5A2F267919D456EDB1730E0AF6F8776728475FB, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CAnimatePropertiesU3Ed__6_tF5A2F267919D456EDB1730E0AF6F8776728475FB, ___U3CU3E4__this_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5076[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5077[4] = 
 {
 	static_cast<int32_t>(offsetof(ShaderPropAnimator_t768B23A41FC3CFB5B3C2501C2411B4DEBA296906, ___m_Renderer_4)),static_cast<int32_t>(offsetof(ShaderPropAnimator_t768B23A41FC3CFB5B3C2501C2411B4DEBA296906, ___m_Material_5)),static_cast<int32_t>(offsetof(ShaderPropAnimator_t768B23A41FC3CFB5B3C2501C2411B4DEBA296906, ___GlowCurve_6)),static_cast<int32_t>(offsetof(ShaderPropAnimator_t768B23A41FC3CFB5B3C2501C2411B4DEBA296906, ___m_frame_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5077[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5078[3] = 
 {
 	static_cast<int32_t>(offsetof(SimpleScript_t2024C71CEB7376A61970D719F7476FCEB3390DBF, ___m_textMeshPro_4)),0,static_cast<int32_t>(offsetof(SimpleScript_t2024C71CEB7376A61970D719F7476FCEB3390DBF, ___m_frame_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5078[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5079[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__7_t81F532662DA2606D7C0F4196B3804AB983C30508, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__7_t81F532662DA2606D7C0F4196B3804AB983C30508, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__7_t81F532662DA2606D7C0F4196B3804AB983C30508, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__7_t81F532662DA2606D7C0F4196B3804AB983C30508, ___U3Cold_CurveScaleU3E5__2_3)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__7_t81F532662DA2606D7C0F4196B3804AB983C30508, ___U3Cold_ShearValueU3E5__3_4)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__7_t81F532662DA2606D7C0F4196B3804AB983C30508, ___U3Cold_curveU3E5__4_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5079[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5080[4] = 
 {
 	static_cast<int32_t>(offsetof(SkewTextExample_t23E1D8362105119C600703D984514C02617441D1, ___m_TextComponent_4)),static_cast<int32_t>(offsetof(SkewTextExample_t23E1D8362105119C600703D984514C02617441D1, ___VertexCurve_5)),static_cast<int32_t>(offsetof(SkewTextExample_t23E1D8362105119C600703D984514C02617441D1, ___CurveScale_6)),static_cast<int32_t>(offsetof(SkewTextExample_t23E1D8362105119C600703D984514C02617441D1, ___ShearAmount_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5080[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5081[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t34C4F7117E4A5E63F9D03A9DD3C2493CEB376E75, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t34C4F7117E4A5E63F9D03A9DD3C2493CEB376E75, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t34C4F7117E4A5E63F9D03A9DD3C2493CEB376E75, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t34C4F7117E4A5E63F9D03A9DD3C2493CEB376E75, ___U3CtotalVisibleCharactersU3E5__2_3)),static_cast<int32_t>(offsetof(U3CStartU3Ed__4_t34C4F7117E4A5E63F9D03A9DD3C2493CEB376E75, ___U3CcounterU3E5__3_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5081[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5082[3] = 
 {
 	static_cast<int32_t>(offsetof(TeleType_tA6F2E696EFE0B4124756D8810A7AAFB7829EE2F5, ___label01_4)),static_cast<int32_t>(offsetof(TeleType_tA6F2E696EFE0B4124756D8810A7AAFB7829EE2F5, ___label02_5)),static_cast<int32_t>(offsetof(TeleType_tA6F2E696EFE0B4124756D8810A7AAFB7829EE2F5, ___m_textMeshPro_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5082[7] = 
-{
-	static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___textComponent_2)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CtextInfoU3E5__2_4)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CtotalVisibleCharactersU3E5__3_5)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CvisibleCountU3E5__4_6)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5083[7] = 
 {
+	static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___textComponent_2)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CtextInfoU3E5__2_4)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CtotalVisibleCharactersU3E5__3_5)),static_cast<int32_t>(offsetof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9, ___U3CvisibleCountU3E5__4_6)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5084[7] = 
+{
 	static_cast<int32_t>(offsetof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8, ___textComponent_2)),static_cast<int32_t>(offsetof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8, ___U3CtotalWordCountU3E5__2_3)),static_cast<int32_t>(offsetof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8, ___U3CtotalVisibleCharactersU3E5__3_4)),static_cast<int32_t>(offsetof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8, ___U3CcounterU3E5__4_5)),static_cast<int32_t>(offsetof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8, ___U3CvisibleCountU3E5__5_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5084[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5085[2] = 
 {
 	static_cast<int32_t>(offsetof(TextConsoleSimulator_t986082F574CD2A38D6E40D856C6A9926D7EF49D2, ___m_TextComponent_4)),static_cast<int32_t>(offsetof(TextConsoleSimulator_t986082F574CD2A38D6E40D856C6A9926D7EF49D2, ___hasTextChanged_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5085[10] = 
-{
-	static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CCountDurationU3E5__2_3)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3Cstarting_CountU3E5__3_4)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3Ccurrent_CountU3E5__4_5)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3Cstart_posU3E5__5_6)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3Cstart_colorU3E5__6_7)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CalphaU3E5__7_8)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CfadeDurationU3E5__8_9)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5086[10] = 
 {
+	static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CCountDurationU3E5__2_3)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3Cstarting_CountU3E5__3_4)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3Ccurrent_CountU3E5__4_5)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3Cstart_posU3E5__5_6)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3Cstart_colorU3E5__6_7)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CalphaU3E5__7_8)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3, ___U3CfadeDurationU3E5__8_9)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5087[10] = 
+{
 	static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3CCountDurationU3E5__2_3)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3Cstarting_CountU3E5__3_4)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3Ccurrent_CountU3E5__4_5)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3Cstart_posU3E5__5_6)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3Cstart_colorU3E5__6_7)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3CalphaU3E5__7_8)),static_cast<int32_t>(offsetof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0, ___U3CfadeDurationU3E5__8_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5087[13] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5088[13] = 
 {
 	static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___TheFont_4)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___m_floatingText_5)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___m_textMeshPro_6)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___m_textMesh_7)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___m_transform_8)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___m_floatingText_Transform_9)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___m_cameraTransform_10)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___lastPOS_11)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___lastRotation_12)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___SpawnType_13)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31, ___IsTextObjectScaleStatic_14)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31_StaticFields, ___k_WaitForEndOfFrame_15)),static_cast<int32_t>(offsetof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31_StaticFields, ___k_WaitForSecondsRandom_16)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5088[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5089[4] = 
 {
 	static_cast<int32_t>(offsetof(TextMeshSpawner_tB6905931E9BE4D7A2A2E37A51E221A7B462D75BB, ___SpawnType_4)),static_cast<int32_t>(offsetof(TextMeshSpawner_tB6905931E9BE4D7A2A2E37A51E221A7B462D75BB, ___NumberOfNPC_5)),static_cast<int32_t>(offsetof(TextMeshSpawner_tB6905931E9BE4D7A2A2E37A51E221A7B462D75BB, ___TheFont_6)),static_cast<int32_t>(offsetof(TextMeshSpawner_tB6905931E9BE4D7A2A2E37A51E221A7B462D75BB, ___floatingText_Script_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5089[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5090[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5090[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5091[6] = 
 {
 	static_cast<int32_t>(offsetof(TMPro_InstructionOverlay_t1CFD12C64F70D5D2FBE29466015C02776A406B62, ___AnchorPosition_4)),0,static_cast<int32_t>(offsetof(TMPro_InstructionOverlay_t1CFD12C64F70D5D2FBE29466015C02776A406B62, ___m_TextMeshPro_6)),static_cast<int32_t>(offsetof(TMPro_InstructionOverlay_t1CFD12C64F70D5D2FBE29466015C02776A406B62, ___m_textContainer_7)),static_cast<int32_t>(offsetof(TMPro_InstructionOverlay_t1CFD12C64F70D5D2FBE29466015C02776A406B62, ___m_frameCounter_transform_8)),static_cast<int32_t>(offsetof(TMPro_InstructionOverlay_t1CFD12C64F70D5D2FBE29466015C02776A406B62, ___m_camera_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5091[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5092[3] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5092[5] = 
-{
-	static_cast<int32_t>(offsetof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305, ___ObjectType_4)),static_cast<int32_t>(offsetof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305, ___isStatic_5)),static_cast<int32_t>(offsetof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305, ___m_text_6)),0,static_cast<int32_t>(offsetof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305, ___count_8)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5093[5] = 
 {
+	static_cast<int32_t>(offsetof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305, ___ObjectType_4)),static_cast<int32_t>(offsetof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305, ___isStatic_5)),static_cast<int32_t>(offsetof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305, ___m_text_6)),0,static_cast<int32_t>(offsetof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305, ___count_8)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5094[5] = 
+{
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5094[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5095[10] = 
 {
 	static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___UpdateInterval_4)),static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___m_LastInterval_5)),static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___m_Frames_6)),static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___AnchorPosition_7)),static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___htmlColorTag_8)),0,static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___m_TextMeshPro_10)),static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___m_frameCounter_transform_11)),static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___m_camera_12)),static_cast<int32_t>(offsetof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B, ___last_AnchorPosition_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5095[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5096[2] = 
 {
 	static_cast<int32_t>(offsetof(TMP_TextEventCheck_tC19A6E94690E74ED73926E8EDC5F611501DC6233, ___TextEventHandler_4)),static_cast<int32_t>(offsetof(TMP_TextEventCheck_tC19A6E94690E74ED73926E8EDC5F611501DC6233, ___m_TextComponent_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5097[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5098[6] = 
 {
 	static_cast<int32_t>(offsetof(TMP_TextSelector_A_t088F530FC9DE9E7B6AC9720D50A05B757189B294, ___m_TextMeshPro_4)),static_cast<int32_t>(offsetof(TMP_TextSelector_A_t088F530FC9DE9E7B6AC9720D50A05B757189B294, ___m_Camera_5)),static_cast<int32_t>(offsetof(TMP_TextSelector_A_t088F530FC9DE9E7B6AC9720D50A05B757189B294, ___m_isHoveringObject_6)),static_cast<int32_t>(offsetof(TMP_TextSelector_A_t088F530FC9DE9E7B6AC9720D50A05B757189B294, ___m_selectedLink_7)),static_cast<int32_t>(offsetof(TMP_TextSelector_A_t088F530FC9DE9E7B6AC9720D50A05B757189B294, ___m_lastCharIndex_8)),static_cast<int32_t>(offsetof(TMP_TextSelector_A_t088F530FC9DE9E7B6AC9720D50A05B757189B294, ___m_lastWordIndex_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5098[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5099[14] = 
 {
 	static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___TextPopup_Prefab_01_4)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_TextPopup_RectTransform_5)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_TextPopup_TMPComponent_6)),0,0,static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_TextMeshPro_9)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_Canvas_10)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_Camera_11)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___isHoveringObject_12)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_selectedWord_13)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_selectedLink_14)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_lastIndex_15)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_matrix_16)),static_cast<int32_t>(offsetof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2, ___m_cachedMeshInfoVertexData_17)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5099[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5100[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5100[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5101[9] = 
 {
 	static_cast<int32_t>(offsetof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E, ___UpdateInterval_4)),static_cast<int32_t>(offsetof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E, ___m_LastInterval_5)),static_cast<int32_t>(offsetof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E, ___m_Frames_6)),static_cast<int32_t>(offsetof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E, ___AnchorPosition_7)),static_cast<int32_t>(offsetof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E, ___htmlColorTag_8)),0,static_cast<int32_t>(offsetof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E, ___m_TextMeshPro_10)),static_cast<int32_t>(offsetof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E, ___m_frameCounter_transform_11)),static_cast<int32_t>(offsetof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E, ___last_AnchorPosition_12)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5101[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5102[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__3_t88CF335125784EBBA1DA65AF7B815F1814D31264, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__3_t88CF335125784EBBA1DA65AF7B815F1814D31264, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__3_t88CF335125784EBBA1DA65AF7B815F1814D31264, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__3_t88CF335125784EBBA1DA65AF7B815F1814D31264, ___U3CtextInfoU3E5__2_3)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__3_t88CF335125784EBBA1DA65AF7B815F1814D31264, ___U3CcurrentCharacterU3E5__3_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5102[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5103[1] = 
 {
 	static_cast<int32_t>(offsetof(VertexColorCycler_t527535DC3F38CBB70E8A4B35907DA8EC4FC62C8D, ___m_TextComponent_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5103[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5104[3] = 
 {
 	static_cast<int32_t>(offsetof(VertexAnim_tFF5399F548EE5426E46DEB662F561DDE129E20D7, ___angleRange_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(VertexAnim_tFF5399F548EE5426E46DEB662F561DDE129E20D7, ___angle_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(VertexAnim_tFF5399F548EE5426E46DEB662F561DDE129E20D7, ___speed_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5104[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5105[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956, ___U3CtextInfoU3E5__2_3)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956, ___U3CloopCountU3E5__3_4)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956, ___U3CvertexAnimU3E5__4_5)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956, ___U3CcachedMeshInfoU3E5__5_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5105[5] = 
-{
-	static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___AngleMultiplier_4)),static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___SpeedMultiplier_5)),static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___CurveScale_6)),static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___m_TextComponent_7)),static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___hasTextChanged_8)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5106[5] = 
 {
+	static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___AngleMultiplier_4)),static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___SpeedMultiplier_5)),static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___CurveScale_6)),static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___m_TextComponent_7)),static_cast<int32_t>(offsetof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7, ___hasTextChanged_8)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5107[5] = 
+{
 	static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2E62EF65D8AE7185E18D8711E582A76E45AC843E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2E62EF65D8AE7185E18D8711E582A76E45AC843E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2E62EF65D8AE7185E18D8711E582A76E45AC843E, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2E62EF65D8AE7185E18D8711E582A76E45AC843E, ___U3CtextInfoU3E5__2_3)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__11_t2E62EF65D8AE7185E18D8711E582A76E45AC843E, ___U3CcopyOfVerticesU3E5__3_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5107[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5108[6] = 
 {
 	static_cast<int32_t>(offsetof(VertexShakeA_t0915AA60878050D69BA28697506CF5CF6F789E8F, ___AngleMultiplier_4)),static_cast<int32_t>(offsetof(VertexShakeA_t0915AA60878050D69BA28697506CF5CF6F789E8F, ___SpeedMultiplier_5)),static_cast<int32_t>(offsetof(VertexShakeA_t0915AA60878050D69BA28697506CF5CF6F789E8F, ___ScaleMultiplier_6)),static_cast<int32_t>(offsetof(VertexShakeA_t0915AA60878050D69BA28697506CF5CF6F789E8F, ___RotationMultiplier_7)),static_cast<int32_t>(offsetof(VertexShakeA_t0915AA60878050D69BA28697506CF5CF6F789E8F, ___m_TextComponent_8)),static_cast<int32_t>(offsetof(VertexShakeA_t0915AA60878050D69BA28697506CF5CF6F789E8F, ___hasTextChanged_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5108[5] = 
-{
-	static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CtextInfoU3E5__2_3)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CcopyOfVerticesU3E5__3_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5109[5] = 
 {
+	static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CtextInfoU3E5__2_3)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E, ___U3CcopyOfVerticesU3E5__3_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5110[5] = 
+{
 	static_cast<int32_t>(offsetof(VertexShakeB_tA3849618A1BE8DCE150A615F38CE2E247FC6F6C8, ___AngleMultiplier_4)),static_cast<int32_t>(offsetof(VertexShakeB_tA3849618A1BE8DCE150A615F38CE2E247FC6F6C8, ___SpeedMultiplier_5)),static_cast<int32_t>(offsetof(VertexShakeB_tA3849618A1BE8DCE150A615F38CE2E247FC6F6C8, ___CurveScale_6)),static_cast<int32_t>(offsetof(VertexShakeB_tA3849618A1BE8DCE150A615F38CE2E247FC6F6C8, ___m_TextComponent_7)),static_cast<int32_t>(offsetof(VertexShakeB_tA3849618A1BE8DCE150A615F38CE2E247FC6F6C8, ___hasTextChanged_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5110[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5111[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t62C0E1CEED92DDFC3DD4C58EC8806FC7D82A7FB7, ___modifiedCharScale_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass10_0_t62C0E1CEED92DDFC3DD4C58EC8806FC7D82A7FB7, ___U3CU3E9__0_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5111[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5112[7] = 
 {
 	static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123, ___U3CU3E8__1_3)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123, ___U3CtextInfoU3E5__2_4)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123, ___U3CcachedMeshInfoVertexDataU3E5__3_5)),static_cast<int32_t>(offsetof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123, ___U3CscaleSortingOrderU3E5__4_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5112[5] = 
-{
-	static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___AngleMultiplier_4)),static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___SpeedMultiplier_5)),static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___CurveScale_6)),static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___m_TextComponent_7)),static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___hasTextChanged_8)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5113[5] = 
 {
-	static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3Cold_CurveScaleU3E5__2_3)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3Cold_curveU3E5__3_4)),};
+	static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___AngleMultiplier_4)),static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___SpeedMultiplier_5)),static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___CurveScale_6)),static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___m_TextComponent_7)),static_cast<int32_t>(offsetof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6, ___hasTextChanged_8)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5114[5] = 
 {
+	static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3Cold_CurveScaleU3E5__2_3)),static_cast<int32_t>(offsetof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E, ___U3Cold_curveU3E5__3_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5115[5] = 
+{
 	static_cast<int32_t>(offsetof(WarpTextExample_tB54C406E58B9D90FC49CD73B5FBF7FAFCCD3CD7E, ___m_TextComponent_4)),static_cast<int32_t>(offsetof(WarpTextExample_tB54C406E58B9D90FC49CD73B5FBF7FAFCCD3CD7E, ___VertexCurve_5)),static_cast<int32_t>(offsetof(WarpTextExample_tB54C406E58B9D90FC49CD73B5FBF7FAFCCD3CD7E, ___AngleMultiplier_6)),static_cast<int32_t>(offsetof(WarpTextExample_tB54C406E58B9D90FC49CD73B5FBF7FAFCCD3CD7E, ___SpeedMultiplier_7)),static_cast<int32_t>(offsetof(WarpTextExample_tB54C406E58B9D90FC49CD73B5FBF7FAFCCD3CD7E, ___CurveScale_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5115[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5116[6] = 
 {
 	static_cast<int32_t>(offsetof(SoundManagerDemo_t183A152C742D001A653CE9276E96180DFE01F304, ___SoundSlider_4)),static_cast<int32_t>(offsetof(SoundManagerDemo_t183A152C742D001A653CE9276E96180DFE01F304, ___MusicSlider_5)),static_cast<int32_t>(offsetof(SoundManagerDemo_t183A152C742D001A653CE9276E96180DFE01F304, ___SoundCountTextBox_6)),static_cast<int32_t>(offsetof(SoundManagerDemo_t183A152C742D001A653CE9276E96180DFE01F304, ___PersistToggle_7)),static_cast<int32_t>(offsetof(SoundManagerDemo_t183A152C742D001A653CE9276E96180DFE01F304, ___SoundAudioSources_8)),static_cast<int32_t>(offsetof(SoundManagerDemo_t183A152C742D001A653CE9276E96180DFE01F304, ___MusicAudioSources_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5116[12] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5117[12] = 
 {
 	static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___U3CAudioSourceU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___U3CTargetVolumeU3Ek__BackingField_1)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___U3COriginalTargetVolumeU3Ek__BackingField_2)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___U3CStoppingU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___U3CPersistU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___U3CTagU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___startVolume_6)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___startMultiplier_7)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___stopMultiplier_8)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___currentMultiplier_9)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___timestamp_10)),static_cast<int32_t>(offsetof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216, ___paused_11)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5118[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5119[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CRemoveVolumeFromClipU3Ed__24_t66AFC81D459739B38F239A02027F15AC23556CE9, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CRemoveVolumeFromClipU3Ed__24_t66AFC81D459739B38F239A02027F15AC23556CE9, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CRemoveVolumeFromClipU3Ed__24_t66AFC81D459739B38F239A02027F15AC23556CE9, ___clip_2)),static_cast<int32_t>(offsetof(U3CRemoveVolumeFromClipU3Ed__24_t66AFC81D459739B38F239A02027F15AC23556CE9, ___volume_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5119[15] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5120[15] = 
 {
 	static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___persistTag_4)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___needsInitialize_5)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___root_6)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___instance_7)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___music_8)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___musicOneShot_9)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___sounds_10)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___persistedSounds_11)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___soundsOneShot_12)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___soundVolume_13)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___musicVolume_14)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___updated_15)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___pauseSoundsOnApplicationPause_16)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___MaxDuplicateAudioClips_17)),static_cast<int32_t>(offsetof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields, ___StopSoundsOnLevelLoad_18)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5120[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5121[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t50945AB5DE8D524CCF2E81E18EA080A60C08AAAB_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t50945AB5DE8D524CCF2E81E18EA080A60C08AAAB_StaticFields, ___U3CU3E9__6_0_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5121[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5122[6] = 
 {
 	static_cast<int32_t>(offsetof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62_StaticFields, ___audioSource_4)),static_cast<int32_t>(offsetof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62_StaticFields, ___samplesData_5)),0,static_cast<int32_t>(offsetof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62, ___keyCode_7)),static_cast<int32_t>(offsetof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62, ___SaveButton_8)),static_cast<int32_t>(offsetof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62, ___fileName_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5124[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5125[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_tFBF50BA68A2EF404EAF905CA73200EEB682CFEB2, ___date_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_tFBF50BA68A2EF404EAF905CA73200EEB682CFEB2, ___dayButton_1)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass31_0_tFBF50BA68A2EF404EAF905CA73200EEB682CFEB2, ___U3CU3E4__this_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5125[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5126[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t048FEFAB0FD85B2EFA30E9ED71D0A3C8DD5E2243, ___yearCopy_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass33_0_t048FEFAB0FD85B2EFA30E9ED71D0A3C8DD5E2243, ___U3CU3E4__this_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5126[20] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5127[20] = 
 {
 	static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___monthYearLabel_65)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___prevMonthButton_66)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___nextMonthButton_67)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___prevYearButton_68)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___nextYearButton_69)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___prevMonthPickerButton_70)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___nextMonthPickerButton_71)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___selectedYearLabel_72)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___selectedMonthLabel_73)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___selectedDateField_74)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___calendarContainer_75)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___daysGrid_76)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___yearGrid_77)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___weekdaysGrid_78)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___currentDate_79)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___currentDateValue_80)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___selectedDayButton_81)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___sizeCalendar_82)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___originalParent_83)),static_cast<int32_t>(offsetof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266, ___rootContainer_84)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5129[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5130[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass27_0_t4509160D12EE10A2D091F602DB9DD7A113B7F4DA, ___U3CU3E4__this_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass27_0_t4509160D12EE10A2D091F602DB9DD7A113B7F4DA, ___value_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5130[19] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5131[19] = 
 {
 	static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___selectedNumberField_65)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___currentValueLabel_66)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___validationLabel_67)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___numberPadContainer_68)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___originalParent_69)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___rootContainer_70)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___dotButton_71)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___confirmButton_72)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___isOpen_73)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___tapOpener_74)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___committedValue_75)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___pendingValue_76)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___minValue_77)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___maxValue_78)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___stepValue_79)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___allowDecimal_80)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___currentValidity_81)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___currentValidationMessage_82)),static_cast<int32_t>(offsetof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011, ___numberPadSize_83)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5131[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5132[8] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5132[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5133[3] = 
 {
 	static_cast<int32_t>(offsetof(ParseResult_tA916F16AEAE2A9FC5F3D7CCFD5BFA2FE5B09C484, ___result_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(ParseResult_tA916F16AEAE2A9FC5F3D7CCFD5BFA2FE5B09C484, ___offset_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(ParseResult_tA916F16AEAE2A9FC5F3D7CCFD5BFA2FE5B09C484, ___pause_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5136[16] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5137[16] = 
 {
 	static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3El__initialThreadId_2)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___jsonString_3)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3E3__jsonString_4)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___offset_5)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3E3__offset_6)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___endOffset_7)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3E3__endOffset_8)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___maxDepth_9)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3E3__maxDepth_10)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___storeExcessLevels_11)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3E3__storeExcessLevels_12)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CjsonObjectU3E5__2_13)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CU3E7__wrap2_14)),static_cast<int32_t>(offsetof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0, ___U3CeU3E5__4_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5137[27] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5138[27] = 
 {
 	static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3El__initialThreadId_2)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___inputString_3)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E3__inputString_4)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___offset_5)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E3__offset_6)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___endOffset_7)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E3__endOffset_8)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___container_9)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E3__container_10)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___maxDepth_11)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E3__maxDepth_12)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___storeExcessLevels_13)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E3__storeExcessLevels_14)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___depth_15)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E3__depth_16)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___isRoot_17)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E3__isRoot_18)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CstartOffsetU3E5__2_19)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CquoteStartU3E5__3_20)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CquoteEndU3E5__4_21)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3ClastValidOffsetU3E5__5_22)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CopenQuoteU3E5__6_23)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CbakeDepthU3E5__7_24)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CU3E7__wrap7_25)),static_cast<int32_t>(offsetof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548, ___U3CeU3E5__9_26)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5138[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5139[6] = 
 {
 	static_cast<int32_t>(offsetof(U3CBakeAsyncU3Ed__144_t5CC28A6267A4E921B9339C070C53472C3FF408DD, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CBakeAsyncU3Ed__144_t5CC28A6267A4E921B9339C070C53472C3FF408DD, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CBakeAsyncU3Ed__144_t5CC28A6267A4E921B9339C070C53472C3FF408DD, ___U3CU3El__initialThreadId_2)),static_cast<int32_t>(offsetof(U3CBakeAsyncU3Ed__144_t5CC28A6267A4E921B9339C070C53472C3FF408DD, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CBakeAsyncU3Ed__144_t5CC28A6267A4E921B9339C070C53472C3FF408DD, ___U3CbuilderU3E5__2_4)),static_cast<int32_t>(offsetof(U3CBakeAsyncU3Ed__144_t5CC28A6267A4E921B9339C070C53472C3FF408DD, ___U3CenumeratorU3E5__3_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5139[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5140[8] = 
 {
 	static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19, ___U3CU3El__initialThreadId_2)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19, ___pretty_4)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19, ___U3CU3E3__pretty_5)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19, ___U3CbuilderU3E5__2_6)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19, ___U3CU3E7__wrap2_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5140[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5141[9] = 
 {
 	static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___U3CU3El__initialThreadId_2)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___builder_4)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___U3CU3E3__builder_5)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___pretty_6)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___U3CU3E3__pretty_7)),static_cast<int32_t>(offsetof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81, ___U3CenumeratorU3E5__2_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5141[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5142[14] = 
 {
 	static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CU3El__initialThreadId_2)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___builder_4)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CU3E3__builder_5)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___depth_6)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CU3E3__depth_7)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___pretty_8)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CU3E3__pretty_9)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CfieldCountU3E5__2_10)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CarraySizeU3E5__3_11)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CindexU3E5__4_12)),static_cast<int32_t>(offsetof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F, ___U3CU3E7__wrap4_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5142[19] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5143[19] = 
 {
 	0,0,0,0,0,0,0,0,0,static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC_StaticFields, ___PrintWatch_9)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC_StaticFields, ___Whitespace_10)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC, ___type_11)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC, ___list_12)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC, ___keys_13)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC, ___stringValue_14)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC, ___isInteger_15)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC, ___longValue_16)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC, ___boolValue_17)),static_cast<int32_t>(offsetof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC, ___doubleValue_18)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5143[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5144[2] = 
 {
 	static_cast<int32_t>(offsetof(JSONObjectEnumerator_t943E3CCEC1B0A03D69F4FBD7A99C8355AEC408E5, ___target_0)),static_cast<int32_t>(offsetof(JSONObjectEnumerator_t943E3CCEC1B0A03D69F4FBD7A99C8355AEC408E5, ___position_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5146[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5147[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields, ___13BA99FB374DE24EB2656ACE253C54E2DA7EBAEDA4DD3DAB04852553EAF91EF6_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5149[1] = 
-{
-	static_cast<int32_t>(offsetof(NullableAttribute_t544B22AD62627640760F7713B8E0624ADCFF8D7E, ___NullableFlags_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5150[1] = 
 {
+	static_cast<int32_t>(offsetof(NullableAttribute_t544B22AD62627640760F7713B8E0624ADCFF8D7E, ___NullableFlags_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5151[1] = 
+{
 	static_cast<int32_t>(offsetof(NullableContextAttribute_tACDB0E7FAD9E15A9FE9566EB6D4933796CAD9B18, ___Flag_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5152[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5153[1] = 
 {
 	static_cast<int32_t>(offsetof(LocalAppContextSwitches_t32A03612C8E7838013404DDA832026A71AC1F6BE_StaticFields, ___s_allowArbitraryTypeInstantiation_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5153[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5154[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tE5FC9D65B3489A2167871CB768759D115B176988_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tE5FC9D65B3489A2167871CB768759D115B176988_StaticFields, ___U3CU3E9__6_0_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5154[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5155[3] = 
 {
 	static_cast<int32_t>(offsetof(LocalAppContext_tD045B134093312B71751DE03CA81AFBB6B115C8E_StaticFields, ___s_isDisableCachingInitialized_0)),static_cast<int32_t>(offsetof(LocalAppContext_tD045B134093312B71751DE03CA81AFBB6B115C8E_StaticFields, ___s_disableCaching_1)),static_cast<int32_t>(offsetof(LocalAppContext_tD045B134093312B71751DE03CA81AFBB6B115C8E_StaticFields, ___s_syncObject_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5155[35] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5156[35] = 
 {
 	static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____allowNull_3)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____caption_4)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____columnName_5)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____dataType_6)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____storageType_7)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____defaultValue_8)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____dateTimeMode_9)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____expression_10)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____maxLength_11)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____ordinal_12)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____readOnly_13)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____sortIndex_14)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____table_15)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____unique_16)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____columnMapping_17)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____hashCode_18)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____errors_19)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____isSqlType_20)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____implementsINullable_21)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____implementsIChangeTracking_22)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____implementsIRevertibleChangeTracking_23)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____implementsIXMLSerializable_24)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____defaultValueIsNull_25)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____dependentColumns_26)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____extendedProperties_27)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____storage_28)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____autoInc_29)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____columnUri_30)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____columnPrefix_31)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____encodedColumnName_32)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____simpleType_33)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66_StaticFields, ___s_objectTypeCount_34)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ____objectID_35)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ___U3CXmlDataTypeU3Ek__BackingField_36)),static_cast<int32_t>(offsetof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66, ___PropertyChanging_37)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5156[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5157[1] = 
 {
 	static_cast<int32_t>(offsetof(AutoIncrementValue_tB454D864DCB48A3C8EB2F806BD0AB284BB735BCE, ___U3CAutoU3Ek__BackingField_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5157[3] = 
-{
-	static_cast<int32_t>(offsetof(AutoIncrementInt64_t602ECA0D293E98D04B4BDB5F3C6291CA44C4B5EC, ____current_1)),static_cast<int32_t>(offsetof(AutoIncrementInt64_t602ECA0D293E98D04B4BDB5F3C6291CA44C4B5EC, ____seed_2)),static_cast<int32_t>(offsetof(AutoIncrementInt64_t602ECA0D293E98D04B4BDB5F3C6291CA44C4B5EC, ____step_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5158[3] = 
 {
+	static_cast<int32_t>(offsetof(AutoIncrementInt64_t602ECA0D293E98D04B4BDB5F3C6291CA44C4B5EC, ____current_1)),static_cast<int32_t>(offsetof(AutoIncrementInt64_t602ECA0D293E98D04B4BDB5F3C6291CA44C4B5EC, ____seed_2)),static_cast<int32_t>(offsetof(AutoIncrementInt64_t602ECA0D293E98D04B4BDB5F3C6291CA44C4B5EC, ____step_3)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5159[3] = 
+{
 	static_cast<int32_t>(offsetof(AutoIncrementBigInteger_tAAD6FA93B80FC7044741284466A29DBBE81AA71E, ____current_1)),static_cast<int32_t>(offsetof(AutoIncrementBigInteger_tAAD6FA93B80FC7044741284466A29DBBE81AA71E, ____seed_2)),static_cast<int32_t>(offsetof(AutoIncrementBigInteger_tAAD6FA93B80FC7044741284466A29DBBE81AA71E, ____step_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5170[29] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5171[29] = 
 {
 	static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____defaultViewManager_3)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____tableCollection_4)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____relationCollection_5)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____extendedProperties_6)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____dataSetName_7)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____datasetPrefix_8)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____namespaceURI_9)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____enforceConstraints_10)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____caseSensitive_11)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____culture_12)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____cultureUserSet_13)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____fInReadXml_14)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____fInLoadDiffgram_15)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____fTopLevelTable_16)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____fInitInProgress_17)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____fEnableCascading_18)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____fIsSchemaLoading_19)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____mainTableName_20)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____remotingFormat_21)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____defaultViewManagerLock_22)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B_StaticFields, ___s_objectTypeCount_23)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____objectID_24)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B_StaticFields, ___s_schemaTypeForWSDL_25)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____useDataSetSchemaOnly_26)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ____udtIsWrapped_27)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ___PropertyChanging_28)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ___MergeFailed_29)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ___DataRowCreated_30)),static_cast<int32_t>(offsetof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B, ___ClearFunctionCalled_31)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5171[1] = 
-{
-	static_cast<int32_t>(offsetof(RowDiffIdUsageSection_t157154888DA88AD7D8A00E97657B47BCFEE3AF0D, ____targetTable_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5172[1] = 
 {
+	static_cast<int32_t>(offsetof(RowDiffIdUsageSection_t157154888DA88AD7D8A00E97657B47BCFEE3AF0D, ____targetTable_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5173[1] = 
+{
 	static_cast<int32_t>(offsetof(DSRowDiffIdUsageSection_tAA85427FBBFA116FDA0BD0EA17A579EF777C716A, ____targetDS_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5173[73] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5174[73] = 
 {
 	static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____dataSet_3)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____defaultView_4)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____nextRowID_5)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____rowCollection_6)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____columnCollection_7)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____constraintCollection_8)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____elementColumnCount_9)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____parentRelationsCollection_10)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____childRelationsCollection_11)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____recordManager_12)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____indexes_13)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____shadowIndexes_14)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____shadowCount_15)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____extendedProperties_16)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____tableName_17)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____tableNamespace_18)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____tablePrefix_19)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____displayExpression_20)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____fNestedInDataset_21)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____culture_22)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____cultureUserSet_23)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____compareInfo_24)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____compareFlags_25)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____formatProvider_26)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____hashCodeProvider_27)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____caseSensitive_28)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____caseSensitiveUserSet_29)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____encodedTableName_30)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____xmlText_31)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____colUnique_32)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____minOccurs_33)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____maxOccurs_34)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____repeatableElement_35)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____typeName_36)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____primaryKey_37)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____primaryIndex_38)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____delayedSetPrimaryKey_39)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____loadIndex_40)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____loadIndexwithOriginalAdded_41)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____loadIndexwithCurrentDeleted_42)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____suspendIndexEvents_43)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____inDataLoad_44)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____schemaLoading_45)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____enforceConstraints_46)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____suspendEnforceConstraints_47)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ___fInitInProgress_48)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____inLoad_49)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____fInLoadDiffgram_50)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____isTypedDataTable_51)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____emptyDataRowArray_52)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____propertyDescriptorCollectionCache_53)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____nestedParentRelations_54)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____dependentColumns_55)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____mergingData_56)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onRowChangedDelegate_57)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onRowChangingDelegate_58)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onRowDeletingDelegate_59)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onRowDeletedDelegate_60)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onColumnChangedDelegate_61)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onColumnChangingDelegate_62)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onTableClearingDelegate_63)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onTableClearedDelegate_64)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onTableNewRowDelegate_65)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____onPropertyChangingDelegate_66)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____rowBuilder_67)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____delayedViews_68)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____dataViewListeners_69)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____rowDiffId_70)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____indexesLock_71)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____ukColumnPositionForInference_72)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____remotingFormat_73)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07_StaticFields, ___s_objectTypeCount_74)),static_cast<int32_t>(offsetof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07, ____objectID_75)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5174[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5175[6] = 
 {
 	static_cast<int32_t>(offsetof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762, ____name_1)),static_cast<int32_t>(offsetof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762, ____info_2)),static_cast<int32_t>(offsetof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762, ____argumentCount_3)),static_cast<int32_t>(offsetof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762, ____arguments_4)),static_cast<int32_t>(offsetof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762, ____capturedLimiter_5)),static_cast<int32_t>(offsetof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762_StaticFields, ___s_funcs_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5175[40] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5176[40] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5176[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5177[8] = 
 {
 	static_cast<int32_t>(offsetof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF, ____name_0)),static_cast<int32_t>(offsetof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF, ____id_1)),static_cast<int32_t>(offsetof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF, ____result_2)),static_cast<int32_t>(offsetof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF, ____isValidateArguments_3)),static_cast<int32_t>(offsetof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF, ____isVariantArgumentList_4)),static_cast<int32_t>(offsetof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF, ____argumentCount_5)),static_cast<int32_t>(offsetof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF, ____parameters_6)),static_cast<int32_t>(offsetof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF_StaticFields, ___s_functionName_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5177[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5178[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tD622A96437AE64F04CC6B3A2C6F14D4CF28C7144_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tD622A96437AE64F04CC6B3A2C6F14D4CF28C7144_StaticFields, ___U3CU3E9__3_0_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5178[3] = 
-{
-	static_cast<int32_t>(offsetof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7_StaticFields, ___s_allowedTypes_0)),static_cast<int32_t>(offsetof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7, ___m_allowedTypes_1)),static_cast<int32_t>(offsetof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7, ___m_previousScope_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5179[3] = 
 {
+	static_cast<int32_t>(offsetof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7_StaticFields, ___s_allowedTypes_0)),static_cast<int32_t>(offsetof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7, ___m_allowedTypes_1)),static_cast<int32_t>(offsetof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7, ___m_previousScope_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5180[3] = 
+{
 	static_cast<int32_t>(offsetof(U3CU3Ec_tB8127E34FCC2CA7AC281B4957191BEFF3918B5E3_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tB8127E34FCC2CA7AC281B4957191BEFF3918B5E3_StaticFields, ___U3CU3E9__10_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tB8127E34FCC2CA7AC281B4957191BEFF3918B5E3_StaticFields, ___U3CU3E9__11_0_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5180[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5181[2] = 
 {
 	static_cast<int32_t>(offsetof(TypeLimiter_t25F5D4241586C6FA3CEB589BF78A434EF5EA2241_ThreadStaticFields, ___s_activeScope_0)) | THREAD_LOCAL_STATIC_MASK,static_cast<int32_t>(offsetof(TypeLimiter_t25F5D4241586C6FA3CEB589BF78A434EF5EA2241, ___m_instanceScope_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5181[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5182[3] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5182[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5183[10] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5183[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5184[1] = 
 {
 	static_cast<int32_t>(offsetof(InternalDataCollectionBase_tDBDE593FD7AB64DA7E3C512E49C0E0B396D3DDB2_StaticFields, ___s_refreshEventArgs_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5184[2] = 
-{
-	static_cast<int32_t>(offsetof(ColumnTypeConverter_t1101FCEB013096E798CD45B1CC27756BC47667BF_StaticFields, ___s_types_2)),static_cast<int32_t>(offsetof(ColumnTypeConverter_t1101FCEB013096E798CD45B1CC27756BC47667BF, ____values_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5185[2] = 
 {
+	static_cast<int32_t>(offsetof(ColumnTypeConverter_t1101FCEB013096E798CD45B1CC27756BC47667BF_StaticFields, ___s_types_2)),static_cast<int32_t>(offsetof(ColumnTypeConverter_t1101FCEB013096E798CD45B1CC27756BC47667BF, ____values_3)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5186[2] = 
+{
 	static_cast<int32_t>(offsetof(DataCommonEventSource_tC3BB57E78CED1A7EFBCC8F852266121F4641CBFE_StaticFields, ___Log_1)),static_cast<int32_t>(offsetof(DataCommonEventSource_tC3BB57E78CED1A7EFBCC8F852266121F4641CBFE_StaticFields, ___s_nextScopeId_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5186[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5187[5] = 
 {
 	static_cast<int32_t>(offsetof(Constraint_t0A8908A502F0A089936D95EF44F76F9628CFB50A, ____schemaName_0)),static_cast<int32_t>(offsetof(Constraint_t0A8908A502F0A089936D95EF44F76F9628CFB50A, ____inCollection_1)),static_cast<int32_t>(offsetof(Constraint_t0A8908A502F0A089936D95EF44F76F9628CFB50A, ____dataSet_2)),static_cast<int32_t>(offsetof(Constraint_t0A8908A502F0A089936D95EF44F76F9628CFB50A, ____name_3)),static_cast<int32_t>(offsetof(Constraint_t0A8908A502F0A089936D95EF44F76F9628CFB50A, ____extendedProperties_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5187[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5188[6] = 
 {
 	static_cast<int32_t>(offsetof(ConstraintCollection_tE6135623B0068FD56F0D15E13FFA1882D36BDD40, ____table_1)),static_cast<int32_t>(offsetof(ConstraintCollection_tE6135623B0068FD56F0D15E13FFA1882D36BDD40, ____list_2)),static_cast<int32_t>(offsetof(ConstraintCollection_tE6135623B0068FD56F0D15E13FFA1882D36BDD40, ____defaultNameIndex_3)),static_cast<int32_t>(offsetof(ConstraintCollection_tE6135623B0068FD56F0D15E13FFA1882D36BDD40, ____onCollectionChanged_4)),static_cast<int32_t>(offsetof(ConstraintCollection_tE6135623B0068FD56F0D15E13FFA1882D36BDD40, ____delayLoadingConstraints_5)),static_cast<int32_t>(offsetof(ConstraintCollection_tE6135623B0068FD56F0D15E13FFA1882D36BDD40, ____fLoadForeignKeyConstraintsOnly_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5189[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5190[3] = 
 {
 	static_cast<int32_t>(offsetof(ConstraintEnumerator_t449C9ABFA44F2D009B1672ACAE220DB0921BF2C0, ____tables_0)),static_cast<int32_t>(offsetof(ConstraintEnumerator_t449C9ABFA44F2D009B1672ACAE220DB0921BF2C0, ____constraints_1)),static_cast<int32_t>(offsetof(ConstraintEnumerator_t449C9ABFA44F2D009B1672ACAE220DB0921BF2C0, ____currentObject_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5191[1] = 
-{
-	static_cast<int32_t>(offsetof(ChildForeignKeyConstraintEnumerator_t5737E0EBD52A50D48CE8992CEA1693F38EA96D4E, ____table_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5192[1] = 
 {
+	static_cast<int32_t>(offsetof(ChildForeignKeyConstraintEnumerator_t5737E0EBD52A50D48CE8992CEA1693F38EA96D4E, ____table_3)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5193[1] = 
+{
 	static_cast<int32_t>(offsetof(ParentForeignKeyConstraintEnumerator_tEF13F4C70F7BF1FB919AD971A85A9823CE2ABDC6, ____table_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5193[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5194[3] = 
 {
 	static_cast<int32_t>(offsetof(DataColumnChangeEventArgs_t69C41BC0C5140FCEDBD2BBBB132E0706D2871CD4, ____column_1)),static_cast<int32_t>(offsetof(DataColumnChangeEventArgs_t69C41BC0C5140FCEDBD2BBBB132E0706D2871CD4, ___U3CRowU3Ek__BackingField_2)),static_cast<int32_t>(offsetof(DataColumnChangeEventArgs_t69C41BC0C5140FCEDBD2BBBB132E0706D2871CD4, ___U3CProposedValueU3Ek__BackingField_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5195[12] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5196[12] = 
 {
 	static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____table_1)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____list_2)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____defaultNameIndex_3)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____delayedAddRangeColumns_4)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____columnFromName_5)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____fInClear_6)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____columnsImplementingIChangeTracking_7)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____nColumnsImplementingIChangeTracking_8)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ____nColumnsImplementingIRevertibleChangeTracking_9)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ___CollectionChanged_10)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ___CollectionChanging_11)),static_cast<int32_t>(offsetof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E, ___ColumnPropertyChanged_12)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5196[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5197[1] = 
 {
 	static_cast<int32_t>(offsetof(DataColumnPropertyDescriptor_tE3123E3564D152BE2D346B300BA8C33FF9A9C0B3, ___U3CColumnU3Ek__BackingField_17)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5197[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5198[2] = 
 {
 	static_cast<int32_t>(offsetof(ColumnError_t3D871FBB7F0AF24C2D8AF6F334C1D65729079274, ____column_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(ColumnError_t3D871FBB7F0AF24C2D8AF6F334C1D65729079274, ____error_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5198[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5199[3] = 
 {
 	static_cast<int32_t>(offsetof(DataError_tEE3A28C2A673D369980814389991CD62F45E56A1, ____rowError_0)),static_cast<int32_t>(offsetof(DataError_tEE3A28C2A673D369980814389991CD62F45E56A1, ____count_1)),static_cast<int32_t>(offsetof(DataError_tEE3A28C2A673D369980814389991CD62F45E56A1, ____errorList_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5199[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5200[1] = 
 {
 	static_cast<int32_t>(offsetof(DataKey_tC6DF14FCD651ACE82D9C872CFC449847B000F73A, ____columns_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5200[19] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5201[19] = 
 {
 	static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____dataSet_0)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____extendedProperties_1)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____relationName_2)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____childKey_3)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____parentKey_4)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____parentKeyConstraint_5)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____childKeyConstraint_6)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____parentColumnNames_7)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____childColumnNames_8)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____parentTableName_9)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____childTableName_10)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____parentTableNamespace_11)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____childTableNamespace_12)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____nested_13)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____createConstraints_14)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____checkMultipleNested_15)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656_StaticFields, ___s_objectTypeCount_16)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ____objectID_17)),static_cast<int32_t>(offsetof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656, ___PropertyChanging_18)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5201[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5202[4] = 
 {
 	static_cast<int32_t>(offsetof(DataTableRelationCollection_t6FC73ED4218AAA6300DB4967F24DB33AE5D055B2, ____table_7)),static_cast<int32_t>(offsetof(DataTableRelationCollection_t6FC73ED4218AAA6300DB4967F24DB33AE5D055B2, ____relations_8)),static_cast<int32_t>(offsetof(DataTableRelationCollection_t6FC73ED4218AAA6300DB4967F24DB33AE5D055B2, ____fParentCollection_9)),static_cast<int32_t>(offsetof(DataTableRelationCollection_t6FC73ED4218AAA6300DB4967F24DB33AE5D055B2, ___RelationPropertyChanged_10)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5202[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5203[3] = 
 {
 	static_cast<int32_t>(offsetof(DataSetRelationCollection_t78152AF6B7C521569DB5643A62570653A2FE981A, ____dataSet_7)),static_cast<int32_t>(offsetof(DataSetRelationCollection_t78152AF6B7C521569DB5643A62570653A2FE981A, ____relations_8)),static_cast<int32_t>(offsetof(DataSetRelationCollection_t78152AF6B7C521569DB5643A62570653A2FE981A, ____delayLoadingRelations_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5203[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5204[6] = 
 {
 	static_cast<int32_t>(offsetof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956, ____inTransition_1)),static_cast<int32_t>(offsetof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956, ____defaultNameIndex_2)),static_cast<int32_t>(offsetof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956, ____onCollectionChangedDelegate_3)),static_cast<int32_t>(offsetof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956, ____onCollectionChangingDelegate_4)),static_cast<int32_t>(offsetof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956_StaticFields, ___s_objectTypeCount_5)),static_cast<int32_t>(offsetof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956, ____objectID_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5204[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5205[1] = 
 {
 	static_cast<int32_t>(offsetof(DataRelationPropertyDescriptor_tD2A16A5E7FA286C7D9C3C16E0D4C60A7FD2AC5D9, ___U3CRelationU3Ek__BackingField_17)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5205[16] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5206[16] = 
 {
 	static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____table_0)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____columns_1)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____oldRecord_2)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____newRecord_3)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____tempRecord_4)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____rowID_5)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____action_6)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____inChangingEvent_7)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____inDeletingEvent_8)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____inCascade_9)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____lastChangedColumn_10)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____countColumnChange_11)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____error_12)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____rbTreeNodeId_13)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388_StaticFields, ___s_objectTypeCount_14)),static_cast<int32_t>(offsetof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388, ____objectID_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5206[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5207[2] = 
 {
 	static_cast<int32_t>(offsetof(DataRowBuilder_t8EFCEBE1AE55392AAE53DA15D2B334C56BB14566, ____table_0)),static_cast<int32_t>(offsetof(DataRowBuilder_t8EFCEBE1AE55392AAE53DA15D2B334C56BB14566, ____record_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5207[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5208[9] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5208[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5209[2] = 
 {
 	static_cast<int32_t>(offsetof(DataRowChangeEventArgs_t46DE926622BF954E7BE60FB4D0D6FBE0A5BC533C, ___U3CRowU3Ek__BackingField_1)),static_cast<int32_t>(offsetof(DataRowChangeEventArgs_t46DE926622BF954E7BE60FB4D0D6FBE0A5BC533C, ___U3CActionU3Ek__BackingField_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5211[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5212[3] = 
 {
 	static_cast<int32_t>(offsetof(DataRowCollection_t77048F68C7B973AFF280E6C540CE321E242FF738, ____table_1)),static_cast<int32_t>(offsetof(DataRowCollection_t77048F68C7B973AFF280E6C540CE321E242FF738, ____list_2)),static_cast<int32_t>(offsetof(DataRowCollection_t77048F68C7B973AFF280E6C540CE321E242FF738, ____nullInList_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5214[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5215[6] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5215[5] = 
-{
-	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5216[5] = 
 {
+	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5217[5] = 
+{
 	static_cast<int32_t>(offsetof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B, ____dataView_0)),static_cast<int32_t>(offsetof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B, ____row_1)),static_cast<int32_t>(offsetof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B, ____delayBeginEdit_2)),static_cast<int32_t>(offsetof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B_StaticFields, ___s_zeroPropertyDescriptorCollection_3)),static_cast<int32_t>(offsetof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B, ___PropertyChanged_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5217[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5218[3] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5218[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5219[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5219[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5220[1] = 
 {
 	static_cast<int32_t>(offsetof(DataTableClearEventArgs_tA4EABDD0DB37EE6362BF319FA94FF694D2FF52A8, ___U3CTableU3Ek__BackingField_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5221[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5222[8] = 
 {
 	static_cast<int32_t>(offsetof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997, ____dataSet_1)),static_cast<int32_t>(offsetof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997, ____list_2)),static_cast<int32_t>(offsetof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997, ____defaultNameIndex_3)),static_cast<int32_t>(offsetof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997, ____delayedAddRangeTables_4)),static_cast<int32_t>(offsetof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997, ____onCollectionChangedDelegate_5)),static_cast<int32_t>(offsetof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997, ____onCollectionChangingDelegate_6)),static_cast<int32_t>(offsetof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997_StaticFields, ___s_objectTypeCount_7)),static_cast<int32_t>(offsetof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997, ____objectID_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5222[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5223[1] = 
 {
 	static_cast<int32_t>(offsetof(DataTableNewRowEventArgs_t8D29EF7BEF61C5A41A00F28BE1508DAED3A987F3, ___U3CRowU3Ek__BackingField_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5225[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5226[1] = 
 {
 	static_cast<int32_t>(offsetof(DataRowReferenceComparer_tD1541229FDF72ECDA6003834593323E205266CA8_StaticFields, ___s_default_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5226[26] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5227[26] = 
 {
 	static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____dataViewManager_3)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____table_4)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____locked_5)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____index_6)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____findIndexes_7)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____sort_8)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____comparison_9)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____rowFilter_10)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____recordStates_11)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____shouldOpen_12)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____open_13)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____allowNew_14)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____allowEdit_15)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____allowDelete_16)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____applyDefaultSort_17)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____addNewRow_18)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____addNewMoved_19)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____onListChanged_20)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50_StaticFields, ___s_resetEventArgs_21)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____delayedRecordStates_22)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____fEndInitInProgress_23)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____rowViewCache_24)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____rowViewBuffer_25)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____dvListener_26)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50_StaticFields, ___s_objectTypeCount_27)),static_cast<int32_t>(offsetof(DataView_t882C19B1455AFCE770D60A43A690096801824A50, ____objectID_28)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5227[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5228[4] = 
 {
 	static_cast<int32_t>(offsetof(DataViewListener_t0CBA8E7649653B4E902870C8631CE7361109E5BA, ____dvWeak_0)),static_cast<int32_t>(offsetof(DataViewListener_t0CBA8E7649653B4E902870C8631CE7361109E5BA, ____table_1)),static_cast<int32_t>(offsetof(DataViewListener_t0CBA8E7649653B4E902870C8631CE7361109E5BA, ____index_2)),static_cast<int32_t>(offsetof(DataViewListener_t0CBA8E7649653B4E902870C8631CE7361109E5BA, ____objectID_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5228[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5229[3] = 
 {
 	static_cast<int32_t>(offsetof(DataViewManager_t83DBD1D4E13D40F95A49F5EFB88BE0F60049B1F8, ____dataViewSettingsCollection_3)),static_cast<int32_t>(offsetof(DataViewManager_t83DBD1D4E13D40F95A49F5EFB88BE0F60049B1F8, ____nViews_4)),static_cast<int32_t>(offsetof(DataViewManager_t83DBD1D4E13D40F95A49F5EFB88BE0F60049B1F8_StaticFields, ___s_notSupported_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5229[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5230[9] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5230[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5231[6] = 
 {
 	static_cast<int32_t>(offsetof(DataViewSetting_tB99FD9B965F9FD3E9BDB703E1A0B851FC8357601, ____dataViewManager_0)),static_cast<int32_t>(offsetof(DataViewSetting_tB99FD9B965F9FD3E9BDB703E1A0B851FC8357601, ____table_1)),static_cast<int32_t>(offsetof(DataViewSetting_tB99FD9B965F9FD3E9BDB703E1A0B851FC8357601, ____sort_2)),static_cast<int32_t>(offsetof(DataViewSetting_tB99FD9B965F9FD3E9BDB703E1A0B851FC8357601, ____rowFilter_3)),static_cast<int32_t>(offsetof(DataViewSetting_tB99FD9B965F9FD3E9BDB703E1A0B851FC8357601, ____rowStateFilter_4)),static_cast<int32_t>(offsetof(DataViewSetting_tB99FD9B965F9FD3E9BDB703E1A0B851FC8357601, ____applyDefaultSort_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5231[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5232[2] = 
 {
 	static_cast<int32_t>(offsetof(DataViewSettingCollection_tE1DD2D306B5849B4C616A6D4DBF8167744F49C73, ____dataViewManager_0)),static_cast<int32_t>(offsetof(DataViewSettingCollection_tE1DD2D306B5849B4C616A6D4DBF8167744F49C73, ____list_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5233[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5234[9] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5234[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5235[8] = 
 {
 	static_cast<int32_t>(offsetof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3, ____type_1)),static_cast<int32_t>(offsetof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3, ____aggregate_2)),static_cast<int32_t>(offsetof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3, ____local_3)),static_cast<int32_t>(offsetof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3, ____relationName_4)),static_cast<int32_t>(offsetof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3, ____columnName_5)),static_cast<int32_t>(offsetof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3, ____childTable_6)),static_cast<int32_t>(offsetof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3, ____column_7)),static_cast<int32_t>(offsetof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3, ____relation_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5235[35] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5236[35] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5236[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5237[3] = 
 {
 	static_cast<int32_t>(offsetof(BinaryNode_t3DCCF8A8D60415E4A7840794E4A436A1847F6434, ____op_1)),static_cast<int32_t>(offsetof(BinaryNode_t3DCCF8A8D60415E4A7840794E4A436A1847F6434, ____left_2)),static_cast<int32_t>(offsetof(BinaryNode_t3DCCF8A8D60415E4A7840794E4A436A1847F6434, ____right_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5237[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5238[2] = 
 {
 	static_cast<int32_t>(offsetof(LikeNode_tCC12858E3042D59646C8429CA0B8A8583C5E8001, ____kind_4)),static_cast<int32_t>(offsetof(LikeNode_tCC12858E3042D59646C8429CA0B8A8583C5E8001, ____pattern_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5238[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5239[1] = 
 {
 	static_cast<int32_t>(offsetof(ConstNode_t9063DADCD9C2FC188F898B8EFBD918E634BE0426, ____val_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5239[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5240[8] = 
 {
 	static_cast<int32_t>(offsetof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6, ____originalExpression_0)),static_cast<int32_t>(offsetof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6, ____parsed_1)),static_cast<int32_t>(offsetof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6, ____bound_2)),static_cast<int32_t>(offsetof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6, ____expr_3)),static_cast<int32_t>(offsetof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6, ____table_4)),static_cast<int32_t>(offsetof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6, ____storageType_5)),static_cast<int32_t>(offsetof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6, ____dataType_6)),static_cast<int32_t>(offsetof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6, ____dependency_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5240[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5241[1] = 
 {
 	static_cast<int32_t>(offsetof(ExpressionNode_t377E2E82FCBACA8E4C9CFE1C6640CAC1BF1F3C31, ____table_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5241[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5242[10] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5242[12] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5243[12] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5243[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5244[3] = 
 {
 	static_cast<int32_t>(offsetof(ReservedWords_t2834E11516C795E0AD880A651793517590DFCF87, ____word_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(ReservedWords_t2834E11516C795E0AD880A651793517590DFCF87, ____token_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(ReservedWords_t2834E11516C795E0AD880A651793517590DFCF87, ____op_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5244[18] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5245[18] = 
 {
 	static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311_StaticFields, ___s_reservedwords_0)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____escape_1)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____decimalSeparator_2)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____listSeparator_3)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____exponentL_4)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____exponentU_5)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____text_6)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____pos_7)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____start_8)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____token_9)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____op_10)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____ops_11)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____topOperator_12)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____topNode_13)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____table_14)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____nodeStack_15)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____prevOperand_16)),static_cast<int32_t>(offsetof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311, ____expression_17)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5245[20] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5246[20] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5246[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5247[3] = 
 {
 	static_cast<int32_t>(offsetof(OperatorInfo_t4BD7DBE5BC0BEA2933256855151EF404D454A054, ____type_0)),static_cast<int32_t>(offsetof(OperatorInfo_t4BD7DBE5BC0BEA2933256855151EF404D454A054, ____op_1)),static_cast<int32_t>(offsetof(OperatorInfo_t4BD7DBE5BC0BEA2933256855151EF404D454A054, ____priority_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5252[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5253[4] = 
 {
 	static_cast<int32_t>(offsetof(LookupNode_t5D2F3718D344ABEABC8ED9A93702FC26BACC0598, ____relationName_1)),static_cast<int32_t>(offsetof(LookupNode_t5D2F3718D344ABEABC8ED9A93702FC26BACC0598, ____columnName_2)),static_cast<int32_t>(offsetof(LookupNode_t5D2F3718D344ABEABC8ED9A93702FC26BACC0598, ____column_3)),static_cast<int32_t>(offsetof(LookupNode_t5D2F3718D344ABEABC8ED9A93702FC26BACC0598, ____relation_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5253[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5254[3] = 
 {
 	static_cast<int32_t>(offsetof(NameNode_tFFE53AC842315A80CB3A2EC2BB84167C7F52DA05, ____name_1)),static_cast<int32_t>(offsetof(NameNode_tFFE53AC842315A80CB3A2EC2BB84167C7F52DA05, ____found_2)),static_cast<int32_t>(offsetof(NameNode_tFFE53AC842315A80CB3A2EC2BB84167C7F52DA05, ____column_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5254[2] = 
-{
-	static_cast<int32_t>(offsetof(Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3_StaticFields, ___s_priority_0)),static_cast<int32_t>(offsetof(Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3_StaticFields, ___s_looks_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5255[2] = 
 {
+	static_cast<int32_t>(offsetof(Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3_StaticFields, ___s_priority_0)),static_cast<int32_t>(offsetof(Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3_StaticFields, ___s_looks_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5256[2] = 
+{
 	static_cast<int32_t>(offsetof(UnaryNode_t9B28C8CC1834B7C756EBE299CE2CFC1C845E66FE, ____op_1)),static_cast<int32_t>(offsetof(UnaryNode_t9B28C8CC1834B7C756EBE299CE2CFC1C845E66FE, ____right_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5256[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5257[1] = 
 {
 	static_cast<int32_t>(offsetof(ZeroOpNode_tE36719E363E813DC2EB69B2BA556C1CA87EB23E8, ____op_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5257[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5258[9] = 
 {
 	static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____deleteRule_5)),static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____updateRule_6)),static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____acceptRejectRule_7)),static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____childKey_8)),static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____parentKey_9)),static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____constraintName_10)),static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____parentColumnNames_11)),static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____childColumnNames_12)),static_cast<int32_t>(offsetof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062, ____parentTableName_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5258[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5259[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5259[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5260[2] = 
 {
 	static_cast<int32_t>(offsetof(MergeFailedEventArgs_tD558C7567041B46FB078148A378B82DDC56EE74D, ___U3CTableU3Ek__BackingField_1)),static_cast<int32_t>(offsetof(MergeFailedEventArgs_tD558C7567041B46FB078148A378B82DDC56EE74D, ___U3CConflictU3Ek__BackingField_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5261[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5262[6] = 
 {
 	static_cast<int32_t>(offsetof(Merger_t5C1852C0F57515F0E9813E01BADE3E993AAB1618, ____dataSet_0)),static_cast<int32_t>(offsetof(Merger_t5C1852C0F57515F0E9813E01BADE3E993AAB1618, ____dataTable_1)),static_cast<int32_t>(offsetof(Merger_t5C1852C0F57515F0E9813E01BADE3E993AAB1618, ____preserveChanges_2)),static_cast<int32_t>(offsetof(Merger_t5C1852C0F57515F0E9813E01BADE3E993AAB1618, ____missingSchemaAction_3)),static_cast<int32_t>(offsetof(Merger_t5C1852C0F57515F0E9813E01BADE3E993AAB1618, ____isStandAlonetable_4)),static_cast<int32_t>(offsetof(Merger_t5C1852C0F57515F0E9813E01BADE3E993AAB1618, ____IgnoreNSforTableLookup_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5262[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5263[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5265[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5266[3] = 
 {
 	static_cast<int32_t>(offsetof(Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB, ____min_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB, ____max_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB, ____isNotNull_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5266[19] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5267[19] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5267[3] = 
-{
-	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5268[3] = 
 {
+	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5269[3] = 
+{
 	0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5269[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5270[8] = 
 {
 	0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5270[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5271[2] = 
 {
 	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5271[5] = 
-{
-	0,0,0,0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5272[5] = 
 {
 	0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5273[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5273[5] = 
+{
+	0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5274[9] = 
 {
 	0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5274[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5275[6] = 
 {
 	static_cast<int32_t>(offsetof(RecordManager_t5525269209BE5391607F8C811470AC2EC5C8FA4A, ____table_0)),static_cast<int32_t>(offsetof(RecordManager_t5525269209BE5391607F8C811470AC2EC5C8FA4A, ____lastFreeRecord_1)),static_cast<int32_t>(offsetof(RecordManager_t5525269209BE5391607F8C811470AC2EC5C8FA4A, ____minimumCapacity_2)),static_cast<int32_t>(offsetof(RecordManager_t5525269209BE5391607F8C811470AC2EC5C8FA4A, ____recordCapacity_3)),static_cast<int32_t>(offsetof(RecordManager_t5525269209BE5391607F8C811470AC2EC5C8FA4A, ____freeRecordList_4)),static_cast<int32_t>(offsetof(RecordManager_t5525269209BE5391607F8C811470AC2EC5C8FA4A, ____rows_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5275[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5276[4] = 
 {
 	static_cast<int32_t>(offsetof(RelatedView_t591696A54F587B0C81FED986F360C882C72C4B27, ____parentKey_29)),static_cast<int32_t>(offsetof(RelatedView_t591696A54F587B0C81FED986F360C882C72C4B27, ____childKey_30)),static_cast<int32_t>(offsetof(RelatedView_t591696A54F587B0C81FED986F360C882C72C4B27, ____parentRowView_31)),static_cast<int32_t>(offsetof(RelatedView_t591696A54F587B0C81FED986F360C882C72C4B27, ____filterValues_32)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5277[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5278[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5278[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5279[3] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5279[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5280[2] = 
 {
 	static_cast<int32_t>(offsetof(IndexField_t6285D0782FB7D55EC60F7DFB20AF7D3E7D37B795, ___Column_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(IndexField_t6285D0782FB7D55EC60F7DFB20AF7D3E7D37B795, ___IsDescending_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5280[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5281[1] = 
 {
 	static_cast<int32_t>(offsetof(IndexTree_t5A9D1B6E4C2AF3B18E6CC799F1A38063EAA53887, ____index_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5281[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5282[3] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tFC2DECDE050AB35738091954807A0FC2A3F1DC7B_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tFC2DECDE050AB35738091954807A0FC2A3F1DC7B_StaticFields, ___U3CU3E9__22_0_1)),static_cast<int32_t>(offsetof(U3CU3Ec_tFC2DECDE050AB35738091954807A0FC2A3F1DC7B_StaticFields, ___U3CU3E9__85_0_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5282[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5283[1] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass86_0_t2030930DA758AAE7D177FAD4BEA2211440B58935, ___changedType_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5283[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5284[14] = 
 {
 	static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____table_0)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____indexFields_1)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____comparison_2)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____recordStates_3)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____rowFilter_4)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____records_5)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____recordCount_6)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____refCount_7)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____listeners_8)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____suspendEvents_9)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____isSharable_10)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____hasRemoteAggregate_11)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483_StaticFields, ___s_objectTypeCount_12)),static_cast<int32_t>(offsetof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483, ____objectID_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5286[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5287[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5287[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5288[14] = 
 {
 	static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____baseType_0)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____baseSimpleType_1)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____xmlBaseType_2)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____name_3)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____length_4)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____minLength_5)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____maxLength_6)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____pattern_7)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____ns_8)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____maxExclusive_9)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____maxInclusive_10)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____minExclusive_11)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____minInclusive_12)),static_cast<int32_t>(offsetof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14, ____enumeration_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5288[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5289[5] = 
 {
 	static_cast<int32_t>(offsetof(UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6, ____key_5)),static_cast<int32_t>(offsetof(UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6, ____constraintIndex_6)),static_cast<int32_t>(offsetof(UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6, ____bPrimaryKey_7)),static_cast<int32_t>(offsetof(UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6, ____constraintName_8)),static_cast<int32_t>(offsetof(UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6, ____columnNames_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5289[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5290[2] = 
 {
 	static_cast<int32_t>(offsetof(NameType_t9A191CCF4A4CCB9A5F54655450D73FFE60EB9FA8, ___name_0)),static_cast<int32_t>(offsetof(NameType_t9A191CCF4A4CCB9A5F54655450D73FFE60EB9FA8, ___type_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5290[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5291[7] = 
 {
 	static_cast<int32_t>(offsetof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F, ____schemaName_0)),static_cast<int32_t>(offsetof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F, ____schemaUri_1)),static_cast<int32_t>(offsetof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F, ____schemaRoot_2)),static_cast<int32_t>(offsetof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F, ____ds_3)),static_cast<int32_t>(offsetof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F_StaticFields, ___s_colonArray_4)),static_cast<int32_t>(offsetof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F_StaticFields, ___s_mapNameTypeXdr_5)),static_cast<int32_t>(offsetof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F_StaticFields, ___s_enumerationNameType_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5291[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5292[3] = 
 {
 	static_cast<int32_t>(offsetof(XMLDiffLoader_tE5FEAD7AB597ECE6809A83884799433C9A1E4BB9, ____tables_0)),static_cast<int32_t>(offsetof(XMLDiffLoader_tE5FEAD7AB597ECE6809A83884799433C9A1E4BB9, ____dataSet_1)),static_cast<int32_t>(offsetof(XMLDiffLoader_tE5FEAD7AB597ECE6809A83884799433C9A1E4BB9, ____dataTable_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5293[2] = 
-{
-	static_cast<int32_t>(offsetof(ConstraintTable_t83EB48047A8B05AC17EC9E08C2F39667CA1275F6, ___table_0)),static_cast<int32_t>(offsetof(ConstraintTable_t83EB48047A8B05AC17EC9E08C2F39667CA1275F6, ___constraint_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5294[2] = 
 {
+	static_cast<int32_t>(offsetof(ConstraintTable_t83EB48047A8B05AC17EC9E08C2F39667CA1275F6, ___table_0)),static_cast<int32_t>(offsetof(ConstraintTable_t83EB48047A8B05AC17EC9E08C2F39667CA1275F6, ___constraint_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5295[2] = 
+{
 	static_cast<int32_t>(offsetof(NameType_t2D08B98343EC7DF287BEDD836726A091D75600AA, ___name_0)),static_cast<int32_t>(offsetof(NameType_t2D08B98343EC7DF287BEDD836726A091D75600AA, ___type_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5295[20] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5296[20] = 
 {
 	static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____schemaSet_0)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____dsElement_1)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____ds_2)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____schemaName_3)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____columnExpressions_4)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____constraintNodes_5)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____refTables_6)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____complexTypes_7)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____annotations_8)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____elements_9)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____attributes_10)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____elementsTable_11)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____attributeGroups_12)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____schemaTypes_13)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____expressions_14)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____tableDictionary_15)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____udSimpleTypes_16)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____existingSimpleTypeMap_17)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C, ____fromInference_18)),static_cast<int32_t>(offsetof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C_StaticFields, ___s_mapNameTypeXsd_19)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5296[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5297[1] = 
 {
 	static_cast<int32_t>(offsetof(XmlIgnoreNamespaceReader_tC21578F68E398675807C9A5F591DF61ECC999704, ____namespacesToIgnore_12)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5297[25] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5298[25] = 
 {
 	static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____dataSet_0)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____nodeToSchemaMap_1)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____nodeToRowMap_2)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____childRowsStack_3)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____htableExcludedNS_4)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____fIsXdr_5)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____isDiffgram_6)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____topMostNode_7)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____ignoreSchema_8)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____dataTable_9)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____isTableLevel_10)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____fromInference_11)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____dataReader_12)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____XSD_XMLNS_NS_13)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____XDR_SCHEMA_14)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____XDRNS_15)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____SQL_SYNC_16)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____UPDGNS_17)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____XSD_SCHEMA_18)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____XSDNS_19)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____DFFNS_20)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____MSDNS_21)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____DIFFID_22)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____HASCHANGES_23)),static_cast<int32_t>(offsetof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0, ____ROWORDER_24)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5298[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5299[8] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5299[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5300[2] = 
 {
 	static_cast<int32_t>(offsetof(XmlNodeIdentety_tE9FABD8AD66EABA03F76B44DBB4A1B8B37F091EB, ___LocalName_0)),static_cast<int32_t>(offsetof(XmlNodeIdentety_tE9FABD8AD66EABA03F76B44DBB4A1B8B37F091EB, ___NamespaceURI_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5300[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5301[1] = 
 {
 	static_cast<int32_t>(offsetof(XmlNodeIdHashtable_t050C2BF886A07F63E01E2F5A03C9332950CB381E, ____id_22)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5301[2] = 
-{
-	static_cast<int32_t>(offsetof(TableSchemaInfo_tF9B150D256CF384DEC7A5EEECE93A3790E8934E0, ___TableSchema_0)),static_cast<int32_t>(offsetof(TableSchemaInfo_tF9B150D256CF384DEC7A5EEECE93A3790E8934E0, ___ColumnsSchemaMap_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5302[2] = 
 {
+	static_cast<int32_t>(offsetof(TableSchemaInfo_tF9B150D256CF384DEC7A5EEECE93A3790E8934E0, ___TableSchema_0)),static_cast<int32_t>(offsetof(TableSchemaInfo_tF9B150D256CF384DEC7A5EEECE93A3790E8934E0, ___ColumnsSchemaMap_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5303[2] = 
+{
 	static_cast<int32_t>(offsetof(XmlToDatasetMap_t19FF0595E40611860F3ACECE2AAA720524F0A6FB, ____tableSchemaMap_0)),static_cast<int32_t>(offsetof(XmlToDatasetMap_t19FF0595E40611860F3ACECE2AAA720524F0A6FB, ____lastTableSchemaInfo_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5303[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5304[4] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5304[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5305[6] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5305[17] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5306[17] = 
 {
 	static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____constraintNames_0)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____namespaces_1)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____autogenerated_2)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____prefixes_3)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____ds_4)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____tables_5)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____relations_6)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____dc_7)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____sRoot_8)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____prefixCount_9)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____schFormat_10)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____filePath_11)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____fileName_12)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____fileExt_13)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____dsElement_14)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____constraintSeparator_15)),static_cast<int32_t>(offsetof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897, ____targetConverter_16)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5306[9] = 
-{
-	static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____doc_0)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____ds_1)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____dt_2)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____xmlw_3)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____fBefore_4)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____fErrors_5)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____rowsOrder_6)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____tables_7)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____writeHierarchy_8)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5307[9] = 
 {
-	static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____xmlw_0)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____ds_1)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____dt_2)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____dTables_3)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____topLevelTables_4)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____fFromTable_5)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____isDiffgram_6)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____rowsOrder_7)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____writeHierarchy_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5308[1] = 
+	static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____doc_0)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____ds_1)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____dt_2)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____xmlw_3)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____fBefore_4)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____fErrors_5)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____rowsOrder_6)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____tables_7)),static_cast<int32_t>(offsetof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97, ____writeHierarchy_8)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5308[9] = 
 {
-	static_cast<int32_t>(offsetof(DataTextWriter_t189D3446F5A88FFBE9EA19A0E69D8ADCB8BABAF4, ____xmltextWriter_1)),};
+	static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____xmlw_0)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____ds_1)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____dt_2)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____dTables_3)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____topLevelTables_4)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____fFromTable_5)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____isDiffgram_6)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____rowsOrder_7)),static_cast<int32_t>(offsetof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6, ____writeHierarchy_8)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5309[1] = 
 {
+	static_cast<int32_t>(offsetof(DataTextWriter_t189D3446F5A88FFBE9EA19A0E69D8ADCB8BABAF4, ____xmltextWriter_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5310[1] = 
+{
 	static_cast<int32_t>(offsetof(DataTextReader_t65C0AE9D12962CD315069CA9DC18BE80120D2D25, ____xmlreader_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5312[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5313[2] = 
 {
 	static_cast<int32_t>(offsetof(SqlBinary_tEFB13C14B44E4388798A2F7DB48438E16DE4E347, ____value_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlBinary_tEFB13C14B44E4388798A2F7DB48438E16DE4E347_StaticFields, ___Null_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5313[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5314[6] = 
 {
 	static_cast<int32_t>(offsetof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7, ___m_value_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7_StaticFields, ___True_1)),static_cast<int32_t>(offsetof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7_StaticFields, ___False_2)),static_cast<int32_t>(offsetof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7_StaticFields, ___Null_3)),static_cast<int32_t>(offsetof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7_StaticFields, ___Zero_4)),static_cast<int32_t>(offsetof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7_StaticFields, ___One_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5314[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5315[7] = 
 {
 	static_cast<int32_t>(offsetof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46, ___m_fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46, ___m_value_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_StaticFields, ___s_iBitNotByteMax_2)),static_cast<int32_t>(offsetof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_StaticFields, ___Null_3)),static_cast<int32_t>(offsetof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_StaticFields, ___Zero_4)),static_cast<int32_t>(offsetof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_StaticFields, ___MinValue_5)),static_cast<int32_t>(offsetof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_StaticFields, ___MaxValue_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5315[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5316[4] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5316[5] = 
-{
-	static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____rgbBuf_0)),static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____lCurLen_1)),static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____stream_2)),static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____state_3)),static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____rgbWorkBuf_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5317[5] = 
 {
+	static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____rgbBuf_0)),static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____lCurLen_1)),static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____stream_2)),static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____state_3)),static_cast<int32_t>(offsetof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7, ____rgbWorkBuf_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5318[5] = 
+{
 	static_cast<int32_t>(offsetof(SqlChars_tFC993551370464CFEFD6F7C82D476B7C3AF1174F, ____rgchBuf_0)),static_cast<int32_t>(offsetof(SqlChars_tFC993551370464CFEFD6F7C82D476B7C3AF1174F, ____lCurLen_1)),static_cast<int32_t>(offsetof(SqlChars_tFC993551370464CFEFD6F7C82D476B7C3AF1174F, ____stream_2)),static_cast<int32_t>(offsetof(SqlChars_tFC993551370464CFEFD6F7C82D476B7C3AF1174F, ____state_3)),static_cast<int32_t>(offsetof(SqlChars_tFC993551370464CFEFD6F7C82D476B7C3AF1174F, ____rgchWorkBuf_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5318[29] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5319[29] = 
 {
 	static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2, ___m_fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2, ___m_day_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2, ___m_time_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_SQLTicksPerMillisecond_3)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___SQLTicksPerSecond_4)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___SQLTicksPerMinute_5)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___SQLTicksPerHour_6)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_SQLTicksPerDay_7)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_ticksPerSecond_8)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_SQLBaseDate_9)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_SQLBaseDateTicks_10)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_minYear_11)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_maxYear_12)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_minDay_13)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_maxDay_14)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_minTime_15)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_maxTime_16)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_dayBase_17)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_daysToMonth365_18)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_daysToMonth366_19)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_minDateTime_20)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_maxDateTime_21)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_minTimeSpan_22)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_maxTimeSpan_23)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_ISO8601_DateTimeFormat_24)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___s_dateTimeFormats_25)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___MinValue_26)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___MaxValue_27)),static_cast<int32_t>(offsetof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields, ___Null_28)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5319[60] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5320[60] = 
 {
 	static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406, ____bStatus_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406, ____bLen_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406, ____bPrec_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406, ____bScale_3)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406, ____data1_4)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406, ____data2_5)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406, ____data3_6)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406, ____data4_7)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_NUMERIC_MAX_PRECISION_8)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___MaxPrecision_9)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___MaxScale_10)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_bNullMask_11)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_bIsNull_12)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_bNotNull_13)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_bReverseNullMask_14)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_bSignMask_15)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_bPositive_16)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_bNegative_17)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_bReverseSignMask_18)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_uiZero_19)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_cNumeMax_20)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_lInt32Base_21)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulInt32Base_22)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulInt32BaseForMod_23)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_llMax_24)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulBase10_25)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_DUINT_BASE_26)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_DUINT_BASE2_27)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_DUINT_BASE3_28)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_DMAX_NUME_29)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_DBL_DIG_30)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_cNumeDivScaleMin_31)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_rgulShiftBase_32)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_decimalHelpersLo_33)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_decimalHelpersMid_34)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_decimalHelpersHi_35)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_decimalHelpersHiHi_36)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_rgCLenFromPrec_37)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT1_38)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT2_39)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT3_40)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT4_41)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT5_42)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT6_43)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT7_44)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT8_45)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_ulT9_46)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT10_47)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT11_48)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT12_49)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT13_50)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT14_51)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT15_52)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT16_53)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT17_54)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT18_55)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___s_dwlT19_56)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___Null_57)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___MinValue_58)),static_cast<int32_t>(offsetof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields, ___MaxValue_59)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5320[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5321[6] = 
 {
 	static_cast<int32_t>(offsetof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98, ___m_fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98, ___m_value_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98_StaticFields, ___Null_2)),static_cast<int32_t>(offsetof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98_StaticFields, ___Zero_3)),static_cast<int32_t>(offsetof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98_StaticFields, ___MinValue_4)),static_cast<int32_t>(offsetof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98_StaticFields, ___MaxValue_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5321[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5322[4] = 
 {
 	static_cast<int32_t>(offsetof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7_StaticFields, ___s_sizeOfGuid_0)),static_cast<int32_t>(offsetof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7_StaticFields, ___s_rgiGuidOrder_1)),static_cast<int32_t>(offsetof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7, ___m_value_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7_StaticFields, ___Null_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5322[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5323[7] = 
 {
 	static_cast<int32_t>(offsetof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B, ___m_fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B, ___m_value_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_StaticFields, ___s_MASKI2_2)),static_cast<int32_t>(offsetof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_StaticFields, ___Null_3)),static_cast<int32_t>(offsetof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_StaticFields, ___Zero_4)),static_cast<int32_t>(offsetof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_StaticFields, ___MinValue_5)),static_cast<int32_t>(offsetof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_StaticFields, ___MaxValue_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5323[8] = 
-{
-	static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152, ___m_fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152, ___m_value_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___s_iIntMin_2)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___s_lBitNotIntMax_3)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___Null_4)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___Zero_5)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___MinValue_6)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___MaxValue_7)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5324[8] = 
 {
+	static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152, ___m_fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152, ___m_value_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___s_iIntMin_2)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___s_lBitNotIntMax_3)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___Null_4)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___Zero_5)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___MinValue_6)),static_cast<int32_t>(offsetof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields, ___MaxValue_7)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5325[8] = 
+{
 	static_cast<int32_t>(offsetof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272, ___m_fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272, ___m_value_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_StaticFields, ___s_lLowIntMask_2)),static_cast<int32_t>(offsetof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_StaticFields, ___s_lHighIntMask_3)),static_cast<int32_t>(offsetof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_StaticFields, ___Null_4)),static_cast<int32_t>(offsetof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_StaticFields, ___Zero_5)),static_cast<int32_t>(offsetof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_StaticFields, ___MinValue_6)),static_cast<int32_t>(offsetof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_StaticFields, ___MaxValue_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5325[11] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5326[11] = 
 {
 	static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB, ____fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB, ____value_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___s_iMoneyScale_2)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___s_lTickBase_3)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___s_dTickBase_4)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___s_minLong_5)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___s_maxLong_6)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___Null_7)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___Zero_8)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___MinValue_9)),static_cast<int32_t>(offsetof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields, ___MaxValue_10)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5326[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5327[6] = 
 {
 	static_cast<int32_t>(offsetof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767, ____fNotNull_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767, ____value_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767_StaticFields, ___Null_2)),static_cast<int32_t>(offsetof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767_StaticFields, ___Zero_3)),static_cast<int32_t>(offsetof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767_StaticFields, ___MinValue_4)),static_cast<int32_t>(offsetof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767_StaticFields, ___MaxValue_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5327[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5328[8] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5328[18] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5329[18] = 
 {
 	static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D, ___m_value_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D, ___m_cmpInfo_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D, ___m_lcid_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D, ___m_flag_3)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D, ___m_fNotNull_4)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___Null_5)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___s_unicodeEncoding_6)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___IgnoreCase_7)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___IgnoreWidth_8)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___IgnoreNonSpace_9)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___IgnoreKanaType_10)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___BinarySort_11)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___BinarySort2_12)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___s_iDefaultFlag_13)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___s_iValidCompareOptionMask_14)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___s_iValidSqlCompareOptionMask_15)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___s_lcidUSEnglish_16)),static_cast<int32_t>(offsetof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields, ___s_lcidBinary_17)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5329[7] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5330[7] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5334[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5335[8] = 
 {
 	static_cast<int32_t>(offsetof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A_StaticFields, ___s_sqlReaderDelegate_0)),static_cast<int32_t>(offsetof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A_StaticFields, ___s_defaultXmlReaderSettings_1)),static_cast<int32_t>(offsetof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A_StaticFields, ___s_defaultXmlReaderSettingsCloseInput_2)),static_cast<int32_t>(offsetof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A_StaticFields, ___s_createSqlReaderMethodInfo_3)),static_cast<int32_t>(offsetof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A, ____createSqlReaderMethodInfo_4)),static_cast<int32_t>(offsetof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A, ____fNotNull_5)),static_cast<int32_t>(offsetof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A, ____stream_6)),static_cast<int32_t>(offsetof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A, ____firstCreateReader_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5335[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5336[3] = 
 {
 	static_cast<int32_t>(offsetof(SqlXmlStreamWrapper_tA9F7A1E4AC5B9EA4C1963D95D14F573B55950F93, ____stream_4)),static_cast<int32_t>(offsetof(SqlXmlStreamWrapper_tA9F7A1E4AC5B9EA4C1963D95D14F573B55950F93, ____lPosition_5)),static_cast<int32_t>(offsetof(SqlXmlStreamWrapper_tA9F7A1E4AC5B9EA4C1963D95D14F573B55950F93, ____isClosed_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5336[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5337[6] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5337[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5338[1] = 
 {
 	static_cast<int32_t>(offsetof(TempAssemblyComparer_t707E444B0527620C656AFC504DD81FE07EB285DB_StaticFields, ___s_default_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5338[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5339[6] = 
 {
 	static_cast<int32_t>(offsetof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0, ____values_15)),static_cast<int32_t>(offsetof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0, ____implementsIXmlSerializable_16)),static_cast<int32_t>(offsetof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0_StaticFields, ___s_tempAssemblyCacheLock_17)),static_cast<int32_t>(offsetof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0_StaticFields, ___s_tempAssemblyCache_18)),static_cast<int32_t>(offsetof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0_StaticFields, ___s_serializerFactory_19)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5339[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5340[10] = 
 {
 	static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___s_stackOverflowType_0)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___s_outOfMemoryType_1)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___s_threadAbortType_2)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___s_nullReferenceType_3)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___s_accessViolationType_4)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___s_securityType_5)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___StrEmpty_6)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___AzureSqlServerEndpoints_7)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___PtrZero_8)),static_cast<int32_t>(offsetof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields, ___PtrSize_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5340[1] = 
-{
-	static_cast<int32_t>(offsetof(BigIntegerStorage_t94814F0D7616BD78EFFC472C9B6608DB05B5D64B, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5341[1] = 
 {
-	static_cast<int32_t>(offsetof(BooleanStorage_t091B46091B7E5F6994B38B5E4FB83653D271995F, ____values_14)),};
+	static_cast<int32_t>(offsetof(BigIntegerStorage_t94814F0D7616BD78EFFC472C9B6608DB05B5D64B, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5342[1] = 
 {
-	static_cast<int32_t>(offsetof(ByteStorage_t4E4B11DED4E1A56305B098A376DF61D33B76DC77, ____values_14)),};
+	static_cast<int32_t>(offsetof(BooleanStorage_t091B46091B7E5F6994B38B5E4FB83653D271995F, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5343[1] = 
 {
+	static_cast<int32_t>(offsetof(ByteStorage_t4E4B11DED4E1A56305B098A376DF61D33B76DC77, ____values_14)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5344[1] = 
+{
 	static_cast<int32_t>(offsetof(CharStorage_t7CF08E832A05D6BDB9AEE3BFDA946EB569C64ED9, ____values_14)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5344[42] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5345[42] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5345[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5346[14] = 
 {
 	static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A_StaticFields, ___s_storageClassType_0)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____column_1)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____table_2)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____dataType_3)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____storageTypeCode_4)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____dbNullBits_5)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____defaultValue_6)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____nullValue_7)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____isCloneable_8)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____isCustomDefinedType_9)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____isStringType_10)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A, ____isValueType_11)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A_StaticFields, ___s_inspectTypeForInterfaces_12)),static_cast<int32_t>(offsetof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A_StaticFields, ___s_typeImplementsInterface_13)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5346[2] = 
-{
-	static_cast<int32_t>(offsetof(DateTimeOffsetStorage_tAD74524FE51000993C4987F283F5F8E6CCD8DBE1_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(DateTimeOffsetStorage_tAD74524FE51000993C4987F283F5F8E6CCD8DBE1, ____values_15)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5347[2] = 
 {
-	static_cast<int32_t>(offsetof(DateTimeStorage_tB8D2C02DD263236D5B77BEE5B463C3D557FD5B3F_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(DateTimeStorage_tB8D2C02DD263236D5B77BEE5B463C3D557FD5B3F, ____values_15)),};
+	static_cast<int32_t>(offsetof(DateTimeOffsetStorage_tAD74524FE51000993C4987F283F5F8E6CCD8DBE1_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(DateTimeOffsetStorage_tAD74524FE51000993C4987F283F5F8E6CCD8DBE1, ____values_15)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5348[2] = 
 {
-	static_cast<int32_t>(offsetof(DecimalStorage_t1753109C7DB1408B95B51E2A22254DECA145F474_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(DecimalStorage_t1753109C7DB1408B95B51E2A22254DECA145F474, ____values_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5349[1] = 
+	static_cast<int32_t>(offsetof(DateTimeStorage_tB8D2C02DD263236D5B77BEE5B463C3D557FD5B3F_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(DateTimeStorage_tB8D2C02DD263236D5B77BEE5B463C3D557FD5B3F, ____values_15)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5349[2] = 
 {
-	static_cast<int32_t>(offsetof(DoubleStorage_tD6DF760F78FE2A592AF0C23C692F415A4E4DA771, ____values_14)),};
+	static_cast<int32_t>(offsetof(DecimalStorage_t1753109C7DB1408B95B51E2A22254DECA145F474_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(DecimalStorage_t1753109C7DB1408B95B51E2A22254DECA145F474, ____values_15)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5350[1] = 
 {
-	static_cast<int32_t>(offsetof(Int16Storage_t3D7A41313C6D0493BA7C4D8021B260CF7628B8EE, ____values_14)),};
+	static_cast<int32_t>(offsetof(DoubleStorage_tD6DF760F78FE2A592AF0C23C692F415A4E4DA771, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5351[1] = 
 {
-	static_cast<int32_t>(offsetof(Int32Storage_t34B3D3CD496E429A16060E410E2FC649178C9FB2, ____values_14)),};
+	static_cast<int32_t>(offsetof(Int16Storage_t3D7A41313C6D0493BA7C4D8021B260CF7628B8EE, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5352[1] = 
 {
-	static_cast<int32_t>(offsetof(Int64Storage_t876DBABE607D9123D4C3E81012343A67DFB904F6, ____values_14)),};
+	static_cast<int32_t>(offsetof(Int32Storage_t34B3D3CD496E429A16060E410E2FC649178C9FB2, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5353[1] = 
 {
-	static_cast<int32_t>(offsetof(SByteStorage_tC708187C51C47E787ECDAE1E7D929C30CE3A123E, ____values_14)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5355[1] = 
+	static_cast<int32_t>(offsetof(Int64Storage_t876DBABE607D9123D4C3E81012343A67DFB904F6, ____values_14)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5354[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlBinaryStorage_t19158585475C535899BA1612DD9E69784D5920C2, ____values_14)),};
+	static_cast<int32_t>(offsetof(SByteStorage_tC708187C51C47E787ECDAE1E7D929C30CE3A123E, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5356[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlByteStorage_t4355B707BEF895413D851CB53C2DCA232AD15C22, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlBinaryStorage_t19158585475C535899BA1612DD9E69784D5920C2, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5357[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlBytesStorage_t7EEDFB376E68067D2AFF8D6C905F45F3CCD402D1, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlByteStorage_t4355B707BEF895413D851CB53C2DCA232AD15C22, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5358[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlCharsStorage_tABB186AD86A32C603909AE52FA669C533D975675, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlBytesStorage_t7EEDFB376E68067D2AFF8D6C905F45F3CCD402D1, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5359[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlDateTimeStorage_t61FEBC82DEF1D37E0CC05A1DED1961AC5BA06E23, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlCharsStorage_tABB186AD86A32C603909AE52FA669C533D975675, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5360[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlDecimalStorage_t441A81FB2EBA2ECD471F6DF8FF650B7F81110E17, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlDateTimeStorage_t61FEBC82DEF1D37E0CC05A1DED1961AC5BA06E23, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5361[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlDoubleStorage_t0DECABF667CA933EB7456ABAA7CC258E66971383, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlDecimalStorage_t441A81FB2EBA2ECD471F6DF8FF650B7F81110E17, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5362[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlGuidStorage_tDF1FC414689723A6400F8E45E3DEA113BC4E7C0D, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlDoubleStorage_t0DECABF667CA933EB7456ABAA7CC258E66971383, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5363[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlInt16Storage_t33D075AC0E657F836F3690503BE595FC190429E6, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlGuidStorage_tDF1FC414689723A6400F8E45E3DEA113BC4E7C0D, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5364[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlInt32Storage_tC0E8F4C5A4F407E22E86EFC30FC5AE7E59ED8883, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlInt16Storage_t33D075AC0E657F836F3690503BE595FC190429E6, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5365[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlInt64Storage_t8723D45757F6629D826FF4C353550DF53A9875CB, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlInt32Storage_tC0E8F4C5A4F407E22E86EFC30FC5AE7E59ED8883, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5366[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlMoneyStorage_t73DD2C8B83244A1B6651985BDF32387A74662B30, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlInt64Storage_t8723D45757F6629D826FF4C353550DF53A9875CB, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5367[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlSingleStorage_t521641843FBC1C8159B0D17D082F680912027D31, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlMoneyStorage_t73DD2C8B83244A1B6651985BDF32387A74662B30, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5368[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlStringStorage_t94C5DE64AC3395FA6A9931AE0AD1561E5F73B22F, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlSingleStorage_t521641843FBC1C8159B0D17D082F680912027D31, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5369[1] = 
 {
-	static_cast<int32_t>(offsetof(SqlBooleanStorage_tAE0880B17BCAC85D90CFCC823D50B112BC0BF731, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlStringStorage_t94C5DE64AC3395FA6A9931AE0AD1561E5F73B22F, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5370[1] = 
 {
-	static_cast<int32_t>(offsetof(SingleStorage_tE1D8B663170EBC119509B3C6D430FEC995193170, ____values_14)),};
+	static_cast<int32_t>(offsetof(SqlBooleanStorage_tAE0880B17BCAC85D90CFCC823D50B112BC0BF731, ____values_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5371[1] = 
 {
+	static_cast<int32_t>(offsetof(SingleStorage_tE1D8B663170EBC119509B3C6D430FEC995193170, ____values_14)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5372[1] = 
+{
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass6_0_tA94B883F7263633503099BA2D2DA99C3A9A63977, ___type_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5372[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5373[4] = 
 {
 	static_cast<int32_t>(offsetof(SqlUdtStorage_t5F263716B666F5A31BD1DC9AC94981BF3185F067, ____values_14)),static_cast<int32_t>(offsetof(SqlUdtStorage_t5F263716B666F5A31BD1DC9AC94981BF3185F067, ____implementsIXmlSerializable_15)),static_cast<int32_t>(offsetof(SqlUdtStorage_t5F263716B666F5A31BD1DC9AC94981BF3185F067, ____implementsIComparable_16)),static_cast<int32_t>(offsetof(SqlUdtStorage_t5F263716B666F5A31BD1DC9AC94981BF3185F067_StaticFields, ___s_typeToNull_17)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5373[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5374[1] = 
 {
 	static_cast<int32_t>(offsetof(StringStorage_t5623F56E3F6C0F837E59522606FA5E4A1A63A0AC, ____values_14)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5374[2] = 
-{
-	static_cast<int32_t>(offsetof(TimeSpanStorage_tEB2C3069E8F22098F48B807F4CDDCDD5322E4F14_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(TimeSpanStorage_tEB2C3069E8F22098F48B807F4CDDCDD5322E4F14, ____values_15)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5375[2] = 
 {
-	static_cast<int32_t>(offsetof(UInt16Storage_t7C13FE69DB3D901E0F3A122269F4030DE5FFE6F1_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(UInt16Storage_t7C13FE69DB3D901E0F3A122269F4030DE5FFE6F1, ____values_15)),};
+	static_cast<int32_t>(offsetof(TimeSpanStorage_tEB2C3069E8F22098F48B807F4CDDCDD5322E4F14_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(TimeSpanStorage_tEB2C3069E8F22098F48B807F4CDDCDD5322E4F14, ____values_15)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5376[2] = 
 {
-	static_cast<int32_t>(offsetof(UInt32Storage_tE443657FB5A2B5CB890027F5F90788A6EB08A93B_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(UInt32Storage_tE443657FB5A2B5CB890027F5F90788A6EB08A93B, ____values_15)),};
+	static_cast<int32_t>(offsetof(UInt16Storage_t7C13FE69DB3D901E0F3A122269F4030DE5FFE6F1_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(UInt16Storage_t7C13FE69DB3D901E0F3A122269F4030DE5FFE6F1, ____values_15)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5377[2] = 
 {
+	static_cast<int32_t>(offsetof(UInt32Storage_tE443657FB5A2B5CB890027F5F90788A6EB08A93B_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(UInt32Storage_tE443657FB5A2B5CB890027F5F90788A6EB08A93B, ____values_15)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5378[2] = 
+{
 	static_cast<int32_t>(offsetof(UInt64Storage_t68ED94D155B4DC8ED4AB06F0018867A3A1B0709B_StaticFields, ___s_defaultValue_14)),static_cast<int32_t>(offsetof(UInt64Storage_t68ED94D155B4DC8ED4AB06F0018867A3A1B0709B, ____values_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5384[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5385[10] = 
 {
 	static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___39A47A6A540EB845B37C85CE8C346359A0DB937D4AAF7A74A6C207205E0BC61E_0)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___540CD885F06B2760118EA5544E069ACE0C5D184B85D9D104417C14F1E536376D_1)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___5857EE4CE98BFABBD62B385C1098507DD0052FF3951043AAD6A1DABD495F18AA_2)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___8D4DC488705859D6A837A660BDBA9E88D1BD229BC39DB97734072D04BD513ECD_3)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___BA1E68F004F9EFDE72987E33682A8A5C579C4A609FBECE4F6EDBB844431D9226_4)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___C44E90B8C219817ECD3C403823D4770C0F744358EBF32A4282B3CE0338D4602E_5)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___D44900CF81FC3D53E7F8D2FCB6EF3B50B39ED1A857628FA737F5B4B7E0382939_6)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___E29424929B12EB1FDF4FD2E4911E09644CB58261C6033211F88022DDED785AE6_7)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___F327BBE8D18E0318C5295B25F9A8BA9B3AFE1F44C3C244BB3921AFEB578F1591_8)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields, ___FADB218011E7702BB9575D0C32A685DA10B5C72EB809BD9A955DB1C76E4D8315_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5403[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5404[1] = 
 {
 	static_cast<int32_t>(offsetof(AesManaged_t153AF8C6AF037AF4614B15A04CAD48A7F7DA0819, ___m_rijndael_11)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5405[14] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5406[14] = 
 {
 	static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5, ___expandedKey_12)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5, ___Nk_13)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5, ___Nr_14)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___Rcon_15)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___SBox_16)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___iSBox_17)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___T0_18)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___T1_19)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___T2_20)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___T3_21)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___iT0_22)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___iT1_23)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___iT2_24)),static_cast<int32_t>(offsetof(AesTransform_t75E1635143488B5B0E0DD17538E2355E42A77AB5_StaticFields, ___iT3_25)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5408[3] = 
-{
-	0,0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5409[3] = 
 {
 	0,0,0,};
@@ -51286,786 +51295,786 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5410[3] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5411[3] = 
 {
 	0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5412[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5412[3] = 
 {
-	0,0,0,0,};
+	0,0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5413[4] = 
 {
 	0,0,0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5414[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5415[2] = 
-{
-	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5416[2] = 
-{
-	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5417[9] = 
-{
-	0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5418[8] = 
-{
-	0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5419[8] = 
-{
-	0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5420[9] = 
-{
-	0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5421[11] = 
-{
-	0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5422[11] = 
-{
-	0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5423[7] = 
-{
-	0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5424[6] = 
-{
-	0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5425[6] = 
-{
-	0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5426[8] = 
-{
-	0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5427[8] = 
-{
-	0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5429[1] = 
-{
-	0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5430[2] = 
-{
-	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5434[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5415[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5435[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5416[9] = 
+{
+	0,0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5417[2] = 
+{
+	0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5418[2] = 
+{
+	0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5419[9] = 
+{
+	0,0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5420[8] = 
+{
+	0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5421[8] = 
+{
+	0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5422[9] = 
+{
+	0,0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5423[11] = 
+{
+	0,0,0,0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5424[11] = 
+{
+	0,0,0,0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5425[7] = 
+{
+	0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5426[6] = 
 {
 	0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5427[6] = 
+{
+	0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5428[8] = 
+{
+	0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5429[8] = 
+{
+	0,0,0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5431[1] = 
+{
+	0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5432[2] = 
+{
+	0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5436[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5437[4] = 
-{
-	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5438[3] = 
-{
-	0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5439[5] = 
-{
-	0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5440[4] = 
-{
-	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5441[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5437[6] = 
 {
 	0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5442[1] = 
-{
-	0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5443[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5438[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5445[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5439[4] = 
+{
+	0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5440[3] = 
+{
+	0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5441[5] = 
 {
 	0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5446[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5442[4] = 
 {
-	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5447[13] = 
+	0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5443[6] = 
 {
-	static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_SetNotMatched_0)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_CreateMatchmaker_1)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_GetMatch_2)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_ClearMatch_3)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_UpdateRules_4)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_GetRules_5)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_GetRuleCache_6)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_GetCachedRules_7)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_AddRule_8)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_MoveRule_9)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_Bind_10)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_String_op_Equality_String_String_11)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_Math_Pow_Double_Double_12)),};
+	0,0,0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5444[1] = 
+{
+	0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5445[4] = 
+{
+	0,0,0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5447[5] = 
+{
+	0,0,0,0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5448[2] = 
 {
-	static_cast<int32_t>(offsetof(BinaryExpression_t4D7BC929A5BBC587BBC045505C9029557B8D32B4, ___U3CRightU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(BinaryExpression_t4D7BC929A5BBC587BBC045505C9029557B8D32B4, ___U3CLeftU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5449[1] = 
+	0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5449[13] = 
 {
-	static_cast<int32_t>(offsetof(LogicalBinaryExpression_t82A226EDFAE9A6C58D07074A61946D5CCBDD946A, ___U3CNodeTypeU3Ek__BackingField_5)),};
+	static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_SetNotMatched_0)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_CreateMatchmaker_1)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_GetMatch_2)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_ClearMatch_3)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_UpdateRules_4)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_GetRules_5)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_GetRuleCache_6)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_GetCachedRules_7)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_AddRule_8)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_MoveRule_9)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_CallSiteOps_Bind_10)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_String_op_Equality_String_String_11)),static_cast<int32_t>(offsetof(CachedReflectionInfo_t52A0F6AB9351C09C21BFC259C5EB42684A8AF07B_StaticFields, ___s_Math_Pow_Double_Double_12)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5450[2] = 
+{
+	static_cast<int32_t>(offsetof(BinaryExpression_t4D7BC929A5BBC587BBC045505C9029557B8D32B4, ___U3CRightU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(BinaryExpression_t4D7BC929A5BBC587BBC045505C9029557B8D32B4, ___U3CLeftU3Ek__BackingField_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5451[1] = 
 {
+	static_cast<int32_t>(offsetof(LogicalBinaryExpression_t82A226EDFAE9A6C58D07074A61946D5CCBDD946A, ___U3CNodeTypeU3Ek__BackingField_5)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5453[1] = 
+{
 	static_cast<int32_t>(offsetof(CoalesceConversionBinaryExpression_tBCFDE6D1826E672B946F8562CBBDC4BFED5CA206, ____conversion_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5452[1] = 
-{
-	static_cast<int32_t>(offsetof(OpAssignMethodConversionBinaryExpression_tC4CC4BA42E9E7E788875378FC641FEDEBD44086F, ____conversion_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5453[2] = 
-{
-	static_cast<int32_t>(offsetof(SimpleBinaryExpression_t1C4042D865E6E751FF4D43B3E1BE9ABB392EEF2C, ___U3CNodeTypeU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(SimpleBinaryExpression_t1C4042D865E6E751FF4D43B3E1BE9ABB392EEF2C, ___U3CTypeU3Ek__BackingField_6)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5454[1] = 
 {
+	static_cast<int32_t>(offsetof(OpAssignMethodConversionBinaryExpression_tC4CC4BA42E9E7E788875378FC641FEDEBD44086F, ____conversion_8)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5455[2] = 
+{
+	static_cast<int32_t>(offsetof(SimpleBinaryExpression_t1C4042D865E6E751FF4D43B3E1BE9ABB392EEF2C, ___U3CNodeTypeU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(SimpleBinaryExpression_t1C4042D865E6E751FF4D43B3E1BE9ABB392EEF2C, ___U3CTypeU3Ek__BackingField_6)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5456[1] = 
+{
 	static_cast<int32_t>(offsetof(MethodBinaryExpression_tBD5B7CA409065E598C4445C04E391E5BC7E7B71C, ____method_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5481[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5483[2] = 
 {
 	static_cast<int32_t>(offsetof(ExtensionInfo_tCE0B03041E5780D311D03EACAA1F672E4C70C3E7, ___NodeType_0)),static_cast<int32_t>(offsetof(ExtensionInfo_tCE0B03041E5780D311D03EACAA1F672E4C70C3E7, ___Type_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5482[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5484[3] = 
 {
 	static_cast<int32_t>(offsetof(Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785_StaticFields, ___s_lambdaDelegateCache_0)),static_cast<int32_t>(offsetof(Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785_StaticFields, ___s_lambdaFactories_1)),static_cast<int32_t>(offsetof(Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785_StaticFields, ___s_legacyCtorSupportTable_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5484[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5486[2] = 
 {
 	static_cast<int32_t>(offsetof(Block2_tE678B088FB98AA73C1962C33F86A6CBA31C70912, ____arg0_3)),static_cast<int32_t>(offsetof(Block2_tE678B088FB98AA73C1962C33F86A6CBA31C70912, ____arg1_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5485[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5487[3] = 
 {
 	static_cast<int32_t>(offsetof(Block3_t2320C5B47657E293FD21A5A77C053EE813A559C6, ____arg0_3)),static_cast<int32_t>(offsetof(Block3_t2320C5B47657E293FD21A5A77C053EE813A559C6, ____arg1_4)),static_cast<int32_t>(offsetof(Block3_t2320C5B47657E293FD21A5A77C053EE813A559C6, ____arg2_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5486[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5488[4] = 
 {
 	static_cast<int32_t>(offsetof(Block4_t4F283A434B2D72A539365F0E1340EC9A5FAE0D99, ____arg0_3)),static_cast<int32_t>(offsetof(Block4_t4F283A434B2D72A539365F0E1340EC9A5FAE0D99, ____arg1_4)),static_cast<int32_t>(offsetof(Block4_t4F283A434B2D72A539365F0E1340EC9A5FAE0D99, ____arg2_5)),static_cast<int32_t>(offsetof(Block4_t4F283A434B2D72A539365F0E1340EC9A5FAE0D99, ____arg3_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5487[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5489[5] = 
 {
 	static_cast<int32_t>(offsetof(Block5_t4D2A5E5E863EB2C72757ABE96AABAB707E32B32C, ____arg0_3)),static_cast<int32_t>(offsetof(Block5_t4D2A5E5E863EB2C72757ABE96AABAB707E32B32C, ____arg1_4)),static_cast<int32_t>(offsetof(Block5_t4D2A5E5E863EB2C72757ABE96AABAB707E32B32C, ____arg2_5)),static_cast<int32_t>(offsetof(Block5_t4D2A5E5E863EB2C72757ABE96AABAB707E32B32C, ____arg3_6)),static_cast<int32_t>(offsetof(Block5_t4D2A5E5E863EB2C72757ABE96AABAB707E32B32C, ____arg4_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5488[1] = 
-{
-	static_cast<int32_t>(offsetof(BlockN_t90754C7E48C08D04C336434F13D3E8A9CF9C77EC, ____expressions_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5489[1] = 
-{
-	static_cast<int32_t>(offsetof(ScopeExpression_tFADDCA6DCD14A0D40E25CB076FE0B38B5ABCB382, ____variables_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5490[1] = 
 {
-	static_cast<int32_t>(offsetof(Scope1_tAB538848C6EB467B741FDFDC1FA7E1CA79A03B8A, ____body_4)),};
+	static_cast<int32_t>(offsetof(BlockN_t90754C7E48C08D04C336434F13D3E8A9CF9C77EC, ____expressions_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5491[1] = 
 {
-	static_cast<int32_t>(offsetof(ScopeN_t37C709CBFAA476D6F4C7634307E679B3FF576807, ____body_4)),};
+	static_cast<int32_t>(offsetof(ScopeExpression_tFADDCA6DCD14A0D40E25CB076FE0B38B5ABCB382, ____variables_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5492[1] = 
 {
+	static_cast<int32_t>(offsetof(Scope1_tAB538848C6EB467B741FDFDC1FA7E1CA79A03B8A, ____body_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5493[1] = 
+{
+	static_cast<int32_t>(offsetof(ScopeN_t37C709CBFAA476D6F4C7634307E679B3FF576807, ____body_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5494[1] = 
+{
 	static_cast<int32_t>(offsetof(ScopeWithType_tE82C61C8FE4BBFB8C75A6CC55171C50B19ADD639, ___U3CTypeU3Ek__BackingField_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5493[4] = 
-{
-	static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__18_t3D21A238B89B6FD7744E0134E66ECABD75C6A036, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__18_t3D21A238B89B6FD7744E0134E66ECABD75C6A036, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__18_t3D21A238B89B6FD7744E0134E66ECABD75C6A036, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__18_t3D21A238B89B6FD7744E0134E66ECABD75C6A036, ___U3CiU3E5__2_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5494[2] = 
-{
-	static_cast<int32_t>(offsetof(BlockExpressionList_tAD63753518FCCFDCA26EE51E2C0CAD1BF05C4759, ____block_0)),static_cast<int32_t>(offsetof(BlockExpressionList_tAD63753518FCCFDCA26EE51E2C0CAD1BF05C4759, ____arg0_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5495[4] = 
 {
+	static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__18_t3D21A238B89B6FD7744E0134E66ECABD75C6A036, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__18_t3D21A238B89B6FD7744E0134E66ECABD75C6A036, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__18_t3D21A238B89B6FD7744E0134E66ECABD75C6A036, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__18_t3D21A238B89B6FD7744E0134E66ECABD75C6A036, ___U3CiU3E5__2_3)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5496[2] = 
+{
+	static_cast<int32_t>(offsetof(BlockExpressionList_tAD63753518FCCFDCA26EE51E2C0CAD1BF05C4759, ____block_0)),static_cast<int32_t>(offsetof(BlockExpressionList_tAD63753518FCCFDCA26EE51E2C0CAD1BF05C4759, ____arg0_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5497[4] = 
+{
 	static_cast<int32_t>(offsetof(CatchBlock_tB072D0379075A2B9794C47DD9125E0141A84D7BA, ___U3CVariableU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(CatchBlock_tB072D0379075A2B9794C47DD9125E0141A84D7BA, ___U3CTestU3Ek__BackingField_1)),static_cast<int32_t>(offsetof(CatchBlock_tB072D0379075A2B9794C47DD9125E0141A84D7BA, ___U3CBodyU3Ek__BackingField_2)),static_cast<int32_t>(offsetof(CatchBlock_tB072D0379075A2B9794C47DD9125E0141A84D7BA, ___U3CFilterU3Ek__BackingField_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5497[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5499[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5499[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5501[2] = 
 {
 	static_cast<int32_t>(offsetof(ConditionalExpression_t4A487FB09E6FEA815F25AADA33335CD658B6A913, ___U3CTestU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(ConditionalExpression_t4A487FB09E6FEA815F25AADA33335CD658B6A913, ___U3CIfTrueU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5500[1] = 
-{
-	static_cast<int32_t>(offsetof(FullConditionalExpression_t1BDFAC9095E4EC0633CF8BD9EEE0C0482A32C39B, ____false_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5501[1] = 
-{
-	static_cast<int32_t>(offsetof(FullConditionalExpressionWithType_tAC4A3F53CE7B74D88FECD976F336F13D76B1CB4F, ___U3CTypeU3Ek__BackingField_6)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5502[1] = 
 {
-	static_cast<int32_t>(offsetof(ConstantExpression_t4BE6B7DFD889CC0EA42B45C32BD511F2764E1547, ___U3CValueU3Ek__BackingField_3)),};
+	static_cast<int32_t>(offsetof(FullConditionalExpression_t1BDFAC9095E4EC0633CF8BD9EEE0C0482A32C39B, ____false_5)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5503[1] = 
 {
-	static_cast<int32_t>(offsetof(TypedConstantExpression_t13F5FC46E1120DAFB6DD6CDE12CDD63474ED74E7, ___U3CTypeU3Ek__BackingField_4)),};
+	static_cast<int32_t>(offsetof(FullConditionalExpressionWithType_tAC4A3F53CE7B74D88FECD976F336F13D76B1CB4F, ___U3CTypeU3Ek__BackingField_6)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5504[1] = 
 {
-	static_cast<int32_t>(offsetof(DebugInfoExpression_t808B3A8EC95A4DBE7CF0D9340FF47297B96124F8, ___U3CDocumentU3Ek__BackingField_3)),};
+	static_cast<int32_t>(offsetof(ConstantExpression_t4BE6B7DFD889CC0EA42B45C32BD511F2764E1547, ___U3CValueU3Ek__BackingField_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5505[1] = 
 {
-	static_cast<int32_t>(offsetof(DefaultExpression_t68E278AD7534F283D174570B240C596979B26533, ___U3CTypeU3Ek__BackingField_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5506[2] = 
+	static_cast<int32_t>(offsetof(TypedConstantExpression_t13F5FC46E1120DAFB6DD6CDE12CDD63474ED74E7, ___U3CTypeU3Ek__BackingField_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5506[1] = 
 {
-	static_cast<int32_t>(offsetof(ElementInit_t8D0EF41C5270DC7C02E6F224EF775B4D840F55E2, ___U3CAddMethodU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(ElementInit_t8D0EF41C5270DC7C02E6F224EF775B4D840F55E2, ___U3CArgumentsU3Ek__BackingField_1)),};
+	static_cast<int32_t>(offsetof(DebugInfoExpression_t808B3A8EC95A4DBE7CF0D9340FF47297B96124F8, ___U3CDocumentU3Ek__BackingField_3)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5507[1] = 
+{
+	static_cast<int32_t>(offsetof(DefaultExpression_t68E278AD7534F283D174570B240C596979B26533, ___U3CTypeU3Ek__BackingField_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5508[2] = 
 {
+	static_cast<int32_t>(offsetof(ElementInit_t8D0EF41C5270DC7C02E6F224EF775B4D840F55E2, ___U3CAddMethodU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(ElementInit_t8D0EF41C5270DC7C02E6F224EF775B4D840F55E2, ___U3CArgumentsU3Ek__BackingField_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5510[2] = 
+{
 	static_cast<int32_t>(offsetof(ExpressionStringBuilder_t0D6F257425C6D296C778670B05C9CD0C399E8FF9, ____out_0)),static_cast<int32_t>(offsetof(ExpressionStringBuilder_t0D6F257425C6D296C778670B05C9CD0C399E8FF9, ____ids_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5509[86] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5511[86] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5511[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5513[5] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5512[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5514[4] = 
 {
 	static_cast<int32_t>(offsetof(GotoExpression_t5124FE521C74BE1B7F79BA766FA8FCF0771FB36C, ___U3CTypeU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(GotoExpression_t5124FE521C74BE1B7F79BA766FA8FCF0771FB36C, ___U3CValueU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(GotoExpression_t5124FE521C74BE1B7F79BA766FA8FCF0771FB36C, ___U3CTargetU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(GotoExpression_t5124FE521C74BE1B7F79BA766FA8FCF0771FB36C, ___U3CKindU3Ek__BackingField_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5515[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5517[3] = 
 {
 	static_cast<int32_t>(offsetof(IndexExpression_t3EE6D9B088DD1886D3206BBB603C988A4B817347, ____arguments_3)),static_cast<int32_t>(offsetof(IndexExpression_t3EE6D9B088DD1886D3206BBB603C988A4B817347, ___U3CObjectU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(IndexExpression_t3EE6D9B088DD1886D3206BBB603C988A4B817347, ___U3CIndexerU3Ek__BackingField_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5516[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5518[2] = 
 {
 	static_cast<int32_t>(offsetof(InvocationExpression_tF4C0B5632B50926D11160CAFFD8703065C1F2B27, ___U3CTypeU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(InvocationExpression_tF4C0B5632B50926D11160CAFFD8703065C1F2B27, ___U3CExpressionU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5517[1] = 
-{
-	static_cast<int32_t>(offsetof(InvocationExpressionN_t404223AF60026868C8F2F0697EDE0EAD56DCA6A2, ____arguments_5)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5519[1] = 
 {
+	static_cast<int32_t>(offsetof(InvocationExpressionN_t404223AF60026868C8F2F0697EDE0EAD56DCA6A2, ____arguments_5)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5521[1] = 
+{
 	static_cast<int32_t>(offsetof(InvocationExpression1_tCFF61B4D3CB587AA119B113599F1CB6CAF1909E3, ____arg0_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5520[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5522[2] = 
 {
 	static_cast<int32_t>(offsetof(InvocationExpression2_t129B88FD1977F1E283B446264A88CE15E4782878, ____arg0_5)),static_cast<int32_t>(offsetof(InvocationExpression2_t129B88FD1977F1E283B446264A88CE15E4782878, ____arg1_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5521[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5523[3] = 
 {
 	static_cast<int32_t>(offsetof(InvocationExpression3_tC0A5BA662CF1B90375B9094B2F062C5B207E15DF, ____arg0_5)),static_cast<int32_t>(offsetof(InvocationExpression3_tC0A5BA662CF1B90375B9094B2F062C5B207E15DF, ____arg1_6)),static_cast<int32_t>(offsetof(InvocationExpression3_tC0A5BA662CF1B90375B9094B2F062C5B207E15DF, ____arg2_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5522[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5524[4] = 
 {
 	static_cast<int32_t>(offsetof(InvocationExpression4_t79A2A8E56877A13A034BD25CC7264ADBE8819EC2, ____arg0_5)),static_cast<int32_t>(offsetof(InvocationExpression4_t79A2A8E56877A13A034BD25CC7264ADBE8819EC2, ____arg1_6)),static_cast<int32_t>(offsetof(InvocationExpression4_t79A2A8E56877A13A034BD25CC7264ADBE8819EC2, ____arg2_7)),static_cast<int32_t>(offsetof(InvocationExpression4_t79A2A8E56877A13A034BD25CC7264ADBE8819EC2, ____arg3_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5523[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5525[5] = 
 {
 	static_cast<int32_t>(offsetof(InvocationExpression5_t249A9A7103D77A2D6171337CD6EBE0D6A0B85B6C, ____arg0_5)),static_cast<int32_t>(offsetof(InvocationExpression5_t249A9A7103D77A2D6171337CD6EBE0D6A0B85B6C, ____arg1_6)),static_cast<int32_t>(offsetof(InvocationExpression5_t249A9A7103D77A2D6171337CD6EBE0D6A0B85B6C, ____arg2_7)),static_cast<int32_t>(offsetof(InvocationExpression5_t249A9A7103D77A2D6171337CD6EBE0D6A0B85B6C, ____arg3_8)),static_cast<int32_t>(offsetof(InvocationExpression5_t249A9A7103D77A2D6171337CD6EBE0D6A0B85B6C, ____arg4_9)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5524[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5526[2] = 
 {
 	static_cast<int32_t>(offsetof(LabelExpression_tEFEEB76D1A905275CA45F611E0ECAB5D1B2E6BFD, ___U3CTargetU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(LabelExpression_tEFEEB76D1A905275CA45F611E0ECAB5D1B2E6BFD, ___U3CDefaultValueU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5525[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5527[2] = 
 {
 	static_cast<int32_t>(offsetof(LabelTarget_t8082D0D35E4D9BE77C683DCDF2AB10DA5C0EB9C5, ___U3CNameU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(LabelTarget_t8082D0D35E4D9BE77C683DCDF2AB10DA5C0EB9C5, ___U3CTypeU3Ek__BackingField_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5526[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5528[1] = 
 {
 	static_cast<int32_t>(offsetof(LambdaExpression_tD26FB6AEAD01B2EBB668CDEAFAAFA4948697300E, ____body_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5530[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5532[1] = 
 {
 	0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5531[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5533[2] = 
 {
 	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5532[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5534[3] = 
 {
 	0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5533[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5535[1] = 
 {
 	0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5534[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5536[2] = 
 {
 	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5535[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5537[2] = 
 {
 	static_cast<int32_t>(offsetof(ListInitExpression_t17F605CCB3EF8546E6A4F0B5DF6F77AA6234CDC8, ___U3CNewExpressionU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(ListInitExpression_t17F605CCB3EF8546E6A4F0B5DF6F77AA6234CDC8, ___U3CInitializersU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5536[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5538[3] = 
 {
 	static_cast<int32_t>(offsetof(LoopExpression_tF19666C04BA4324D8B8D5264E58FCF4FDB988E83, ___U3CBodyU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(LoopExpression_tF19666C04BA4324D8B8D5264E58FCF4FDB988E83, ___U3CBreakLabelU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(LoopExpression_tF19666C04BA4324D8B8D5264E58FCF4FDB988E83, ___U3CContinueLabelU3Ek__BackingField_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5537[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5539[1] = 
 {
 	static_cast<int32_t>(offsetof(MemberAssignment_t09AA042CD70E61F33808EDFE79B5A5080C5F67E8, ____expression_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5538[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5540[4] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5539[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5541[2] = 
 {
 	static_cast<int32_t>(offsetof(MemberBinding_t647723B01D7F0656247A62635B9C4C0A3387CA9D, ___U3CBindingTypeU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(MemberBinding_t647723B01D7F0656247A62635B9C4C0A3387CA9D, ___U3CMemberU3Ek__BackingField_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5540[1] = 
-{
-	static_cast<int32_t>(offsetof(MemberExpression_t133C12A9CE765EF02D622D660CE80E146B15EF89, ___U3CExpressionU3Ek__BackingField_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5541[1] = 
-{
-	static_cast<int32_t>(offsetof(FieldExpression_t28597B578C3BC0341119BA5B1E19B7E3336670ED, ____field_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5542[1] = 
 {
-	static_cast<int32_t>(offsetof(PropertyExpression_t6B2E5D05CA954EC8A8CDE38BC2E416805CAD15E3, ____property_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5543[2] = 
+	static_cast<int32_t>(offsetof(MemberExpression_t133C12A9CE765EF02D622D660CE80E146B15EF89, ___U3CExpressionU3Ek__BackingField_3)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5543[1] = 
 {
-	static_cast<int32_t>(offsetof(MemberInitExpression_t3C9AF5E716CCB7784F51A5F39A16D6780CBA400C, ___U3CNewExpressionU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(MemberInitExpression_t3C9AF5E716CCB7784F51A5F39A16D6780CBA400C, ___U3CBindingsU3Ek__BackingField_4)),};
+	static_cast<int32_t>(offsetof(FieldExpression_t28597B578C3BC0341119BA5B1E19B7E3336670ED, ____field_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5544[1] = 
 {
-	static_cast<int32_t>(offsetof(MemberListBinding_t23B4FB0945C33BFBFED90A2ADF8CCB5943718D47, ___U3CInitializersU3Ek__BackingField_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5545[1] = 
+	static_cast<int32_t>(offsetof(PropertyExpression_t6B2E5D05CA954EC8A8CDE38BC2E416805CAD15E3, ____property_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5545[2] = 
 {
-	static_cast<int32_t>(offsetof(MemberMemberBinding_tB7A0A0BFCB1A61C5ADA2E0CC8F28249B92C3C093, ___U3CBindingsU3Ek__BackingField_2)),};
+	static_cast<int32_t>(offsetof(MemberInitExpression_t3C9AF5E716CCB7784F51A5F39A16D6780CBA400C, ___U3CNewExpressionU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(MemberInitExpression_t3C9AF5E716CCB7784F51A5F39A16D6780CBA400C, ___U3CBindingsU3Ek__BackingField_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5546[1] = 
 {
-	static_cast<int32_t>(offsetof(MethodCallExpression_tC95F5EFAB9E7AB984F7F6931F57E6A2D094C22DB, ___U3CMethodU3Ek__BackingField_3)),};
+	static_cast<int32_t>(offsetof(MemberListBinding_t23B4FB0945C33BFBFED90A2ADF8CCB5943718D47, ___U3CInitializersU3Ek__BackingField_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5547[1] = 
 {
-	static_cast<int32_t>(offsetof(InstanceMethodCallExpression_tBF1CD6A978321723B179D4E2478DC20AED5297E0, ____instance_4)),};
+	static_cast<int32_t>(offsetof(MemberMemberBinding_tB7A0A0BFCB1A61C5ADA2E0CC8F28249B92C3C093, ___U3CBindingsU3Ek__BackingField_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5548[1] = 
 {
-	static_cast<int32_t>(offsetof(MethodCallExpressionN_t8CD330262898CF45DFA7BC7E8E4DBFEEB4731EAB, ____arguments_4)),};
+	static_cast<int32_t>(offsetof(MethodCallExpression_tC95F5EFAB9E7AB984F7F6931F57E6A2D094C22DB, ___U3CMethodU3Ek__BackingField_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5549[1] = 
 {
-	static_cast<int32_t>(offsetof(InstanceMethodCallExpressionN_tC0BD2FED71D3E97889302B5CAE1CA0E4E36CC7B5, ____arguments_5)),};
+	static_cast<int32_t>(offsetof(InstanceMethodCallExpression_tBF1CD6A978321723B179D4E2478DC20AED5297E0, ____instance_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5550[1] = 
+{
+	static_cast<int32_t>(offsetof(MethodCallExpressionN_t8CD330262898CF45DFA7BC7E8E4DBFEEB4731EAB, ____arguments_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5551[1] = 
 {
+	static_cast<int32_t>(offsetof(InstanceMethodCallExpressionN_tC0BD2FED71D3E97889302B5CAE1CA0E4E36CC7B5, ____arguments_5)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5553[1] = 
+{
 	static_cast<int32_t>(offsetof(MethodCallExpression1_tF1069B1E5953268D92E953CEFA09FB3384428C30, ____arg0_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5552[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5554[2] = 
 {
 	static_cast<int32_t>(offsetof(MethodCallExpression2_tD7AA9CE55917E2EC5E9F20ECE4C84F1F60684F06, ____arg0_4)),static_cast<int32_t>(offsetof(MethodCallExpression2_tD7AA9CE55917E2EC5E9F20ECE4C84F1F60684F06, ____arg1_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5553[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5555[3] = 
 {
 	static_cast<int32_t>(offsetof(MethodCallExpression3_tD4BB241054849DBB583E3D1597C540B19F71B6D8, ____arg0_4)),static_cast<int32_t>(offsetof(MethodCallExpression3_tD4BB241054849DBB583E3D1597C540B19F71B6D8, ____arg1_5)),static_cast<int32_t>(offsetof(MethodCallExpression3_tD4BB241054849DBB583E3D1597C540B19F71B6D8, ____arg2_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5554[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5556[4] = 
 {
 	static_cast<int32_t>(offsetof(MethodCallExpression4_tA5A1335B47380631593E599C6DB6D7DFD5A8DC85, ____arg0_4)),static_cast<int32_t>(offsetof(MethodCallExpression4_tA5A1335B47380631593E599C6DB6D7DFD5A8DC85, ____arg1_5)),static_cast<int32_t>(offsetof(MethodCallExpression4_tA5A1335B47380631593E599C6DB6D7DFD5A8DC85, ____arg2_6)),static_cast<int32_t>(offsetof(MethodCallExpression4_tA5A1335B47380631593E599C6DB6D7DFD5A8DC85, ____arg3_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5555[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5557[5] = 
 {
 	static_cast<int32_t>(offsetof(MethodCallExpression5_tE020F88F76452867093769BF30227149372539A3, ____arg0_4)),static_cast<int32_t>(offsetof(MethodCallExpression5_tE020F88F76452867093769BF30227149372539A3, ____arg1_5)),static_cast<int32_t>(offsetof(MethodCallExpression5_tE020F88F76452867093769BF30227149372539A3, ____arg2_6)),static_cast<int32_t>(offsetof(MethodCallExpression5_tE020F88F76452867093769BF30227149372539A3, ____arg3_7)),static_cast<int32_t>(offsetof(MethodCallExpression5_tE020F88F76452867093769BF30227149372539A3, ____arg4_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5557[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5559[1] = 
 {
 	static_cast<int32_t>(offsetof(InstanceMethodCallExpression1_t98746BF7B726CC88D70E4AFD3C34444D197B6931, ____arg0_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5558[2] = 
-{
-	static_cast<int32_t>(offsetof(InstanceMethodCallExpression2_t6E5A3152295E390BC5C36C71E940EC02AD27671F, ____arg0_5)),static_cast<int32_t>(offsetof(InstanceMethodCallExpression2_t6E5A3152295E390BC5C36C71E940EC02AD27671F, ____arg1_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5559[3] = 
-{
-	static_cast<int32_t>(offsetof(InstanceMethodCallExpression3_t07E3473B0EA6175BC66B2DDF645398DD4942AA13, ____arg0_5)),static_cast<int32_t>(offsetof(InstanceMethodCallExpression3_t07E3473B0EA6175BC66B2DDF645398DD4942AA13, ____arg1_6)),static_cast<int32_t>(offsetof(InstanceMethodCallExpression3_t07E3473B0EA6175BC66B2DDF645398DD4942AA13, ____arg2_7)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5560[2] = 
 {
+	static_cast<int32_t>(offsetof(InstanceMethodCallExpression2_t6E5A3152295E390BC5C36C71E940EC02AD27671F, ____arg0_5)),static_cast<int32_t>(offsetof(InstanceMethodCallExpression2_t6E5A3152295E390BC5C36C71E940EC02AD27671F, ____arg1_6)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5561[3] = 
+{
+	static_cast<int32_t>(offsetof(InstanceMethodCallExpression3_t07E3473B0EA6175BC66B2DDF645398DD4942AA13, ____arg0_5)),static_cast<int32_t>(offsetof(InstanceMethodCallExpression3_t07E3473B0EA6175BC66B2DDF645398DD4942AA13, ____arg1_6)),static_cast<int32_t>(offsetof(InstanceMethodCallExpression3_t07E3473B0EA6175BC66B2DDF645398DD4942AA13, ____arg2_7)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5562[2] = 
+{
 	static_cast<int32_t>(offsetof(NewArrayExpression_t456788ECCA135056C26BDD0CB8DE88D32D1EFD5E, ___U3CTypeU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(NewArrayExpression_t456788ECCA135056C26BDD0CB8DE88D32D1EFD5E, ___U3CExpressionsU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5563[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5565[2] = 
 {
 	static_cast<int32_t>(offsetof(NewExpression_t71592C0B1A33F4FD5FA0283BC2657C31D95EED51, ____arguments_3)),static_cast<int32_t>(offsetof(NewExpression_t71592C0B1A33F4FD5FA0283BC2657C31D95EED51, ___U3CConstructorU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5564[1] = 
-{
-	static_cast<int32_t>(offsetof(ParameterExpression_tE8D3A1137422F75D256CBB200EDC82820F240110, ___U3CNameU3Ek__BackingField_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5566[1] = 
 {
-	static_cast<int32_t>(offsetof(TypedParameterExpression_t5D739B36DF1D440EBCF929F66BAD513991B13E07, ___U3CTypeU3Ek__BackingField_4)),};
+	static_cast<int32_t>(offsetof(ParameterExpression_tE8D3A1137422F75D256CBB200EDC82820F240110, ___U3CNameU3Ek__BackingField_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5568[1] = 
 {
-	static_cast<int32_t>(offsetof(RuntimeVariablesExpression_tCD421AAE9273B4E6E8BB4BC327CCF3D2ABF368B3, ___U3CVariablesU3Ek__BackingField_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5569[2] = 
-{
-	0,0,};
+	static_cast<int32_t>(offsetof(TypedParameterExpression_t5D739B36DF1D440EBCF929F66BAD513991B13E07, ___U3CTypeU3Ek__BackingField_4)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5570[1] = 
 {
+	static_cast<int32_t>(offsetof(RuntimeVariablesExpression_tCD421AAE9273B4E6E8BB4BC327CCF3D2ABF368B3, ___U3CVariablesU3Ek__BackingField_3)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5571[2] = 
+{
+	0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5572[1] = 
+{
 	static_cast<int32_t>(offsetof(StackGuard_t6F37D81861288F2039A29A88A6287419F220E849, ____executionStackCount_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5572[2] = 
-{
-	static_cast<int32_t>(offsetof(SwitchCase_t997AED5EFE9B4F7D5A43C16515ADEE08B5A1572A, ___U3CTestValuesU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(SwitchCase_t997AED5EFE9B4F7D5A43C16515ADEE08B5A1572A, ___U3CBodyU3Ek__BackingField_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5573[4] = 
-{
-	static_cast<int32_t>(offsetof(SwitchExpression_t82E1A1050DDA8011E8C676925BDC17E352FC4959, ___U3CSwitchValueU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(SwitchExpression_t82E1A1050DDA8011E8C676925BDC17E352FC4959, ___U3CCasesU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(SwitchExpression_t82E1A1050DDA8011E8C676925BDC17E352FC4959, ___U3CDefaultBodyU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(SwitchExpression_t82E1A1050DDA8011E8C676925BDC17E352FC4959, ___U3CComparisonU3Ek__BackingField_6)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5574[2] = 
 {
+	static_cast<int32_t>(offsetof(SwitchCase_t997AED5EFE9B4F7D5A43C16515ADEE08B5A1572A, ___U3CTestValuesU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(SwitchCase_t997AED5EFE9B4F7D5A43C16515ADEE08B5A1572A, ___U3CBodyU3Ek__BackingField_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5575[4] = 
+{
+	static_cast<int32_t>(offsetof(SwitchExpression_t82E1A1050DDA8011E8C676925BDC17E352FC4959, ___U3CSwitchValueU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(SwitchExpression_t82E1A1050DDA8011E8C676925BDC17E352FC4959, ___U3CCasesU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(SwitchExpression_t82E1A1050DDA8011E8C676925BDC17E352FC4959, ___U3CDefaultBodyU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(SwitchExpression_t82E1A1050DDA8011E8C676925BDC17E352FC4959, ___U3CComparisonU3Ek__BackingField_6)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5576[2] = 
+{
 	static_cast<int32_t>(offsetof(SymbolDocumentInfo_tA9A0448DE427113FDD3737FBAD9518461781A8B3, ___U3CFileNameU3Ek__BackingField_0)),static_cast<int32_t>(offsetof(SymbolDocumentInfo_tA9A0448DE427113FDD3737FBAD9518461781A8B3_StaticFields, ___DocumentType_Text_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5575[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5577[5] = 
 {
 	static_cast<int32_t>(offsetof(TryExpression_t2B12A2235D60735717434CCAB121609D07D98574, ___U3CTypeU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(TryExpression_t2B12A2235D60735717434CCAB121609D07D98574, ___U3CBodyU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(TryExpression_t2B12A2235D60735717434CCAB121609D07D98574, ___U3CHandlersU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(TryExpression_t2B12A2235D60735717434CCAB121609D07D98574, ___U3CFinallyU3Ek__BackingField_6)),static_cast<int32_t>(offsetof(TryExpression_t2B12A2235D60735717434CCAB121609D07D98574, ___U3CFaultU3Ek__BackingField_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5576[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5578[3] = 
 {
 	static_cast<int32_t>(offsetof(TypeBinaryExpression_t81E55BA04133E3F10863D4D0CDADAC82AEAB98BF, ___U3CNodeTypeU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(TypeBinaryExpression_t81E55BA04133E3F10863D4D0CDADAC82AEAB98BF, ___U3CExpressionU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(TypeBinaryExpression_t81E55BA04133E3F10863D4D0CDADAC82AEAB98BF, ___U3CTypeOperandU3Ek__BackingField_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5577[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5579[4] = 
 {
 	static_cast<int32_t>(offsetof(UnaryExpression_tFB4F40A211A2FF9B58F1A86E0EDB474121867B96, ___U3CTypeU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(UnaryExpression_tFB4F40A211A2FF9B58F1A86E0EDB474121867B96, ___U3CNodeTypeU3Ek__BackingField_4)),static_cast<int32_t>(offsetof(UnaryExpression_tFB4F40A211A2FF9B58F1A86E0EDB474121867B96, ___U3COperandU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(UnaryExpression_tFB4F40A211A2FF9B58F1A86E0EDB474121867B96, ___U3CMethodU3Ek__BackingField_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5578[28] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5580[28] = 
 {
 	static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedFalse_0)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedTrue_1)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedIntM1_2)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedInt0_3)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedInt1_4)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedInt2_5)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedInt3_6)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultSByte_7)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultChar_8)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultInt16_9)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultInt64_10)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultByte_11)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultUInt16_12)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultUInt32_13)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultUInt64_14)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultSingle_15)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultDouble_16)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultDecimal_17)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___BoxedDefaultDateTime_18)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___s_true_19)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___s_false_20)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___s_m1_21)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___s_0_22)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___s_1_23)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___s_2_24)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___s_3_25)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___Empty_26)),static_cast<int32_t>(offsetof(Utils_tC98EE4BDA92045C3F3A73050A1648C0CD74220F8_StaticFields, ___Null_27)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5587[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5589[8] = 
 {
 	static_cast<int32_t>(offsetof(AddInstruction_tA0BD319BA17D5AEF1FAACF1CE7E4F52F7733E5E1_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(AddInstruction_tA0BD319BA17D5AEF1FAACF1CE7E4F52F7733E5E1_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(AddInstruction_tA0BD319BA17D5AEF1FAACF1CE7E4F52F7733E5E1_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(AddInstruction_tA0BD319BA17D5AEF1FAACF1CE7E4F52F7733E5E1_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(AddInstruction_tA0BD319BA17D5AEF1FAACF1CE7E4F52F7733E5E1_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(AddInstruction_tA0BD319BA17D5AEF1FAACF1CE7E4F52F7733E5E1_StaticFields, ___s_UInt64_5)),static_cast<int32_t>(offsetof(AddInstruction_tA0BD319BA17D5AEF1FAACF1CE7E4F52F7733E5E1_StaticFields, ___s_Single_6)),static_cast<int32_t>(offsetof(AddInstruction_tA0BD319BA17D5AEF1FAACF1CE7E4F52F7733E5E1_StaticFields, ___s_Double_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5594[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5596[6] = 
 {
 	static_cast<int32_t>(offsetof(AddOvfInstruction_tFE4BF34291A52B37002153106F30F0D1D87286D3_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(AddOvfInstruction_tFE4BF34291A52B37002153106F30F0D1D87286D3_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(AddOvfInstruction_tFE4BF34291A52B37002153106F30F0D1D87286D3_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(AddOvfInstruction_tFE4BF34291A52B37002153106F30F0D1D87286D3_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(AddOvfInstruction_tFE4BF34291A52B37002153106F30F0D1D87286D3_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(AddOvfInstruction_tFE4BF34291A52B37002153106F30F0D1D87286D3_StaticFields, ___s_UInt64_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5604[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5606[9] = 
 {
 	static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_SByte_0)),static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_Int16_1)),static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_Int32_2)),static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_Int64_3)),static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_Byte_4)),static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_UInt16_5)),static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_UInt32_6)),static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_UInt64_7)),static_cast<int32_t>(offsetof(AndInstruction_t0912855EFAB3C77FEC2C656E21FF6E57D4EEC965_StaticFields, ___s_Boolean_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5605[2] = 
-{
-	static_cast<int32_t>(offsetof(NewArrayInitInstruction_tAB09713761BF9AD3303B81FE433E2025C5D3F68D, ____elementType_0)),static_cast<int32_t>(offsetof(NewArrayInitInstruction_tAB09713761BF9AD3303B81FE433E2025C5D3F68D, ____elementCount_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5606[1] = 
-{
-	static_cast<int32_t>(offsetof(NewArrayInstruction_t4D7C78AB7B99F7A271DBD6095EE666D1451CA6B1, ____elementType_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5607[2] = 
 {
-	static_cast<int32_t>(offsetof(NewArrayBoundsInstruction_t9969E44E0E1792DA65947D73FFC8C9C6ED654EC9, ____elementType_0)),static_cast<int32_t>(offsetof(NewArrayBoundsInstruction_t9969E44E0E1792DA65947D73FFC8C9C6ED654EC9, ____rank_1)),};
+	static_cast<int32_t>(offsetof(NewArrayInitInstruction_tAB09713761BF9AD3303B81FE433E2025C5D3F68D, ____elementType_0)),static_cast<int32_t>(offsetof(NewArrayInitInstruction_tAB09713761BF9AD3303B81FE433E2025C5D3F68D, ____elementCount_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5608[1] = 
 {
-	static_cast<int32_t>(offsetof(GetArrayItemInstruction_t8E03ED8905E2030FEEFFB7964E4556D8196FC565_StaticFields, ___Instance_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5609[1] = 
+	static_cast<int32_t>(offsetof(NewArrayInstruction_t4D7C78AB7B99F7A271DBD6095EE666D1451CA6B1, ____elementType_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5609[2] = 
 {
-	static_cast<int32_t>(offsetof(SetArrayItemInstruction_t2C362D1406BC023C34E136E46193D53A79CDE29F_StaticFields, ___Instance_0)),};
+	static_cast<int32_t>(offsetof(NewArrayBoundsInstruction_t9969E44E0E1792DA65947D73FFC8C9C6ED654EC9, ____elementType_0)),static_cast<int32_t>(offsetof(NewArrayBoundsInstruction_t9969E44E0E1792DA65947D73FFC8C9C6ED654EC9, ____rank_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5610[1] = 
 {
+	static_cast<int32_t>(offsetof(GetArrayItemInstruction_t8E03ED8905E2030FEEFFB7964E4556D8196FC565_StaticFields, ___Instance_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5611[1] = 
+{
+	static_cast<int32_t>(offsetof(SetArrayItemInstruction_t2C362D1406BC023C34E136E46193D53A79CDE29F_StaticFields, ___Instance_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5612[1] = 
+{
 	static_cast<int32_t>(offsetof(ArrayLengthInstruction_t964BF7750E7CB172142B652345558F6A5A40CDC7_StaticFields, ___Instance_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5612[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5614[3] = 
 {
 	static_cast<int32_t>(offsetof(RuntimeLabel_tD233E2C3F1E1A1877FFE3E9DFB3A69C57D40A548, ___Index_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(RuntimeLabel_tD233E2C3F1E1A1877FFE3E9DFB3A69C57D40A548, ___StackDepth_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(RuntimeLabel_tD233E2C3F1E1A1877FFE3E9DFB3A69C57D40A548, ___ContinuationStackDepth_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5613[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5615[5] = 
 {
 	static_cast<int32_t>(offsetof(BranchLabel_t1DB35921FBC42CC5C863768CAA2F928FF62CD2FA, ____targetIndex_0)),static_cast<int32_t>(offsetof(BranchLabel_t1DB35921FBC42CC5C863768CAA2F928FF62CD2FA, ____stackDepth_1)),static_cast<int32_t>(offsetof(BranchLabel_t1DB35921FBC42CC5C863768CAA2F928FF62CD2FA, ____continuationStackDepth_2)),static_cast<int32_t>(offsetof(BranchLabel_t1DB35921FBC42CC5C863768CAA2F928FF62CD2FA, ____forwardBranchFixups_3)),static_cast<int32_t>(offsetof(BranchLabel_t1DB35921FBC42CC5C863768CAA2F928FF62CD2FA, ___U3CLabelIndexU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5615[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5617[2] = 
 {
 	static_cast<int32_t>(offsetof(MethodInfoCallInstruction_tFC610E1DE959A7DE892E9142249B6C7A43A306D6, ____target_0)),static_cast<int32_t>(offsetof(MethodInfoCallInstruction_tFC610E1DE959A7DE892E9142249B6C7A43A306D6, ____argumentCount_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5616[1] = 
-{
-	static_cast<int32_t>(offsetof(ByRefMethodInfoCallInstruction_t1B853DBD250C0E16BCECF7A843698351E724E7DE, ____byrefArgs_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5617[1] = 
-{
-	static_cast<int32_t>(offsetof(OffsetInstruction_t3203C3BF471691024C616CC53814295500A4D47A, ____offset_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5618[1] = 
 {
-	static_cast<int32_t>(offsetof(BranchFalseInstruction_t5369E28CC6D0CB5B377F6FC15662287EDBE59E61_StaticFields, ___s_cache_1)),};
+	static_cast<int32_t>(offsetof(ByRefMethodInfoCallInstruction_t1B853DBD250C0E16BCECF7A843698351E724E7DE, ____byrefArgs_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5619[1] = 
 {
-	static_cast<int32_t>(offsetof(BranchTrueInstruction_t811E63AE0474686987B1E09EB2DC59B632EDE87D_StaticFields, ___s_cache_1)),};
+	static_cast<int32_t>(offsetof(OffsetInstruction_t3203C3BF471691024C616CC53814295500A4D47A, ____offset_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5620[1] = 
 {
-	static_cast<int32_t>(offsetof(CoalescingBranchInstruction_tA533723CEDBFF14AD19129574420C2FB979F97D4_StaticFields, ___s_cache_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5621[3] = 
+	static_cast<int32_t>(offsetof(BranchFalseInstruction_t5369E28CC6D0CB5B377F6FC15662287EDBE59E61_StaticFields, ___s_cache_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5621[1] = 
 {
-	static_cast<int32_t>(offsetof(BranchInstruction_t42CDC2FEDC1E475889D792F8915C16125AE6B165_StaticFields, ___s_caches_1)),static_cast<int32_t>(offsetof(BranchInstruction_t42CDC2FEDC1E475889D792F8915C16125AE6B165, ____hasResult_2)),static_cast<int32_t>(offsetof(BranchInstruction_t42CDC2FEDC1E475889D792F8915C16125AE6B165, ____hasValue_3)),};
+	static_cast<int32_t>(offsetof(BranchTrueInstruction_t811E63AE0474686987B1E09EB2DC59B632EDE87D_StaticFields, ___s_cache_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5622[1] = 
 {
+	static_cast<int32_t>(offsetof(CoalescingBranchInstruction_tA533723CEDBFF14AD19129574420C2FB979F97D4_StaticFields, ___s_cache_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5623[3] = 
+{
+	static_cast<int32_t>(offsetof(BranchInstruction_t42CDC2FEDC1E475889D792F8915C16125AE6B165_StaticFields, ___s_caches_1)),static_cast<int32_t>(offsetof(BranchInstruction_t42CDC2FEDC1E475889D792F8915C16125AE6B165, ____hasResult_2)),static_cast<int32_t>(offsetof(BranchInstruction_t42CDC2FEDC1E475889D792F8915C16125AE6B165, ____hasValue_3)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5624[1] = 
+{
 	static_cast<int32_t>(offsetof(IndexedBranchInstruction_t40E17E12DF00CE0B40B010A15896A9EA25D8553E, ____labelIndex_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5623[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5625[4] = 
 {
 	static_cast<int32_t>(offsetof(GotoInstruction_tBB065BE6826E5565D78D01D48127FE6DABD4D785_StaticFields, ___s_cache_1)),static_cast<int32_t>(offsetof(GotoInstruction_tBB065BE6826E5565D78D01D48127FE6DABD4D785, ____hasResult_2)),static_cast<int32_t>(offsetof(GotoInstruction_tBB065BE6826E5565D78D01D48127FE6DABD4D785, ____hasValue_3)),static_cast<int32_t>(offsetof(GotoInstruction_tBB065BE6826E5565D78D01D48127FE6DABD4D785, ____labelTargetGetsValue_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5624[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5626[2] = 
 {
 	static_cast<int32_t>(offsetof(EnterTryCatchFinallyInstruction_t217EA4C62C7F722E19FB04B1A1BCBD82FCA43880, ____hasFinally_1)),static_cast<int32_t>(offsetof(EnterTryCatchFinallyInstruction_t217EA4C62C7F722E19FB04B1A1BCBD82FCA43880, ____tryHandler_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5625[1] = 
-{
-	static_cast<int32_t>(offsetof(EnterTryFaultInstruction_t22BD3FC4E57CC6CF1ED1D6289B02BA3287F0DE36, ____tryHandler_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5626[1] = 
-{
-	static_cast<int32_t>(offsetof(EnterFinallyInstruction_tEFCB44E83BC16AF13FBD73A740B816145292D815_StaticFields, ___s_cache_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5627[1] = 
 {
-	static_cast<int32_t>(offsetof(LeaveFinallyInstruction_tD72BD32F9F91C389B6354FCCE9B4B5E588CAEFA7_StaticFields, ___Instance_0)),};
+	static_cast<int32_t>(offsetof(EnterTryFaultInstruction_t22BD3FC4E57CC6CF1ED1D6289B02BA3287F0DE36, ____tryHandler_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5628[1] = 
 {
-	static_cast<int32_t>(offsetof(EnterFaultInstruction_t183D15AE9C491B0138F46539206C47452C3E1E70_StaticFields, ___s_cache_1)),};
+	static_cast<int32_t>(offsetof(EnterFinallyInstruction_tEFCB44E83BC16AF13FBD73A740B816145292D815_StaticFields, ___s_cache_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5629[1] = 
 {
-	static_cast<int32_t>(offsetof(LeaveFaultInstruction_tB97B69B82AD04594155677DAEB82AFAA06C5CD73_StaticFields, ___Instance_0)),};
+	static_cast<int32_t>(offsetof(LeaveFinallyInstruction_tD72BD32F9F91C389B6354FCCE9B4B5E588CAEFA7_StaticFields, ___Instance_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5630[1] = 
 {
-	static_cast<int32_t>(offsetof(EnterExceptionFilterInstruction_tE3F372AA603C140CE276A9414C309594F9DF01B2_StaticFields, ___Instance_0)),};
+	static_cast<int32_t>(offsetof(EnterFaultInstruction_t183D15AE9C491B0138F46539206C47452C3E1E70_StaticFields, ___s_cache_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5631[1] = 
 {
+	static_cast<int32_t>(offsetof(LeaveFaultInstruction_tB97B69B82AD04594155677DAEB82AFAA06C5CD73_StaticFields, ___Instance_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5632[1] = 
+{
+	static_cast<int32_t>(offsetof(EnterExceptionFilterInstruction_tE3F372AA603C140CE276A9414C309594F9DF01B2_StaticFields, ___Instance_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5633[1] = 
+{
 	static_cast<int32_t>(offsetof(LeaveExceptionFilterInstruction_t964A0C554AD71589BC132ED9579FC647FFC6360C_StaticFields, ___Instance_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5632[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5634[3] = 
 {
 	static_cast<int32_t>(offsetof(EnterExceptionHandlerInstruction_tBB0520787E4FFAE2287EE9BEDFB78A3218580451_StaticFields, ___Void_0)),static_cast<int32_t>(offsetof(EnterExceptionHandlerInstruction_tBB0520787E4FFAE2287EE9BEDFB78A3218580451_StaticFields, ___NonVoid_1)),static_cast<int32_t>(offsetof(EnterExceptionHandlerInstruction_tBB0520787E4FFAE2287EE9BEDFB78A3218580451, ____hasValue_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5633[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5635[2] = 
 {
 	static_cast<int32_t>(offsetof(LeaveExceptionHandlerInstruction_t2A2D9FC2B10454A4E1213F71EE7BDA0476B485BB_StaticFields, ___s_cache_1)),static_cast<int32_t>(offsetof(LeaveExceptionHandlerInstruction_t2A2D9FC2B10454A4E1213F71EE7BDA0476B485BB, ____hasValue_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5634[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5636[6] = 
 {
 	static_cast<int32_t>(offsetof(ThrowInstruction_tCF8AEE633A48BAB683C776C292F9EF113F47510A_StaticFields, ___Throw_0)),static_cast<int32_t>(offsetof(ThrowInstruction_tCF8AEE633A48BAB683C776C292F9EF113F47510A_StaticFields, ___VoidThrow_1)),static_cast<int32_t>(offsetof(ThrowInstruction_tCF8AEE633A48BAB683C776C292F9EF113F47510A_StaticFields, ___Rethrow_2)),static_cast<int32_t>(offsetof(ThrowInstruction_tCF8AEE633A48BAB683C776C292F9EF113F47510A_StaticFields, ___VoidRethrow_3)),static_cast<int32_t>(offsetof(ThrowInstruction_tCF8AEE633A48BAB683C776C292F9EF113F47510A, ____hasResult_4)),static_cast<int32_t>(offsetof(ThrowInstruction_tCF8AEE633A48BAB683C776C292F9EF113F47510A, ____rethrow_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5635[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5637[1] = 
 {
 	0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5636[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5638[2] = 
 {
 	static_cast<int32_t>(offsetof(StringSwitchInstruction_tAC76A9571E6022CF041714B05715E1185A8F8479, ____cases_0)),static_cast<int32_t>(offsetof(StringSwitchInstruction_tAC76A9571E6022CF041714B05715E1185A8F8479, ____nullCase_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5645[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5647[8] = 
 {
 	static_cast<int32_t>(offsetof(DecrementInstruction_t3F545A9A131CBF95175E5312B33A9CFC4576A78A_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(DecrementInstruction_t3F545A9A131CBF95175E5312B33A9CFC4576A78A_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(DecrementInstruction_t3F545A9A131CBF95175E5312B33A9CFC4576A78A_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(DecrementInstruction_t3F545A9A131CBF95175E5312B33A9CFC4576A78A_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(DecrementInstruction_t3F545A9A131CBF95175E5312B33A9CFC4576A78A_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(DecrementInstruction_t3F545A9A131CBF95175E5312B33A9CFC4576A78A_StaticFields, ___s_UInt64_5)),static_cast<int32_t>(offsetof(DecrementInstruction_t3F545A9A131CBF95175E5312B33A9CFC4576A78A_StaticFields, ___s_Single_6)),static_cast<int32_t>(offsetof(DecrementInstruction_t3F545A9A131CBF95175E5312B33A9CFC4576A78A_StaticFields, ___s_Double_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5646[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5648[1] = 
 {
 	static_cast<int32_t>(offsetof(DefaultValueInstruction_tF75A9564888B8CE1C4BE6F46793FB77B49848897, ____type_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5655[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5657[8] = 
 {
 	static_cast<int32_t>(offsetof(DivInstruction_tC5461B69A11625256DDCC4D6AAD8100A7E1B200F_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(DivInstruction_tC5461B69A11625256DDCC4D6AAD8100A7E1B200F_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(DivInstruction_tC5461B69A11625256DDCC4D6AAD8100A7E1B200F_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(DivInstruction_tC5461B69A11625256DDCC4D6AAD8100A7E1B200F_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(DivInstruction_tC5461B69A11625256DDCC4D6AAD8100A7E1B200F_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(DivInstruction_tC5461B69A11625256DDCC4D6AAD8100A7E1B200F_StaticFields, ___s_UInt64_5)),static_cast<int32_t>(offsetof(DivInstruction_tC5461B69A11625256DDCC4D6AAD8100A7E1B200F_StaticFields, ___s_Single_6)),static_cast<int32_t>(offsetof(DivInstruction_tC5461B69A11625256DDCC4D6AAD8100A7E1B200F_StaticFields, ___s_Double_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5681[25] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5683[25] = 
 {
 	static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_reference_0)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Boolean_1)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_SByte_2)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Int16_3)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Char_4)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Int32_5)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Int64_6)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Byte_7)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_UInt16_8)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_UInt32_9)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_UInt64_10)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Single_11)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Double_12)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_BooleanLiftedToNull_13)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_SByteLiftedToNull_14)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Int16LiftedToNull_15)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_CharLiftedToNull_16)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Int32LiftedToNull_17)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_Int64LiftedToNull_18)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_ByteLiftedToNull_19)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_UInt16LiftedToNull_20)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_UInt32LiftedToNull_21)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_UInt64LiftedToNull_22)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_SingleLiftedToNull_23)),static_cast<int32_t>(offsetof(EqualInstruction_tCA9E5B1CCAD447001321B23A4016D643A9F4436C_StaticFields, ___s_DoubleLiftedToNull_24)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5691[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5693[9] = 
 {
 	static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_SByte_0)),static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_Int16_1)),static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_Int32_2)),static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_Int64_3)),static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_Byte_4)),static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_UInt16_5)),static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_UInt32_6)),static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_UInt64_7)),static_cast<int32_t>(offsetof(ExclusiveOrInstruction_t4F6F9B2478FD3A7A4FC013D8E93295C01A071CA8_StaticFields, ___s_Boolean_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5692[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5694[1] = 
 {
 	static_cast<int32_t>(offsetof(FieldInstruction_tA134E86FB39367A1B0CA4657F357A9C987F4BFEB, ____field_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5708[23] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5710[23] = 
 {
 	static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D, ____nullValue_0)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_SByte_1)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_Int16_2)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_Char_3)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_Int32_4)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_Int64_5)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_Byte_6)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_UInt16_7)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_UInt32_8)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_UInt64_9)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_Single_10)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_Double_11)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullSByte_12)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullInt16_13)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullChar_14)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullInt32_15)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullInt64_16)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullByte_17)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullUInt16_18)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullUInt32_19)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullUInt64_20)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullSingle_21)),static_cast<int32_t>(offsetof(GreaterThanInstruction_tD80265D7C665F3D083AB43CA8DA033CEFF64CC1D_StaticFields, ___s_liftedToNullDouble_22)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5720[23] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5722[23] = 
 {
 	static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5, ____nullValue_0)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_SByte_1)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_Int16_2)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_Char_3)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_Int32_4)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_Int64_5)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_Byte_6)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_UInt16_7)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_UInt32_8)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_UInt64_9)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_Single_10)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_Double_11)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullSByte_12)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullInt16_13)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullChar_14)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullInt32_15)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullInt64_16)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullByte_17)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullUInt16_18)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullUInt32_19)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullUInt64_20)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullSingle_21)),static_cast<int32_t>(offsetof(GreaterThanOrEqualInstruction_t9B930CCFE78613E96717458ED48231D1C0D73BA5_StaticFields, ___s_liftedToNullDouble_22)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5729[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5731[8] = 
 {
 	static_cast<int32_t>(offsetof(IncrementInstruction_t46911A961B5CC2A2084E30038CEFF53DA9AA5D22_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(IncrementInstruction_t46911A961B5CC2A2084E30038CEFF53DA9AA5D22_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(IncrementInstruction_t46911A961B5CC2A2084E30038CEFF53DA9AA5D22_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(IncrementInstruction_t46911A961B5CC2A2084E30038CEFF53DA9AA5D22_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(IncrementInstruction_t46911A961B5CC2A2084E30038CEFF53DA9AA5D22_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(IncrementInstruction_t46911A961B5CC2A2084E30038CEFF53DA9AA5D22_StaticFields, ___s_UInt64_5)),static_cast<int32_t>(offsetof(IncrementInstruction_t46911A961B5CC2A2084E30038CEFF53DA9AA5D22_StaticFields, ___s_Single_6)),static_cast<int32_t>(offsetof(IncrementInstruction_t46911A961B5CC2A2084E30038CEFF53DA9AA5D22_StaticFields, ___s_Double_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5731[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5733[1] = 
 {
 	static_cast<int32_t>(offsetof(DebugView_t5EA471D85EC9E6FC1DA252194DCDBF8D96232DEA, ____array_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5732[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5734[6] = 
 {
 	static_cast<int32_t>(offsetof(InstructionArray_t462A6779CC45E6F5578352572B16A61954CB8117, ___MaxStackDepth_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionArray_t462A6779CC45E6F5578352572B16A61954CB8117, ___MaxContinuationDepth_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionArray_t462A6779CC45E6F5578352572B16A61954CB8117, ___Instructions_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionArray_t462A6779CC45E6F5578352572B16A61954CB8117, ___Objects_3)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionArray_t462A6779CC45E6F5578352572B16A61954CB8117, ___Labels_4)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionArray_t462A6779CC45E6F5578352572B16A61954CB8117, ___DebugCookies_5)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5733[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5735[5] = 
 {
 	static_cast<int32_t>(offsetof(InstructionView_tA381D8A27DEDDEE43C71B3BB3A2FADC0CD059A3D, ____index_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionView_tA381D8A27DEDDEE43C71B3BB3A2FADC0CD059A3D, ____stackDepth_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionView_tA381D8A27DEDDEE43C71B3BB3A2FADC0CD059A3D, ____continuationsDepth_2)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionView_tA381D8A27DEDDEE43C71B3BB3A2FADC0CD059A3D, ____name_3)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InstructionView_tA381D8A27DEDDEE43C71B3BB3A2FADC0CD059A3D, ____instruction_4)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5735[25] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5737[25] = 
 {
 	static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____instructions_0)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____objects_1)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____currentStackDepth_2)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____maxStackDepth_3)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____currentContinuationsDepth_4)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____maxContinuationDepth_5)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____runtimeLabelCount_6)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____labels_7)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A, ____debugCookies_8)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_null_9)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_true_10)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_false_11)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_Ints_12)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_loadObjectCached_13)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_loadLocal_14)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_loadLocalBoxed_15)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_loadLocalFromClosure_16)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_loadLocalFromClosureBoxed_17)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_assignLocal_18)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_storeLocal_19)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_assignLocalBoxed_20)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_storeLocalBoxed_21)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_assignLocalToClosure_22)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_loadFields_23)),static_cast<int32_t>(offsetof(InstructionList_tC673AC9DD46CD15DB2A1E07D0313AC47D66DE55A_StaticFields, ___s_emptyRuntimeLabels_24)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5736[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5738[5] = 
 {
 	static_cast<int32_t>(offsetof(U3CGetStackTraceDebugInfoU3Ed__29_t4B4ECB4D89B67E9A3128B46126F648ECED6F03FD, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CGetStackTraceDebugInfoU3Ed__29_t4B4ECB4D89B67E9A3128B46126F648ECED6F03FD, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CGetStackTraceDebugInfoU3Ed__29_t4B4ECB4D89B67E9A3128B46126F648ECED6F03FD, ___U3CU3El__initialThreadId_2)),static_cast<int32_t>(offsetof(U3CGetStackTraceDebugInfoU3Ed__29_t4B4ECB4D89B67E9A3128B46126F648ECED6F03FD, ___U3CU3E4__this_3)),static_cast<int32_t>(offsetof(U3CGetStackTraceDebugInfoU3Ed__29_t4B4ECB4D89B67E9A3128B46126F648ECED6F03FD, ___U3CframeU3E5__2_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5737[11] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5739[11] = 
 {
 	static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D_ThreadStaticFields, ___s_currentFrame_0)) | THREAD_LOCAL_STATIC_MASK,static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ___Interpreter_1)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ____parent_2)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ____continuations_3)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ____continuationIndex_4)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ____pendingContinuation_5)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ____pendingValue_6)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ___Data_7)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ___Closure_8)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ___StackIndex_9)),static_cast<int32_t>(offsetof(InterpretedFrame_tF030A9AC78837B1C2F9CD54B43F7A04D85A8D92D, ___InstructionIndex_10)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5738[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5740[8] = 
 {
 	static_cast<int32_t>(offsetof(Interpreter_t510C725E2D3A23536CE8C5473739825931F710D1_StaticFields, ___NoValue_0)),static_cast<int32_t>(offsetof(Interpreter_t510C725E2D3A23536CE8C5473739825931F710D1, ____instructions_1)),static_cast<int32_t>(offsetof(Interpreter_t510C725E2D3A23536CE8C5473739825931F710D1, ____objects_2)),static_cast<int32_t>(offsetof(Interpreter_t510C725E2D3A23536CE8C5473739825931F710D1, ____labels_3)),static_cast<int32_t>(offsetof(Interpreter_t510C725E2D3A23536CE8C5473739825931F710D1, ____debugInfos_4)),static_cast<int32_t>(offsetof(Interpreter_t510C725E2D3A23536CE8C5473739825931F710D1, ___U3CNameU3Ek__BackingField_5)),static_cast<int32_t>(offsetof(Interpreter_t510C725E2D3A23536CE8C5473739825931F710D1, ___U3CLocalCountU3Ek__BackingField_6)),static_cast<int32_t>(offsetof(Interpreter_t510C725E2D3A23536CE8C5473739825931F710D1, ___U3CClosureVariablesU3Ek__BackingField_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5739[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5741[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t4D3EDE96CE0B6A77E6436F35828100EB6B4EB332_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t4D3EDE96CE0B6A77E6436F35828100EB6B4EB332_StaticFields, ___U3CU3E9__9_0_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5740[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5742[5] = 
 {
 	static_cast<int32_t>(offsetof(LabelInfo_t40537451CCC388A64123156309E35BA78DADE7CF, ____node_0)),static_cast<int32_t>(offsetof(LabelInfo_t40537451CCC388A64123156309E35BA78DADE7CF, ____label_1)),static_cast<int32_t>(offsetof(LabelInfo_t40537451CCC388A64123156309E35BA78DADE7CF, ____definitions_2)),static_cast<int32_t>(offsetof(LabelInfo_t40537451CCC388A64123156309E35BA78DADE7CF, ____references_3)),static_cast<int32_t>(offsetof(LabelInfo_t40537451CCC388A64123156309E35BA78DADE7CF, ____acrossBlockJump_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5741[10] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5743[10] = 
 {
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5742[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5744[3] = 
 {
 	static_cast<int32_t>(offsetof(LabelScopeInfo_t9A3AFC3478A9A27716143323FD6CA5A9DC3C530C, ____labels_0)),static_cast<int32_t>(offsetof(LabelScopeInfo_t9A3AFC3478A9A27716143323FD6CA5A9DC3C530C, ___Kind_1)),static_cast<int32_t>(offsetof(LabelScopeInfo_t9A3AFC3478A9A27716143323FD6CA5A9DC3C530C, ___Parent_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5751[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5753[8] = 
 {
 	static_cast<int32_t>(offsetof(LeftShiftInstruction_t72CB13FF7C417682A66F389D18BEE12FB16A8CD5_StaticFields, ___s_SByte_0)),static_cast<int32_t>(offsetof(LeftShiftInstruction_t72CB13FF7C417682A66F389D18BEE12FB16A8CD5_StaticFields, ___s_Int16_1)),static_cast<int32_t>(offsetof(LeftShiftInstruction_t72CB13FF7C417682A66F389D18BEE12FB16A8CD5_StaticFields, ___s_Int32_2)),static_cast<int32_t>(offsetof(LeftShiftInstruction_t72CB13FF7C417682A66F389D18BEE12FB16A8CD5_StaticFields, ___s_Int64_3)),static_cast<int32_t>(offsetof(LeftShiftInstruction_t72CB13FF7C417682A66F389D18BEE12FB16A8CD5_StaticFields, ___s_Byte_4)),static_cast<int32_t>(offsetof(LeftShiftInstruction_t72CB13FF7C417682A66F389D18BEE12FB16A8CD5_StaticFields, ___s_UInt16_5)),static_cast<int32_t>(offsetof(LeftShiftInstruction_t72CB13FF7C417682A66F389D18BEE12FB16A8CD5_StaticFields, ___s_UInt32_6)),static_cast<int32_t>(offsetof(LeftShiftInstruction_t72CB13FF7C417682A66F389D18BEE12FB16A8CD5_StaticFields, ___s_UInt64_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5763[23] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5765[23] = 
 {
 	static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28, ____nullValue_0)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_SByte_1)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_Int16_2)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_Char_3)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_Int32_4)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_Int64_5)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_Byte_6)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_UInt16_7)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_UInt32_8)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_UInt64_9)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_Single_10)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_Double_11)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullSByte_12)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullInt16_13)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullChar_14)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullInt32_15)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullInt64_16)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullByte_17)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullUInt16_18)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullUInt32_19)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullUInt64_20)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullSingle_21)),static_cast<int32_t>(offsetof(LessThanInstruction_t3EF470CDED3B7EAB93CE2B35D0DCBA2F7611DE28_StaticFields, ___s_liftedToNullDouble_22)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5775[23] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5777[23] = 
 {
 	static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190, ____nullValue_0)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_SByte_1)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_Int16_2)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_Char_3)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_Int32_4)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_Int64_5)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_Byte_6)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_UInt16_7)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_UInt32_8)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_UInt64_9)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_Single_10)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_Double_11)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullSByte_12)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullInt16_13)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullChar_14)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullInt32_15)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullInt64_16)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullByte_17)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullUInt16_18)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullUInt32_19)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullUInt64_20)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullSingle_21)),static_cast<int32_t>(offsetof(LessThanOrEqualInstruction_t954A5416EC04162E9FEE8F0DD5A86F6A1DF65190_StaticFields, ___s_liftedToNullDouble_22)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5776[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5778[3] = 
 {
 	static_cast<int32_t>(offsetof(ExceptionFilter_t742E726E2DE7CF8A3FF6DEFA287ECE0BA7459287, ___LabelIndex_0)),static_cast<int32_t>(offsetof(ExceptionFilter_t742E726E2DE7CF8A3FF6DEFA287ECE0BA7459287, ___StartIndex_1)),static_cast<int32_t>(offsetof(ExceptionFilter_t742E726E2DE7CF8A3FF6DEFA287ECE0BA7459287, ___EndIndex_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5777[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5779[5] = 
 {
 	static_cast<int32_t>(offsetof(ExceptionHandler_t56240D765721B8561E8BE922DAAD2547B314083F, ____exceptionType_0)),static_cast<int32_t>(offsetof(ExceptionHandler_t56240D765721B8561E8BE922DAAD2547B314083F, ___LabelIndex_1)),static_cast<int32_t>(offsetof(ExceptionHandler_t56240D765721B8561E8BE922DAAD2547B314083F, ___HandlerStartIndex_2)),static_cast<int32_t>(offsetof(ExceptionHandler_t56240D765721B8561E8BE922DAAD2547B314083F, ___HandlerEndIndex_3)),static_cast<int32_t>(offsetof(ExceptionHandler_t56240D765721B8561E8BE922DAAD2547B314083F, ___Filter_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5778[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5780[6] = 
 {
 	static_cast<int32_t>(offsetof(TryCatchFinallyHandler_t5155D0E10E251EE92FAFB40FA05722A68F1265D0, ___TryStartIndex_0)),static_cast<int32_t>(offsetof(TryCatchFinallyHandler_t5155D0E10E251EE92FAFB40FA05722A68F1265D0, ___TryEndIndex_1)),static_cast<int32_t>(offsetof(TryCatchFinallyHandler_t5155D0E10E251EE92FAFB40FA05722A68F1265D0, ___FinallyStartIndex_2)),static_cast<int32_t>(offsetof(TryCatchFinallyHandler_t5155D0E10E251EE92FAFB40FA05722A68F1265D0, ___FinallyEndIndex_3)),static_cast<int32_t>(offsetof(TryCatchFinallyHandler_t5155D0E10E251EE92FAFB40FA05722A68F1265D0, ___GotoEndTargetIndex_4)),static_cast<int32_t>(offsetof(TryCatchFinallyHandler_t5155D0E10E251EE92FAFB40FA05722A68F1265D0, ____handlers_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5779[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5781[4] = 
 {
 	static_cast<int32_t>(offsetof(TryFaultHandler_t600645BC04EBB0AF2E3FB58B10C70D6F120AAA2D, ___TryStartIndex_0)),static_cast<int32_t>(offsetof(TryFaultHandler_t600645BC04EBB0AF2E3FB58B10C70D6F120AAA2D, ___TryEndIndex_1)),static_cast<int32_t>(offsetof(TryFaultHandler_t600645BC04EBB0AF2E3FB58B10C70D6F120AAA2D, ___FinallyStartIndex_2)),static_cast<int32_t>(offsetof(TryFaultHandler_t600645BC04EBB0AF2E3FB58B10C70D6F120AAA2D, ___FinallyEndIndex_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5782[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5784[6] = 
 {
 	static_cast<int32_t>(offsetof(DebugInfo_t03C716886CE7E99C1662D1C236CCC2CC6F18A167, ___StartLine_0)),static_cast<int32_t>(offsetof(DebugInfo_t03C716886CE7E99C1662D1C236CCC2CC6F18A167, ___EndLine_1)),static_cast<int32_t>(offsetof(DebugInfo_t03C716886CE7E99C1662D1C236CCC2CC6F18A167, ___Index_2)),static_cast<int32_t>(offsetof(DebugInfo_t03C716886CE7E99C1662D1C236CCC2CC6F18A167, ___FileName_3)),static_cast<int32_t>(offsetof(DebugInfo_t03C716886CE7E99C1662D1C236CCC2CC6F18A167, ___IsClear_4)),static_cast<int32_t>(offsetof(DebugInfo_t03C716886CE7E99C1662D1C236CCC2CC6F18A167_StaticFields, ___s_debugComparer_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5783[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5785[2] = 
 {
 	static_cast<int32_t>(offsetof(InterpretedFrameInfo_tEF62B79D176B8D032C22953AA0D5B581C4076321, ____methodName_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(InterpretedFrameInfo_tEF62B79D176B8D032C22953AA0D5B581C4076321, ____debugInfo_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5784[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5786[2] = 
 {
 	static_cast<int32_t>(offsetof(QuoteVisitor_tAF65D5FC6B193B07A3D795C928F4E02DA518529F, ____definedParameters_0)),static_cast<int32_t>(offsetof(QuoteVisitor_tAF65D5FC6B193B07A3D795C928F4E02DA518529F, ____hoistedParameters_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5785[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5787[4] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_t56D51953ED617FE5F26E2D938B24B603B3E38CF1_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_t56D51953ED617FE5F26E2D938B24B603B3E38CF1_StaticFields, ___U3CU3E9__56_1_1)),static_cast<int32_t>(offsetof(U3CU3Ec_t56D51953ED617FE5F26E2D938B24B603B3E38CF1_StaticFields, ___U3CU3E9__56_0_2)),static_cast<int32_t>(offsetof(U3CU3Ec_t56D51953ED617FE5F26E2D938B24B603B3E38CF1_StaticFields, ___U3CU3E9__101_0_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5786[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5788[9] = 
 {
 	static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A, ____instructions_0)),static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A, ____locals_1)),static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A, ____debugInfos_2)),static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A, ____treeLabels_3)),static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A, ____labelBlock_4)),static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A, ____exceptionForRethrowStack_5)),static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A, ____parent_6)),static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A, ____guard_7)),static_cast<int32_t>(offsetof(LightCompiler_t024DD80D8FA59F9810C81AE0DA34734EBB90B07A_StaticFields, ___s_emptyLocals_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5787[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5789[1] = 
 {
 	static_cast<int32_t>(offsetof(ByRefUpdater_t75FD5742B2BCA6799D260F02FA6A21BE313FEE17, ___ArgumentIndex_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5788[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5790[1] = 
 {
 	static_cast<int32_t>(offsetof(ParameterByRefUpdater_t72F918510E4D56055A52CFFB4589E445F6E41A11, ____parameter_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5789[2] = 
-{
-	static_cast<int32_t>(offsetof(ArrayByRefUpdater_t27945593497B91239E36429997E5FC128CA4C844, ____array_1)),static_cast<int32_t>(offsetof(ArrayByRefUpdater_t27945593497B91239E36429997E5FC128CA4C844, ____index_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5790[2] = 
-{
-	static_cast<int32_t>(offsetof(FieldByRefUpdater_tC20D76F9FEADC13395438150C10C96974D9D4603, ____object_1)),static_cast<int32_t>(offsetof(FieldByRefUpdater_tC20D76F9FEADC13395438150C10C96974D9D4603, ____field_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5791[2] = 
 {
-	static_cast<int32_t>(offsetof(PropertyByRefUpdater_tF73C9E17AD2738CE0D42AD61A15B318928EF83F6, ____object_1)),static_cast<int32_t>(offsetof(PropertyByRefUpdater_tF73C9E17AD2738CE0D42AD61A15B318928EF83F6, ____property_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5792[3] = 
+	static_cast<int32_t>(offsetof(ArrayByRefUpdater_t27945593497B91239E36429997E5FC128CA4C844, ____array_1)),static_cast<int32_t>(offsetof(ArrayByRefUpdater_t27945593497B91239E36429997E5FC128CA4C844, ____index_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5792[2] = 
 {
-	static_cast<int32_t>(offsetof(IndexMethodByRefUpdater_t83E4AE3E4B0E84AB435FD4D3D63CFDE6BC71E049, ____indexer_1)),static_cast<int32_t>(offsetof(IndexMethodByRefUpdater_t83E4AE3E4B0E84AB435FD4D3D63CFDE6BC71E049, ____obj_2)),static_cast<int32_t>(offsetof(IndexMethodByRefUpdater_t83E4AE3E4B0E84AB435FD4D3D63CFDE6BC71E049, ____args_3)),};
+	static_cast<int32_t>(offsetof(FieldByRefUpdater_tC20D76F9FEADC13395438150C10C96974D9D4603, ____object_1)),static_cast<int32_t>(offsetof(FieldByRefUpdater_tC20D76F9FEADC13395438150C10C96974D9D4603, ____field_2)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5793[2] = 
 {
-	static_cast<int32_t>(offsetof(LightDelegateCreator_t6214381DCA109BBF9A5B04DB1BCC2AD0EC08AF58, ____lambda_0)),static_cast<int32_t>(offsetof(LightDelegateCreator_t6214381DCA109BBF9A5B04DB1BCC2AD0EC08AF58, ___U3CInterpreterU3Ek__BackingField_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5794[5] = 
+	static_cast<int32_t>(offsetof(PropertyByRefUpdater_tF73C9E17AD2738CE0D42AD61A15B318928EF83F6, ____object_1)),static_cast<int32_t>(offsetof(PropertyByRefUpdater_tF73C9E17AD2738CE0D42AD61A15B318928EF83F6, ____property_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5794[3] = 
 {
-	static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____interpreter_0)),static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____tryStart_1)),static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____handlerEnter_2)),static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____handlerExit_3)),static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____indent_4)),};
+	static_cast<int32_t>(offsetof(IndexMethodByRefUpdater_t83E4AE3E4B0E84AB435FD4D3D63CFDE6BC71E049, ____indexer_1)),static_cast<int32_t>(offsetof(IndexMethodByRefUpdater_t83E4AE3E4B0E84AB435FD4D3D63CFDE6BC71E049, ____obj_2)),static_cast<int32_t>(offsetof(IndexMethodByRefUpdater_t83E4AE3E4B0E84AB435FD4D3D63CFDE6BC71E049, ____args_3)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5795[2] = 
 {
+	static_cast<int32_t>(offsetof(LightDelegateCreator_t6214381DCA109BBF9A5B04DB1BCC2AD0EC08AF58, ____lambda_0)),static_cast<int32_t>(offsetof(LightDelegateCreator_t6214381DCA109BBF9A5B04DB1BCC2AD0EC08AF58, ___U3CInterpreterU3Ek__BackingField_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5796[5] = 
+{
+	static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____interpreter_0)),static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____tryStart_1)),static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____handlerEnter_2)),static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____handlerExit_3)),static_cast<int32_t>(offsetof(DebugViewPrinter_t3EFC0E78E92DD59B7D0D218A1386C52B45E170BB, ____indent_4)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5797[2] = 
+{
 	static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass74_0_t7C148A265B00E21BAF1FD352CE62208561D8DA3C, ___targetMethod_0)),static_cast<int32_t>(offsetof(U3CU3Ec__DisplayClass74_0_t7C148A265B00E21BAF1FD352CE62208561D8DA3C, ___delegateType_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5796[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5798[4] = 
 {
 	static_cast<int32_t>(offsetof(LightLambda_t877750DB4F8A254CB9FE797CA4C12C02600DD9D5, ____closure_0)),static_cast<int32_t>(offsetof(LightLambda_t877750DB4F8A254CB9FE797CA4C12C02600DD9D5, ____interpreter_1)),static_cast<int32_t>(offsetof(LightLambda_t877750DB4F8A254CB9FE797CA4C12C02600DD9D5_StaticFields, ____runCache_2)),static_cast<int32_t>(offsetof(LightLambda_t877750DB4F8A254CB9FE797CA4C12C02600DD9D5, ____delegateCreator_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5798[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5800[1] = 
 {
 	static_cast<int32_t>(offsetof(LocalAccessInstruction_t58026C8DAD787415440A65845A950F0E558BC9E9, ____index_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5808[1] = 
-{
-	static_cast<int32_t>(offsetof(ValueTypeCopyInstruction_t5CA0414FF8C86A78FE5093D4F0B178A580FF4F87_StaticFields, ___Instruction_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5810[1] = 
 {
+	static_cast<int32_t>(offsetof(ValueTypeCopyInstruction_t5CA0414FF8C86A78FE5093D4F0B178A580FF4F87_StaticFields, ___Instruction_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5812[1] = 
+{
 	static_cast<int32_t>(offsetof(ImmutableValue_t091100B1997BC54BEB8318BC580DEA334F45DBDA, ____defaultValue_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5811[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5813[1] = 
 {
 	static_cast<int32_t>(offsetof(ImmutableBox_t1132465BDD5ECCDC5B689DC119EDFE3113BAB072, ____defaultValue_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5815[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5817[1] = 
 {
 	static_cast<int32_t>(offsetof(MutableValue_tA29001DFC321AAEF4EDFED35975CB8D18A051E14, ____type_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5816[1] = 
-{
-	static_cast<int32_t>(offsetof(MutableBox_t35B8EFA7369018FAE5A4C9D14F62FE9A0BC01297, ____type_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5818[1] = 
 {
+	static_cast<int32_t>(offsetof(MutableBox_t35B8EFA7369018FAE5A4C9D14F62FE9A0BC01297, ____type_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5820[1] = 
+{
 	static_cast<int32_t>(offsetof(RuntimeVariablesInstruction_t9D0133B0EBAE32A09B98A795B517D56954FB26AD, ____count_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5819[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5821[2] = 
 {
 	static_cast<int32_t>(offsetof(LocalVariable_t833E85320A902536CDDBE18E68AC7B2860C677B4, ___Index_0)),static_cast<int32_t>(offsetof(LocalVariable_t833E85320A902536CDDBE18E68AC7B2860C677B4, ____flags_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5820[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5822[2] = 
 {
 	static_cast<int32_t>(offsetof(LocalDefinition_t7B90DE35AAE919E1C79BA7EAFB99BF70589B1C02, ___U3CIndexU3Ek__BackingField_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(LocalDefinition_t7B90DE35AAE919E1C79BA7EAFB99BF70589B1C02, ___U3CParameterU3Ek__BackingField_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5821[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5823[5] = 
 {
 	static_cast<int32_t>(offsetof(VariableScope_t25C4325FFBD991BC4BAE923BD7D52023318CD513, ___Start_0)),static_cast<int32_t>(offsetof(VariableScope_t25C4325FFBD991BC4BAE923BD7D52023318CD513, ___Stop_1)),static_cast<int32_t>(offsetof(VariableScope_t25C4325FFBD991BC4BAE923BD7D52023318CD513, ___Variable_2)),static_cast<int32_t>(offsetof(VariableScope_t25C4325FFBD991BC4BAE923BD7D52023318CD513, ___Parent_3)),static_cast<int32_t>(offsetof(VariableScope_t25C4325FFBD991BC4BAE923BD7D52023318CD513, ___ChildScopes_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5822[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5824[4] = 
 {
 	static_cast<int32_t>(offsetof(LocalVariables_t9858CA0D76DBD77F0D7AA19D5500B40896ECCF44, ____variables_0)),static_cast<int32_t>(offsetof(LocalVariables_t9858CA0D76DBD77F0D7AA19D5500B40896ECCF44, ____closureVariables_1)),static_cast<int32_t>(offsetof(LocalVariables_t9858CA0D76DBD77F0D7AA19D5500B40896ECCF44, ____localCount_2)),static_cast<int32_t>(offsetof(LocalVariables_t9858CA0D76DBD77F0D7AA19D5500B40896ECCF44, ____maxLocalCount_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5831[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5833[8] = 
 {
 	static_cast<int32_t>(offsetof(ModuloInstruction_tEE88624EA81426022512265324CBD7C2673FF270_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(ModuloInstruction_tEE88624EA81426022512265324CBD7C2673FF270_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(ModuloInstruction_tEE88624EA81426022512265324CBD7C2673FF270_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(ModuloInstruction_tEE88624EA81426022512265324CBD7C2673FF270_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(ModuloInstruction_tEE88624EA81426022512265324CBD7C2673FF270_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(ModuloInstruction_tEE88624EA81426022512265324CBD7C2673FF270_StaticFields, ___s_UInt64_5)),static_cast<int32_t>(offsetof(ModuloInstruction_tEE88624EA81426022512265324CBD7C2673FF270_StaticFields, ___s_Single_6)),static_cast<int32_t>(offsetof(ModuloInstruction_tEE88624EA81426022512265324CBD7C2673FF270_StaticFields, ___s_Double_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5840[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5842[8] = 
 {
 	static_cast<int32_t>(offsetof(MulInstruction_t6B73D87874CDE345E68EE1FBD40DEA0872B3E79C_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(MulInstruction_t6B73D87874CDE345E68EE1FBD40DEA0872B3E79C_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(MulInstruction_t6B73D87874CDE345E68EE1FBD40DEA0872B3E79C_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(MulInstruction_t6B73D87874CDE345E68EE1FBD40DEA0872B3E79C_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(MulInstruction_t6B73D87874CDE345E68EE1FBD40DEA0872B3E79C_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(MulInstruction_t6B73D87874CDE345E68EE1FBD40DEA0872B3E79C_StaticFields, ___s_UInt64_5)),static_cast<int32_t>(offsetof(MulInstruction_t6B73D87874CDE345E68EE1FBD40DEA0872B3E79C_StaticFields, ___s_Single_6)),static_cast<int32_t>(offsetof(MulInstruction_t6B73D87874CDE345E68EE1FBD40DEA0872B3E79C_StaticFields, ___s_Double_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5847[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5849[6] = 
 {
 	static_cast<int32_t>(offsetof(MulOvfInstruction_t928B00CB6EE575D67423F75C627A5242D375DF28_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(MulOvfInstruction_t928B00CB6EE575D67423F75C627A5242D375DF28_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(MulOvfInstruction_t928B00CB6EE575D67423F75C627A5242D375DF28_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(MulOvfInstruction_t928B00CB6EE575D67423F75C627A5242D375DF28_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(MulOvfInstruction_t928B00CB6EE575D67423F75C627A5242D375DF28_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(MulOvfInstruction_t928B00CB6EE575D67423F75C627A5242D375DF28_StaticFields, ___s_UInt64_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5853[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5855[5] = 
 {
 	static_cast<int32_t>(offsetof(NegateInstruction_tD29550BB130224F29D4920180F686FD2C4027312_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(NegateInstruction_tD29550BB130224F29D4920180F686FD2C4027312_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(NegateInstruction_tD29550BB130224F29D4920180F686FD2C4027312_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(NegateInstruction_tD29550BB130224F29D4920180F686FD2C4027312_StaticFields, ___s_Single_3)),static_cast<int32_t>(offsetof(NegateInstruction_tD29550BB130224F29D4920180F686FD2C4027312_StaticFields, ___s_Double_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5857[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5859[3] = 
 {
 	static_cast<int32_t>(offsetof(NegateCheckedInstruction_t6BDD1BB622268F8D89150EC5B40F043F58EDC7DD_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(NegateCheckedInstruction_t6BDD1BB622268F8D89150EC5B40F043F58EDC7DD_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(NegateCheckedInstruction_t6BDD1BB622268F8D89150EC5B40F043F58EDC7DD_StaticFields, ___s_Int64_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5858[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5860[2] = 
 {
 	static_cast<int32_t>(offsetof(NewInstruction_tD445874C16E5BC5C3AAFE5313027B85479920196, ____constructor_0)),static_cast<int32_t>(offsetof(NewInstruction_tD445874C16E5BC5C3AAFE5313027B85479920196, ____argumentCount_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5859[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5861[1] = 
 {
 	static_cast<int32_t>(offsetof(ByRefNewInstruction_tC8C2A260C37BCC67319D5823C6675C9495CBE69E, ____byrefArgs_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5884[24] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5886[24] = 
 {
 	static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_reference_0)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Boolean_1)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_SByte_2)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Int16_3)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Char_4)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Int32_5)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Int64_6)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Byte_7)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_UInt16_8)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_UInt32_9)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_UInt64_10)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Single_11)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Double_12)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_SByteLiftedToNull_13)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Int16LiftedToNull_14)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_CharLiftedToNull_15)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Int32LiftedToNull_16)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_Int64LiftedToNull_17)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_ByteLiftedToNull_18)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_UInt16LiftedToNull_19)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_UInt32LiftedToNull_20)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_UInt64LiftedToNull_21)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_SingleLiftedToNull_22)),static_cast<int32_t>(offsetof(NotEqualInstruction_tE4A279F57E23CD78FA260D603AF277B779843FD7_StaticFields, ___s_DoubleLiftedToNull_23)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5894[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5896[9] = 
 {
 	static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_Boolean_0)),static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_Int64_1)),static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_Int32_2)),static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_Int16_3)),static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_UInt64_4)),static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_UInt32_5)),static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_UInt16_6)),static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_Byte_7)),static_cast<int32_t>(offsetof(NotInstruction_tCF2A898CAF7FF07EA661F3F1F1F283474C9100A3_StaticFields, ___s_SByte_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5895[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5897[1] = 
 {
 	static_cast<int32_t>(offsetof(NullCheckInstruction_tCB596858916377B13A48F7F81CA540E378FE1D07_StaticFields, ___Instance_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5899[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5901[3] = 
 {
 	static_cast<int32_t>(offsetof(NumericConvertInstruction_t76B4E2310498667CBF25B066BD924FC0FF7368B6, ____from_0)),static_cast<int32_t>(offsetof(NumericConvertInstruction_t76B4E2310498667CBF25B066BD924FC0FF7368B6, ____to_1)),static_cast<int32_t>(offsetof(NumericConvertInstruction_t76B4E2310498667CBF25B066BD924FC0FF7368B6, ____isLiftedToNull_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5909[9] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5911[9] = 
 {
 	static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_SByte_0)),static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_Int16_1)),static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_Int32_2)),static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_Int64_3)),static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_Byte_4)),static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_UInt16_5)),static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_UInt32_6)),static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_UInt64_7)),static_cast<int32_t>(offsetof(OrInstruction_t96F6A4DE7932A49337D130C54AD74550103F3C61_StaticFields, ___s_Boolean_8)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5918[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5920[8] = 
 {
 	static_cast<int32_t>(offsetof(RightShiftInstruction_tDF616291CBF0443F50FF17E1D53471165792AF00_StaticFields, ___s_SByte_0)),static_cast<int32_t>(offsetof(RightShiftInstruction_tDF616291CBF0443F50FF17E1D53471165792AF00_StaticFields, ___s_Int16_1)),static_cast<int32_t>(offsetof(RightShiftInstruction_tDF616291CBF0443F50FF17E1D53471165792AF00_StaticFields, ___s_Int32_2)),static_cast<int32_t>(offsetof(RightShiftInstruction_tDF616291CBF0443F50FF17E1D53471165792AF00_StaticFields, ___s_Int64_3)),static_cast<int32_t>(offsetof(RightShiftInstruction_tDF616291CBF0443F50FF17E1D53471165792AF00_StaticFields, ___s_Byte_4)),static_cast<int32_t>(offsetof(RightShiftInstruction_tDF616291CBF0443F50FF17E1D53471165792AF00_StaticFields, ___s_UInt16_5)),static_cast<int32_t>(offsetof(RightShiftInstruction_tDF616291CBF0443F50FF17E1D53471165792AF00_StaticFields, ___s_UInt32_6)),static_cast<int32_t>(offsetof(RightShiftInstruction_tDF616291CBF0443F50FF17E1D53471165792AF00_StaticFields, ___s_UInt64_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5919[1] = 
-{
-	static_cast<int32_t>(offsetof(RuntimeVariables_t5DDFC27F5D3A5073546D121872B40C2BC23569A8, ____boxes_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5920[1] = 
-{
-	static_cast<int32_t>(offsetof(LoadObjectInstruction_t843AE4718957B03747749D252831D6D109A0E4E5, ____value_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5921[1] = 
 {
-	static_cast<int32_t>(offsetof(LoadCachedObjectInstruction_tC2D66F522357A01C7A8D7094E1302D774921CB30, ____index_0)),};
+	static_cast<int32_t>(offsetof(RuntimeVariables_t5DDFC27F5D3A5073546D121872B40C2BC23569A8, ____boxes_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5922[1] = 
 {
-	static_cast<int32_t>(offsetof(PopInstruction_tD3C3D5D7F36AA6B1D59894B582971B3D924EBCA1_StaticFields, ___Instance_0)),};
+	static_cast<int32_t>(offsetof(LoadObjectInstruction_t843AE4718957B03747749D252831D6D109A0E4E5, ____value_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5923[1] = 
 {
+	static_cast<int32_t>(offsetof(LoadCachedObjectInstruction_tC2D66F522357A01C7A8D7094E1302D774921CB30, ____index_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5924[1] = 
+{
+	static_cast<int32_t>(offsetof(PopInstruction_tD3C3D5D7F36AA6B1D59894B582971B3D924EBCA1_StaticFields, ___Instance_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5925[1] = 
+{
 	static_cast<int32_t>(offsetof(DupInstruction_tACCF75B05499CD05D5EF6F3633CF23736503D711_StaticFields, ___Instance_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5932[8] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5934[8] = 
 {
 	static_cast<int32_t>(offsetof(SubInstruction_tEB03CB952BBB367B725EC4FE1DC5D8443E612819_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(SubInstruction_tEB03CB952BBB367B725EC4FE1DC5D8443E612819_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(SubInstruction_tEB03CB952BBB367B725EC4FE1DC5D8443E612819_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(SubInstruction_tEB03CB952BBB367B725EC4FE1DC5D8443E612819_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(SubInstruction_tEB03CB952BBB367B725EC4FE1DC5D8443E612819_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(SubInstruction_tEB03CB952BBB367B725EC4FE1DC5D8443E612819_StaticFields, ___s_UInt64_5)),static_cast<int32_t>(offsetof(SubInstruction_tEB03CB952BBB367B725EC4FE1DC5D8443E612819_StaticFields, ___s_Single_6)),static_cast<int32_t>(offsetof(SubInstruction_tEB03CB952BBB367B725EC4FE1DC5D8443E612819_StaticFields, ___s_Double_7)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5939[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5941[6] = 
 {
 	static_cast<int32_t>(offsetof(SubOvfInstruction_tD4711C82E1052DA357221075D4F71E27F1A47D19_StaticFields, ___s_Int16_0)),static_cast<int32_t>(offsetof(SubOvfInstruction_tD4711C82E1052DA357221075D4F71E27F1A47D19_StaticFields, ___s_Int32_1)),static_cast<int32_t>(offsetof(SubOvfInstruction_tD4711C82E1052DA357221075D4F71E27F1A47D19_StaticFields, ___s_Int64_2)),static_cast<int32_t>(offsetof(SubOvfInstruction_tD4711C82E1052DA357221075D4F71E27F1A47D19_StaticFields, ___s_UInt16_3)),static_cast<int32_t>(offsetof(SubOvfInstruction_tD4711C82E1052DA357221075D4F71E27F1A47D19_StaticFields, ___s_UInt32_4)),static_cast<int32_t>(offsetof(SubOvfInstruction_tD4711C82E1052DA357221075D4F71E27F1A47D19_StaticFields, ___s_UInt64_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5940[1] = 
-{
-	static_cast<int32_t>(offsetof(CreateDelegateInstruction_t7E8A90543BE40282539D1911AB30AD714E03DD77, ____creator_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5941[1] = 
-{
-	static_cast<int32_t>(offsetof(TypeIsInstruction_t9CAC19A57D78839CB7482DFB2B20784C356709E7, ____type_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5942[1] = 
 {
-	static_cast<int32_t>(offsetof(TypeAsInstruction_t916C0B99E3CD5FDCA7C224AC11BC824A3495850D, ____type_0)),};
+	static_cast<int32_t>(offsetof(CreateDelegateInstruction_t7E8A90543BE40282539D1911AB30AD714E03DD77, ____creator_0)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5943[1] = 
 {
+	static_cast<int32_t>(offsetof(TypeIsInstruction_t9CAC19A57D78839CB7482DFB2B20784C356709E7, ____type_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5944[1] = 
+{
+	static_cast<int32_t>(offsetof(TypeAsInstruction_t916C0B99E3CD5FDCA7C224AC11BC824A3495850D, ____type_0)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5945[1] = 
+{
 	static_cast<int32_t>(offsetof(TypeEqualsInstruction_t70F87810D9CA6BC0C5916EFF4BB7F67F7888F065_StaticFields, ___Instance_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5946[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5948[1] = 
 {
 	static_cast<int32_t>(offsetof(GetValueOrDefault_t678FA117717C3CB10BE1F836B12074C7078E2920, ____defaultValueType_6)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5951[6] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5953[6] = 
 {
 	static_cast<int32_t>(offsetof(NullableMethodCallInstruction_tD6CDA07B58E16C5AB3FD2C5421D6FD5C5DE17BA2_StaticFields, ___s_hasValue_0)),static_cast<int32_t>(offsetof(NullableMethodCallInstruction_tD6CDA07B58E16C5AB3FD2C5421D6FD5C5DE17BA2_StaticFields, ___s_value_1)),static_cast<int32_t>(offsetof(NullableMethodCallInstruction_tD6CDA07B58E16C5AB3FD2C5421D6FD5C5DE17BA2_StaticFields, ___s_equals_2)),static_cast<int32_t>(offsetof(NullableMethodCallInstruction_tD6CDA07B58E16C5AB3FD2C5421D6FD5C5DE17BA2_StaticFields, ___s_getHashCode_3)),static_cast<int32_t>(offsetof(NullableMethodCallInstruction_tD6CDA07B58E16C5AB3FD2C5421D6FD5C5DE17BA2_StaticFields, ___s_getValueOrDefault1_4)),static_cast<int32_t>(offsetof(NullableMethodCallInstruction_tD6CDA07B58E16C5AB3FD2C5421D6FD5C5DE17BA2_StaticFields, ___s_toString_5)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5955[1] = 
-{
-	static_cast<int32_t>(offsetof(CastInstructionNoT_tDE4DBDB5EF05945D559281267397C9AC39914911, ____t_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5956[15] = 
-{
-	static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Boolean_0)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Byte_1)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Char_2)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_DateTime_3)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Decimal_4)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Double_5)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Int16_6)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Int32_7)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Int64_8)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_SByte_9)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Single_10)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_String_11)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_UInt16_12)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_UInt32_13)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_UInt64_14)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5957[1] = 
 {
+	static_cast<int32_t>(offsetof(CastInstructionNoT_tDE4DBDB5EF05945D559281267397C9AC39914911, ____t_15)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5958[15] = 
+{
+	static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Boolean_0)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Byte_1)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Char_2)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_DateTime_3)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Decimal_4)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Double_5)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Int16_6)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Int32_7)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Int64_8)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_SByte_9)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_Single_10)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_String_11)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_UInt16_12)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_UInt32_13)),static_cast<int32_t>(offsetof(CastInstruction_t7783E75A207B24C1CF06BDF1AFE32F09BA96B0A3_StaticFields, ___s_UInt64_14)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5959[1] = 
+{
 	static_cast<int32_t>(offsetof(CastToEnumInstruction_t72DA336A7A9C76576540DAEB206720605A5D7ACA, ____t_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5958[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5960[1] = 
 {
 	static_cast<int32_t>(offsetof(CastReferenceToEnumInstruction_tD870D3A28757A09D95629A291038A55114F4C53B, ____t_15)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5959[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5961[3] = 
 {
 	static_cast<int32_t>(offsetof(ExpressionQuoter_t3D5F35B2980800F7F947EBC0819D867CF5AAD536, ____variables_0)),static_cast<int32_t>(offsetof(ExpressionQuoter_t3D5F35B2980800F7F947EBC0819D867CF5AAD536, ____frame_1)),static_cast<int32_t>(offsetof(ExpressionQuoter_t3D5F35B2980800F7F947EBC0819D867CF5AAD536, ____shadowedVars_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5960[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5962[2] = 
 {
 	static_cast<int32_t>(offsetof(QuoteInstruction_tE988B6F73ABCE98F3B45C708B36E815991DF96BF, ____operand_0)),static_cast<int32_t>(offsetof(QuoteInstruction_tE988B6F73ABCE98F3B45C708B36E815991DF96BF, ____hoistedVariables_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5961[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5963[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CU3Ec_tDBBFFCC678D9C69EC21113E192C94D1BE0F1C970_StaticFields, ___U3CU3E9_0)),static_cast<int32_t>(offsetof(U3CU3Ec_tDBBFFCC678D9C69EC21113E192C94D1BE0F1C970_StaticFields, ___U3CU3E9__1_0_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5965[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5967[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5966[2] = 
-{
-	0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5968[2] = 
 {
+	0,0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5970[2] = 
+{
 	static_cast<int32_t>(offsetof(CallSite_t7E03097DD9D28AA5BB84A32493F38B8AF731B5AF, ____binder_0)),static_cast<int32_t>(offsetof(CallSite_t7E03097DD9D28AA5BB84A32493F38B8AF731B5AF, ____match_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5969[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5971[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5970[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5972[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5971[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5973[3] = 
 {
 	0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5972[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5974[2] = 
 {
 	static_cast<int32_t>(offsetof(CallSiteBinder_tAFC922BA1DD2D1AEF6BC2742E0E375F936D5059F, ___Cache_0)),static_cast<int32_t>(offsetof(CallSiteBinder_tAFC922BA1DD2D1AEF6BC2742E0E375F936D5059F_StaticFields, ___U3CUpdateLabelU3Ek__BackingField_1)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5975[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5977[4] = 
 {
 	0,0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5976[3] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5978[3] = 
 {
 	0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5977[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5979[2] = 
 {
 	0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5979[1] = 
-{
-	0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5981[1] = 
 {
+	0,};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5983[1] = 
+{
 	static_cast<int32_t>(offsetof(BinaryOperationBinder_tE42809ADF29616BE196ADCAF20EA4D75D8FC0307, ___U3COperationU3Ek__BackingField_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5982[2] = 
-{
-	static_cast<int32_t>(offsetof(AndNode_tD84E0D831AD339630C4170F558969F4ACAD73653, ___Depth_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(AndNode_tD84E0D831AD339630C4170F558969F4ACAD73653, ___Node_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5983[2] = 
-{
-	static_cast<int32_t>(offsetof(TestBuilder_tD87B35762E4AEF3F01385B643DD645D16036B8E2, ____unique_0)),static_cast<int32_t>(offsetof(TestBuilder_tD87B35762E4AEF3F01385B643DD645D16036B8E2, ____tests_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5984[2] = 
 {
-	static_cast<int32_t>(offsetof(MergedRestriction_t76959A1D7A256622BF730C539A3D76D35260046A, ___Left_1)),static_cast<int32_t>(offsetof(MergedRestriction_t76959A1D7A256622BF730C539A3D76D35260046A, ___Right_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5985[1] = 
+	static_cast<int32_t>(offsetof(AndNode_tD84E0D831AD339630C4170F558969F4ACAD73653, ___Depth_0)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(AndNode_tD84E0D831AD339630C4170F558969F4ACAD73653, ___Node_1)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5985[2] = 
 {
-	static_cast<int32_t>(offsetof(CustomRestriction_t2D6C48EAE3BA4D6A611B0649A05DB41C368AD234, ____expression_1)),};
+	static_cast<int32_t>(offsetof(TestBuilder_tD87B35762E4AEF3F01385B643DD645D16036B8E2, ____unique_0)),static_cast<int32_t>(offsetof(TestBuilder_tD87B35762E4AEF3F01385B643DD645D16036B8E2, ____tests_1)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5986[2] = 
 {
+	static_cast<int32_t>(offsetof(MergedRestriction_t76959A1D7A256622BF730C539A3D76D35260046A, ___Left_1)),static_cast<int32_t>(offsetof(MergedRestriction_t76959A1D7A256622BF730C539A3D76D35260046A, ___Right_2)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5987[1] = 
+{
+	static_cast<int32_t>(offsetof(CustomRestriction_t2D6C48EAE3BA4D6A611B0649A05DB41C368AD234, ____expression_1)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5988[2] = 
+{
 	static_cast<int32_t>(offsetof(TypeRestriction_tEB9F3DDB24DB4DAD4B1D6C14FB9CF4CCA9190205, ____expression_1)),static_cast<int32_t>(offsetof(TypeRestriction_tEB9F3DDB24DB4DAD4B1D6C14FB9CF4CCA9190205, ____type_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5987[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5989[2] = 
 {
 	static_cast<int32_t>(offsetof(InstanceRestriction_tA5581D814C6DF64CBC55705E275416E1EBDFA6A1, ____expression_1)),static_cast<int32_t>(offsetof(InstanceRestriction_tA5581D814C6DF64CBC55705E275416E1EBDFA6A1, ____instance_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5989[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5991[1] = 
 {
 	static_cast<int32_t>(offsetof(BindingRestrictions_t82F6450C15BA76194E37B20305C3C2932527C424_StaticFields, ___Empty_0)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5990[1] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5992[1] = 
 {
 	static_cast<int32_t>(offsetof(ConvertBinder_t62EDBE2BB8CEE50ADDFB93F40969D23542DACA39, ___U3CTypeU3Ek__BackingField_2)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5993[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5995[2] = 
 {
 	static_cast<int32_t>(offsetof(DeleteMemberBinder_tA175115F3D557B584B50DA6626CFBDB6F28D374C, ___U3CNameU3Ek__BackingField_2)),static_cast<int32_t>(offsetof(DeleteMemberBinder_tA175115F3D557B584B50DA6626CFBDB6F28D374C, ___U3CIgnoreCaseU3Ek__BackingField_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5994[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5996[5] = 
 {
 	static_cast<int32_t>(offsetof(DynamicMetaObject_tD1405F56818181F9ED29E520D40F2837B73EF825_StaticFields, ___EmptyMetaObjects_0)),static_cast<int32_t>(offsetof(DynamicMetaObject_tD1405F56818181F9ED29E520D40F2837B73EF825_StaticFields, ___s_noValueSentinel_1)),static_cast<int32_t>(offsetof(DynamicMetaObject_tD1405F56818181F9ED29E520D40F2837B73EF825, ____value_2)),static_cast<int32_t>(offsetof(DynamicMetaObject_tD1405F56818181F9ED29E520D40F2837B73EF825, ___U3CExpressionU3Ek__BackingField_3)),static_cast<int32_t>(offsetof(DynamicMetaObject_tD1405F56818181F9ED29E520D40F2837B73EF825, ___U3CRestrictionsU3Ek__BackingField_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5996[4] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5998[4] = 
 {
 	static_cast<int32_t>(offsetof(ExpandoClass_t524164F888FFC60A2C71686D3F448F706D3CDF19, ____keys_0)),static_cast<int32_t>(offsetof(ExpandoClass_t524164F888FFC60A2C71686D3F448F706D3CDF19, ____hashCode_1)),static_cast<int32_t>(offsetof(ExpandoClass_t524164F888FFC60A2C71686D3F448F706D3CDF19, ____transitions_2)),static_cast<int32_t>(offsetof(ExpandoClass_t524164F888FFC60A2C71686D3F448F706D3CDF19_StaticFields, ___Empty_3)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5998[5] = 
-{
-	static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__15_t3186C940506C77587B61B7C3A4D1DC600AC95F7B, ___U3CU3E1__state_0)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__15_t3186C940506C77587B61B7C3A4D1DC600AC95F7B, ___U3CU3E2__current_1)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__15_t3186C940506C77587B61B7C3A4D1DC600AC95F7B, ___U3CU3E4__this_2)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__15_t3186C940506C77587B61B7C3A4D1DC600AC95F7B, ___U3CdataU3E5__2_3)),static_cast<int32_t>(offsetof(U3CGetEnumeratorU3Ed__15_t3186C940506C77587B61B7C3A4D1DC600AC95F7B, ___U3CiU3E5__3_4)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable5999[4] = 
-{
-	static_cast<int32_t>(offsetof(ValueCollection_tD1F51CD625B96F9BBD48505E7DE3709F73408F88, ____expando_0)),static_cast<int32_t>(offsetof(ValueCollection_tD1F51CD625B96F9BBD48505E7DE3709F73408F88, ____expandoVersion_1)),static_cast<int32_t>(offsetof(ValueCollection_tD1F51CD625B96F9BBD48505E7DE3709F73408F88, ____expandoCount_2)),static_cast<int32_t>(offsetof(ValueCollection_tD1F51CD625B96F9BBD48505E7DE3709F73408F88, ____expandoData_3)),};

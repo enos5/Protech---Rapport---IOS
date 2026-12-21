@@ -548,7 +548,7 @@ static const int32_t s_InvokerIndices[150] =
 	4243,
 	580,
 	580,
-	454,
+	455,
 	6286,
 	4534,
 	2246,

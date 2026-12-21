@@ -1441,6 +1441,11 @@ struct Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785  : public RuntimeObj
 {
 };
 
+// Newtonsoft.Json.Linq.Extensions
+struct Extensions_t8122C091AD6B207FDCE1EB5FA2FB7C14DE6EB9A3  : public RuntimeObject
+{
+};
+
 // Newtonsoft.Json.Linq.JToken
 struct JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3  : public RuntimeObject
 {
@@ -3975,6 +3980,10 @@ struct Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785_StaticFields
 };
 
 // System.Linq.Expressions.Expression
+
+// Newtonsoft.Json.Linq.Extensions
+
+// Newtonsoft.Json.Linq.Extensions
 
 // Newtonsoft.Json.Linq.JToken
 struct JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3_StaticFields
@@ -11250,6 +11259,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TraceJsonWriter_Flush_m6C2C91F465D528014
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
 // System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JArray::get_ChildrenTokens()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* JArray_get_ChildrenTokens_m98E4E304DF0E101C7928436E633BBBE9FE36CDE8 (JArray_t1FFDF36566B9E8C56F36AB22701C1BA9DC2CBFF8* __this, const RuntimeMethod* method) 
 {
@@ -11334,7 +11351,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JArray__ctor_m3D45B50C56FFFD2E00936E31E9
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____values_18), (void*)L_0);
 		JContainer__ctor_m7095E8571DB53EB2ACFAD0C7EE9D8585F2D47B90(__this, NULL);
 		RuntimeObject* L_1 = ___0_content;
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_1);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_1);
 		return;
 	}
 }
@@ -11576,7 +11593,7 @@ IL_000a:
 		JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3* L_4 = ___0_writer;
 		JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* L_5 = ___1_converters;
 		NullCheck(L_3);
-		VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(20 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, L_3, L_4, L_5);
+		VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(21 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, L_3, L_4, L_5);
 		int32_t L_6 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
@@ -11638,7 +11655,7 @@ IL_002e:
 	{
 		RuntimeObject* L_7 = ___0_key;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_8;
-		L_8 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(56 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, ((*(int32_t*)((int32_t*)(int32_t*)UnBox(L_7, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))));
+		L_8 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(57 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, ((*(int32_t*)((int32_t*)(int32_t*)UnBox(L_7, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))));
 		return L_8;
 	}
 }
@@ -11680,7 +11697,7 @@ IL_002e:
 	{
 		RuntimeObject* L_7 = ___0_key;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_8 = ___1_value;
-		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(57 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, ((*(int32_t*)((int32_t*)(int32_t*)UnBox(L_7, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))), L_8);
+		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, ((*(int32_t*)((int32_t*)(int32_t*)UnBox(L_7, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))), L_8);
 		return;
 	}
 }
@@ -11690,7 +11707,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E
 	{
 		int32_t L_0 = ___0_index;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1;
-		L_1 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(56 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(57 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -11700,7 +11717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JArray_set_Item_m440D5A05F46329315816521
 	{
 		int32_t L_0 = ___0_index;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1 = ___1_value;
-		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(57 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_0, L_1);
+		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_0, L_1);
 		return;
 	}
 }
@@ -11739,7 +11756,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JArray_IndexOf_mD1E8177990592ED2B55E8
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
 		int32_t L_1;
-		L_1 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(52 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(53 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -11750,7 +11767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JArray_Insert_mFBCF47E3C8CE609DFA236DEF0
 		int32_t L_0 = ___0_index;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1 = ___1_item;
 		bool L_2;
-		L_2 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(53 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, L_0, L_1, (bool)0, (bool)1);
+		L_2 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(54 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, L_0, L_1, (bool)0, (bool)1);
 		return;
 	}
 }
@@ -11759,7 +11776,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JArray_RemoveAt_m69FAB8DE7DC5E8391ECA034
 {
 	{
 		int32_t L_0 = ___0_index;
-		VirtualActionInvoker1< int32_t >::Invoke(54 /* System.Void Newtonsoft.Json.Linq.JContainer::RemoveItemAt(System.Int32) */, __this, L_0);
+		VirtualActionInvoker1< int32_t >::Invoke(55 /* System.Void Newtonsoft.Json.Linq.JContainer::RemoveItemAt(System.Int32) */, __this, L_0);
 		return;
 	}
 }
@@ -11790,7 +11807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JArray_Add_m6E648CB9C562A6CC16DC550DA611
 {
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_0);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_0);
 		return;
 	}
 }
@@ -11798,7 +11815,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JArray_Add_m6E648CB9C562A6CC16DC550DA611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JArray_Clear_m9953833C9F980B90C1155AF4634E1A9D475E29AB (JArray_t1FFDF36566B9E8C56F36AB22701C1BA9DC2CBFF8* __this, const RuntimeMethod* method) 
 {
 	{
-		VirtualActionInvoker0::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::ClearItems() */, __this);
+		VirtualActionInvoker0::Invoke(59 /* System.Void Newtonsoft.Json.Linq.JContainer::ClearItems() */, __this);
 		return;
 	}
 }
@@ -11808,7 +11825,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JArray_Contains_mFBB6AFBC7B92E32B064695E
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
 		bool L_1;
-		L_1 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(60 /* System.Boolean Newtonsoft.Json.Linq.JContainer::ContainsItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(61 /* System.Boolean Newtonsoft.Json.Linq.JContainer::ContainsItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -11818,7 +11835,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JArray_CopyTo_m88034216EE65F56C0CF045642
 	{
 		JTokenU5BU5D_t43FB3829DBCF6CF25B63DF2164C727D3D6AE5C9F* L_0 = ___0_array;
 		int32_t L_1 = ___1_arrayIndex;
-		VirtualActionInvoker2< RuntimeArray*, int32_t >::Invoke(61 /* System.Void Newtonsoft.Json.Linq.JContainer::CopyItemsTo(System.Array,System.Int32) */, __this, (RuntimeArray*)L_0, L_1);
+		VirtualActionInvoker2< RuntimeArray*, int32_t >::Invoke(62 /* System.Void Newtonsoft.Json.Linq.JContainer::CopyItemsTo(System.Array,System.Int32) */, __this, (RuntimeArray*)L_0, L_1);
 		return;
 	}
 }
@@ -11835,7 +11852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JArray_Remove_m9509FE2011FFAD9CAC0B5DF48
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
 		bool L_1;
-		L_1 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(55 /* System.Boolean Newtonsoft.Json.Linq.JContainer::RemoveItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(56 /* System.Boolean Newtonsoft.Json.Linq.JContainer::RemoveItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -12080,7 +12097,7 @@ IL_001c:
 		JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3* L_7 = ___0_writer;
 		JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* L_8 = ___1_converters;
 		NullCheck(L_6);
-		VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(20 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, L_6, L_7, L_8);
+		VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(21 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, L_6, L_7, L_8);
 		int32_t L_9 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
@@ -12147,7 +12164,7 @@ IL_0037:
 	{
 		int32_t L_8 = V_0;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_9;
-		L_9 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(56 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, L_8);
+		L_9 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(57 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, L_8);
 		return L_9;
 	}
 }
@@ -12197,7 +12214,7 @@ IL_0037:
 	{
 		int32_t L_8 = V_0;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_9 = ___1_value;
-		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(57 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_8, L_9);
+		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_8, L_9);
 		return;
 	}
 }
@@ -12587,7 +12604,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_get_HasValues_m1B969A5AA61938
 	}
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(0 /* System.Int32 System.Collections.Generic.ICollection`1<Newtonsoft.Json.Linq.JToken>::get_Count() */, ICollection_1_tB7893C7A5B99F5C4911CA416A7C3A887A93B0494_il2cpp_TypeInfo_var, L_0);
@@ -12621,12 +12638,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_ContentsEqual_m75BD8D41828E84
 IL_0006:
 	{
 		RuntimeObject* L_1;
-		L_1 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_1 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		V_0 = L_1;
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_2 = ___0_container;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
-		L_3 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, L_2);
+		L_3 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, L_2);
 		V_1 = L_3;
 		RuntimeObject* L_4 = V_0;
 		NullCheck(L_4);
@@ -12710,7 +12727,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E
 	RuntimeObject* V_0 = NULL;
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		V_0 = L_0;
 		RuntimeObject* L_1 = V_0;
 		NullCheck(L_1);
@@ -12748,7 +12765,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E
 	int32_t V_1 = 0;
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		V_0 = L_0;
 		RuntimeObject* L_1 = V_0;
 		NullCheck(L_1);
@@ -12786,7 +12803,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JEnumerable_1_tAAE4B740A02441F8A8A26897328942
 	}
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		JEnumerable_1_tAAE4B740A02441F8A8A26897328942D75E26ECE7 L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		JEnumerable_1__ctor_m4C17C0A2A124C1C1D1F47493D5A6AE96F7A67C02((&L_1), L_0, /*hidden argument*/JEnumerable_1__ctor_m4C17C0A2A124C1C1D1F47493D5A6AE96F7A67C02_RuntimeMethod_var);
@@ -13009,7 +13026,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_InsertItem_m874A2A69A4F2842AB
 	JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* G_B8_0 = NULL;
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		V_0 = L_0;
 		int32_t L_1 = ___0_index;
 		RuntimeObject* L_2 = V_0;
@@ -13090,7 +13107,7 @@ IL_0055:
 	{
 		V_2 = G_B8_0;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_19 = ___1_item;
-		VirtualActionInvoker2< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(62 /* System.Void Newtonsoft.Json.Linq.JContainer::ValidateToken(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken) */, __this, L_19, (JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*)NULL);
+		VirtualActionInvoker2< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::ValidateToken(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken) */, __this, L_19, (JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*)NULL);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_20 = ___1_item;
 		NullCheck(L_20);
 		JToken_set_Parent_mDC5EDB3881C8857323507BC955AACCEA70B9A22D_inline(L_20, __this, NULL);
@@ -13148,7 +13165,7 @@ IL_0087:
 		ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* L_36 = (ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442*)il2cpp_codegen_object_new(ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442_il2cpp_TypeInfo_var);
 		NullCheck(L_36);
 		ListChangedEventArgs__ctor_mB48C0E1EBC7ECB9C9A1CEFBF1787D1C542FBDCAD(L_36, 1, L_35, NULL);
-		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(50 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_36);
+		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_36);
 	}
 
 IL_00a4:
@@ -13165,7 +13182,7 @@ IL_00a4:
 		NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* L_40 = (NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA*)il2cpp_codegen_object_new(NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA_il2cpp_TypeInfo_var);
 		NullCheck(L_40);
 		NotifyCollectionChangedEventArgs__ctor_m010974C04F22D47110DCD77005CA026F7EA2F7B7(L_40, 0, L_38, L_39, NULL);
-		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_40);
+		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(52 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_40);
 	}
 
 IL_00ba:
@@ -13193,7 +13210,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_RemoveItemAt_mE4CF99214A3EF30
 	JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* G_B10_0 = NULL;
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		V_0 = L_0;
 		int32_t L_1 = ___0_index;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
@@ -13342,7 +13359,7 @@ IL_007e:
 		ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* L_33 = (ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442*)il2cpp_codegen_object_new(ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442_il2cpp_TypeInfo_var);
 		NullCheck(L_33);
 		ListChangedEventArgs__ctor_mB48C0E1EBC7ECB9C9A1CEFBF1787D1C542FBDCAD(L_33, 2, L_32, NULL);
-		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(50 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_33);
+		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_33);
 	}
 
 IL_00af:
@@ -13359,7 +13376,7 @@ IL_00af:
 		NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* L_37 = (NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA*)il2cpp_codegen_object_new(NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA_il2cpp_TypeInfo_var);
 		NullCheck(L_37);
 		NotifyCollectionChangedEventArgs__ctor_m010974C04F22D47110DCD77005CA026F7EA2F7B7(L_37, 1, L_35, L_36, NULL);
-		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_37);
+		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(52 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_37);
 	}
 
 IL_00c5:
@@ -13381,7 +13398,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_RemoveItem_m9F0EE2596BBA83FD7
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1 = ___0_item;
 		int32_t L_2;
-		L_2 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(52 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_1);
+		L_2 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(53 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_1);
 		V_0 = L_2;
 		int32_t L_3 = V_0;
 		if ((((int32_t)L_3) < ((int32_t)0)))
@@ -13391,7 +13408,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_RemoveItem_m9F0EE2596BBA83FD7
 	}
 	{
 		int32_t L_4 = V_0;
-		VirtualActionInvoker1< int32_t >::Invoke(54 /* System.Void Newtonsoft.Json.Linq.JContainer::RemoveItemAt(System.Int32) */, __this, L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(55 /* System.Void Newtonsoft.Json.Linq.JContainer::RemoveItemAt(System.Int32) */, __this, L_4);
 		return (bool)1;
 	}
 
@@ -13411,7 +13428,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E
 	}
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		int32_t L_1 = ___0_index;
 		NullCheck(L_0);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_2;
@@ -13439,7 +13456,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_SetItem_mF7CA2F4D24EE1C3BD8E0
 	JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* G_B12_0 = NULL;
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		V_0 = L_0;
 		int32_t L_1 = ___0_index;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
@@ -13503,7 +13520,7 @@ IL_0046:
 		___1_item = L_14;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_15 = ___1_item;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_16 = V_1;
-		VirtualActionInvoker2< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(62 /* System.Void Newtonsoft.Json.Linq.JContainer::ValidateToken(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken) */, __this, L_15, L_16);
+		VirtualActionInvoker2< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::ValidateToken(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken) */, __this, L_15, L_16);
 		int32_t L_17 = ___0_index;
 		if (!L_17)
 		{
@@ -13622,7 +13639,7 @@ IL_00b0:
 		ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* L_46 = (ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442*)il2cpp_codegen_object_new(ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442_il2cpp_TypeInfo_var);
 		NullCheck(L_46);
 		ListChangedEventArgs__ctor_mB48C0E1EBC7ECB9C9A1CEFBF1787D1C542FBDCAD(L_46, 4, L_45, NULL);
-		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(50 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_46);
+		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_46);
 	}
 
 IL_00e2:
@@ -13640,7 +13657,7 @@ IL_00e2:
 		NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* L_51 = (NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA*)il2cpp_codegen_object_new(NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA_il2cpp_TypeInfo_var);
 		NullCheck(L_51);
 		NotifyCollectionChangedEventArgs__ctor_m839DE4731C24001AE7820BFE9F7B56DC05CE1CD3(L_51, 2, L_48, L_49, L_50, NULL);
-		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_51);
+		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(52 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_51);
 	}
 
 IL_00f9:
@@ -13668,7 +13685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_ClearItems_m8286C0312ED754567
 	{
 		JContainer_CheckReentrancy_mCBD43EDCBB0AF1D5716AC2860E1F52F995D23939(__this, NULL);
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		V_0 = L_0;
 		RuntimeObject* L_1 = V_0;
 		NullCheck(L_1);
@@ -13759,7 +13776,7 @@ IL_0044:
 		ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* L_13 = (ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442*)il2cpp_codegen_object_new(ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442_il2cpp_TypeInfo_var);
 		NullCheck(L_13);
 		ListChangedEventArgs__ctor_mB48C0E1EBC7ECB9C9A1CEFBF1787D1C542FBDCAD(L_13, 0, (-1), NULL);
-		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(50 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_13);
+		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_13);
 	}
 
 IL_005f:
@@ -13774,7 +13791,7 @@ IL_005f:
 		NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* L_15 = (NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA*)il2cpp_codegen_object_new(NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA_il2cpp_TypeInfo_var);
 		NullCheck(L_15);
 		NotifyCollectionChangedEventArgs__ctor_m1EE75703595F07CE93EFC0861AAE02EE9B3AC823(L_15, 4, NULL);
-		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_15);
+		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(52 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_15);
 	}
 
 IL_0073:
@@ -13813,11 +13830,11 @@ IL_000d:
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_3 = ___0_existing;
 		int32_t L_4;
-		L_4 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(52 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_3);
+		L_4 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(53 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_3);
 		V_0 = L_4;
 		int32_t L_5 = V_0;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_6 = ___1_replacement;
-		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(57 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_5, L_6);
+		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_5, L_6);
 		return;
 	}
 }
@@ -13827,7 +13844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_ContainsItem_m010B7EAE51D386F
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
 		int32_t L_1;
-		L_1 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(52 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(53 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
@@ -13926,7 +13943,7 @@ IL_0054:
 	{
 		V_0 = 0;
 		RuntimeObject* L_14;
-		L_14 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_14 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		NullCheck(L_14);
 		RuntimeObject* L_15;
 		L_15 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.Generic.IEnumerator`1<T> System.Collections.Generic.IEnumerable`1<Newtonsoft.Json.Linq.JToken>::GetEnumerator() */, IEnumerable_1_t1447BF8E1A962EF1787C1E07658EB94E72BA2CEF_il2cpp_TypeInfo_var, L_14);
@@ -14110,7 +14127,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_Add_mA8F552B852765618919FCB3F
 	}
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(0 /* System.Int32 System.Collections.Generic.ICollection`1<Newtonsoft.Json.Linq.JToken>::get_Count() */, ICollection_1_tB7893C7A5B99F5C4911CA416A7C3A887A93B0494_il2cpp_TypeInfo_var, L_0);
@@ -14131,7 +14148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_TryAdd_mC3CD942EE45B5C41D6B13
 	}
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(0 /* System.Int32 System.Collections.Generic.ICollection`1<Newtonsoft.Json.Linq.JToken>::get_Count() */, ICollection_1_tB7893C7A5B99F5C4911CA416A7C3A887A93B0494_il2cpp_TypeInfo_var, L_0);
@@ -14152,7 +14169,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_AddAndSkipParentCheck_mC51F40
 	}
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(0 /* System.Int32 System.Collections.Generic.ICollection`1<Newtonsoft.Json.Linq.JToken>::get_Count() */, ICollection_1_tB7893C7A5B99F5C4911CA416A7C3A887A93B0494_il2cpp_TypeInfo_var, L_0);
@@ -14283,7 +14300,7 @@ IL_004d:
 		bool L_22 = ___2_skipParentCheck;
 		bool L_23 = ___3_copyAnnotations;
 		bool L_24;
-		L_24 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(53 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, L_20, L_21, L_22, L_23);
+		L_24 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(54 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, L_20, L_21, L_22, L_23);
 		return L_24;
 	}
 }
@@ -14325,7 +14342,7 @@ IL_000c:
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_RemoveAll_mAEF113701C58DE131358EFBF16F2B036335B6CFE (JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* __this, const RuntimeMethod* method) 
 {
 	{
-		VirtualActionInvoker0::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::ClearItems() */, __this);
+		VirtualActionInvoker0::Invoke(59 /* System.Void Newtonsoft.Json.Linq.JContainer::ClearItems() */, __this);
 		return;
 	}
 }
@@ -14576,7 +14593,7 @@ IL_008e:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_16 = V_1;
 		JArray_t1FFDF36566B9E8C56F36AB22701C1BA9DC2CBFF8* L_17 = V_3;
 		NullCheck(L_16);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_16, L_17);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_16, L_17);
 		JArray_t1FFDF36566B9E8C56F36AB22701C1BA9DC2CBFF8* L_18 = V_3;
 		V_1 = L_18;
 		goto IL_01f2;
@@ -14618,7 +14635,7 @@ IL_00bb:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_26 = V_1;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_27 = V_4;
 		NullCheck(L_26);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_26, L_27);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_26, L_27);
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_28 = V_4;
 		V_1 = L_28;
 		goto IL_01f2;
@@ -14667,7 +14684,7 @@ IL_00ec:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_39 = V_1;
 		JConstructor_t38B522C7E328E2EE5EC2BA71A250A41C7D4D4D12* L_40 = V_5;
 		NullCheck(L_39);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_39, L_40);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_39, L_40);
 		JConstructor_t38B522C7E328E2EE5EC2BA71A250A41C7D4D4D12* L_41 = V_5;
 		V_1 = L_41;
 		goto IL_01f2;
@@ -14713,7 +14730,7 @@ IL_0128:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_51 = V_1;
 		JValue_t324DDA26E0833B94892066CE744361B6B0094375* L_52 = V_6;
 		NullCheck(L_51);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_51, L_52);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_51, L_52);
 		goto IL_01f2;
 	}
 
@@ -14754,7 +14771,7 @@ IL_014b:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_63 = V_1;
 		JValue_t324DDA26E0833B94892066CE744361B6B0094375* L_64 = V_6;
 		NullCheck(L_63);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_63, L_64);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_63, L_64);
 		goto IL_01f2;
 	}
 
@@ -14771,7 +14788,7 @@ IL_0182:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_69 = V_1;
 		JValue_t324DDA26E0833B94892066CE744361B6B0094375* L_70 = V_6;
 		NullCheck(L_69);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_69, L_70);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_69, L_70);
 		goto IL_01f2;
 	}
 
@@ -14788,7 +14805,7 @@ IL_019c:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_75 = V_1;
 		JValue_t324DDA26E0833B94892066CE744361B6B0094375* L_76 = V_6;
 		NullCheck(L_75);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_75, L_76);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_75, L_76);
 		goto IL_01f2;
 	}
 
@@ -14968,7 +14985,7 @@ IL_004b:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_23 = ___3_parent;
 		JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* L_24 = V_3;
 		NullCheck(L_23);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_23, L_24);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_23, L_24);
 		goto IL_006d;
 	}
 
@@ -14992,7 +15009,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JContainer_System_Collections_Generic
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
 		int32_t L_1;
-		L_1 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(52 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(53 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -15003,7 +15020,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_Generic_IL
 		int32_t L_0 = ___0_index;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1 = ___1_item;
 		bool L_2;
-		L_2 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(53 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, L_0, L_1, (bool)0, (bool)1);
+		L_2 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(54 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, L_0, L_1, (bool)0, (bool)1);
 		return;
 	}
 }
@@ -15012,7 +15029,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_Generic_IL
 {
 	{
 		int32_t L_0 = ___0_index;
-		VirtualActionInvoker1< int32_t >::Invoke(54 /* System.Void Newtonsoft.Json.Linq.JContainer::RemoveItemAt(System.Int32) */, __this, L_0);
+		VirtualActionInvoker1< int32_t >::Invoke(55 /* System.Void Newtonsoft.Json.Linq.JContainer::RemoveItemAt(System.Int32) */, __this, L_0);
 		return;
 	}
 }
@@ -15022,7 +15039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E
 	{
 		int32_t L_0 = ___0_index;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1;
-		L_1 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(56 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(57 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -15032,7 +15049,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_Generic_IL
 	{
 		int32_t L_0 = ___0_index;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1 = ___1_value;
-		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(57 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_0, L_1);
+		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_0, L_1);
 		return;
 	}
 }
@@ -15041,7 +15058,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_Generic_IC
 {
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_0);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_0);
 		return;
 	}
 }
@@ -15049,7 +15066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_Generic_IC
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_Generic_ICollectionU3CNewtonsoft_Json_Linq_JTokenU3E_Clear_m1A3256AECAF0F3BEBC55CF445B050D24B742E48E (JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* __this, const RuntimeMethod* method) 
 {
 	{
-		VirtualActionInvoker0::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::ClearItems() */, __this);
+		VirtualActionInvoker0::Invoke(59 /* System.Void Newtonsoft.Json.Linq.JContainer::ClearItems() */, __this);
 		return;
 	}
 }
@@ -15059,7 +15076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_System_Collections_Generic_IC
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
 		bool L_1;
-		L_1 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(60 /* System.Boolean Newtonsoft.Json.Linq.JContainer::ContainsItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(61 /* System.Boolean Newtonsoft.Json.Linq.JContainer::ContainsItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -15069,7 +15086,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_Generic_IC
 	{
 		JTokenU5BU5D_t43FB3829DBCF6CF25B63DF2164C727D3D6AE5C9F* L_0 = ___0_array;
 		int32_t L_1 = ___1_arrayIndex;
-		VirtualActionInvoker2< RuntimeArray*, int32_t >::Invoke(61 /* System.Void Newtonsoft.Json.Linq.JContainer::CopyItemsTo(System.Array,System.Int32) */, __this, (RuntimeArray*)L_0, L_1);
+		VirtualActionInvoker2< RuntimeArray*, int32_t >::Invoke(62 /* System.Void Newtonsoft.Json.Linq.JContainer::CopyItemsTo(System.Array,System.Int32) */, __this, (RuntimeArray*)L_0, L_1);
 		return;
 	}
 }
@@ -15086,7 +15103,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_System_Collections_Generic_IC
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_0 = ___0_item;
 		bool L_1;
-		L_1 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(55 /* System.Boolean Newtonsoft.Json.Linq.JContainer::RemoveItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(56 /* System.Boolean Newtonsoft.Json.Linq.JContainer::RemoveItem(Newtonsoft.Json.Linq.JToken) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -15141,7 +15158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JContainer_System_Collections_IList_A
 		RuntimeObject* L_0 = ___0_value;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1;
 		L_1 = JContainer_EnsureValue_m3DDD4F5502EF23102BB359D0A3FB845B2BC73297(__this, L_0, NULL);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_1);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_1);
 		int32_t L_2;
 		L_2 = JContainer_get_Count_m04A0A7677BE3AA56AA02859848A96590BCE17D86(__this, NULL);
 		return ((int32_t)il2cpp_codegen_subtract(L_2, 1));
@@ -15151,7 +15168,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JContainer_System_Collections_IList_A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_IList_Clear_m982C4381BF5A0742BEEBFE12BFFB9F276B05C15D (JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* __this, const RuntimeMethod* method) 
 {
 	{
-		VirtualActionInvoker0::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::ClearItems() */, __this);
+		VirtualActionInvoker0::Invoke(59 /* System.Void Newtonsoft.Json.Linq.JContainer::ClearItems() */, __this);
 		return;
 	}
 }
@@ -15163,7 +15180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JContainer_System_Collections_IList_Cont
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1;
 		L_1 = JContainer_EnsureValue_m3DDD4F5502EF23102BB359D0A3FB845B2BC73297(__this, L_0, NULL);
 		bool L_2;
-		L_2 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(60 /* System.Boolean Newtonsoft.Json.Linq.JContainer::ContainsItem(Newtonsoft.Json.Linq.JToken) */, __this, L_1);
+		L_2 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(61 /* System.Boolean Newtonsoft.Json.Linq.JContainer::ContainsItem(Newtonsoft.Json.Linq.JToken) */, __this, L_1);
 		return L_2;
 	}
 }
@@ -15175,7 +15192,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JContainer_System_Collections_IList_I
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1;
 		L_1 = JContainer_EnsureValue_m3DDD4F5502EF23102BB359D0A3FB845B2BC73297(__this, L_0, NULL);
 		int32_t L_2;
-		L_2 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(52 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_1);
+		L_2 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(53 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_1);
 		return L_2;
 	}
 }
@@ -15188,7 +15205,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_IList_Inse
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_2;
 		L_2 = JContainer_EnsureValue_m3DDD4F5502EF23102BB359D0A3FB845B2BC73297(__this, L_1, NULL);
 		bool L_3;
-		L_3 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(53 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, L_0, L_2, (bool)0, (bool)0);
+		L_3 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(54 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, L_0, L_2, (bool)0, (bool)0);
 		return;
 	}
 }
@@ -15214,7 +15231,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_IList_Remo
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1;
 		L_1 = JContainer_EnsureValue_m3DDD4F5502EF23102BB359D0A3FB845B2BC73297(__this, L_0, NULL);
 		bool L_2;
-		L_2 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(55 /* System.Boolean Newtonsoft.Json.Linq.JContainer::RemoveItem(Newtonsoft.Json.Linq.JToken) */, __this, L_1);
+		L_2 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(56 /* System.Boolean Newtonsoft.Json.Linq.JContainer::RemoveItem(Newtonsoft.Json.Linq.JToken) */, __this, L_1);
 		return;
 	}
 }
@@ -15223,7 +15240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_IList_Remo
 {
 	{
 		int32_t L_0 = ___0_index;
-		VirtualActionInvoker1< int32_t >::Invoke(54 /* System.Void Newtonsoft.Json.Linq.JContainer::RemoveItemAt(System.Int32) */, __this, L_0);
+		VirtualActionInvoker1< int32_t >::Invoke(55 /* System.Void Newtonsoft.Json.Linq.JContainer::RemoveItemAt(System.Int32) */, __this, L_0);
 		return;
 	}
 }
@@ -15233,7 +15250,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* JContainer_System_Collections_
 	{
 		int32_t L_0 = ___0_index;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1;
-		L_1 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(56 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, int32_t >::Invoke(57 /* Newtonsoft.Json.Linq.JToken Newtonsoft.Json.Linq.JContainer::GetItem(System.Int32) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -15245,7 +15262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_IList_set_
 		RuntimeObject* L_1 = ___1_value;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_2;
 		L_2 = JContainer_EnsureValue_m3DDD4F5502EF23102BB359D0A3FB845B2BC73297(__this, L_1, NULL);
-		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(57 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_0, L_2);
+		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, L_0, L_2);
 		return;
 	}
 }
@@ -15255,7 +15272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JContainer_System_Collections_ICollectio
 	{
 		RuntimeArray* L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
-		VirtualActionInvoker2< RuntimeArray*, int32_t >::Invoke(61 /* System.Void Newtonsoft.Json.Linq.JContainer::CopyItemsTo(System.Array,System.Int32) */, __this, L_0, L_1);
+		VirtualActionInvoker2< RuntimeArray*, int32_t >::Invoke(62 /* System.Void Newtonsoft.Json.Linq.JContainer::CopyItemsTo(System.Array,System.Int32) */, __this, L_0, L_1);
 		return;
 	}
 }
@@ -15270,7 +15287,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JContainer_get_Count_m04A0A7677BE3AA5
 	}
 	{
 		RuntimeObject* L_0;
-		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
+		L_0 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, __this);
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(0 /* System.Int32 System.Collections.Generic.ICollection`1<Newtonsoft.Json.Linq.JToken>::get_Count() */, ICollection_1_tB7893C7A5B99F5C4911CA416A7C3A887A93B0494_il2cpp_TypeInfo_var, L_0);
@@ -15512,7 +15529,7 @@ IL_0056_1:
 				JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_5 = V_2;
 				NullCheck(L_5);
 				RuntimeObject* L_6;
-				L_6 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(49 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, L_5);
+				L_6 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(50 /* System.Collections.Generic.IList`1<Newtonsoft.Json.Linq.JToken> Newtonsoft.Json.Linq.JContainer::get_ChildrenTokens() */, L_5);
 				NullCheck(L_6);
 				RuntimeObject* L_7;
 				L_7 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0 /* System.Collections.Generic.IEnumerator`1<T> System.Collections.Generic.IEnumerable`1<Newtonsoft.Json.Linq.JToken>::GetEnumerator() */, IEnumerable_1_t1447BF8E1A962EF1787C1E07658EB94E72BA2CEF_il2cpp_TypeInfo_var, L_6);
@@ -16060,7 +16077,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JObject_InternalPropertyChanged_m294A833
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = JProperty_get_Name_m96280838000C5E193121125A503BA9108DB707CA_inline(L_0, NULL);
-		VirtualActionInvoker1< String_t* >::Invoke(84 /* System.Void Newtonsoft.Json.Linq.JObject::OnPropertyChanged(System.String) */, __this, L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(85 /* System.Void Newtonsoft.Json.Linq.JObject::OnPropertyChanged(System.String) */, __this, L_1);
 		ListChangedEventHandler_tDBF36F3E2C6B7538106878E1D5A7553C5EA77616* L_2 = ((JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A*)__this)->____listChanged_14;
 		if (!L_2)
 		{
@@ -16070,11 +16087,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JObject_InternalPropertyChanged_m294A833
 	{
 		JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* L_3 = ___0_childProperty;
 		int32_t L_4;
-		L_4 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(52 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_3);
+		L_4 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(53 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_3);
 		ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* L_5 = (ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442*)il2cpp_codegen_object_new(ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442_il2cpp_TypeInfo_var);
 		NullCheck(L_5);
 		ListChangedEventArgs__ctor_mB48C0E1EBC7ECB9C9A1CEFBF1787D1C542FBDCAD(L_5, 4, L_4, NULL);
-		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(50 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_5);
+		VirtualActionInvoker1< ListChangedEventArgs_tAAB4841B3E3BD67D39FBE075E920B653B5F35442* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnListChanged(System.ComponentModel.ListChangedEventArgs) */, __this, L_5);
 	}
 
 IL_0027:
@@ -16090,11 +16107,11 @@ IL_0027:
 		JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* L_8 = ___0_childProperty;
 		JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* L_9 = ___0_childProperty;
 		int32_t L_10;
-		L_10 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(52 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_9);
+		L_10 = VirtualFuncInvoker1< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(53 /* System.Int32 Newtonsoft.Json.Linq.JContainer::IndexOfItem(Newtonsoft.Json.Linq.JToken) */, __this, L_9);
 		NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* L_11 = (NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA*)il2cpp_codegen_object_new(NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA_il2cpp_TypeInfo_var);
 		NullCheck(L_11);
 		NotifyCollectionChangedEventArgs__ctor_m58DB02BBDF35CCB817A0635AEBA6592C8167F49C(L_11, 2, L_7, L_8, L_10, NULL);
-		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(51 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_11);
+		VirtualActionInvoker1< NotifyCollectionChangedEventArgs_tFF32515F3E2B116CAB376B5B57C6A8CB617351FA* >::Invoke(52 /* System.Void Newtonsoft.Json.Linq.JContainer::OnCollectionChanged(System.Collections.Specialized.NotifyCollectionChangedEventArgs) */, __this, L_11);
 	}
 
 IL_0044:
@@ -16110,7 +16127,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JObject_InternalPropertyChanging_mE24950
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = JProperty_get_Name_m96280838000C5E193121125A503BA9108DB707CA_inline(L_0, NULL);
-		VirtualActionInvoker1< String_t* >::Invoke(85 /* System.Void Newtonsoft.Json.Linq.JObject::OnPropertyChanging(System.String) */, __this, L_1);
+		VirtualActionInvoker1< String_t* >::Invoke(86 /* System.Void Newtonsoft.Json.Linq.JObject::OnPropertyChanging(System.String) */, __this, L_1);
 		return;
 	}
 }
@@ -16422,12 +16439,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JObject_set_Item_m38ACF4BABEDE80CF0138DA
 IL_0014:
 	{
 		String_t* L_5 = ___0_propertyName;
-		VirtualActionInvoker1< String_t* >::Invoke(85 /* System.Void Newtonsoft.Json.Linq.JObject::OnPropertyChanging(System.String) */, __this, L_5);
+		VirtualActionInvoker1< String_t* >::Invoke(86 /* System.Void Newtonsoft.Json.Linq.JObject::OnPropertyChanging(System.String) */, __this, L_5);
 		String_t* L_6 = ___0_propertyName;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_7 = ___1_value;
 		JObject_Add_m2F15295DA90DA00BDD3C94313C0F3DC4DE3C7A39(__this, L_6, L_7, NULL);
 		String_t* L_8 = ___0_propertyName;
-		VirtualActionInvoker1< String_t* >::Invoke(84 /* System.Void Newtonsoft.Json.Linq.JObject::OnPropertyChanged(System.String) */, __this, L_8);
+		VirtualActionInvoker1< String_t* >::Invoke(85 /* System.Void Newtonsoft.Json.Linq.JObject::OnPropertyChanged(System.String) */, __this, L_8);
 		return;
 	}
 }
@@ -16712,7 +16729,7 @@ IL_000a:
 		JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3* L_4 = ___0_writer;
 		JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* L_5 = ___1_converters;
 		NullCheck(L_3);
-		VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(20 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, L_3, L_4, L_5);
+		VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(21 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, L_3, L_4, L_5);
 		int32_t L_6 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
@@ -16751,7 +16768,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JObject_Add_m2F15295DA90DA00BDD3C94313C0
 		JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* L_2 = (JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4*)il2cpp_codegen_object_new(JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4_il2cpp_TypeInfo_var);
 		NullCheck(L_2);
 		JProperty__ctor_mA59A3257A0EB4DB85735EF8F576917BF3B5415F1(L_2, L_0, L_1, NULL);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_2);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_2);
 		return;
 	}
 }
@@ -16865,7 +16882,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JObject_System_Collections_Generic_IColl
 		JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* L_2 = (JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4*)il2cpp_codegen_object_new(JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4_il2cpp_TypeInfo_var);
 		NullCheck(L_2);
 		JProperty__ctor_mA59A3257A0EB4DB85735EF8F576917BF3B5415F1(L_2, L_0, L_1, NULL);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_2);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, __this, L_2);
 		return;
 	}
 }
@@ -17944,14 +17961,14 @@ IL_0010:
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_5 = V_0;
 		bool L_6;
-		L_6 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(53 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, 0, L_5, (bool)0, (bool)1);
+		L_6 = VirtualFuncInvoker4< bool, int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, bool, bool >::Invoke(54 /* System.Boolean Newtonsoft.Json.Linq.JContainer::InsertItem(System.Int32,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean) */, __this, 0, L_5, (bool)0, (bool)1);
 		return;
 	}
 
 IL_002a:
 	{
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_7 = V_0;
-		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(57 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, 0, L_7);
+		VirtualActionInvoker2< int32_t, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(58 /* System.Void Newtonsoft.Json.Linq.JContainer::SetItem(System.Int32,Newtonsoft.Json.Linq.JToken) */, __this, 0, L_7);
 		return;
 	}
 }
@@ -18424,7 +18441,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JProperty_WriteTo_mC777E5E99153D4F02B757
 		JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3* L_5 = ___0_writer;
 		JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* L_6 = ___1_converters;
 		NullCheck(L_4);
-		VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(20 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, L_4, L_5, L_6);
+		VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(21 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, L_4, L_5, L_6);
 		return;
 	}
 
@@ -20381,7 +20398,7 @@ IL_0013:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_2 = __this->____parent_0;
 		NullCheck(L_2);
 		bool L_3;
-		L_3 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(55 /* System.Boolean Newtonsoft.Json.Linq.JContainer::RemoveItem(Newtonsoft.Json.Linq.JToken) */, L_2, __this);
+		L_3 = VirtualFuncInvoker1< bool, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(56 /* System.Boolean Newtonsoft.Json.Linq.JContainer::RemoveItem(Newtonsoft.Json.Linq.JToken) */, L_2, __this);
 		return;
 	}
 }
@@ -20407,7 +20424,7 @@ IL_0013:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_2 = __this->____parent_0;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_3 = ___0_value;
 		NullCheck(L_2);
-		VirtualActionInvoker2< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(59 /* System.Void Newtonsoft.Json.Linq.JContainer::ReplaceItem(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken) */, L_2, __this, L_3);
+		VirtualActionInvoker2< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(60 /* System.Void Newtonsoft.Json.Linq.JContainer::ReplaceItem(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken) */, L_2, __this, L_3);
 		return;
 	}
 }
@@ -20490,7 +20507,7 @@ IL_0033:
 			JsonWriter_set_Formatting_mCBA8160F9B05B54E46AD8057A1E7061742B0BBAE(L_6, L_7, NULL);
 			JsonTextWriter_t8A730143EFDFE2A07F31B3C4DB82061A883A60F4* L_8 = V_1;
 			JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* L_9 = ___1_converters;
-			VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(20 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, __this, L_8, L_9);
+			VirtualActionInvoker2< JsonWriter_t1750495CE81BD2D7BF7335A8468E2F960CA3ABC3*, JsonConverterU5BU5D_tF69203E66D4FCB82A6F64A24EF7785E26E9E957E* >::Invoke(21 /* System.Void Newtonsoft.Json.Linq.JToken::WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[]) */, __this, L_8, L_9);
 			StringWriter_tF48052BE4F980E5C85403221E835768E4156267D* L_10 = V_0;
 			NullCheck(L_10);
 			String_t* L_11;
@@ -26850,7 +26867,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DynamicMetaObject_tD1405F56818181F9ED29E520D4
 	{
 		Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785* L_0 = ___0_parameter;
 		DynamicMetaObject_tD1405F56818181F9ED29E520D40F2837B73EF825* L_1;
-		L_1 = VirtualFuncInvoker1< DynamicMetaObject_tD1405F56818181F9ED29E520D40F2837B73EF825*, Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785* >::Invoke(21 /* System.Dynamic.DynamicMetaObject Newtonsoft.Json.Linq.JToken::GetMetaObject(System.Linq.Expressions.Expression) */, __this, L_0);
+		L_1 = VirtualFuncInvoker1< DynamicMetaObject_tD1405F56818181F9ED29E520D40F2837B73EF825*, Expression_t70AA908ECBD33E94249BF235E4EBB0F831AD8785* >::Invoke(22 /* System.Dynamic.DynamicMetaObject Newtonsoft.Json.Linq.JToken::GetMetaObject(System.Linq.Expressions.Expression) */, __this, L_0);
 		return L_1;
 	}
 }
@@ -29097,7 +29114,7 @@ IL_0028:
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_13 = __this->____parent_15;
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_14 = V_1;
 		NullCheck(L_13);
-		VirtualActionInvoker1< RuntimeObject* >::Invoke(63 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_13, L_14);
+		VirtualActionInvoker1< RuntimeObject* >::Invoke(64 /* System.Void Newtonsoft.Json.Linq.JContainer::Add(System.Object) */, L_13, L_14);
 		JContainer_tFD3E2CD9B9D8D3CD73133B11A1F6BE77C5C8F95A* L_15 = __this->____parent_15;
 		NullCheck(L_15);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_16;

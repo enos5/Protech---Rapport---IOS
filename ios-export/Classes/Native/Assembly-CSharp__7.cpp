@@ -882,6 +882,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteral094887B682AE7278FD8CC08CC95A7CD85CEA2B18
 IL2CPP_EXTERN_C String_t* _stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9;
 IL2CPP_EXTERN_C String_t* _stringLiteral0BDA6C6220E969075CE821854ECD4B0D198F5939;
 IL2CPP_EXTERN_C String_t* _stringLiteral0C17F2B54B1F7EE1478D6CB1ACF7195AC9F7F4A7;
+IL2CPP_EXTERN_C String_t* _stringLiteral0C79554521CFE029059A42BDC3E7E86CB3768F37;
 IL2CPP_EXTERN_C String_t* _stringLiteral0FE97703B179EB891602C4675D3DAD61EEEF21DD;
 IL2CPP_EXTERN_C String_t* _stringLiteral11EED5819F1CBB9A2EA1FA760C5684C03CE15C2C;
 IL2CPP_EXTERN_C String_t* _stringLiteral1251DD001543FA5915E23321F748CF7C258FA1FC;
@@ -923,7 +924,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral5AC64F41AC098111BD52F434F0C2E60A4F2DE3BC
 IL2CPP_EXTERN_C String_t* _stringLiteral61C0EED8FF75C60F92E683156942207D3005BBFA;
 IL2CPP_EXTERN_C String_t* _stringLiteral63794DF7654DE730C23916338F1DA27C982FA369;
 IL2CPP_EXTERN_C String_t* _stringLiteral658B6B1CB23B75E90C87C0FA3E2B09453C226E87;
-IL2CPP_EXTERN_C String_t* _stringLiteral65DCE837E2AA7EBFE5636BDF9A132C3AE669BC97;
 IL2CPP_EXTERN_C String_t* _stringLiteral669D8044F0AB150B2385135127866D87079420D9;
 IL2CPP_EXTERN_C String_t* _stringLiteral676731BF6E56ACA7A2A92F6298FDE8208C899E40;
 IL2CPP_EXTERN_C String_t* _stringLiteral6852B07C9CE5ED3AC327C3F2C8554DCDC0BBBDBE;
@@ -935,11 +935,10 @@ IL2CPP_EXTERN_C String_t* _stringLiteral6AF604BA1E8160BAE8E527DC6EC4C78224B69C38
 IL2CPP_EXTERN_C String_t* _stringLiteral6FDB4322688B8AF245F88072DC9223CB2739791B;
 IL2CPP_EXTERN_C String_t* _stringLiteral70DD6F634BE0D48E5866E3E9A7DB2E2B882FDFE7;
 IL2CPP_EXTERN_C String_t* _stringLiteral71DBFB474D2FAC294116BB8BDFB43E17A4D1F21E;
-IL2CPP_EXTERN_C String_t* _stringLiteral748AE6494245C7EBBD06D16D9925FB675F005084;
 IL2CPP_EXTERN_C String_t* _stringLiteral762E9CF31E5519643345D4D8B5C71EB961712514;
 IL2CPP_EXTERN_C String_t* _stringLiteral789F4450A0BE97C73620175B18AEA1A66F7CF362;
+IL2CPP_EXTERN_C String_t* _stringLiteral78E45CC1D96A55A3BAE4A7F65C368E7FC5A08F45;
 IL2CPP_EXTERN_C String_t* _stringLiteral7B37A789AC22F129057D7F9B5E0D230DE4B05A20;
-IL2CPP_EXTERN_C String_t* _stringLiteral7BBB2420CE2A8CADA1D9E67A08970F22B405291A;
 IL2CPP_EXTERN_C String_t* _stringLiteral7C2BA8AFE25F84C6869ED41596DD8D67B952B6EA;
 IL2CPP_EXTERN_C String_t* _stringLiteral7E548414AB578647306DA2D857A563C411BEF2F6;
 IL2CPP_EXTERN_C String_t* _stringLiteral8068B9B26E7B7DA4264C2CE46209BB201ED74984;
@@ -955,7 +954,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral90577FC7A998DC0DDF587E838DB1F32A49E4D80D
 IL2CPP_EXTERN_C String_t* _stringLiteral90A51A37F50318E1BD41875412F1DC554281B67D;
 IL2CPP_EXTERN_C String_t* _stringLiteral921093C1EDFE13856B30CC608A95797BDE20E346;
 IL2CPP_EXTERN_C String_t* _stringLiteral935E45DA581871CF2B833E444AAD025896BA2AC3;
-IL2CPP_EXTERN_C String_t* _stringLiteral95E7AC9D87F05B99C18EBD3430199543E469DC73;
 IL2CPP_EXTERN_C String_t* _stringLiteral95E7F4472078FB2F06F51F2FB68FD783A6D8DA9C;
 IL2CPP_EXTERN_C String_t* _stringLiteral960E5E7F211EFF3243DF14EDD1901DC9EF314D62;
 IL2CPP_EXTERN_C String_t* _stringLiteral968ED60E6BEBFE90EE119576AEDB38B1A51C7D14;
@@ -999,7 +997,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralC8938899D68395658FD58237BB049DEF2BB1E4DD
 IL2CPP_EXTERN_C String_t* _stringLiteralC8D5F87EE443AF58D2F169834C6B1FEF578C117D;
 IL2CPP_EXTERN_C String_t* _stringLiteralCA0AA89382EC9FBF76CB9BBEAB1872B5A701BEAA;
 IL2CPP_EXTERN_C String_t* _stringLiteralCC85E53A207B5F2F9991D8CA5FBEE64F393F4860;
-IL2CPP_EXTERN_C String_t* _stringLiteralCCA78BBD56C2954C6223F074B6F8317A6B53DE4D;
 IL2CPP_EXTERN_C String_t* _stringLiteralCCBE3F71DE56736E232250F10E45DA68F1725B9A;
 IL2CPP_EXTERN_C String_t* _stringLiteralCD74A87B64763658F6D3F9A51566703E4C6D7923;
 IL2CPP_EXTERN_C String_t* _stringLiteralD04893FBA511C5CE85E11099818C3483E8942C34;
@@ -1012,7 +1009,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteralD92283C044A0CDD99AEF4D92F60543EF4BFB56DD
 IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 IL2CPP_EXTERN_C String_t* _stringLiteralDB00CCC05488E0547697459455C7C9D680B2D0A3;
 IL2CPP_EXTERN_C String_t* _stringLiteralDCB4A8C180D5C5355A7471D7CAEC196A1AE9C70B;
-IL2CPP_EXTERN_C String_t* _stringLiteralDD0B83DBA2AE7F8CF88FDA2A482594ED9EB5CC4E;
 IL2CPP_EXTERN_C String_t* _stringLiteralDD20A4ABE85826C9E1FB7E7CF231364434408BFA;
 IL2CPP_EXTERN_C String_t* _stringLiteralDEA070F4AC99A78BF17CB1D8CC143F070CD0A3B7;
 IL2CPP_EXTERN_C String_t* _stringLiteralDEED188818864889E89DBDCD46D75B0E14A41C07;
@@ -1023,6 +1019,7 @@ IL2CPP_EXTERN_C String_t* _stringLiteralE60EA2AA1216F9FB90E99AB68539EE74E02EB16B
 IL2CPP_EXTERN_C String_t* _stringLiteralE9837F5424F6D37461CEAAC47C503D90507709B7;
 IL2CPP_EXTERN_C String_t* _stringLiteralECAAAA05D84204FD2A24AE3AAF29D78E6FF8C20C;
 IL2CPP_EXTERN_C String_t* _stringLiteralEED25E2228741CB8A2E76A2E188AE593C3E73C00;
+IL2CPP_EXTERN_C String_t* _stringLiteralEED313321FC6F6692CDEECACBBDE2BFABA47AF50;
 IL2CPP_EXTERN_C String_t* _stringLiteralF1882FD2A3BD47A5E738D90CC99092E0BAEB66C0;
 IL2CPP_EXTERN_C String_t* _stringLiteralF920CF3AA7B14883A2A958C599C74C1B2F0AB769;
 IL2CPP_EXTERN_C String_t* _stringLiteralFA52337E4839710A0EBD051CA505658376BC7D0F;
@@ -1117,11 +1114,10 @@ IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_get_Count_mD43A5DD0FF9604A8BA317808
 IL2CPP_EXTERN_C const RuntimeMethod* Session_CheckLocal_m4A3FC448E78197D07D3134BE20D455D178C3CB0D_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Session_Close_mB17008521A9A0AD84D2A17148624E640380BD9AE_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CDrawU3Eb__40_0_m45BD75437332C269CABA3CA623BF20F77020B5C3_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CDrawU3Eb__40_1_m369E1522B58F84E77C970E205A1EA14C42A42C22_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CDrawU3Eb__40_2_m247F13D56DA087AFD25F8CB48B66BF75C4AD69E6_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CDrawU3Eb__40_3_m91A982150D44ACA2C9D5237BB2C8689A9203689C_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CDrawU3Eb__40_4_m78C05F45504D85B3458A85FCD494BED2E6DA3EA1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CDrawU3Eb__40_4_m8B6F0D0A71AEC80EA70681FDE3886CEFF734A1A4_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CDrawU3Eb__40_5_mB894439D840F1756D63072B8CB13D9CF0060F2AE_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CDrawU3Eb__40_6_m80CB1A49754E1ECF5E9F7E494533A248AF303C96_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CPrepareMissingAutomaticallyU3Eb__43_0_mB00C99F035CE71643AEEBBC17BED868DB3ED8ABC_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Session_U3CUpdateApplyButtonU3Eb__41_0_m24F4AF2EC206F9F62070957704B850102050AAF0_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF_RuntimeMethod_var;
@@ -1163,7 +1159,7 @@ IL2CPP_EXTERN_C const RuntimeMethod* U3CTokenU3Ed__45_MoveNext_mE7126B8877A94797
 IL2CPP_EXTERN_C const RuntimeMethod* U3CTokenU3Ed__45_System_Collections_IEnumerator_Reset_m93F6A102848BE135E72DC5A9B799D644961C93DD_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CCacheMediaInBackgroundU3Eb__43_1_m732B122C8714819F16CA67494B3B4BC01C0F4117_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CCacheReviewU3Eb__44_2_m0F280D3273C984A781C8062199D1F99C3903AE59_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CDrawU3Eb__40_2_m4949E03E2A2FCB88201F489279701C0A6D0AB9D9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CDrawU3Eb__40_1_mC8F4FD276821E261864AFD52822C95B46FB8D26E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CPrepareLocalAsyncU3Eb__62_2_mC515D75DD36A71654BA55615465778211F77CD56_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CProcessMediaQueueU3Eb__42_1_mBBABD102D52BA1E579C311DCAEA2D27931726B2A_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CUseRemoteU3Eb__65_3_m4E50D79C1530AA15972999F443DBD49A685B8B40_RuntimeMethod_var;
@@ -1865,44 +1861,46 @@ struct Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2  : public RuntimeObject
 	int32_t ___sync_pending_status_23;
 	// System.Boolean Rapport::sync_review_manual_only
 	bool ___sync_review_manual_only_24;
+	// System.Boolean Rapport::sync_save_incomplete
+	bool ___sync_save_incomplete_25;
 	// System.Int32 Rapport::id
-	int32_t ___id_25;
+	int32_t ___id_26;
 	// System.String Rapport::titre_fr
-	String_t* ___titre_fr_26;
+	String_t* ___titre_fr_27;
 	// System.String Rapport::type_titre_fr
-	String_t* ___type_titre_fr_27;
+	String_t* ___type_titre_fr_28;
 	// System.Boolean Rapport::est_bontravail
-	bool ___est_bontravail_28;
+	bool ___est_bontravail_29;
 	// System.Boolean Rapport::est_recommandation
-	bool ___est_recommandation_29;
+	bool ___est_recommandation_30;
 	// System.String Rapport::derniere_modification
-	String_t* ___derniere_modification_30;
+	String_t* ___derniere_modification_31;
 	// System.String Rapport::modifie_par
-	String_t* ___modifie_par_31;
+	String_t* ___modifie_par_32;
 	// System.Int32 Rapport::id_service_statut
-	int32_t ___id_service_statut_32;
+	int32_t ___id_service_statut_33;
 	// System.Int32 Rapport::id_service_statut_previous
-	int32_t ___id_service_statut_previous_33;
+	int32_t ___id_service_statut_previous_34;
 	// System.Int32 Rapport::modifie_par_id
-	int32_t ___modifie_par_id_34;
+	int32_t ___modifie_par_id_35;
 	// System.Int32 Rapport::step
-	int32_t ___step_35;
+	int32_t ___step_36;
 	// System.Int64 Rapport::last_mod
-	int64_t ___last_mod_36;
+	int64_t ___last_mod_37;
 	// System.String Rapport::statut
-	String_t* ___statut_37;
+	String_t* ___statut_38;
 	// System.String Rapport::abrevstatut
-	String_t* ___abrevstatut_38;
+	String_t* ___abrevstatut_39;
 	// System.Int32 Rapport::en_utilisation
-	int32_t ___en_utilisation_39;
+	int32_t ___en_utilisation_40;
 	// System.Collections.Generic.List`1<Note> Rapport::notes
-	List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* ___notes_40;
+	List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* ___notes_41;
 	// System.Int32 Rapport::id_service_rapport
-	int32_t ___id_service_rapport_41;
+	int32_t ___id_service_rapport_42;
 	// Section[] Rapport::sections
-	SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* ___sections_42;
+	SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* ___sections_43;
 	// System.Collections.Generic.List`1<PjTableau> Rapport::pj_tableau
-	List_1_t2A2B96598027F86C18DFF15D1EDC6FA185C1FDDF* ___pj_tableau_43;
+	List_1_t2A2B96598027F86C18DFF15D1EDC6FA185C1FDDF* ___pj_tableau_44;
 };
 
 // Reponse
@@ -1933,14 +1931,16 @@ struct ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43  : public Runt
 	bool ___Success_2;
 	// System.Boolean ReportSyncResult::RemoteComplete
 	bool ___RemoteComplete_3;
+	// System.Boolean ReportSyncResult::Deleted
+	bool ___Deleted_4;
 	// System.String ReportSyncResult::Message
-	String_t* ___Message_4;
+	String_t* ___Message_5;
 	// System.Boolean ReportSyncResult::Conflict
-	bool ___Conflict_5;
+	bool ___Conflict_6;
 	// System.Int32 ReportSyncResult::ConfirmedStatusId
-	int32_t ___ConfirmedStatusId_6;
+	int32_t ___ConfirmedStatusId_7;
 	// System.Collections.Generic.List`1<MissingAttachmentInfo> ReportSyncResult::MissingAttachments
-	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___MissingAttachments_7;
+	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___MissingAttachments_8;
 };
 
 // Section
@@ -6308,8 +6308,8 @@ struct U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields
 {
 	// SyncConflictModal/Session/<>c SyncConflictModal/Session/<>c::<>9
 	U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969* ___U3CU3E9_0;
-	// System.Func`2<ReportSyncResult,System.Boolean> SyncConflictModal/Session/<>c::<>9__40_2
-	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__40_2_1;
+	// System.Func`2<ReportSyncResult,System.Boolean> SyncConflictModal/Session/<>c::<>9__40_1
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__40_1_1;
 };
 
 // SyncConflictModal/Session/<>c
@@ -8337,8 +8337,6 @@ inline void Dictionary_2_Clear_mA8EC6AA686FC7E561AD9814293297B484871F32F (Dictio
 }
 // System.Void SyncConflictModal/Session::Text(System.String)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Text_mFC7064DF87531F9DA0160D36A3BF412342F5264C (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, String_t* ___0_message, const RuntimeMethod* method) ;
-// System.Void SyncConflictModal/Session::Button(System.String,System.Action,System.Boolean,UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Button_m04734E8438BA4D8D609C7344E5E44AB670285D60 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, String_t* ___0_title, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___1_action, bool ___2_always, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___3_container, const RuntimeMethod* method) ;
 // System.Void System.Func`2<ReportSyncResult,System.Boolean>::.ctor(System.Object,System.IntPtr)
 inline void Func_2__ctor_m0BD53A02F6962DB103746AF434AB6F1C681BE9A8 (Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
 {
@@ -8407,6 +8405,8 @@ inline bool Enumerable_Any_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A
 }
 // System.Void SyncConflictModal/Session::UpdateApplyButton()
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_UpdateApplyButton_mB453C033D596994C216F7918B13EA9DDB9290062 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, const RuntimeMethod* method) ;
+// System.Void SyncConflictModal/Session::Button(System.String,System.Action,UnityEngine.UIElements.VisualElement)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Button_m09E04CAB898D66ACC96AA73B71349B65493DEB8B (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, String_t* ___0_title, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___1_action, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___2_container, const RuntimeMethod* method) ;
 // System.Int32 System.Linq.Enumerable::Count<SyncConflictModal/Session/ConflictTarget>(System.Collections.Generic.IEnumerable`1<TSource>,System.Func`2<TSource,System.Boolean>)
 inline int32_t Enumerable_Count_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mEE756FF0D92AF95384FD7935FF24A8CC526CD0D9 (RuntimeObject* ___0_source, Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493* ___1_predicate, const RuntimeMethod* method)
 {
@@ -8531,8 +8531,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass44_0__ctor_m8AAFF4B
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MainScript_set_SyncInProgress_m86E15233FB34AC04CAFB8E9DAF37594A4FE99C8A_inline (MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* __this, bool ___0_value, const RuntimeMethod* method) ;
 // System.Void UnityEngine.GameObject::SetActive(System.Boolean)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
-// System.Void TabletSyncClient::BeginProgress(MainScript,UnityEngine.GameObject,System.String)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TabletSyncClient_BeginProgress_m4D3DCDAE89982BA30ACA912FE077DD03714C9558 (MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___0_owner, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_loadingWindow, String_t* ___2_cancelLabel, const RuntimeMethod* method) ;
+// System.Void TabletSyncClient::BeginProgress(MainScript,UnityEngine.GameObject)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TabletSyncClient_BeginProgress_m7572039479223E31FB4F07DAFFEA24C1F9F17D06 (MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___0_owner, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_loadingWindow, const RuntimeMethod* method) ;
 // System.Void TabletSyncClient::UpdateProgress(System.String)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TabletSyncClient_UpdateProgress_m1419D19B4B1E99DB2EDCAF09C2C24FAD2F00BC1F (String_t* ___0_message, const RuntimeMethod* method) ;
 // UnityEngine.UIElements.StyleEnum`1<T> UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Visibility>::op_Implicit(T)
@@ -8849,10 +8849,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass30_0_U3CReadCachedR
 		// var snapshot=Clone(service);var target=snapshot.rapports.Single(item=>item.id_service_rapport==report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -9333,10 +9333,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass36_0_U3CCacheCompar
 		// var snapshot=Clone(service);var target=snapshot.rapports.Single(item=>item.id_service_rapport==report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -9367,7 +9367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass36_0_U3CCacheCompar
 		String_t* L_7 = L_6->___id_service_1;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_8 = __this->___target_2;
 		NullCheck(L_8);
-		int32_t L_9 = L_8->___id_service_rapport_41;
+		int32_t L_9 = L_8->___id_service_rapport_42;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_10 = __this->___comparison_3;
 		ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_11 = V_0;
 		StorageContext_t22CFB67551BA58343FC3DBC947482031F6936D9F* L_12 = __this->___storage_6;
@@ -12090,7 +12090,7 @@ IL_0434_1:
 				// if (note.id_champ > 0) { var field = target.sections.SelectMany(section => section.champs ?? new Champ[0]).SingleOrDefault(item => item.id == note.id_champ); if (field == null) throw new InvalidDataException("Champ de pi?ce jointe distant introuvable."); if (field.notes == null) field.notes = new List<Note>(); field.notes.Add(note); }
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_137 = V_9;
 				NullCheck(L_137);
-				SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_138 = L_137->___sections_42;
+				SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_138 = L_137->___sections_43;
 				il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_il2cpp_TypeInfo_var);
 				Func_2_tE9EB2EA6BCF06621C39F576F3D4D74F7294AA5F2* L_139 = ((U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_il2cpp_TypeInfo_var))->___U3CU3E9__44_2_35;
 				Func_2_tE9EB2EA6BCF06621C39F576F3D4D74F7294AA5F2* L_140 = L_139;
@@ -12195,7 +12195,7 @@ IL_04cd_1:
 				// else if (note.id_section > 0) { var section = target.sections.SingleOrDefault(item => item.id == note.id_section); if (section == null) throw new InvalidDataException("Section de pi?ce jointe distante introuvable."); if (section.notes == null) section.notes = new List<Note>(); section.notes.Add(note); }
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_161 = V_9;
 				NullCheck(L_161);
-				SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_162 = L_161->___sections_42;
+				SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_162 = L_161->___sections_43;
 				U3CU3Ec__DisplayClass44_2_t2FFFCA0318C00E4681B4AC5BC1F56CBC3E540094* L_163 = V_8;
 				Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303* L_164 = (Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303*)il2cpp_codegen_object_new(Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303_il2cpp_TypeInfo_var);
 				NullCheck(L_164);
@@ -12259,7 +12259,7 @@ IL_0530_1:
 				// else { if (target.notes == null) target.notes = new List<Note>(); target.notes.Add(note); }
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_176 = V_9;
 				NullCheck(L_176);
-				List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_177 = L_176->___notes_40;
+				List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_177 = L_176->___notes_41;
 				if (L_177)
 				{
 					goto IL_0545_1;
@@ -12272,8 +12272,8 @@ IL_0530_1:
 				NullCheck(L_179);
 				List_1__ctor_m379D19DE534D41F25E2A894D28BBBF4CB1AB7837(L_179, List_1__ctor_m379D19DE534D41F25E2A894D28BBBF4CB1AB7837_RuntimeMethod_var);
 				NullCheck(L_178);
-				L_178->___notes_40 = L_179;
-				Il2CppCodeGenWriteBarrier((void**)(&L_178->___notes_40), (void*)L_179);
+				L_178->___notes_41 = L_179;
+				Il2CppCodeGenWriteBarrier((void**)(&L_178->___notes_41), (void*)L_179);
 			}
 
 IL_0545_1:
@@ -12281,7 +12281,7 @@ IL_0545_1:
 				// else { if (target.notes == null) target.notes = new List<Note>(); target.notes.Add(note); }
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_180 = V_9;
 				NullCheck(L_180);
-				List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_181 = L_180->___notes_40;
+				List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_181 = L_180->___notes_41;
 				U3CU3Ec__DisplayClass44_2_t2FFFCA0318C00E4681B4AC5BC1F56CBC3E540094* L_182 = V_8;
 				NullCheck(L_182);
 				Note_tA2285A184DB020998838A4973465183177E99DE1* L_183 = L_182->___note_0;
@@ -13149,10 +13149,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass48_0_U3CBuildQueued
 		// int index = Array.FindIndex(replacement.rapports, item => item.id_service_rapport == report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -13179,10 +13179,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass49_0_U3CQueueRemote
 		// var source=Clone(service);var original=source.rapports.Single(item=>item.id_service_rapport==report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -14300,7 +14300,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass59_0_U3CRestoreU3Eb
 		// var report = saved.rapports.Single(item => item.id_service_rapport == (int)archive["report_id"]);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_2 = __this->___archive_0;
 		NullCheck(L_2);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_3;
@@ -14334,10 +14334,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass59_0_U3CRestoreU3Eb
 		// var current = active?.rapports.SingleOrDefault(item => item.id_service_rapport == report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_2;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -14348,10 +14348,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass59_0_U3CRestoreU3Eb
 		// int index = Array.FindIndex(replacement.rapports, item => item.id_service_rapport == report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_2;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -14415,10 +14415,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass62_0_U3CPrepareLoca
 		// var snapshot=Clone(service);var target=snapshot.rapports.Single(item=>item.id_service_rapport==report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -15966,7 +15966,7 @@ IL_0473_1:
 				// var field = target.sections.SelectMany(section => section.champs ?? new Champ[0]).SingleOrDefault(item => item.id == note.id_champ);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_148 = V_8;
 				NullCheck(L_148);
-				SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_149 = L_148->___sections_42;
+				SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_149 = L_148->___sections_43;
 				il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_il2cpp_TypeInfo_var);
 				Func_2_tE9EB2EA6BCF06621C39F576F3D4D74F7294AA5F2* L_150 = ((U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_il2cpp_TypeInfo_var))->___U3CU3E9__65_3_52;
 				Func_2_tE9EB2EA6BCF06621C39F576F3D4D74F7294AA5F2* L_151 = L_150;
@@ -16071,7 +16071,7 @@ IL_050c_1:
 				// var section = target.sections.SingleOrDefault(item => item.id == note.id_section);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_172 = V_8;
 				NullCheck(L_172);
-				SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_173 = L_172->___sections_42;
+				SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_173 = L_172->___sections_43;
 				U3CU3Ec__DisplayClass65_3_t943A91316D680EDCE8EA70A774EF83E8685A81A8* L_174 = V_7;
 				Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303* L_175 = (Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303*)il2cpp_codegen_object_new(Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303_il2cpp_TypeInfo_var);
 				NullCheck(L_175);
@@ -16135,7 +16135,7 @@ IL_056f_1:
 				// if (target.notes == null) target.notes = new List<Note>();
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_187 = V_8;
 				NullCheck(L_187);
-				List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_188 = L_187->___notes_40;
+				List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_188 = L_187->___notes_41;
 				if (L_188)
 				{
 					goto IL_0584_1;
@@ -16148,8 +16148,8 @@ IL_056f_1:
 				NullCheck(L_190);
 				List_1__ctor_m379D19DE534D41F25E2A894D28BBBF4CB1AB7837(L_190, List_1__ctor_m379D19DE534D41F25E2A894D28BBBF4CB1AB7837_RuntimeMethod_var);
 				NullCheck(L_189);
-				L_189->___notes_40 = L_190;
-				Il2CppCodeGenWriteBarrier((void**)(&L_189->___notes_40), (void*)L_190);
+				L_189->___notes_41 = L_190;
+				Il2CppCodeGenWriteBarrier((void**)(&L_189->___notes_41), (void*)L_190);
 			}
 
 IL_0584_1:
@@ -16157,7 +16157,7 @@ IL_0584_1:
 				// target.notes.Add(note);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_191 = V_8;
 				NullCheck(L_191);
-				List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_192 = L_191->___notes_40;
+				List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_192 = L_191->___notes_41;
 				U3CU3Ec__DisplayClass65_3_t943A91316D680EDCE8EA70A774EF83E8685A81A8* L_193 = V_7;
 				NullCheck(L_193);
 				Note_tA2285A184DB020998838A4973465183177E99DE1* L_194 = L_193->___note_0;
@@ -16689,10 +16689,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass66_0_U3CCheckBuildi
 		// if (local.infos_batiment != other.infos_batiment && local.rapports.Any(report => report.id_service_rapport != target.id_service_rapport && report.sync_pending))
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_report;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___target_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		if ((((int32_t)L_1) == ((int32_t)L_3)))
 		{
 			goto IL_001a;
@@ -17233,8 +17233,8 @@ IL_019f:
 		String_t* L_56;
 		L_56 = JToken_op_Explicit_mA435B5A6C389220DF41F02E1CAE6AEA4EEFBCFF3(L_55, NULL);
 		NullCheck(L_52);
-		L_52->___titre_fr_26 = L_56;
-		Il2CppCodeGenWriteBarrier((void**)(&L_52->___titre_fr_26), (void*)L_56);
+		L_52->___titre_fr_27 = L_56;
+		Il2CppCodeGenWriteBarrier((void**)(&L_52->___titre_fr_27), (void*)L_56);
 	}
 
 IL_01d3:
@@ -17243,7 +17243,7 @@ IL_01d3:
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_57 = __this->___report_5;
 		int32_t L_58 = __this->___status_6;
 		NullCheck(L_57);
-		L_57->___id_service_statut_32 = L_58;
+		L_57->___id_service_statut_33 = L_58;
 		// report.last_mod = (long)result["last_mod_unix"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_59 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_60 = __this->___U3CU3E8__1_8;
@@ -17256,7 +17256,7 @@ IL_01d3:
 		int64_t L_63;
 		L_63 = JToken_op_Explicit_mCF04EDB5165001707270AFB4EDDC618D44659123(L_62, NULL);
 		NullCheck(L_59);
-		L_59->___last_mod_36 = L_63;
+		L_59->___last_mod_37 = L_63;
 		// report.derniere_modification = (string)result["last_mod"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_64 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_65 = __this->___U3CU3E8__1_8;
@@ -17268,8 +17268,8 @@ IL_01d3:
 		String_t* L_68;
 		L_68 = JToken_op_Explicit_mA435B5A6C389220DF41F02E1CAE6AEA4EEFBCFF3(L_67, NULL);
 		NullCheck(L_64);
-		L_64->___derniere_modification_30 = L_68;
-		Il2CppCodeGenWriteBarrier((void**)(&L_64->___derniere_modification_30), (void*)L_68);
+		L_64->___derniere_modification_31 = L_68;
+		Il2CppCodeGenWriteBarrier((void**)(&L_64->___derniere_modification_31), (void*)L_68);
 		// report.modifie_par_id = (int)result["modifie_par_id"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_69 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_70 = __this->___U3CU3E8__1_8;
@@ -17281,7 +17281,7 @@ IL_01d3:
 		int32_t L_73;
 		L_73 = JToken_op_Explicit_m623DADB50226D4E8CA01390A029E152BCD82F667(L_72, NULL);
 		NullCheck(L_69);
-		L_69->___modifie_par_id_34 = L_73;
+		L_69->___modifie_par_id_35 = L_73;
 		// report.modifie_par = (string)result["modifie_par"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_74 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_75 = __this->___U3CU3E8__1_8;
@@ -17293,8 +17293,8 @@ IL_01d3:
 		String_t* L_78;
 		L_78 = JToken_op_Explicit_mA435B5A6C389220DF41F02E1CAE6AEA4EEFBCFF3(L_77, NULL);
 		NullCheck(L_74);
-		L_74->___modifie_par_31 = L_78;
-		Il2CppCodeGenWriteBarrier((void**)(&L_74->___modifie_par_31), (void*)L_78);
+		L_74->___modifie_par_32 = L_78;
+		Il2CppCodeGenWriteBarrier((void**)(&L_74->___modifie_par_32), (void*)L_78);
 		// report.statut = (string)result["statut"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_79 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_80 = __this->___U3CU3E8__1_8;
@@ -17306,8 +17306,8 @@ IL_01d3:
 		String_t* L_83;
 		L_83 = JToken_op_Explicit_mA435B5A6C389220DF41F02E1CAE6AEA4EEFBCFF3(L_82, NULL);
 		NullCheck(L_79);
-		L_79->___statut_37 = L_83;
-		Il2CppCodeGenWriteBarrier((void**)(&L_79->___statut_37), (void*)L_83);
+		L_79->___statut_38 = L_83;
+		Il2CppCodeGenWriteBarrier((void**)(&L_79->___statut_38), (void*)L_83);
 		// report.abrevstatut = (string)result["abrevstatut"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_84 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_85 = __this->___U3CU3E8__1_8;
@@ -17319,8 +17319,8 @@ IL_01d3:
 		String_t* L_88;
 		L_88 = JToken_op_Explicit_mA435B5A6C389220DF41F02E1CAE6AEA4EEFBCFF3(L_87, NULL);
 		NullCheck(L_84);
-		L_84->___abrevstatut_38 = L_88;
-		Il2CppCodeGenWriteBarrier((void**)(&L_84->___abrevstatut_38), (void*)L_88);
+		L_84->___abrevstatut_39 = L_88;
+		Il2CppCodeGenWriteBarrier((void**)(&L_84->___abrevstatut_39), (void*)L_88);
 		// report.en_utilisation = (int)result["en_utilisation"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_89 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_90 = __this->___U3CU3E8__1_8;
@@ -17332,7 +17332,7 @@ IL_01d3:
 		int32_t L_93;
 		L_93 = JToken_op_Explicit_m623DADB50226D4E8CA01390A029E152BCD82F667(L_92, NULL);
 		NullCheck(L_89);
-		L_89->___en_utilisation_39 = L_93;
+		L_89->___en_utilisation_40 = L_93;
 		// report.step = (int)result["step"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_94 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_95 = __this->___U3CU3E8__1_8;
@@ -17344,7 +17344,7 @@ IL_01d3:
 		int32_t L_98;
 		L_98 = JToken_op_Explicit_m623DADB50226D4E8CA01390A029E152BCD82F667(L_97, NULL);
 		NullCheck(L_94);
-		L_94->___step_35 = L_98;
+		L_94->___step_36 = L_98;
 		// report.sync_base_version = (string)result["base_version"];
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_99 = __this->___report_5;
 		U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F* L_100 = __this->___U3CU3E8__1_8;
@@ -17648,7 +17648,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SyncConflictModal_ShowInternal_mEA64CD8B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UQueryExtensions_Q_TisLabel_tC160668F9119CE0F5567021FB208E64A5B1C5B70_m8F4BED0AE8A46A7D6F84F222B4154231ED2DAC9F_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UQueryExtensions_t1271382882DF1B8FEEDE5EFA510405ABA7BD3426_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7BBB2420CE2A8CADA1D9E67A08970F22B405291A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0C79554521CFE029059A42BDC3E7E86CB3768F37);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral935E45DA581871CF2B833E444AAD025896BA2AC3);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA0C14CE26448E50189281A9427CC96D04658B7AE);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAAD5CE453BE4CA624FD77BEC1CCC950B16AF2E38);
@@ -17724,12 +17724,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SyncConflictModal_ShowInternal_mEA64CD8B
 		}
 	}
 	{
-		// TabletSyncClient.Notice(owner, "Synchronisation en cours", "Attendez le r?sultat ou annulez la synchronisation avant de r?soudre les conflits.");
+		// TabletSyncClient.Notice(owner, "Synchronisation en cours", "Attendez le r?sultat de la synchronisation avant de r?soudre les conflits.");
 		U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA* L_20 = V_0;
 		NullCheck(L_20);
 		MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* L_21 = L_20->___owner_0;
 		il2cpp_codegen_runtime_class_init_inline(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_il2cpp_TypeInfo_var);
-		TabletSyncClient_Notice_m1FE205B7DEAF3A36657A577C11951682ACF913AA(L_21, _stringLiteralD7E0D4ABDDD9674B9328AEE3B20158F855C29612, _stringLiteral7BBB2420CE2A8CADA1D9E67A08970F22B405291A, NULL);
+		TabletSyncClient_Notice_m1FE205B7DEAF3A36657A577C11951682ACF913AA(L_21, _stringLiteralD7E0D4ABDDD9674B9328AEE3B20158F855C29612, _stringLiteral0C79554521CFE029059A42BDC3E7E86CB3768F37, NULL);
 		// return;
 		return;
 	}
@@ -18139,7 +18139,7 @@ IL_00b0:
 	{
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_28 = ___6_scopedReport;
 		NullCheck(L_28);
-		int32_t L_29 = L_28->___id_service_rapport_41;
+		int32_t L_29 = L_28->___id_service_rapport_42;
 		G_B9_0 = L_29;
 		G_B9_1 = G_B7_0;
 		goto IL_00e7;
@@ -18292,7 +18292,7 @@ IL_0166:
 		int32_t L_62 = L_61;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_63 = (L_59)->GetAt(static_cast<il2cpp_array_size_t>(L_62));
 		NullCheck(L_63);
-		int32_t L_64 = L_63->___id_service_rapport_41;
+		int32_t L_64 = L_63->___id_service_rapport_42;
 		__this->___openReportId_27 = L_64;
 		// openContainer = openEditor._report_container?.name ?? "details_content";
 		ContenuRapportManager_t1246C45A36047FA097C07FFB64574E5974E068E4* L_65 = V_0;
@@ -18832,8 +18832,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_FooterAction_mD9D7D39F30CDA38F7C
 		return;
 	}
 }
-// System.Void SyncConflictModal/Session::Button(System.String,System.Action,System.Boolean,UnityEngine.UIElements.VisualElement)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Button_m04734E8438BA4D8D609C7344E5E44AB670285D60 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, String_t* ___0_title, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___1_action, bool ___2_always, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___3_container, const RuntimeMethod* method) 
+// System.Void SyncConflictModal/Session::Button(System.String,System.Action,UnityEngine.UIElements.VisualElement)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Button_m09E04CAB898D66ACC96AA73B71349B65493DEB8B (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, String_t* ___0_title, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___1_action, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___2_container, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
@@ -18970,62 +18970,61 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Button_m04734E8438BA4D8D609C7344
 		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_41 = V_1;
 		NullCheck(L_36);
 		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(47 /* System.Void UnityEngine.UIElements.IStyle::set_paddingTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_36, L_41);
-		// button.SetEnabled(!busy || always);
+		// button.SetEnabled(!busy);
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_42 = V_0;
 		bool L_43 = __this->___busy_14;
-		bool L_44 = ___2_always;
 		NullCheck(L_42);
-		VisualElement_SetEnabled_mE53446BEB2C83C4D350D9BEDDAADBE9A174EAA5B(L_42, (bool)((int32_t)(((((int32_t)L_43) == ((int32_t)0))? 1 : 0)|(int32_t)L_44)), NULL);
+		VisualElement_SetEnabled_mE53446BEB2C83C4D350D9BEDDAADBE9A174EAA5B(L_42, (bool)((((int32_t)L_43) == ((int32_t)0))? 1 : 0), NULL);
 		// if (container == footer) FooterAction(button);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_45 = ___3_container;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_46 = __this->___footer_7;
-		if ((!(((RuntimeObject*)(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)L_45) == ((RuntimeObject*)(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)L_46))))
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_44 = ___2_container;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_45 = __this->___footer_7;
+		if ((!(((RuntimeObject*)(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)L_44) == ((RuntimeObject*)(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)L_45))))
 		{
-			goto IL_011d;
+			goto IL_011a;
 		}
 	}
 	{
 		// if (container == footer) FooterAction(button);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_47 = V_0;
-		Session_FooterAction_mD9D7D39F30CDA38F7CDFE5BB8075F2C160BF7C76(L_47, NULL);
-		goto IL_0132;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_46 = V_0;
+		Session_FooterAction_mD9D7D39F30CDA38F7CDFE5BB8075F2C160BF7C76(L_46, NULL);
+		goto IL_012f;
 	}
 
-IL_011d:
+IL_011a:
 	{
 		// else button.style.marginBottom = 10;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_48 = V_0;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_47 = V_0;
+		NullCheck(L_47);
+		RuntimeObject* L_48;
+		L_48 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_47, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_49;
+		L_49 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((10.0f), NULL);
 		NullCheck(L_48);
-		RuntimeObject* L_49;
-		L_49 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_48, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_50;
-		L_50 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((10.0f), NULL);
-		NullCheck(L_49);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(33 /* System.Void UnityEngine.UIElements.IStyle::set_marginBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_49, L_50);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(33 /* System.Void UnityEngine.UIElements.IStyle::set_marginBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_48, L_49);
 	}
 
-IL_0132:
+IL_012f:
 	{
 		// (container ?? panel).Add(button);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_51 = ___3_container;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_52 = L_51;
-		G_B4_0 = L_52;
-		if (L_52)
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_50 = ___2_container;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_51 = L_50;
+		G_B4_0 = L_51;
+		if (L_51)
 		{
-			G_B5_0 = L_52;
-			goto IL_013e;
+			G_B5_0 = L_51;
+			goto IL_013a;
 		}
 	}
 	{
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_53 = __this->___panel_6;
-		G_B5_0 = L_53;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_52 = __this->___panel_6;
+		G_B5_0 = L_52;
 	}
 
-IL_013e:
+IL_013a:
 	{
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_54 = V_0;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_53 = V_0;
 		NullCheck(G_B5_0);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(G_B5_0, L_54, NULL);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(G_B5_0, L_53, NULL);
 		// }
 		return;
 	}
@@ -19046,7 +19045,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Session_Key_mF952DC80E57636906B0DF8
 		String_t* L_1 = L_0->___id_service_1;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = ___1_report;
 		NullCheck(L_2);
-		int32_t* L_3 = (int32_t*)(&L_2->___id_service_rapport_41);
+		int32_t* L_3 = (int32_t*)(&L_2->___id_service_rapport_42);
 		String_t* L_4;
 		L_4 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_3, NULL);
 		String_t* L_5;
@@ -20096,12 +20095,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_ConflictCard_m851E77B1365DBD50CF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAB9A95D78ED7D403267F744BED5B371BCB1F4047);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB3F14BF976EFD974E34846B742502C802FABAE9D);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC41C1C5E7B9CA57ECDFE009051ED721E093BFD79);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCCA78BBD56C2954C6223F074B6F8317A6B53DE4D);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD7BB5653A526E25EECD41BA5AC5B4F6274B05632);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDB00CCC05488E0547697459455C7C9D680B2D0A3);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDEA070F4AC99A78BF17CB1D8CC143F070CD0A3B7);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDEED188818864889E89DBDCD46D75B0E14A41C07);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEED313321FC6F6692CDEECACBBDE2BFABA47AF50);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF1882FD2A3BD47A5E738D90CC99092E0BAEB66C0);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -20364,7 +20363,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_ConflictCard_m851E77B1365DBD50CF
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_78 = L_77;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_79 = ___1_report;
 		NullCheck(L_79);
-		String_t* L_80 = L_79->___titre_fr_26;
+		String_t* L_80 = L_79->___titre_fr_27;
 		NullCheck(L_78);
 		ArrayElementTypeCheck (L_78, L_80);
 		(L_78)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_80);
@@ -20375,7 +20374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_ConflictCard_m851E77B1365DBD50CF
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_82 = L_81;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_83 = ___1_report;
 		NullCheck(L_83);
-		int32_t* L_84 = (int32_t*)(&L_83->___id_service_rapport_41);
+		int32_t* L_84 = (int32_t*)(&L_83->___id_service_rapport_42);
 		String_t* L_85;
 		L_85 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_84, NULL);
 		NullCheck(L_82);
@@ -20919,10 +20918,12 @@ IL_055b:
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_247 = V_7;
 		NullCheck(L_246);
 		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_246, L_247, NULL);
-		// var optionTitle = new Label("Quelle version souhaitez-vous utiliser ?");
+		// var optionTitle = new Label("Attention ! La version choisie remplacera le rapport en entier, sans fusion. " +
+		//     "Une r?ponse vide peut effacer une valeur saisie dans l?autre version. " +
+		//     "En cas de doute, choisissez ? Ne rien faire ?.");
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_248 = (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70*)il2cpp_codegen_object_new(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
 		NullCheck(L_248);
-		Label__ctor_m83EBFB8426823A52FD005780264806926C731009(L_248, _stringLiteralCCA78BBD56C2954C6223F074B6F8317A6B53DE4D, NULL);
+		Label__ctor_m83EBFB8426823A52FD005780264806926C731009(L_248, _stringLiteralEED313321FC6F6692CDEECACBBDE2BFABA47AF50, NULL);
 		V_9 = L_248;
 		// optionTitle.style.whiteSpace = WhiteSpace.Normal;
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_249 = V_9;
@@ -20933,110 +20934,128 @@ IL_055b:
 		L_251 = StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF(0, StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF_RuntimeMethod_var);
 		NullCheck(L_250);
 		InterfaceActionInvoker1< StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 >::Invoke(65 /* System.Void UnityEngine.UIElements.IStyle::set_whiteSpace(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.WhiteSpace>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_250, L_251);
-		// optionTitle.style.marginTop = 8;
+		// optionTitle.style.fontSize = PopupSizing.BodyFontSize;
 		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_252 = V_9;
 		NullCheck(L_252);
 		RuntimeObject* L_253;
 		L_253 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_252, NULL);
 		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_254;
-		L_254 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
+		L_254 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((16.0f), NULL);
 		NullCheck(L_253);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(36 /* System.Void UnityEngine.UIElements.IStyle::set_marginTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_253, L_254);
-		// card.Add(optionTitle);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_255 = V_0;
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_256 = V_9;
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(28 /* System.Void UnityEngine.UIElements.IStyle::set_fontSize(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_253, L_254);
+		// optionTitle.style.flexShrink = 0;
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_255 = V_9;
 		NullCheck(L_255);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_255, L_256, NULL);
-		// var choicesRow = new VisualElement();
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_257 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
-		NullCheck(L_257);
-		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_257, NULL);
-		V_10 = L_257;
-		// choicesRow.style.flexDirection = FlexDirection.Row;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_258 = V_10;
+		RuntimeObject* L_256;
+		L_256 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_255, NULL);
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_257;
+		L_257 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((0.0f), NULL);
+		NullCheck(L_256);
+		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(25 /* System.Void UnityEngine.UIElements.IStyle::set_flexShrink(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_256, L_257);
+		// optionTitle.style.marginTop = 8;
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_258 = V_9;
 		NullCheck(L_258);
 		RuntimeObject* L_259;
 		L_259 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_258, NULL);
-		StyleEnum_1_t4C47F320FF81E91A50EC2AD0D70A3D620362BBAE L_260;
-		L_260 = StyleEnum_1_op_Implicit_m9CC7BE6DFC463FD482DC9D6E3A496FCD0017FCCD(2, StyleEnum_1_op_Implicit_m9CC7BE6DFC463FD482DC9D6E3A496FCD0017FCCD_RuntimeMethod_var);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_260;
+		L_260 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
 		NullCheck(L_259);
-		InterfaceActionInvoker1< StyleEnum_1_t4C47F320FF81E91A50EC2AD0D70A3D620362BBAE >::Invoke(23 /* System.Void UnityEngine.UIElements.IStyle::set_flexDirection(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.FlexDirection>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_259, L_260);
-		// choicesRow.style.flexWrap = Wrap.Wrap;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_261 = V_10;
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(36 /* System.Void UnityEngine.UIElements.IStyle::set_marginTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_259, L_260);
+		// card.Add(optionTitle);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_261 = V_0;
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_262 = V_9;
 		NullCheck(L_261);
-		RuntimeObject* L_262;
-		L_262 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_261, NULL);
-		StyleEnum_1_t53F89DE5109A41E08DEB3249147677816AE150A5 L_263;
-		L_263 = StyleEnum_1_op_Implicit_mFBE8374C8B98D900FD3C5EC9AD55B2342C5CAF56(1, StyleEnum_1_op_Implicit_mFBE8374C8B98D900FD3C5EC9AD55B2342C5CAF56_RuntimeMethod_var);
-		NullCheck(L_262);
-		InterfaceActionInvoker1< StyleEnum_1_t53F89DE5109A41E08DEB3249147677816AE150A5 >::Invoke(26 /* System.Void UnityEngine.UIElements.IStyle::set_flexWrap(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Wrap>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_262, L_263);
-		// choicesRow.style.width = Length.Percent(100);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_261, L_262, NULL);
+		// var choicesRow = new VisualElement();
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_263 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
+		NullCheck(L_263);
+		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_263, NULL);
+		V_10 = L_263;
+		// choicesRow.style.flexDirection = FlexDirection.Row;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_264 = V_10;
 		NullCheck(L_264);
 		RuntimeObject* L_265;
 		L_265 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_264, NULL);
-		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_266;
-		L_266 = Length_Percent_m554B632D9DE0F71BBCF41F1B5120BFD17061B89C((100.0f), NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_267;
-		L_267 = StyleLength_op_Implicit_m587FA2633E50FC6BD8F695B35675BBFE179A6E90(L_266, NULL);
+		StyleEnum_1_t4C47F320FF81E91A50EC2AD0D70A3D620362BBAE L_266;
+		L_266 = StyleEnum_1_op_Implicit_m9CC7BE6DFC463FD482DC9D6E3A496FCD0017FCCD(2, StyleEnum_1_op_Implicit_m9CC7BE6DFC463FD482DC9D6E3A496FCD0017FCCD_RuntimeMethod_var);
 		NullCheck(L_265);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(67 /* System.Void UnityEngine.UIElements.IStyle::set_width(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_265, L_267);
-		// choicesRow.style.flexShrink = 1;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_268 = V_10;
+		InterfaceActionInvoker1< StyleEnum_1_t4C47F320FF81E91A50EC2AD0D70A3D620362BBAE >::Invoke(23 /* System.Void UnityEngine.UIElements.IStyle::set_flexDirection(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.FlexDirection>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_265, L_266);
+		// choicesRow.style.flexWrap = Wrap.Wrap;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_267 = V_10;
+		NullCheck(L_267);
+		RuntimeObject* L_268;
+		L_268 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_267, NULL);
+		StyleEnum_1_t53F89DE5109A41E08DEB3249147677816AE150A5 L_269;
+		L_269 = StyleEnum_1_op_Implicit_mFBE8374C8B98D900FD3C5EC9AD55B2342C5CAF56(1, StyleEnum_1_op_Implicit_mFBE8374C8B98D900FD3C5EC9AD55B2342C5CAF56_RuntimeMethod_var);
 		NullCheck(L_268);
-		RuntimeObject* L_269;
-		L_269 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_268, NULL);
-		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_270;
-		L_270 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((1.0f), NULL);
-		NullCheck(L_269);
-		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(25 /* System.Void UnityEngine.UIElements.IStyle::set_flexShrink(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_269, L_270);
-		// choicesRow.style.alignSelf = Align.Stretch;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_271 = V_10;
+		InterfaceActionInvoker1< StyleEnum_1_t53F89DE5109A41E08DEB3249147677816AE150A5 >::Invoke(26 /* System.Void UnityEngine.UIElements.IStyle::set_flexWrap(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Wrap>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_268, L_269);
+		// choicesRow.style.width = Length.Percent(100);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_270 = V_10;
+		NullCheck(L_270);
+		RuntimeObject* L_271;
+		L_271 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_270, NULL);
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_272;
+		L_272 = Length_Percent_m554B632D9DE0F71BBCF41F1B5120BFD17061B89C((100.0f), NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_273;
+		L_273 = StyleLength_op_Implicit_m587FA2633E50FC6BD8F695B35675BBFE179A6E90(L_272, NULL);
 		NullCheck(L_271);
-		RuntimeObject* L_272;
-		L_272 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_271, NULL);
-		StyleEnum_1_t5578A741DA42584CA127D6AF3539B91F3E8CD180 L_273;
-		L_273 = StyleEnum_1_op_Implicit_mEB095D11C47F9E6E7C1C7488C966273BB533673A(4, StyleEnum_1_op_Implicit_mEB095D11C47F9E6E7C1C7488C966273BB533673A_RuntimeMethod_var);
-		NullCheck(L_272);
-		InterfaceActionInvoker1< StyleEnum_1_t5578A741DA42584CA127D6AF3539B91F3E8CD180 >::Invoke(1 /* System.Void UnityEngine.UIElements.IStyle::set_alignSelf(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Align>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_272, L_273);
-		// choicesRow.style.marginTop = 6;
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(67 /* System.Void UnityEngine.UIElements.IStyle::set_width(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_271, L_273);
+		// choicesRow.style.flexShrink = 1;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_274 = V_10;
 		NullCheck(L_274);
 		RuntimeObject* L_275;
 		L_275 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_274, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_276;
-		L_276 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((6.0f), NULL);
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_276;
+		L_276 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((1.0f), NULL);
 		NullCheck(L_275);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(36 /* System.Void UnityEngine.UIElements.IStyle::set_marginTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_275, L_276);
-		// card.Add(choicesRow);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_277 = V_0;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_278 = V_10;
+		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(25 /* System.Void UnityEngine.UIElements.IStyle::set_flexShrink(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_275, L_276);
+		// choicesRow.style.alignSelf = Align.Stretch;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_277 = V_10;
 		NullCheck(L_277);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_277, L_278, NULL);
-		// choicesRow.Add(Choice(service, report, "none", "Ne rien faire"));
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_279 = V_10;
-		ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_280 = ___0_service;
-		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_281 = ___1_report;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_282;
-		L_282 = Session_Choice_m09D90192DE18B96BB98AA556064D3BACC0A69D7D(__this, L_280, L_281, _stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9, _stringLiteral61C0EED8FF75C60F92E683156942207D3005BBFA, NULL);
-		NullCheck(L_279);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_279, L_282, NULL);
-		// choicesRow.Add(Choice(service, report, "local", "Garder la tablette"));
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_283 = V_10;
-		ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_284 = ___0_service;
-		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_285 = ___1_report;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_286;
-		L_286 = Session_Choice_m09D90192DE18B96BB98AA556064D3BACC0A69D7D(__this, L_284, L_285, _stringLiteralDEA070F4AC99A78BF17CB1D8CC143F070CD0A3B7, _stringLiteralF1882FD2A3BD47A5E738D90CC99092E0BAEB66C0, NULL);
+		RuntimeObject* L_278;
+		L_278 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_277, NULL);
+		StyleEnum_1_t5578A741DA42584CA127D6AF3539B91F3E8CD180 L_279;
+		L_279 = StyleEnum_1_op_Implicit_mEB095D11C47F9E6E7C1C7488C966273BB533673A(4, StyleEnum_1_op_Implicit_mEB095D11C47F9E6E7C1C7488C966273BB533673A_RuntimeMethod_var);
+		NullCheck(L_278);
+		InterfaceActionInvoker1< StyleEnum_1_t5578A741DA42584CA127D6AF3539B91F3E8CD180 >::Invoke(1 /* System.Void UnityEngine.UIElements.IStyle::set_alignSelf(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Align>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_278, L_279);
+		// choicesRow.style.marginTop = 6;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_280 = V_10;
+		NullCheck(L_280);
+		RuntimeObject* L_281;
+		L_281 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_280, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_282;
+		L_282 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((6.0f), NULL);
+		NullCheck(L_281);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(36 /* System.Void UnityEngine.UIElements.IStyle::set_marginTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_281, L_282);
+		// card.Add(choicesRow);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_283 = V_0;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_284 = V_10;
 		NullCheck(L_283);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_283, L_286, NULL);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_283, L_284, NULL);
+		// choicesRow.Add(Choice(service, report, "none", "Ne rien faire"));
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_285 = V_10;
+		ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_286 = ___0_service;
+		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_287 = ___1_report;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_288;
+		L_288 = Session_Choice_m09D90192DE18B96BB98AA556064D3BACC0A69D7D(__this, L_286, L_287, _stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9, _stringLiteral61C0EED8FF75C60F92E683156942207D3005BBFA, NULL);
+		NullCheck(L_285);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_285, L_288, NULL);
+		// choicesRow.Add(Choice(service, report, "local", "Garder la tablette"));
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_289 = V_10;
+		ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_290 = ___0_service;
+		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_291 = ___1_report;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_292;
+		L_292 = Session_Choice_m09D90192DE18B96BB98AA556064D3BACC0A69D7D(__this, L_290, L_291, _stringLiteralDEA070F4AC99A78BF17CB1D8CC143F070CD0A3B7, _stringLiteralF1882FD2A3BD47A5E738D90CC99092E0BAEB66C0, NULL);
+		NullCheck(L_289);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_289, L_292, NULL);
 		// choicesRow.Add(Choice(service, report, "remote", "Prendre la version serveur"));
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_287 = V_10;
-		ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_288 = ___0_service;
-		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_289 = ___1_report;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_290;
-		L_290 = Session_Choice_m09D90192DE18B96BB98AA556064D3BACC0A69D7D(__this, L_288, L_289, _stringLiteral02A53138C0B128CAEC7FFB9FB3C631A3C7C59083, _stringLiteral7E548414AB578647306DA2D857A563C411BEF2F6, NULL);
-		NullCheck(L_287);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_287, L_290, NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_293 = V_10;
+		ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_294 = ___0_service;
+		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_295 = ___1_report;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_296;
+		L_296 = Session_Choice_m09D90192DE18B96BB98AA556064D3BACC0A69D7D(__this, L_294, L_295, _stringLiteral02A53138C0B128CAEC7FFB9FB3C631A3C7C59083, _stringLiteral7E548414AB578647306DA2D857A563C411BEF2F6, NULL);
+		NullCheck(L_293);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_293, L_296, NULL);
 		// }
 		return;
 	}
@@ -21068,14 +21087,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Draw_m4AD1A43CF9219D662E69BF9393
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Session_U3CDrawU3Eb__40_0_m45BD75437332C269CABA3CA623BF20F77020B5C3_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Session_U3CDrawU3Eb__40_1_m369E1522B58F84E77C970E205A1EA14C42A42C22_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Session_U3CDrawU3Eb__40_2_m247F13D56DA087AFD25F8CB48B66BF75C4AD69E6_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Session_U3CDrawU3Eb__40_3_m91A982150D44ACA2C9D5237BB2C8689A9203689C_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Session_U3CDrawU3Eb__40_4_m78C05F45504D85B3458A85FCD494BED2E6DA3EA1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Session_U3CDrawU3Eb__40_4_m8B6F0D0A71AEC80EA70681FDE3886CEFF734A1A4_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Session_U3CDrawU3Eb__40_5_mB894439D840F1756D63072B8CB13D9CF0060F2AE_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Session_U3CDrawU3Eb__40_6_m80CB1A49754E1ECF5E9F7E494533A248AF303C96_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleEnum_1_op_Implicit_mFE06844EA16AFCD73572511BE0B89F6054F89659_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CDrawU3Eb__40_2_m4949E03E2A2FCB88201F489279701C0A6D0AB9D9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CDrawU3Eb__40_1_mC8F4FD276821E261864AFD52822C95B46FB8D26E_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9);
@@ -21088,7 +21106,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Draw_m4AD1A43CF9219D662E69BF9393
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCD74A87B64763658F6D3F9A51566703E4C6D7923);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD04893FBA511C5CE85E11099818C3483E8942C34);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD2A1A34798CD1FA17A6E4F8CFE4546BB523FCFB8);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDD0B83DBA2AE7F8CF88FDA2A482594ED9EB5CC4E);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE60EA2AA1216F9FB90E99AB68539EE74E02EB16B);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -21108,18 +21125,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Draw_m4AD1A43CF9219D662E69BF9393
 	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* V_12 = NULL;
 	StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 V_13;
 	memset((&V_13), 0, sizeof(V_13));
-	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* G_B11_0 = NULL;
-	List_1_tFFE92CF6EB735EA1B0C73BC572029339155A38D7* G_B11_1 = NULL;
-	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* G_B10_0 = NULL;
-	List_1_tFFE92CF6EB735EA1B0C73BC572029339155A38D7* G_B10_1 = NULL;
-	ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* G_B13_0 = NULL;
-	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B31_0 = NULL;
-	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B31_1 = NULL;
-	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B30_0 = NULL;
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* G_B9_0 = NULL;
+	List_1_tFFE92CF6EB735EA1B0C73BC572029339155A38D7* G_B9_1 = NULL;
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* G_B8_0 = NULL;
+	List_1_tFFE92CF6EB735EA1B0C73BC572029339155A38D7* G_B8_1 = NULL;
+	ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* G_B11_0 = NULL;
+	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B29_0 = NULL;
+	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B29_1 = NULL;
+	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B28_0 = NULL;
+	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B28_1 = NULL;
+	String_t* G_B30_0 = NULL;
 	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B30_1 = NULL;
-	String_t* G_B32_0 = NULL;
-	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B32_1 = NULL;
-	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B32_2 = NULL;
+	Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* G_B30_2 = NULL;
 	{
 		// if (closed || applyingChoices) return;
 		bool L_0 = __this->___closed_13;
@@ -21178,237 +21195,220 @@ IL_0011:
 
 IL_005d:
 	{
-		// if (busy) Button("Annuler l?op?ration", () => { owner.SyncCancelRequested = true; status = "Annulation demand?e? Les copies locales sont conserv?es."; Draw(); }, true);
-		bool L_8 = __this->___busy_14;
-		if (!L_8)
-		{
-			goto IL_007e;
-		}
-	}
-	{
-		// if (busy) Button("Annuler l?op?ration", () => { owner.SyncCancelRequested = true; status = "Annulation demand?e? Les copies locales sont conserv?es."; Draw(); }, true);
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
-		NullCheck(L_9);
-		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_9, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_0_m45BD75437332C269CABA3CA623BF20F77020B5C3_RuntimeMethod_var), NULL);
-		Session_Button_m04734E8438BA4D8D609C7344E5E44AB670285D60(__this, _stringLiteralDD0B83DBA2AE7F8CF88FDA2A482594ED9EB5CC4E, L_9, (bool)1, (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)NULL, NULL);
-	}
-
-IL_007e:
-	{
 		// if (scopedReport == null) {
-		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_10 = __this->___scopedReport_5;
-		if (L_10)
+		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_8 = __this->___scopedReport_5;
+		if (L_8)
 		{
-			goto IL_01b8;
+			goto IL_0197;
 		}
 	}
 	{
 		// var completed = batch == null ? new ReportSyncResult[0] : batch.Reports.Where(item => item.Success && item.RemoteComplete && !item.Conflict).ToArray();
-		SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* L_11 = __this->___batch_3;
-		if (!L_11)
+		SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* L_9 = __this->___batch_3;
+		if (!L_9)
 		{
-			goto IL_00c7;
+			goto IL_00a6;
 		}
 	}
 	{
-		SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* L_12 = __this->___batch_3;
-		NullCheck(L_12);
-		List_1_tFFE92CF6EB735EA1B0C73BC572029339155A38D7* L_13 = L_12->___Reports_0;
+		SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* L_10 = __this->___batch_3;
+		NullCheck(L_10);
+		List_1_tFFE92CF6EB735EA1B0C73BC572029339155A38D7* L_11 = L_10->___Reports_0;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var);
-		Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* L_14 = ((U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var))->___U3CU3E9__40_2_1;
-		Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* L_15 = L_14;
-		G_B10_0 = L_15;
-		G_B10_1 = L_13;
-		if (L_15)
+		Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* L_12 = ((U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var))->___U3CU3E9__40_1_1;
+		Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* L_13 = L_12;
+		G_B8_0 = L_13;
+		G_B8_1 = L_11;
+		if (L_13)
 		{
-			G_B11_0 = L_15;
-			G_B11_1 = L_13;
-			goto IL_00bb;
+			G_B9_0 = L_13;
+			G_B9_1 = L_11;
+			goto IL_009a;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var);
-		U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969* L_16 = ((U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var))->___U3CU3E9_0;
-		Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* L_17 = (Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C*)il2cpp_codegen_object_new(Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C_il2cpp_TypeInfo_var);
-		NullCheck(L_17);
-		Func_2__ctor_m0BD53A02F6962DB103746AF434AB6F1C681BE9A8(L_17, L_16, (intptr_t)((void*)U3CU3Ec_U3CDrawU3Eb__40_2_m4949E03E2A2FCB88201F489279701C0A6D0AB9D9_RuntimeMethod_var), NULL);
-		Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* L_18 = L_17;
-		((U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var))->___U3CU3E9__40_2_1 = L_18;
-		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var))->___U3CU3E9__40_2_1), (void*)L_18);
+		U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969* L_14 = ((U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var))->___U3CU3E9_0;
+		Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* L_15 = (Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C*)il2cpp_codegen_object_new(Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C_il2cpp_TypeInfo_var);
+		NullCheck(L_15);
+		Func_2__ctor_m0BD53A02F6962DB103746AF434AB6F1C681BE9A8(L_15, L_14, (intptr_t)((void*)U3CU3Ec_U3CDrawU3Eb__40_1_mC8F4FD276821E261864AFD52822C95B46FB8D26E_RuntimeMethod_var), NULL);
+		Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* L_16 = L_15;
+		((U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var))->___U3CU3E9__40_1_1 = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_il2cpp_TypeInfo_var))->___U3CU3E9__40_1_1), (void*)L_16);
+		G_B9_0 = L_16;
+		G_B9_1 = G_B8_1;
+	}
+
+IL_009a:
+	{
+		RuntimeObject* L_17;
+		L_17 = Enumerable_Where_TisReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43_m7B55CFC90F1542AA9836FE717CA701BD35878D25(G_B9_1, G_B9_0, Enumerable_Where_TisReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43_m7B55CFC90F1542AA9836FE717CA701BD35878D25_RuntimeMethod_var);
+		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_18;
+		L_18 = Enumerable_ToArray_TisReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43_m01DFB57663E3DF4CA066F3F8FD8189884112BE4C(L_17, Enumerable_ToArray_TisReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43_m01DFB57663E3DF4CA066F3F8FD8189884112BE4C_RuntimeMethod_var);
 		G_B11_0 = L_18;
-		G_B11_1 = G_B10_1;
+		goto IL_00ac;
 	}
 
-IL_00bb:
+IL_00a6:
 	{
-		RuntimeObject* L_19;
-		L_19 = Enumerable_Where_TisReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43_m7B55CFC90F1542AA9836FE717CA701BD35878D25(G_B11_1, G_B11_0, Enumerable_Where_TisReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43_m7B55CFC90F1542AA9836FE717CA701BD35878D25_RuntimeMethod_var);
-		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_20;
-		L_20 = Enumerable_ToArray_TisReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43_m01DFB57663E3DF4CA066F3F8FD8189884112BE4C(L_19, Enumerable_ToArray_TisReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43_m01DFB57663E3DF4CA066F3F8FD8189884112BE4C_RuntimeMethod_var);
-		G_B13_0 = L_20;
-		goto IL_00cd;
+		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_19 = (ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486*)(ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486*)SZArrayNew(ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486_il2cpp_TypeInfo_var, (uint32_t)0);
+		G_B11_0 = L_19;
 	}
 
-IL_00c7:
-	{
-		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_21 = (ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486*)(ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486*)SZArrayNew(ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486_il2cpp_TypeInfo_var, (uint32_t)0);
-		G_B13_0 = L_21;
-	}
-
-IL_00cd:
+IL_00ac:
 	{
 		// var confirmed = new VisualElement();
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_22 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
-		NullCheck(L_22);
-		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_22, NULL);
-		V_1 = L_22;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_20 = (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115*)il2cpp_codegen_object_new(VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115_il2cpp_TypeInfo_var);
+		NullCheck(L_20);
+		VisualElement__ctor_m4C59A7BA0CE74223A61F07C39A60071DD0207E2D(L_20, NULL);
+		V_1 = L_20;
 		// confirmed.style.marginBottom = 8;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_23 = V_1;
-		NullCheck(L_23);
-		RuntimeObject* L_24;
-		L_24 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_23, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_25;
-		L_25 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
-		NullCheck(L_24);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(33 /* System.Void UnityEngine.UIElements.IStyle::set_marginBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_24, L_25);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_21 = V_1;
+		NullCheck(L_21);
+		RuntimeObject* L_22;
+		L_22 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_21, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_23;
+		L_23 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
+		NullCheck(L_22);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(33 /* System.Void UnityEngine.UIElements.IStyle::set_marginBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_22, L_23);
 		// var caption = new Label(completed.Length + " rapport(s) synchronis?(s)");
-		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_26 = G_B13_0;
-		NullCheck(L_26);
-		V_3 = ((int32_t)(((RuntimeArray*)L_26)->max_length));
-		String_t* L_27;
-		L_27 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_3), NULL);
-		String_t* L_28;
-		L_28 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_27, _stringLiteralA2327E99AF704B6861A8820E24EBAF12DA02E2D4, NULL);
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_29 = (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70*)il2cpp_codegen_object_new(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
-		NullCheck(L_29);
-		Label__ctor_m83EBFB8426823A52FD005780264806926C731009(L_29, L_28, NULL);
-		V_2 = L_29;
+		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_24 = G_B11_0;
+		NullCheck(L_24);
+		V_3 = ((int32_t)(((RuntimeArray*)L_24)->max_length));
+		String_t* L_25;
+		L_25 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_3), NULL);
+		String_t* L_26;
+		L_26 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_25, _stringLiteralA2327E99AF704B6861A8820E24EBAF12DA02E2D4, NULL);
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_27 = (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70*)il2cpp_codegen_object_new(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
+		NullCheck(L_27);
+		Label__ctor_m83EBFB8426823A52FD005780264806926C731009(L_27, L_26, NULL);
+		V_2 = L_27;
 		// caption.style.fontSize = PopupSizing.BodyFontSize;
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_30 = V_2;
-		NullCheck(L_30);
-		RuntimeObject* L_31;
-		L_31 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_30, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_32;
-		L_32 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((16.0f), NULL);
-		NullCheck(L_31);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(28 /* System.Void UnityEngine.UIElements.IStyle::set_fontSize(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_31, L_32);
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_28 = V_2;
+		NullCheck(L_28);
+		RuntimeObject* L_29;
+		L_29 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_28, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_30;
+		L_30 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((16.0f), NULL);
+		NullCheck(L_29);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(28 /* System.Void UnityEngine.UIElements.IStyle::set_fontSize(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_29, L_30);
 		// caption.style.unityFontStyleAndWeight = FontStyle.Bold;
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_33 = V_2;
-		NullCheck(L_33);
-		RuntimeObject* L_34;
-		L_34 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_33, NULL);
-		StyleEnum_1_t630D2707E7AE53091B41095FD2A6F4C5163DF9B8 L_35;
-		L_35 = StyleEnum_1_op_Implicit_mFE06844EA16AFCD73572511BE0B89F6054F89659(1, StyleEnum_1_op_Implicit_mFE06844EA16AFCD73572511BE0B89F6054F89659_RuntimeMethod_var);
-		NullCheck(L_34);
-		InterfaceActionInvoker1< StyleEnum_1_t630D2707E7AE53091B41095FD2A6F4C5163DF9B8 >::Invoke(61 /* System.Void UnityEngine.UIElements.IStyle::set_unityFontStyleAndWeight(UnityEngine.UIElements.StyleEnum`1<UnityEngine.FontStyle>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_34, L_35);
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_31 = V_2;
+		NullCheck(L_31);
+		RuntimeObject* L_32;
+		L_32 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_31, NULL);
+		StyleEnum_1_t630D2707E7AE53091B41095FD2A6F4C5163DF9B8 L_33;
+		L_33 = StyleEnum_1_op_Implicit_mFE06844EA16AFCD73572511BE0B89F6054F89659(1, StyleEnum_1_op_Implicit_mFE06844EA16AFCD73572511BE0B89F6054F89659_RuntimeMethod_var);
+		NullCheck(L_32);
+		InterfaceActionInvoker1< StyleEnum_1_t630D2707E7AE53091B41095FD2A6F4C5163DF9B8 >::Invoke(61 /* System.Void UnityEngine.UIElements.IStyle::set_unityFontStyleAndWeight(UnityEngine.UIElements.StyleEnum`1<UnityEngine.FontStyle>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_32, L_33);
 		// confirmed.Add(caption);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_36 = V_1;
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_37 = V_2;
-		NullCheck(L_36);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_36, L_37, NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_34 = V_1;
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_35 = V_2;
+		NullCheck(L_34);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_34, L_35, NULL);
 		// foreach (var item in completed) {
-		V_4 = L_26;
+		V_4 = L_24;
 		V_3 = 0;
-		goto IL_01a5;
+		goto IL_0184;
 	}
 
-IL_0136:
+IL_0115:
 	{
 		// foreach (var item in completed) {
-		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_38 = V_4;
-		int32_t L_39 = V_3;
-		NullCheck(L_38);
-		int32_t L_40 = L_39;
-		ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* L_41 = (L_38)->GetAt(static_cast<il2cpp_array_size_t>(L_40));
-		V_5 = L_41;
+		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_36 = V_4;
+		int32_t L_37 = V_3;
+		NullCheck(L_36);
+		int32_t L_38 = L_37;
+		ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* L_39 = (L_36)->GetAt(static_cast<il2cpp_array_size_t>(L_38));
+		V_5 = L_39;
 		// var row = new Label("OK - " + item.Title) { enableRichText = false };
-		ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* L_42 = V_5;
-		NullCheck(L_42);
-		String_t* L_43 = L_42->___Title_1;
-		String_t* L_44;
-		L_44 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralE60EA2AA1216F9FB90E99AB68539EE74E02EB16B, L_43, NULL);
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_45 = (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70*)il2cpp_codegen_object_new(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
-		NullCheck(L_45);
-		Label__ctor_m83EBFB8426823A52FD005780264806926C731009(L_45, L_44, NULL);
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_46 = L_45;
-		NullCheck(L_46);
-		TextElement_set_enableRichText_m5611B38A755963EAD7F9873847930EAB20A9A1ED(L_46, (bool)0, NULL);
-		V_6 = L_46;
+		ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* L_40 = V_5;
+		NullCheck(L_40);
+		String_t* L_41 = L_40->___Title_1;
+		String_t* L_42;
+		L_42 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralE60EA2AA1216F9FB90E99AB68539EE74E02EB16B, L_41, NULL);
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_43 = (Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70*)il2cpp_codegen_object_new(Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70_il2cpp_TypeInfo_var);
+		NullCheck(L_43);
+		Label__ctor_m83EBFB8426823A52FD005780264806926C731009(L_43, L_42, NULL);
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_44 = L_43;
+		NullCheck(L_44);
+		TextElement_set_enableRichText_m5611B38A755963EAD7F9873847930EAB20A9A1ED(L_44, (bool)0, NULL);
+		V_6 = L_44;
 		// row.style.fontSize = PopupSizing.BodyFontSize;
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_47 = V_6;
-		NullCheck(L_47);
-		RuntimeObject* L_48;
-		L_48 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_47, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_49;
-		L_49 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((16.0f), NULL);
-		NullCheck(L_48);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(28 /* System.Void UnityEngine.UIElements.IStyle::set_fontSize(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_48, L_49);
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_45 = V_6;
+		NullCheck(L_45);
+		RuntimeObject* L_46;
+		L_46 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_45, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_47;
+		L_47 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((16.0f), NULL);
+		NullCheck(L_46);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(28 /* System.Void UnityEngine.UIElements.IStyle::set_fontSize(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_46, L_47);
 		// row.style.whiteSpace = WhiteSpace.Normal;
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_50 = V_6;
-		NullCheck(L_50);
-		RuntimeObject* L_51;
-		L_51 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_50, NULL);
-		StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 L_52;
-		L_52 = StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF(0, StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF_RuntimeMethod_var);
-		NullCheck(L_51);
-		InterfaceActionInvoker1< StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 >::Invoke(65 /* System.Void UnityEngine.UIElements.IStyle::set_whiteSpace(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.WhiteSpace>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_51, L_52);
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_48 = V_6;
+		NullCheck(L_48);
+		RuntimeObject* L_49;
+		L_49 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_48, NULL);
+		StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 L_50;
+		L_50 = StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF(0, StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF_RuntimeMethod_var);
+		NullCheck(L_49);
+		InterfaceActionInvoker1< StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 >::Invoke(65 /* System.Void UnityEngine.UIElements.IStyle::set_whiteSpace(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.WhiteSpace>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_49, L_50);
 		// row.style.marginBottom = 2;
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_53 = V_6;
-		NullCheck(L_53);
-		RuntimeObject* L_54;
-		L_54 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_53, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_55;
-		L_55 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((2.0f), NULL);
-		NullCheck(L_54);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(33 /* System.Void UnityEngine.UIElements.IStyle::set_marginBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_54, L_55);
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_51 = V_6;
+		NullCheck(L_51);
+		RuntimeObject* L_52;
+		L_52 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_51, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_53;
+		L_53 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((2.0f), NULL);
+		NullCheck(L_52);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(33 /* System.Void UnityEngine.UIElements.IStyle::set_marginBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_52, L_53);
 		// confirmed.Add(row);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_56 = V_1;
-		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_57 = V_6;
-		NullCheck(L_56);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_56, L_57, NULL);
-		int32_t L_58 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_58, 1));
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_54 = V_1;
+		Label_tC160668F9119CE0F5567021FB208E64A5B1C5B70* L_55 = V_6;
+		NullCheck(L_54);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_54, L_55, NULL);
+		int32_t L_56 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_56, 1));
 	}
 
-IL_01a5:
+IL_0184:
 	{
 		// foreach (var item in completed) {
-		int32_t L_59 = V_3;
-		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_60 = V_4;
-		NullCheck(L_60);
-		if ((((int32_t)L_59) < ((int32_t)((int32_t)(((RuntimeArray*)L_60)->max_length)))))
+		int32_t L_57 = V_3;
+		ReportSyncResultU5BU5D_t93FCD2A03EA1820EFF003E3C3851006453520486* L_58 = V_4;
+		NullCheck(L_58);
+		if ((((int32_t)L_57) < ((int32_t)((int32_t)(((RuntimeArray*)L_58)->max_length)))))
 		{
-			goto IL_0136;
+			goto IL_0115;
 		}
 	}
 	{
 		// panel.Add(confirmed);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_61 = __this->___panel_6;
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_62 = V_1;
-		NullCheck(L_61);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_61, L_62, NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_59 = __this->___panel_6;
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_60 = V_1;
+		NullCheck(L_59);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_59, L_60, NULL);
 	}
 
-IL_01b8:
+IL_0197:
 	{
 		// Text("Conflits ? examiner");
 		Session_Text_mFC7064DF87531F9DA0160D36A3BF412342F5264C(__this, _stringLiteral1EC7E38A90EA25B4C30A18CEE6A2AE19A2E10397, NULL);
 		// var targets = ConflictTargets();
-		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_63;
-		L_63 = Session_ConflictTargets_m5EF7982C3CA5C7C36C5B1AF8E00EFE4949F7DBB5(__this, NULL);
-		V_0 = L_63;
+		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_61;
+		L_61 = Session_ConflictTargets_m5EF7982C3CA5C7C36C5B1AF8E00EFE4949F7DBB5(__this, NULL);
+		V_0 = L_61;
 		// foreach (var target in targets) {
-		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_64 = V_0;
-		NullCheck(L_64);
-		Enumerator_t6E9599944472923C8B6743E17E6D4A772BF8DF9D L_65;
-		L_65 = List_1_GetEnumerator_m0071431ECA6A2FB371797C5F05ABE333E9CE26FF(L_64, List_1_GetEnumerator_m0071431ECA6A2FB371797C5F05ABE333E9CE26FF_RuntimeMethod_var);
-		V_7 = L_65;
+		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_62 = V_0;
+		NullCheck(L_62);
+		Enumerator_t6E9599944472923C8B6743E17E6D4A772BF8DF9D L_63;
+		L_63 = List_1_GetEnumerator_m0071431ECA6A2FB371797C5F05ABE333E9CE26FF(L_62, List_1_GetEnumerator_m0071431ECA6A2FB371797C5F05ABE333E9CE26FF_RuntimeMethod_var);
+		V_7 = L_63;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0226:
+FINALLY_0205:
 			{// begin finally (depth: 1)
 				Enumerator_Dispose_m94695678F14BCC8174FC242AA321B60AC9F94E26((&V_7), Enumerator_Dispose_m94695678F14BCC8174FC242AA321B60AC9F94E26_RuntimeMethod_var);
 				return;
@@ -21417,64 +21417,64 @@ FINALLY_0226:
 		try
 		{// begin try (depth: 1)
 			{
-				goto IL_021b_1;
+				goto IL_01fa_1;
 			}
 
-IL_01d4_1:
+IL_01b3_1:
 			{
 				// foreach (var target in targets) {
-				ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* L_66;
-				L_66 = Enumerator_get_Current_m4AA392A8A2F5F5FF1478CF34E5A8F1931E07738E_inline((&V_7), Enumerator_get_Current_m4AA392A8A2F5F5FF1478CF34E5A8F1931E07738E_RuntimeMethod_var);
-				V_8 = L_66;
+				ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* L_64;
+				L_64 = Enumerator_get_Current_m4AA392A8A2F5F5FF1478CF34E5A8F1931E07738E_inline((&V_7), Enumerator_get_Current_m4AA392A8A2F5F5FF1478CF34E5A8F1931E07738E_RuntimeMethod_var);
+				V_8 = L_64;
 				// string key = target.Key;
-				ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* L_67 = V_8;
-				NullCheck(L_67);
-				String_t* L_68;
-				L_68 = ConflictTarget_get_Key_m8E83ADA0181B9152068DC89760CF6BC4AB7F2231(L_67, NULL);
-				V_9 = L_68;
+				ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* L_65 = V_8;
+				NullCheck(L_65);
+				String_t* L_66;
+				L_66 = ConflictTarget_get_Key_m8E83ADA0181B9152068DC89760CF6BC4AB7F2231(L_65, NULL);
+				V_9 = L_66;
 				// if (!choices.ContainsKey(key)) choices[key] = "none";
-				Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_69 = __this->___choices_12;
-				String_t* L_70 = V_9;
-				NullCheck(L_69);
-				bool L_71;
-				L_71 = Dictionary_2_ContainsKey_m17345EA05D3F26087F953F6793B2401AA6EE7B0F(L_69, L_70, Dictionary_2_ContainsKey_m17345EA05D3F26087F953F6793B2401AA6EE7B0F_RuntimeMethod_var);
-				if (L_71)
+				Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_67 = __this->___choices_12;
+				String_t* L_68 = V_9;
+				NullCheck(L_67);
+				bool L_69;
+				L_69 = Dictionary_2_ContainsKey_m17345EA05D3F26087F953F6793B2401AA6EE7B0F(L_67, L_68, Dictionary_2_ContainsKey_m17345EA05D3F26087F953F6793B2401AA6EE7B0F_RuntimeMethod_var);
+				if (L_69)
 				{
-					goto IL_0207_1;
+					goto IL_01e6_1;
 				}
 			}
 			{
 				// if (!choices.ContainsKey(key)) choices[key] = "none";
-				Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_72 = __this->___choices_12;
-				String_t* L_73 = V_9;
-				NullCheck(L_72);
-				Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2(L_72, L_73, _stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9, Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2_RuntimeMethod_var);
+				Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_70 = __this->___choices_12;
+				String_t* L_71 = V_9;
+				NullCheck(L_70);
+				Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2(L_70, L_71, _stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9, Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2_RuntimeMethod_var);
 			}
 
-IL_0207_1:
+IL_01e6_1:
 			{
 				// ConflictCard(target.Service, target.Report);
+				ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* L_72 = V_8;
+				NullCheck(L_72);
+				ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_73 = L_72->___Service_0;
 				ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* L_74 = V_8;
 				NullCheck(L_74);
-				ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_75 = L_74->___Service_0;
-				ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* L_76 = V_8;
-				NullCheck(L_76);
-				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_77 = L_76->___Report_1;
-				Session_ConflictCard_m851E77B1365DBD50CF896F57C63A1232733DBFC4(__this, L_75, L_77, NULL);
+				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_75 = L_74->___Report_1;
+				Session_ConflictCard_m851E77B1365DBD50CF896F57C63A1232733DBFC4(__this, L_73, L_75, NULL);
 			}
 
-IL_021b_1:
+IL_01fa_1:
 			{
 				// foreach (var target in targets) {
-				bool L_78;
-				L_78 = Enumerator_MoveNext_m7431F19C6C801845C571B0E48DE299659C11DA8B((&V_7), Enumerator_MoveNext_m7431F19C6C801845C571B0E48DE299659C11DA8B_RuntimeMethod_var);
-				if (L_78)
+				bool L_76;
+				L_76 = Enumerator_MoveNext_m7431F19C6C801845C571B0E48DE299659C11DA8B((&V_7), Enumerator_MoveNext_m7431F19C6C801845C571B0E48DE299659C11DA8B_RuntimeMethod_var);
+				if (L_76)
 				{
-					goto IL_01d4_1;
+					goto IL_01b3_1;
 				}
 			}
 			{
-				goto IL_0234;
+				goto IL_0213;
 			}
 		}// end try (depth: 1)
 		catch(Il2CppExceptionWrapper& e)
@@ -21483,16 +21483,16 @@ IL_021b_1:
 		}
 	}
 
-IL_0234:
+IL_0213:
 	{
 		// if (targets.Count == 0) Text("Aucun conflit en attente.");
-		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_79 = V_0;
-		NullCheck(L_79);
-		int32_t L_80;
-		L_80 = List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_inline(L_79, List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_RuntimeMethod_var);
-		if (L_80)
+		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_77 = V_0;
+		NullCheck(L_77);
+		int32_t L_78;
+		L_78 = List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_inline(L_77, List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_RuntimeMethod_var);
+		if (L_78)
 		{
-			goto IL_0247;
+			goto IL_0226;
 		}
 	}
 	{
@@ -21500,324 +21500,324 @@ IL_0234:
 		Session_Text_mFC7064DF87531F9DA0160D36A3BF412342F5264C(__this, _stringLiteral1251DD001543FA5915E23321F748CF7C258FA1FC, NULL);
 	}
 
-IL_0247:
+IL_0226:
 	{
 		// if (targets.Count > 0) {
-		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_81 = V_0;
-		NullCheck(L_81);
-		int32_t L_82;
-		L_82 = List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_inline(L_81, List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_RuntimeMethod_var);
-		if ((((int32_t)L_82) <= ((int32_t)0)))
+		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_79 = V_0;
+		NullCheck(L_79);
+		int32_t L_80;
+		L_80 = List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_inline(L_79, List_1_get_Count_mEEE77AA8290C782F3402DEFE1A33ADCF7F2931C7_RuntimeMethod_var);
+		if ((((int32_t)L_80) <= ((int32_t)0)))
 		{
-			goto IL_04d1;
+			goto IL_04b0;
 		}
 	}
 	{
 		// var missing = targets.Where(target => !reviews.ContainsKey(target.Key)).ToArray();
-		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_83 = V_0;
-		Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493* L_84 = (Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493*)il2cpp_codegen_object_new(Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493_il2cpp_TypeInfo_var);
-		NullCheck(L_84);
-		Func_2__ctor_m87FB6DC9734CAB31A1ACC827F7EBBE432730DB9A(L_84, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_3_m91A982150D44ACA2C9D5237BB2C8689A9203689C_RuntimeMethod_var), NULL);
-		RuntimeObject* L_85;
-		L_85 = Enumerable_Where_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mDA11EF030E33DA591A0275D4C3631CFB6DE0E5F8(L_83, L_84, Enumerable_Where_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mDA11EF030E33DA591A0275D4C3631CFB6DE0E5F8_RuntimeMethod_var);
-		ConflictTargetU5BU5D_tC9B47FC60EEC9CA94DD1CF67DBF76BFBD7B4C3BB* L_86;
-		L_86 = Enumerable_ToArray_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mE7BF8868225650B2130FA4CCB23F179E7BB5543B(L_85, Enumerable_ToArray_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mE7BF8868225650B2130FA4CCB23F179E7BB5543B_RuntimeMethod_var);
+		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_81 = V_0;
+		Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493* L_82 = (Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493*)il2cpp_codegen_object_new(Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493_il2cpp_TypeInfo_var);
+		NullCheck(L_82);
+		Func_2__ctor_m87FB6DC9734CAB31A1ACC827F7EBBE432730DB9A(L_82, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_2_m247F13D56DA087AFD25F8CB48B66BF75C4AD69E6_RuntimeMethod_var), NULL);
+		RuntimeObject* L_83;
+		L_83 = Enumerable_Where_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mDA11EF030E33DA591A0275D4C3631CFB6DE0E5F8(L_81, L_82, Enumerable_Where_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mDA11EF030E33DA591A0275D4C3631CFB6DE0E5F8_RuntimeMethod_var);
+		ConflictTargetU5BU5D_tC9B47FC60EEC9CA94DD1CF67DBF76BFBD7B4C3BB* L_84;
+		L_84 = Enumerable_ToArray_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mE7BF8868225650B2130FA4CCB23F179E7BB5543B(L_83, Enumerable_ToArray_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mE7BF8868225650B2130FA4CCB23F179E7BB5543B_RuntimeMethod_var);
 		// if (missing.Length > 0) {
-		NullCheck(L_86);
-		if (!(((RuntimeArray*)L_86)->max_length))
+		NullCheck(L_84);
+		if (!(((RuntimeArray*)L_84)->max_length))
 		{
-			goto IL_03a5;
+			goto IL_0384;
 		}
 	}
 	{
 		// var retry = new UnityEngine.UIElements.Button(() => Start(PrepareMissingReviews(), null, null)) {
 		//     text = busy ? "Pr?paration des comparaisons?" : "R?essayer la pr?paration des comparaisons"
 		// };
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_87 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
-		NullCheck(L_87);
-		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_87, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_6_m80CB1A49754E1ECF5E9F7E494533A248AF303C96_RuntimeMethod_var), NULL);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_88 = (Button_t8EC3B431665F84C0B637C11B0EA29236828646C2*)il2cpp_codegen_object_new(Button_t8EC3B431665F84C0B637C11B0EA29236828646C2_il2cpp_TypeInfo_var);
-		NullCheck(L_88);
-		Button__ctor_m301F83F91A3E4793E1EAFA3F80454DF81207B0FF(L_88, L_87, NULL);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_89 = L_88;
-		bool L_90 = __this->___busy_14;
-		G_B30_0 = L_89;
-		G_B30_1 = L_89;
-		if (L_90)
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_85 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		NullCheck(L_85);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_85, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_5_mB894439D840F1756D63072B8CB13D9CF0060F2AE_RuntimeMethod_var), NULL);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_86 = (Button_t8EC3B431665F84C0B637C11B0EA29236828646C2*)il2cpp_codegen_object_new(Button_t8EC3B431665F84C0B637C11B0EA29236828646C2_il2cpp_TypeInfo_var);
+		NullCheck(L_86);
+		Button__ctor_m301F83F91A3E4793E1EAFA3F80454DF81207B0FF(L_86, L_85, NULL);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_87 = L_86;
+		bool L_88 = __this->___busy_14;
+		G_B28_0 = L_87;
+		G_B28_1 = L_87;
+		if (L_88)
 		{
-			G_B31_0 = L_89;
-			G_B31_1 = L_89;
-			goto IL_0291;
+			G_B29_0 = L_87;
+			G_B29_1 = L_87;
+			goto IL_0270;
 		}
 	}
 	{
-		G_B32_0 = _stringLiteral9BD111A819537E792CACE2A1972FFAB3AE6BD1B7;
-		G_B32_1 = G_B30_0;
-		G_B32_2 = G_B30_1;
-		goto IL_0296;
+		G_B30_0 = _stringLiteral9BD111A819537E792CACE2A1972FFAB3AE6BD1B7;
+		G_B30_1 = G_B28_0;
+		G_B30_2 = G_B28_1;
+		goto IL_0275;
 	}
 
-IL_0291:
+IL_0270:
 	{
-		G_B32_0 = _stringLiteralCD74A87B64763658F6D3F9A51566703E4C6D7923;
-		G_B32_1 = G_B31_0;
-		G_B32_2 = G_B31_1;
+		G_B30_0 = _stringLiteralCD74A87B64763658F6D3F9A51566703E4C6D7923;
+		G_B30_1 = G_B29_0;
+		G_B30_2 = G_B29_1;
 	}
 
-IL_0296:
+IL_0275:
 	{
-		NullCheck(G_B32_1);
-		VirtualActionInvoker1< String_t* >::Invoke(106 /* System.Void UnityEngine.UIElements.TextElement::set_text(System.String) */, G_B32_1, G_B32_0);
-		V_12 = G_B32_2;
+		NullCheck(G_B30_1);
+		VirtualActionInvoker1< String_t* >::Invoke(106 /* System.Void UnityEngine.UIElements.TextElement::set_text(System.String) */, G_B30_1, G_B30_0);
+		V_12 = G_B30_2;
 		// retry.AddToClassList("bouton");
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_89 = V_12;
+		NullCheck(L_89);
+		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_89, _stringLiteralBCA058EDC24FD6BC23E09525462A0CB46A7980EC, NULL);
+		// retry.AddToClassList("bouton_form");
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_90 = V_12;
+		NullCheck(L_90);
+		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_90, _stringLiteralD2A1A34798CD1FA17A6E4F8CFE4546BB523FCFB8, NULL);
+		// retry.style.minHeight = 48;
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_91 = V_12;
 		NullCheck(L_91);
-		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_91, _stringLiteralBCA058EDC24FD6BC23E09525462A0CB46A7980EC, NULL);
-		// retry.AddToClassList("bouton_form");
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_92 = V_12;
+		RuntimeObject* L_92;
+		L_92 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_91, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_93;
+		L_93 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((48.0f), NULL);
 		NullCheck(L_92);
-		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_92, _stringLiteralD2A1A34798CD1FA17A6E4F8CFE4546BB523FCFB8, NULL);
-		// retry.style.minHeight = 48;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_93 = V_12;
-		NullCheck(L_93);
-		RuntimeObject* L_94;
-		L_94 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_93, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_95;
-		L_95 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((48.0f), NULL);
-		NullCheck(L_94);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(39 /* System.Void UnityEngine.UIElements.IStyle::set_minHeight(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_94, L_95);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(39 /* System.Void UnityEngine.UIElements.IStyle::set_minHeight(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_92, L_93);
 		// retry.style.width = Length.Percent(100);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_96 = V_12;
-		NullCheck(L_96);
-		RuntimeObject* L_97;
-		L_97 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_96, NULL);
-		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_98;
-		L_98 = Length_Percent_m554B632D9DE0F71BBCF41F1B5120BFD17061B89C((100.0f), NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_99;
-		L_99 = StyleLength_op_Implicit_m587FA2633E50FC6BD8F695B35675BBFE179A6E90(L_98, NULL);
-		NullCheck(L_97);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(67 /* System.Void UnityEngine.UIElements.IStyle::set_width(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_97, L_99);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_94 = V_12;
+		NullCheck(L_94);
+		RuntimeObject* L_95;
+		L_95 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_94, NULL);
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_96;
+		L_96 = Length_Percent_m554B632D9DE0F71BBCF41F1B5120BFD17061B89C((100.0f), NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_97;
+		L_97 = StyleLength_op_Implicit_m587FA2633E50FC6BD8F695B35675BBFE179A6E90(L_96, NULL);
+		NullCheck(L_95);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(67 /* System.Void UnityEngine.UIElements.IStyle::set_width(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_95, L_97);
 		// retry.style.minWidth = 0;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_100 = V_12;
-		NullCheck(L_100);
-		RuntimeObject* L_101;
-		L_101 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_100, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_102;
-		L_102 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((0.0f), NULL);
-		NullCheck(L_101);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(40 /* System.Void UnityEngine.UIElements.IStyle::set_minWidth(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_101, L_102);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_98 = V_12;
+		NullCheck(L_98);
+		RuntimeObject* L_99;
+		L_99 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_98, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_100;
+		L_100 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((0.0f), NULL);
+		NullCheck(L_99);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(40 /* System.Void UnityEngine.UIElements.IStyle::set_minWidth(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_99, L_100);
 		// retry.style.flexShrink = 1;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_103 = V_12;
-		NullCheck(L_103);
-		RuntimeObject* L_104;
-		L_104 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_103, NULL);
-		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_105;
-		L_105 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((1.0f), NULL);
-		NullCheck(L_104);
-		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(25 /* System.Void UnityEngine.UIElements.IStyle::set_flexShrink(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_104, L_105);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_101 = V_12;
+		NullCheck(L_101);
+		RuntimeObject* L_102;
+		L_102 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_101, NULL);
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_103;
+		L_103 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((1.0f), NULL);
+		NullCheck(L_102);
+		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(25 /* System.Void UnityEngine.UIElements.IStyle::set_flexShrink(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_102, L_103);
 		// retry.style.marginTop = 8;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_106 = V_12;
-		NullCheck(L_106);
-		RuntimeObject* L_107;
-		L_107 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_106, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_108;
-		L_108 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
-		NullCheck(L_107);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(36 /* System.Void UnityEngine.UIElements.IStyle::set_marginTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_107, L_108);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_104 = V_12;
+		NullCheck(L_104);
+		RuntimeObject* L_105;
+		L_105 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_104, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_106;
+		L_106 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
+		NullCheck(L_105);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(36 /* System.Void UnityEngine.UIElements.IStyle::set_marginTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_105, L_106);
 		// retry.style.whiteSpace = WhiteSpace.Normal;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_109 = V_12;
-		NullCheck(L_109);
-		RuntimeObject* L_110;
-		L_110 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_109, NULL);
-		StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 L_111;
-		L_111 = StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF(0, StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF_RuntimeMethod_var);
-		NullCheck(L_110);
-		InterfaceActionInvoker1< StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 >::Invoke(65 /* System.Void UnityEngine.UIElements.IStyle::set_whiteSpace(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.WhiteSpace>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_110, L_111);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_107 = V_12;
+		NullCheck(L_107);
+		RuntimeObject* L_108;
+		L_108 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_107, NULL);
+		StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 L_109;
+		L_109 = StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF(0, StyleEnum_1_op_Implicit_m0B550AA146AEBBB8694B45DBCFBB06B31BC4BEFF_RuntimeMethod_var);
+		NullCheck(L_108);
+		InterfaceActionInvoker1< StyleEnum_1_t51D7E66C8AB4DE362954A97F01141AD6D749CAE2 >::Invoke(65 /* System.Void UnityEngine.UIElements.IStyle::set_whiteSpace(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.WhiteSpace>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_108, L_109);
 		// retry.style.paddingLeft = retry.style.paddingRight = 10;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_110 = V_12;
+		NullCheck(L_110);
+		RuntimeObject* L_111;
+		L_111 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_110, NULL);
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_112 = V_12;
 		NullCheck(L_112);
 		RuntimeObject* L_113;
 		L_113 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_112, NULL);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_114 = V_12;
-		NullCheck(L_114);
-		RuntimeObject* L_115;
-		L_115 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_114, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_116;
-		L_116 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((10.0f), NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_117 = L_116;
-		V_13 = L_117;
-		NullCheck(L_115);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(45 /* System.Void UnityEngine.UIElements.IStyle::set_paddingRight(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_115, L_117);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_118 = V_13;
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_114;
+		L_114 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((10.0f), NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_115 = L_114;
+		V_13 = L_115;
 		NullCheck(L_113);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(44 /* System.Void UnityEngine.UIElements.IStyle::set_paddingLeft(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_113, L_118);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(45 /* System.Void UnityEngine.UIElements.IStyle::set_paddingRight(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_113, L_115);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_116 = V_13;
+		NullCheck(L_111);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(44 /* System.Void UnityEngine.UIElements.IStyle::set_paddingLeft(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_111, L_116);
 		// retry.style.paddingTop = retry.style.paddingBottom = 8;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_117 = V_12;
+		NullCheck(L_117);
+		RuntimeObject* L_118;
+		L_118 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_117, NULL);
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_119 = V_12;
 		NullCheck(L_119);
 		RuntimeObject* L_120;
 		L_120 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_119, NULL);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_121 = V_12;
-		NullCheck(L_121);
-		RuntimeObject* L_122;
-		L_122 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_121, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_123;
-		L_123 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_124 = L_123;
-		V_13 = L_124;
-		NullCheck(L_122);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(43 /* System.Void UnityEngine.UIElements.IStyle::set_paddingBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_122, L_124);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_125 = V_13;
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_121;
+		L_121 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_122 = L_121;
+		V_13 = L_122;
 		NullCheck(L_120);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(47 /* System.Void UnityEngine.UIElements.IStyle::set_paddingTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_120, L_125);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(43 /* System.Void UnityEngine.UIElements.IStyle::set_paddingBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_120, L_122);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_123 = V_13;
+		NullCheck(L_118);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(47 /* System.Void UnityEngine.UIElements.IStyle::set_paddingTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_118, L_123);
 		// retry.SetEnabled(!busy);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_126 = V_12;
-		bool L_127 = __this->___busy_14;
-		NullCheck(L_126);
-		VisualElement_SetEnabled_mE53446BEB2C83C4D350D9BEDDAADBE9A174EAA5B(L_126, (bool)((((int32_t)L_127) == ((int32_t)0))? 1 : 0), NULL);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_124 = V_12;
+		bool L_125 = __this->___busy_14;
+		NullCheck(L_124);
+		VisualElement_SetEnabled_mE53446BEB2C83C4D350D9BEDDAADBE9A174EAA5B(L_124, (bool)((((int32_t)L_125) == ((int32_t)0))? 1 : 0), NULL);
 		// panel.Add(retry);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_128 = __this->___panel_6;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_129 = V_12;
-		NullCheck(L_128);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_128, L_129, NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_126 = __this->___panel_6;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_127 = V_12;
+		NullCheck(L_126);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_126, L_127, NULL);
 	}
 
-IL_03a5:
+IL_0384:
 	{
 		// bool hasSelectedAction = targets.Any(target => reviews.ContainsKey(target.Key) && choices.ContainsKey(target.Key) && choices[target.Key] != "none");
-		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_130 = V_0;
-		Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493* L_131 = (Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493*)il2cpp_codegen_object_new(Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493_il2cpp_TypeInfo_var);
-		NullCheck(L_131);
-		Func_2__ctor_m87FB6DC9734CAB31A1ACC827F7EBBE432730DB9A(L_131, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_4_m78C05F45504D85B3458A85FCD494BED2E6DA3EA1_RuntimeMethod_var), NULL);
-		bool L_132;
-		L_132 = Enumerable_Any_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mFA021B0CB2B208AC0796F269D702F2C163226413(L_130, L_131, Enumerable_Any_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mFA021B0CB2B208AC0796F269D702F2C163226413_RuntimeMethod_var);
-		V_10 = L_132;
+		List_1_t3AEA68A4CD63279EC54D81D76B2603AE0908760E* L_128 = V_0;
+		Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493* L_129 = (Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493*)il2cpp_codegen_object_new(Func_2_t75FC775D0F1438C65BE6A6D6E778945A027AE493_il2cpp_TypeInfo_var);
+		NullCheck(L_129);
+		Func_2__ctor_m87FB6DC9734CAB31A1ACC827F7EBBE432730DB9A(L_129, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_3_m91A982150D44ACA2C9D5237BB2C8689A9203689C_RuntimeMethod_var), NULL);
+		bool L_130;
+		L_130 = Enumerable_Any_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mFA021B0CB2B208AC0796F269D702F2C163226413(L_128, L_129, Enumerable_Any_TisConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831_mFA021B0CB2B208AC0796F269D702F2C163226413_RuntimeMethod_var);
+		V_10 = L_130;
 		// var applyAll = new UnityEngine.UIElements.Button(() => Start(ApplySelected(), null, null, true));
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_133 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
-		NullCheck(L_133);
-		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_133, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_5_mB894439D840F1756D63072B8CB13D9CF0060F2AE_RuntimeMethod_var), NULL);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_134 = (Button_t8EC3B431665F84C0B637C11B0EA29236828646C2*)il2cpp_codegen_object_new(Button_t8EC3B431665F84C0B637C11B0EA29236828646C2_il2cpp_TypeInfo_var);
-		NullCheck(L_134);
-		Button__ctor_m301F83F91A3E4793E1EAFA3F80454DF81207B0FF(L_134, L_133, NULL);
-		V_11 = L_134;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_131 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		NullCheck(L_131);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_131, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_4_m8B6F0D0A71AEC80EA70681FDE3886CEFF734A1A4_RuntimeMethod_var), NULL);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_132 = (Button_t8EC3B431665F84C0B637C11B0EA29236828646C2*)il2cpp_codegen_object_new(Button_t8EC3B431665F84C0B637C11B0EA29236828646C2_il2cpp_TypeInfo_var);
+		NullCheck(L_132);
+		Button__ctor_m301F83F91A3E4793E1EAFA3F80454DF81207B0FF(L_132, L_131, NULL);
+		V_11 = L_132;
 		// applyButton = applyAll;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_135 = V_11;
-		__this->___applyButton_9 = L_135;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___applyButton_9), (void*)L_135);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_133 = V_11;
+		__this->___applyButton_9 = L_133;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___applyButton_9), (void*)L_133);
 		// applyAll.AddToClassList("bouton");
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_134 = V_11;
+		NullCheck(L_134);
+		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_134, _stringLiteralBCA058EDC24FD6BC23E09525462A0CB46A7980EC, NULL);
+		// applyAll.AddToClassList("bouton_form");
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_135 = V_11;
+		NullCheck(L_135);
+		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_135, _stringLiteralD2A1A34798CD1FA17A6E4F8CFE4546BB523FCFB8, NULL);
+		// applyAll.style.height = StyleKeyword.Auto;
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_136 = V_11;
 		NullCheck(L_136);
-		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_136, _stringLiteralBCA058EDC24FD6BC23E09525462A0CB46A7980EC, NULL);
-		// applyAll.AddToClassList("bouton_form");
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_137 = V_11;
+		RuntimeObject* L_137;
+		L_137 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_136, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_138;
+		L_138 = StyleLength_op_Implicit_m895C788B08202125BDDAEE31F2F9D0EE6519D990(2, NULL);
 		NullCheck(L_137);
-		VisualElement_AddToClassList_mAF0DD8D8CFD5130229A0471DD260E01ED82117F1(L_137, _stringLiteralD2A1A34798CD1FA17A6E4F8CFE4546BB523FCFB8, NULL);
-		// applyAll.style.height = StyleKeyword.Auto;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_138 = V_11;
-		NullCheck(L_138);
-		RuntimeObject* L_139;
-		L_139 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_138, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_140;
-		L_140 = StyleLength_op_Implicit_m895C788B08202125BDDAEE31F2F9D0EE6519D990(2, NULL);
-		NullCheck(L_139);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(30 /* System.Void UnityEngine.UIElements.IStyle::set_height(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_139, L_140);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(30 /* System.Void UnityEngine.UIElements.IStyle::set_height(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_137, L_138);
 		// applyAll.style.minHeight = 44;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_141 = V_11;
-		NullCheck(L_141);
-		RuntimeObject* L_142;
-		L_142 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_141, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_143;
-		L_143 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((44.0f), NULL);
-		NullCheck(L_142);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(39 /* System.Void UnityEngine.UIElements.IStyle::set_minHeight(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_142, L_143);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_139 = V_11;
+		NullCheck(L_139);
+		RuntimeObject* L_140;
+		L_140 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_139, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_141;
+		L_141 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((44.0f), NULL);
+		NullCheck(L_140);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(39 /* System.Void UnityEngine.UIElements.IStyle::set_minHeight(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_140, L_141);
 		// applyAll.style.fontSize = PopupSizing.BodyFontSize;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_144 = V_11;
-		NullCheck(L_144);
-		RuntimeObject* L_145;
-		L_145 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_144, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_146;
-		L_146 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((16.0f), NULL);
-		NullCheck(L_145);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(28 /* System.Void UnityEngine.UIElements.IStyle::set_fontSize(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_145, L_146);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_142 = V_11;
+		NullCheck(L_142);
+		RuntimeObject* L_143;
+		L_143 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_142, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_144;
+		L_144 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((16.0f), NULL);
+		NullCheck(L_143);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(28 /* System.Void UnityEngine.UIElements.IStyle::set_fontSize(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_143, L_144);
 		// FooterAction(applyAll);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_147 = V_11;
-		Session_FooterAction_mD9D7D39F30CDA38F7CDFE5BB8075F2C160BF7C76(L_147, NULL);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_145 = V_11;
+		Session_FooterAction_mD9D7D39F30CDA38F7CDFE5BB8075F2C160BF7C76(L_145, NULL);
 		// applyAll.style.minWidth = 0;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_148 = V_11;
-		NullCheck(L_148);
-		RuntimeObject* L_149;
-		L_149 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_148, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_150;
-		L_150 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((0.0f), NULL);
-		NullCheck(L_149);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(40 /* System.Void UnityEngine.UIElements.IStyle::set_minWidth(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_149, L_150);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_146 = V_11;
+		NullCheck(L_146);
+		RuntimeObject* L_147;
+		L_147 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_146, NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_148;
+		L_148 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((0.0f), NULL);
+		NullCheck(L_147);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(40 /* System.Void UnityEngine.UIElements.IStyle::set_minWidth(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_147, L_148);
 		// applyAll.style.flexShrink = 1;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_151 = V_11;
-		NullCheck(L_151);
-		RuntimeObject* L_152;
-		L_152 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_151, NULL);
-		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_153;
-		L_153 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((1.0f), NULL);
-		NullCheck(L_152);
-		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(25 /* System.Void UnityEngine.UIElements.IStyle::set_flexShrink(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_152, L_153);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_149 = V_11;
+		NullCheck(L_149);
+		RuntimeObject* L_150;
+		L_150 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_149, NULL);
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_151;
+		L_151 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((1.0f), NULL);
+		NullCheck(L_150);
+		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(25 /* System.Void UnityEngine.UIElements.IStyle::set_flexShrink(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_150, L_151);
 		// applyAll.style.paddingLeft = applyAll.style.paddingRight = 8;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_152 = V_11;
+		NullCheck(L_152);
+		RuntimeObject* L_153;
+		L_153 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_152, NULL);
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_154 = V_11;
 		NullCheck(L_154);
 		RuntimeObject* L_155;
 		L_155 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_154, NULL);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_156 = V_11;
-		NullCheck(L_156);
-		RuntimeObject* L_157;
-		L_157 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_156, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_158;
-		L_158 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_159 = L_158;
-		V_13 = L_159;
-		NullCheck(L_157);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(45 /* System.Void UnityEngine.UIElements.IStyle::set_paddingRight(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_157, L_159);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_160 = V_13;
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_156;
+		L_156 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((8.0f), NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_157 = L_156;
+		V_13 = L_157;
 		NullCheck(L_155);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(44 /* System.Void UnityEngine.UIElements.IStyle::set_paddingLeft(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_155, L_160);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(45 /* System.Void UnityEngine.UIElements.IStyle::set_paddingRight(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_155, L_157);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_158 = V_13;
+		NullCheck(L_153);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(44 /* System.Void UnityEngine.UIElements.IStyle::set_paddingLeft(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_153, L_158);
 		// applyAll.style.paddingTop = applyAll.style.paddingBottom = 4;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_159 = V_11;
+		NullCheck(L_159);
+		RuntimeObject* L_160;
+		L_160 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_159, NULL);
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_161 = V_11;
 		NullCheck(L_161);
 		RuntimeObject* L_162;
 		L_162 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_161, NULL);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_163 = V_11;
-		NullCheck(L_163);
-		RuntimeObject* L_164;
-		L_164 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_163, NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_165;
-		L_165 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((4.0f), NULL);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_166 = L_165;
-		V_13 = L_166;
-		NullCheck(L_164);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(43 /* System.Void UnityEngine.UIElements.IStyle::set_paddingBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_164, L_166);
-		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_167 = V_13;
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_163;
+		L_163 = StyleLength_op_Implicit_mA1ED6E9AD696C34231A35B83084B1298A700B019((4.0f), NULL);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_164 = L_163;
+		V_13 = L_164;
 		NullCheck(L_162);
-		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(47 /* System.Void UnityEngine.UIElements.IStyle::set_paddingTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_162, L_167);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(43 /* System.Void UnityEngine.UIElements.IStyle::set_paddingBottom(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_162, L_164);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_165 = V_13;
+		NullCheck(L_160);
+		InterfaceActionInvoker1< StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 >::Invoke(47 /* System.Void UnityEngine.UIElements.IStyle::set_paddingTop(UnityEngine.UIElements.StyleLength) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_160, L_165);
 		// applyAll.SetEnabled(!busy && hasSelectedAction);
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_168 = V_11;
-		bool L_169 = __this->___busy_14;
-		bool L_170 = V_10;
-		NullCheck(L_168);
-		VisualElement_SetEnabled_mE53446BEB2C83C4D350D9BEDDAADBE9A174EAA5B(L_168, (bool)((int32_t)(((((int32_t)L_169) == ((int32_t)0))? 1 : 0)&(int32_t)L_170)), NULL);
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_166 = V_11;
+		bool L_167 = __this->___busy_14;
+		bool L_168 = V_10;
+		NullCheck(L_166);
+		VisualElement_SetEnabled_mE53446BEB2C83C4D350D9BEDDAADBE9A174EAA5B(L_166, (bool)((int32_t)(((((int32_t)L_167) == ((int32_t)0))? 1 : 0)&(int32_t)L_168)), NULL);
 		// footer.Add(applyAll);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_171 = __this->___footer_7;
-		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_172 = V_11;
-		NullCheck(L_171);
-		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_171, L_172, NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_169 = __this->___footer_7;
+		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_170 = V_11;
+		NullCheck(L_169);
+		VisualElement_Add_mE2571CCB23C09103F8732EEC73833683F7236A7F(L_169, L_170, NULL);
 		// UpdateApplyButton();
 		Session_UpdateApplyButton_mB453C033D596994C216F7918B13EA9DDB9290062(__this, NULL);
 	}
 
-IL_04d1:
+IL_04b0:
 	{
-		// Button("Fermer / r?soudre plus tard", () => alert.fermerAlerte(), true, footer);
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_173 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
-		NullCheck(L_173);
-		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_173, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_1_m369E1522B58F84E77C970E205A1EA14C42A42C22_RuntimeMethod_var), NULL);
-		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_174 = __this->___footer_7;
-		Session_Button_m04734E8438BA4D8D609C7344E5E44AB670285D60(__this, _stringLiteralD04893FBA511C5CE85E11099818C3483E8942C34, L_173, (bool)1, L_174, NULL);
+		// Button("Fermer / r?soudre plus tard", () => alert.fermerAlerte(), footer);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_171 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		NullCheck(L_171);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_171, __this, (intptr_t)((void*)Session_U3CDrawU3Eb__40_0_m45BD75437332C269CABA3CA623BF20F77020B5C3_RuntimeMethod_var), NULL);
+		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_172 = __this->___footer_7;
+		Session_Button_m09E04CAB898D66ACC96AA73B71349B65493DEB8B(__this, _stringLiteralD04893FBA511C5CE85E11099818C3483E8942C34, L_171, L_172, NULL);
 		// }
 		return;
 	}
@@ -21904,7 +21904,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Start_m50E5A7BA3C4BB6FD49635A84F
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral65DCE837E2AA7EBFE5636BDF9A132C3AE669BC97);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral78E45CC1D96A55A3BAE4A7F65C368E7FC5A08F45);
 		s_Il2CppMethodInitialized = true;
 	}
 	bool V_0 = false;
@@ -21961,9 +21961,9 @@ IL_001e:
 		MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* L_9 = __this->___owner_0;
 		NullCheck(L_9);
 		MainScript_set_SyncCancelRequested_m93C48AEB0C3F80BE8ADE1A68F866399FD69EFCB7_inline(L_9, (bool)0, NULL);
-		// status = "Op?ration en cours? Vous pouvez annuler ou fermer cette fen?tre.";
-		__this->___status_22 = _stringLiteral65DCE837E2AA7EBFE5636BDF9A132C3AE669BC97;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___status_22), (void*)_stringLiteral65DCE837E2AA7EBFE5636BDF9A132C3AE669BC97);
+		// status = "Op?ration en cours? Veuillez patienter.";
+		__this->___status_22 = _stringLiteral78E45CC1D96A55A3BAE4A7F65C368E7FC5A08F45;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___status_22), (void*)_stringLiteral78E45CC1D96A55A3BAE4A7F65C368E7FC5A08F45);
 		// Draw();
 		Session_Draw_m4AD1A43CF9219D662E69BF939321A187090991ED(__this, NULL);
 		// owner.StartCoroutine(Run(action, service, report));
@@ -22770,31 +22770,8 @@ IL_0179:
 		return;
 	}
 }
-// System.Void SyncConflictModal/Session::<Draw>b__40_0()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_0_m45BD75437332C269CABA3CA623BF20F77020B5C3 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral95E7AC9D87F05B99C18EBD3430199543E469DC73);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		// if (busy) Button("Annuler l?op?ration", () => { owner.SyncCancelRequested = true; status = "Annulation demand?e? Les copies locales sont conserv?es."; Draw(); }, true);
-		MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* L_0 = __this->___owner_0;
-		NullCheck(L_0);
-		MainScript_set_SyncCancelRequested_m93C48AEB0C3F80BE8ADE1A68F866399FD69EFCB7_inline(L_0, (bool)1, NULL);
-		// if (busy) Button("Annuler l?op?ration", () => { owner.SyncCancelRequested = true; status = "Annulation demand?e? Les copies locales sont conserv?es."; Draw(); }, true);
-		__this->___status_22 = _stringLiteral95E7AC9D87F05B99C18EBD3430199543E469DC73;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___status_22), (void*)_stringLiteral95E7AC9D87F05B99C18EBD3430199543E469DC73);
-		// if (busy) Button("Annuler l?op?ration", () => { owner.SyncCancelRequested = true; status = "Annulation demand?e? Les copies locales sont conserv?es."; Draw(); }, true);
-		Session_Draw_m4AD1A43CF9219D662E69BF939321A187090991ED(__this, NULL);
-		// if (busy) Button("Annuler l?op?ration", () => { owner.SyncCancelRequested = true; status = "Annulation demand?e? Les copies locales sont conserv?es."; Draw(); }, true);
-		return;
-	}
-}
-// System.Boolean SyncConflictModal/Session::<Draw>b__40_3(SyncConflictModal/Session/ConflictTarget)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Session_U3CDrawU3Eb__40_3_m91A982150D44ACA2C9D5237BB2C8689A9203689C (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* ___0_target, const RuntimeMethod* method) 
+// System.Boolean SyncConflictModal/Session::<Draw>b__40_2(SyncConflictModal/Session/ConflictTarget)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Session_U3CDrawU3Eb__40_2_m247F13D56DA087AFD25F8CB48B66BF75C4AD69E6 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* ___0_target, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
@@ -22815,8 +22792,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Session_U3CDrawU3Eb__40_3_m91A982150D44A
 		return (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
 	}
 }
-// System.Void SyncConflictModal/Session::<Draw>b__40_6()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_6_m80CB1A49754E1ECF5E9F7E494533A248AF303C96 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, const RuntimeMethod* method) 
+// System.Void SyncConflictModal/Session::<Draw>b__40_5()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_5_mB894439D840F1756D63072B8CB13D9CF0060F2AE (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, const RuntimeMethod* method) 
 {
 	{
 		// var retry = new UnityEngine.UIElements.Button(() => Start(PrepareMissingReviews(), null, null)) {
@@ -22826,8 +22803,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_6_m80CB1A49754E1
 		return;
 	}
 }
-// System.Boolean SyncConflictModal/Session::<Draw>b__40_4(SyncConflictModal/Session/ConflictTarget)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Session_U3CDrawU3Eb__40_4_m78C05F45504D85B3458A85FCD494BED2E6DA3EA1 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* ___0_target, const RuntimeMethod* method) 
+// System.Boolean SyncConflictModal/Session::<Draw>b__40_3(SyncConflictModal/Session/ConflictTarget)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Session_U3CDrawU3Eb__40_3_m91A982150D44ACA2C9D5237BB2C8689A9203689C (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* ___0_target, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
@@ -22886,8 +22863,8 @@ IL_0042:
 		return (bool)0;
 	}
 }
-// System.Void SyncConflictModal/Session::<Draw>b__40_5()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_5_mB894439D840F1756D63072B8CB13D9CF0060F2AE (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, const RuntimeMethod* method) 
+// System.Void SyncConflictModal/Session::<Draw>b__40_4()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_4_m8B6F0D0A71AEC80EA70681FDE3886CEFF734A1A4 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, const RuntimeMethod* method) 
 {
 	{
 		// var applyAll = new UnityEngine.UIElements.Button(() => Start(ApplySelected(), null, null, true));
@@ -22897,11 +22874,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_5_mB894439D840F1
 		return;
 	}
 }
-// System.Void SyncConflictModal/Session::<Draw>b__40_1()
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_1_m369E1522B58F84E77C970E205A1EA14C42A42C22 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, const RuntimeMethod* method) 
+// System.Void SyncConflictModal/Session::<Draw>b__40_0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_U3CDrawU3Eb__40_0_m45BD75437332C269CABA3CA623BF20F77020B5C3 (Session_tC6B7273AB913414FE467FDB00061458CA36589A6* __this, const RuntimeMethod* method) 
 {
 	{
-		// Button("Fermer / r?soudre plus tard", () => alert.fermerAlerte(), true, footer);
+		// Button("Fermer / r?soudre plus tard", () => alert.fermerAlerte(), footer);
 		AlerteManager_t7E58A28814E130ADDF0E0093D8BF81B1CBA805E2* L_0 = __this->___alert_1;
 		NullCheck(L_0);
 		AlerteManager_fermerAlerte_m85544672F8F9DC24F616E2D642CF3ED8A02F2DA7(L_0, NULL);
@@ -23014,7 +22991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ConflictTarget_get_Key_m8E83ADA0181
 		String_t* L_1 = L_0->___id_service_1;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___Report_1;
 		NullCheck(L_2);
-		int32_t* L_3 = (int32_t*)(&L_2->___id_service_rapport_41);
+		int32_t* L_3 = (int32_t*)(&L_2->___id_service_rapport_42);
 		String_t* L_4;
 		L_4 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_3, NULL);
 		String_t* L_5;
@@ -23193,8 +23170,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mDBEA97B83E14C32FF00253C6F
 		return;
 	}
 }
-// System.Boolean SyncConflictModal/Session/<>c::<Draw>b__40_2(ReportSyncResult)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CDrawU3Eb__40_2_m4949E03E2A2FCB88201F489279701C0A6D0AB9D9 (U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969* __this, ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* ___0_item, const RuntimeMethod* method) 
+// System.Boolean SyncConflictModal/Session/<>c::<Draw>b__40_1(ReportSyncResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CDrawU3Eb__40_1_mC8F4FD276821E261864AFD52822C95B46FB8D26E (U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969* __this, ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* ___0_item, const RuntimeMethod* method) 
 {
 	{
 		// var completed = batch == null ? new ReportSyncResult[0] : batch.Reports.Where(item => item.Success && item.RemoteComplete && !item.Conflict).ToArray();
@@ -23218,7 +23195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CDrawU3Eb__40_2_m4949E03E2A2FC
 	{
 		ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* L_4 = ___0_item;
 		NullCheck(L_4);
-		bool L_5 = L_4->___Conflict_5;
+		bool L_5 = L_4->___Conflict_6;
 		return (bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
 	}
 
@@ -23576,10 +23553,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass44_0_U3CRunU3Eb__3_
 		// report=service.rapports.FirstOrDefault(item=>item.id_service_rapport==report.id_service_rapport) ?? report;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_2;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -23692,7 +23669,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRunU3Ed__44_MoveNext_m01246408550EF3B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass44_0_U3CRunU3Eb__0_mBED8661FF19AF5DF9A32AB74D166E8783349366C_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass44_0_U3CRunU3Eb__1_mD3B2B3CBDCDDA12F26D76E7AAFB9C6E6C4DCBB99_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral748AE6494245C7EBBD06D16D9925FB675F005084);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9EA46527E8A0C7DDA8F92E5789D49F84DD2852A4);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -23703,7 +23679,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CRunU3Ed__44_MoveNext_m01246408550EF3B
 		auto __finallyBlock = il2cpp::utils::Fault([&]
 		{
 
-FAULT_01f9:
+FAULT_01f4:
 			{// begin fault (depth: 1)
 				U3CRunU3Ed__44_System_IDisposable_Dispose_m1B8DE12B33D11D35202ED5979B444670F9BE8619(__this, NULL);
 				return;
@@ -23725,21 +23701,21 @@ FAULT_01f9:
 					}
 					case 1:
 					{
-						goto IL_0163_1;
+						goto IL_015e_1;
 					}
 					case 2:
 					{
-						goto IL_0199_1;
+						goto IL_0194_1;
 					}
 					case 3:
 					{
-						goto IL_01e7_1;
+						goto IL_01e2_1;
 					}
 				}
 			}
 			{
 				V_0 = (bool)0;
-				goto IL_0200;
+				goto IL_01fb;
 			}
 
 IL_002b_1:
@@ -23783,7 +23759,7 @@ IL_002b_1:
 				bool L_14 = L_13->___applyingChoices_16;
 				if (!L_14)
 				{
-					goto IL_016b_1;
+					goto IL_0166_1;
 				}
 			}
 			{
@@ -23828,7 +23804,7 @@ IL_00c6_1:
 				NullCheck(L_26);
 				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_27 = L_26->___loadingWindow_19;
 				il2cpp_codegen_runtime_class_init_inline(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_il2cpp_TypeInfo_var);
-				TabletSyncClient_BeginProgress_m4D3DCDAE89982BA30ACA912FE077DD03714C9558(L_25, L_27, _stringLiteral748AE6494245C7EBBD06D16D9925FB675F005084, NULL);
+				TabletSyncClient_BeginProgress_m7572039479223E31FB4F07DAFFEA24C1F9F17D06(L_25, L_27, NULL);
 				// TabletSyncClient.UpdateProgress("Application des choix?");
 				TabletSyncClient_UpdateProgress_m1419D19B4B1E99DB2EDCAF09C2C24FAD2F00BC1F(_stringLiteral9EA46527E8A0C7DDA8F92E5789D49F84DD2852A4, NULL);
 				// panel.SetEnabled(false);
@@ -23852,7 +23828,7 @@ IL_00c6_1:
 				L_34 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_33, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 				if (!L_34)
 				{
-					goto IL_014e_1;
+					goto IL_0149_1;
 				}
 			}
 			{
@@ -23896,22 +23872,22 @@ IL_00c6_1:
 				InterfaceActionInvoker1< StyleEnum_1_t4ADD569E34B475D3DC8CA33E13A80CA59AA1C07D >::Invoke(64 /* System.Void UnityEngine.UIElements.IStyle::set_visibility(UnityEngine.UIElements.StyleEnum`1<UnityEngine.UIElements.Visibility>) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_47, L_48);
 			}
 
-IL_014e_1:
+IL_0149_1:
 			{
 				// yield return null;
 				__this->___U3CU3E2__current_1 = NULL;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current_1), (void*)NULL);
 				__this->___U3CU3E1__state_0 = 1;
 				V_0 = (bool)1;
-				goto IL_0200;
+				goto IL_01fb;
 			}
 
-IL_0163_1:
+IL_015e_1:
 			{
 				__this->___U3CU3E1__state_0 = ((int32_t)-3);
 			}
 
-IL_016b_1:
+IL_0166_1:
 			{
 				// yield return TabletSyncClient.Guard(action, error => {
 				//     status = error.Message + "\nVotre travail et vos fichiers restent sur la tablette. Vous pouvez r?essayer ou r?soudre plus tard.";
@@ -23944,10 +23920,10 @@ IL_016b_1:
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current_1), (void*)L_52);
 				__this->___U3CU3E1__state_0 = 2;
 				V_0 = (bool)1;
-				goto IL_0200;
+				goto IL_01fb;
 			}
 
-IL_0199_1:
+IL_0194_1:
 			{
 				__this->___U3CU3E1__state_0 = ((int32_t)-3);
 				// if(conflictToSave!=null)yield return TabletSyncClient.Guard(TabletSyncClient.PersistAsync(conflictToSave),storage=>status+="\nSauvegarde locale ?chou?e : "+storage.Message);
@@ -23956,7 +23932,7 @@ IL_0199_1:
 				ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* L_54 = L_53->___conflictToSave_3;
 				if (!L_54)
 				{
-					goto IL_01ef_1;
+					goto IL_01ea_1;
 				}
 			}
 			{
@@ -23977,21 +23953,21 @@ IL_0199_1:
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current_1), (void*)L_60);
 				__this->___U3CU3E1__state_0 = 3;
 				V_0 = (bool)1;
-				goto IL_0200;
+				goto IL_01fb;
 			}
 
-IL_01e7_1:
+IL_01e2_1:
 			{
 				__this->___U3CU3E1__state_0 = ((int32_t)-3);
 			}
 
-IL_01ef_1:
+IL_01ea_1:
 			{
 				// } finally {
 				U3CRunU3Ed__44_U3CU3Em__Finally1_mC0E44CAE1F41EFCABA77D99C9E9DE562A896305A(__this, NULL);
 				// }
 				V_0 = (bool)0;
-				goto IL_0200;
+				goto IL_01fb;
 			}
 		}// end try (depth: 1)
 		catch(Il2CppExceptionWrapper& e)
@@ -24000,7 +23976,7 @@ IL_01ef_1:
 		}
 	}
 
-IL_0200:
+IL_01fb:
 	{
 		bool L_61 = V_0;
 		return L_61;
@@ -24755,7 +24731,7 @@ IL_0147_1:
 				NullCheck(L_40);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_41 = L_40->___Report_1;
 				NullCheck(L_41);
-				String_t* L_42 = L_41->___titre_fr_26;
+				String_t* L_42 = L_41->___titre_fr_27;
 				U3CU3Ec__DisplayClass46_1_t2FD68F6A30B4C31C16B424325E6DBACC499A5FFD* L_43 = __this->___U3CU3E8__2_4;
 				NullCheck(L_43);
 				String_t* L_44 = L_43->___failure_0;
@@ -25339,12 +25315,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass50_1_U3CApplySelect
 		// var report = service?.rapports?.FirstOrDefault(item => item.id_service_rapport == target.Report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831* L_2 = __this->___target_0;
 		NullCheck(L_2);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_3 = L_2->___Report_1;
 		NullCheck(L_3);
-		int32_t L_4 = L_3->___id_service_rapport_41;
+		int32_t L_4 = L_3->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_4))? 1 : 0);
 	}
 }
@@ -25651,10 +25627,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass50_2_U3CApplySelect
 		// report=service.rapports.FirstOrDefault(item=>item.id_service_rapport==report.id_service_rapport) ?? report;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_2;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -25704,10 +25680,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass50_2_U3CApplySelect
 		// var currentReport = currentService?.rapports?.FirstOrDefault(item => item.id_service_rapport == report.id_service_rapport);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_2;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
@@ -26089,7 +26065,7 @@ IL_00c0_1:
 				NullCheck(L_34);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_35 = L_34->___Report_1;
 				NullCheck(L_35);
-				String_t* L_36 = L_35->___titre_fr_26;
+				String_t* L_36 = L_35->___titre_fr_27;
 				String_t* L_37;
 				L_37 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralC72FE0E2FE301BC2230213B164EFB0E8F47D5B44, L_36, NULL);
 				il2cpp_codegen_runtime_class_init_inline(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_il2cpp_TypeInfo_var);
@@ -26211,7 +26187,7 @@ IL_01cb_1:
 				NullCheck(L_66);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_67 = L_66->___Report_1;
 				NullCheck(L_67);
-				String_t* L_68 = L_67->___titre_fr_26;
+				String_t* L_68 = L_67->___titre_fr_27;
 				String_t* L_69;
 				L_69 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral70DD6F634BE0D48E5866E3E9A7DB2E2B882FDFE7, L_68, _stringLiteralF920CF3AA7B14883A2A958C599C74C1B2F0AB769, NULL);
 				NullCheck(L_63);
@@ -26310,7 +26286,7 @@ IL_02ac_1:
 				NullCheck(L_105);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_106 = L_105->___report_2;
 				NullCheck(L_106);
-				String_t* L_107 = L_106->___titre_fr_26;
+				String_t* L_107 = L_106->___titre_fr_27;
 				String_t* L_108;
 				L_108 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralE60EA2AA1216F9FB90E99AB68539EE74E02EB16B, L_107, _stringLiteral68FAF8F1B671EC6BC6F4CEF82A10D4CCD001EC2B, NULL);
 				NullCheck(L_104);
@@ -26715,7 +26691,7 @@ IL_05ab_1:
 				NullCheck(L_206);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_207 = L_206->___report_2;
 				NullCheck(L_207);
-				String_t* L_208 = L_207->___titre_fr_26;
+				String_t* L_208 = L_207->___titre_fr_27;
 				U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F* L_209 = __this->___U3CU3E8__2_4;
 				NullCheck(L_209);
 				String_t* L_210 = L_209->___failure_0;
@@ -27329,7 +27305,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass51_0_U3CKeepU3Eb__4
 		// service=replacement;report=service.rapports.Single(item=>item.id_service_rapport==reportId);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		int32_t L_2 = __this->___reportId_2;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_2))? 1 : 0);
 	}
@@ -27366,7 +27342,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass51_0_U3CKeepU3Eb__3
 		int32_t L_1 = L_0->___ReportId_0;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___report_1;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		if ((!(((uint32_t)L_1) == ((uint32_t)L_3))))
 		{
 			goto IL_0022;
@@ -27524,7 +27500,7 @@ IL_002e:
 		NullCheck(L_14);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_15 = L_14->___report_1;
 		NullCheck(L_15);
-		int32_t L_16 = L_15->___id_service_rapport_41;
+		int32_t L_16 = L_15->___id_service_rapport_42;
 		NullCheck(L_13);
 		L_13->___reportId_2 = L_16;
 		// yield return SyncConflictCore.PrepareLocalAsync(owner,service,report,reviews[Key(service,report)],replacement=>{

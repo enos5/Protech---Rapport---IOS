@@ -1125,7 +1125,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral72A5983BFD1676968BF27D32D8B49DBC0C7F71BA
 IL2CPP_EXTERN_C String_t* _stringLiteral72F48365B446C70ABBE01EC0E544C8AB3F363906;
 IL2CPP_EXTERN_C String_t* _stringLiteral7306C1B272B7F7C7BCEF1E0BE893249810BC7531;
 IL2CPP_EXTERN_C String_t* _stringLiteral731C6D84274E6F396E14FFC4F52FBA312D645F95;
-IL2CPP_EXTERN_C String_t* _stringLiteral748AE6494245C7EBBD06D16D9925FB675F005084;
 IL2CPP_EXTERN_C String_t* _stringLiteral7659668AB9C3D378DE59AFF3D72D62D530C0D284;
 IL2CPP_EXTERN_C String_t* _stringLiteral791C35D36E971B3FADDDC8FFF7C7357C3240B1B8;
 IL2CPP_EXTERN_C String_t* _stringLiteral7C00530E4A7690C2C9671EA521514A6C849590DD;
@@ -2273,44 +2272,46 @@ struct Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2  : public RuntimeObject
 	int32_t ___sync_pending_status_23;
 	// System.Boolean Rapport::sync_review_manual_only
 	bool ___sync_review_manual_only_24;
+	// System.Boolean Rapport::sync_save_incomplete
+	bool ___sync_save_incomplete_25;
 	// System.Int32 Rapport::id
-	int32_t ___id_25;
+	int32_t ___id_26;
 	// System.String Rapport::titre_fr
-	String_t* ___titre_fr_26;
+	String_t* ___titre_fr_27;
 	// System.String Rapport::type_titre_fr
-	String_t* ___type_titre_fr_27;
+	String_t* ___type_titre_fr_28;
 	// System.Boolean Rapport::est_bontravail
-	bool ___est_bontravail_28;
+	bool ___est_bontravail_29;
 	// System.Boolean Rapport::est_recommandation
-	bool ___est_recommandation_29;
+	bool ___est_recommandation_30;
 	// System.String Rapport::derniere_modification
-	String_t* ___derniere_modification_30;
+	String_t* ___derniere_modification_31;
 	// System.String Rapport::modifie_par
-	String_t* ___modifie_par_31;
+	String_t* ___modifie_par_32;
 	// System.Int32 Rapport::id_service_statut
-	int32_t ___id_service_statut_32;
+	int32_t ___id_service_statut_33;
 	// System.Int32 Rapport::id_service_statut_previous
-	int32_t ___id_service_statut_previous_33;
+	int32_t ___id_service_statut_previous_34;
 	// System.Int32 Rapport::modifie_par_id
-	int32_t ___modifie_par_id_34;
+	int32_t ___modifie_par_id_35;
 	// System.Int32 Rapport::step
-	int32_t ___step_35;
+	int32_t ___step_36;
 	// System.Int64 Rapport::last_mod
-	int64_t ___last_mod_36;
+	int64_t ___last_mod_37;
 	// System.String Rapport::statut
-	String_t* ___statut_37;
+	String_t* ___statut_38;
 	// System.String Rapport::abrevstatut
-	String_t* ___abrevstatut_38;
+	String_t* ___abrevstatut_39;
 	// System.Int32 Rapport::en_utilisation
-	int32_t ___en_utilisation_39;
+	int32_t ___en_utilisation_40;
 	// System.Collections.Generic.List`1<Note> Rapport::notes
-	List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* ___notes_40;
+	List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* ___notes_41;
 	// System.Int32 Rapport::id_service_rapport
-	int32_t ___id_service_rapport_41;
+	int32_t ___id_service_rapport_42;
 	// Section[] Rapport::sections
-	SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* ___sections_42;
+	SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* ___sections_43;
 	// System.Collections.Generic.List`1<PjTableau> Rapport::pj_tableau
-	List_1_t2A2B96598027F86C18DFF15D1EDC6FA185C1FDDF* ___pj_tableau_43;
+	List_1_t2A2B96598027F86C18DFF15D1EDC6FA185C1FDDF* ___pj_tableau_44;
 };
 
 // Reponse
@@ -9169,8 +9170,8 @@ inline StyleEnum_1_t4ADD569E34B475D3DC8CA33E13A80CA59AA1C07D StyleEnum_1_op_Impl
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VisualElement_SetEnabled_mE53446BEB2C83C4D350D9BEDDAADBE9A174EAA5B (VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* __this, bool ___0_value, const RuntimeMethod* method) ;
 // System.Void UnityEngine.GameObject::SetActive(System.Boolean)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
-// System.Void TabletSyncClient::BeginProgress(MainScript,UnityEngine.GameObject,System.String)
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TabletSyncClient_BeginProgress_m4D3DCDAE89982BA30ACA912FE077DD03714C9558 (MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___0_owner, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_loadingWindow, String_t* ___2_cancelLabel, const RuntimeMethod* method) ;
+// System.Void TabletSyncClient::BeginProgress(MainScript,UnityEngine.GameObject)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TabletSyncClient_BeginProgress_m7572039479223E31FB4F07DAFFEA24C1F9F17D06 (MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___0_owner, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_loadingWindow, const RuntimeMethod* method) ;
 // System.Void TabletSyncClient::UpdateProgress(System.String)
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TabletSyncClient_UpdateProgress_m1419D19B4B1E99DB2EDCAF09C2C24FAD2F00BC1F (String_t* ___0_message, const RuntimeMethod* method) ;
 // System.Collections.IEnumerator MissingReportModal/Session::Run(System.Boolean)
@@ -13314,7 +13315,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuManager_BlockMenu_m874C4B6E41231D2C6
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		// menu.Q<Button>("btnRetour").style.opacity = 0.5f;
+		// menu.Q<Button>("btnRetour").style.opacity = 0.4f;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_0 = ((AppManager_tD5155B839026DE8E1F63F8868048F9CF8B26ED0C*)__this)->___menu_9;
 		il2cpp_codegen_runtime_class_init_inline(UQueryExtensions_t1271382882DF1B8FEEDE5EFA510405ABA7BD3426_il2cpp_TypeInfo_var);
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_1;
@@ -13323,10 +13324,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuManager_BlockMenu_m874C4B6E41231D2C6
 		RuntimeObject* L_2;
 		L_2 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_1, NULL);
 		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_3;
-		L_3 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((0.5f), NULL);
+		L_3 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((0.400000006f), NULL);
 		NullCheck(L_2);
 		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(41 /* System.Void UnityEngine.UIElements.IStyle::set_opacity(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_2, L_3);
-		// menu.Q<Button>("btnDashboard").style.opacity = 0.5f;
+		// menu.Q<Button>("btnDashboard").style.opacity = 0.4f;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_4 = ((AppManager_tD5155B839026DE8E1F63F8868048F9CF8B26ED0C*)__this)->___menu_9;
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_5;
 		L_5 = UQueryExtensions_Q_TisButton_t8EC3B431665F84C0B637C11B0EA29236828646C2_m36B6EBB624A0831C6B20C70F93EF0517B65A8D75(L_4, _stringLiteralA3EB92564E3F987B034378A35BB86285CC166908, (String_t*)NULL, UQueryExtensions_Q_TisButton_t8EC3B431665F84C0B637C11B0EA29236828646C2_m36B6EBB624A0831C6B20C70F93EF0517B65A8D75_RuntimeMethod_var);
@@ -13334,10 +13335,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuManager_BlockMenu_m874C4B6E41231D2C6
 		RuntimeObject* L_6;
 		L_6 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_5, NULL);
 		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_7;
-		L_7 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((0.5f), NULL);
+		L_7 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((0.400000006f), NULL);
 		NullCheck(L_6);
 		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(41 /* System.Void UnityEngine.UIElements.IStyle::set_opacity(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_6, L_7);
-		// menu.Q<Button>("btnDeconnexion").style.opacity = 0.5f;
+		// menu.Q<Button>("btnDeconnexion").style.opacity = 0.4f;
 		VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* L_8 = ((AppManager_tD5155B839026DE8E1F63F8868048F9CF8B26ED0C*)__this)->___menu_9;
 		Button_t8EC3B431665F84C0B637C11B0EA29236828646C2* L_9;
 		L_9 = UQueryExtensions_Q_TisButton_t8EC3B431665F84C0B637C11B0EA29236828646C2_m36B6EBB624A0831C6B20C70F93EF0517B65A8D75(L_8, _stringLiteralDE829113C20642CB64430645EE951CEB276B5F89, (String_t*)NULL, UQueryExtensions_Q_TisButton_t8EC3B431665F84C0B637C11B0EA29236828646C2_m36B6EBB624A0831C6B20C70F93EF0517B65A8D75_RuntimeMethod_var);
@@ -13345,7 +13346,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MenuManager_BlockMenu_m874C4B6E41231D2C6
 		RuntimeObject* L_10;
 		L_10 = VisualElement_get_style_mDCFF8D835BE0AFE412905E108F48B32A83734224(L_9, NULL);
 		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_11;
-		L_11 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((0.5f), NULL);
+		L_11 = StyleFloat_op_Implicit_m534A028510332FD68BBBAF6C96028FAE936A2DDB((0.400000006f), NULL);
 		NullCheck(L_10);
 		InterfaceActionInvoker1< StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 >::Invoke(41 /* System.Void UnityEngine.UIElements.IStyle::set_opacity(UnityEngine.UIElements.StyleFloat) */, IStyle_t4FD66C97CA5F46BFE328FED0C65277A37E0A89F7_il2cpp_TypeInfo_var, L_10, L_11);
 		// menu.Q<Button>("btnSynchroniser").style.display = DisplayStyle.None;
@@ -13841,7 +13842,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass0_0_U3CRemoveU3Eb__
 		// var report=service?.rapports?.FirstOrDefault(value=>value.id_service_rapport==item.ReportId);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_value;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67* L_2 = __this->___item_0;
 		NullCheck(L_2);
 		int32_t L_3 = L_2->___ReportId_6;
@@ -14770,7 +14771,7 @@ IL_0173:
 		// var section=(report.sections??new Section[0]).FirstOrDefault(value=>value.id==item.ContainerSection);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_48 = __this->___U3CreportU3E5__7_11;
 		NullCheck(L_48);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_49 = L_48->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_49 = L_48->___sections_43;
 		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_50 = L_49;
 		G_B17_0 = L_50;
 		if (L_50)
@@ -14926,7 +14927,7 @@ IL_0221:
 	{
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_79 = __this->___U3CreportU3E5__7_11;
 		NullCheck(L_79);
-		List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_80 = L_79->___notes_40;
+		List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_80 = L_79->___notes_41;
 		G_B32_0 = L_80;
 		G_B32_1 = G_B31_0;
 	}
@@ -15476,7 +15477,7 @@ IL_0601:
 		//     .FirstOrDefault(value=>value.id==note.id_champ&&value.type=="systeme");
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_233 = __this->___U3CreportU3E5__7_11;
 		NullCheck(L_233);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_234 = L_233->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_234 = L_233->___sections_43;
 		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_235 = L_234;
 		G_B65_0 = L_235;
 		G_B65_1 = __this;
@@ -16286,7 +16287,7 @@ IL_007e:
 		String_t* L_23 = L_22->___id_service_1;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_24 = ___2_report;
 		NullCheck(L_24);
-		int32_t L_25 = L_24->___id_service_rapport_41;
+		int32_t L_25 = L_24->___id_service_rapport_42;
 		Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976* L_26 = (Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976*)il2cpp_codegen_object_new(Session_t6ABFA96F4259772E356FA973AD5FADE73E0B4976_il2cpp_TypeInfo_var);
 		NullCheck(L_26);
 		Session__ctor_m8C778A92FA5793C60638D04A182EDFB8E6B6A7EF(L_26, L_18, L_19, L_20, L_21, L_23, L_25, NULL);
@@ -17284,7 +17285,7 @@ IL_0172:
 		NullCheck(L_47);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_48 = L_47->___report_1;
 		NullCheck(L_48);
-		String_t* L_49 = L_48->___titre_fr_26;
+		String_t* L_49 = L_48->___titre_fr_27;
 		Session_Text_m809FFF9E67C72AF9E6586FCE090FA20A7A1C7CDA(__this, L_49, (String_t*)NULL, (bool)1, NULL);
 		// Text("R?ponses renseign?es : "+SyncConflictCore.FilledAnswerCount(report),"missing-report-answer-count",true);
 		U3CU3Ec__DisplayClass20_0_tBE71AF3134E23EBEF788CB32F8F6B7AC146F18A4* L_50 = V_0;
@@ -17316,7 +17317,7 @@ IL_0172:
 		NullCheck(L_60);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_61 = L_60->___report_1;
 		NullCheck(L_61);
-		String_t* L_62 = L_61->___derniere_modification_30;
+		String_t* L_62 = L_61->___derniere_modification_31;
 		String_t* L_63;
 		L_63 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral062853D460B465320EA0DC07266DB14A2A564ADF, L_62, NULL);
 		Session_Text_m809FFF9E67C72AF9E6586FCE090FA20A7A1C7CDA(__this, L_63, (String_t*)NULL, (bool)0, NULL);
@@ -17451,7 +17452,7 @@ IL_0270:
 		NullCheck(L_86);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_87 = L_86->___report_1;
 		NullCheck(L_87);
-		String_t* L_88 = L_87->___statut_37;
+		String_t* L_88 = L_87->___statut_38;
 		G_B22_0 = L_88;
 		G_B22_1 = G_B21_1;
 		G_B22_2 = G_B21_2;
@@ -17652,7 +17653,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Session_Start_m99602DFEAFCDC6F9BCA32295D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StyleEnum_1_op_Implicit_m31B19E05201FD8DD47FDC5352F7A052FACC3782E_RuntimeMethod_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral452715EDA2068B499209D445DDF931CF4352B4B3);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral748AE6494245C7EBBD06D16D9925FB675F005084);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral88AE84262768EF2EBF3ECF29A07CD4D5D1F64F12);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -17789,25 +17789,25 @@ IL_00b1:
 		NullCheck(L_22);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_23 = L_22->___goChargement_11;
 		il2cpp_codegen_runtime_class_init_inline(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_il2cpp_TypeInfo_var);
-		TabletSyncClient_BeginProgress_m4D3DCDAE89982BA30ACA912FE077DD03714C9558(L_21, L_23, _stringLiteral748AE6494245C7EBBD06D16D9925FB675F005084, NULL);
+		TabletSyncClient_BeginProgress_m7572039479223E31FB4F07DAFFEA24C1F9F17D06(L_21, L_23, NULL);
 		// TabletSyncClient.UpdateProgress(deleting?"Suppression de la copie locale?":"R?cup?ration du rapport?");
 		bool L_24 = ___0_deleting;
 		if (L_24)
 		{
-			goto IL_00d6;
+			goto IL_00d1;
 		}
 	}
 	{
 		G_B14_0 = _stringLiteral452715EDA2068B499209D445DDF931CF4352B4B3;
-		goto IL_00db;
+		goto IL_00d6;
 	}
 
-IL_00d6:
+IL_00d1:
 	{
 		G_B14_0 = _stringLiteral88AE84262768EF2EBF3ECF29A07CD4D5D1F64F12;
 	}
 
-IL_00db:
+IL_00d6:
 	{
 		il2cpp_codegen_runtime_class_init_inline(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_il2cpp_TypeInfo_var);
 		TabletSyncClient_UpdateProgress_m1419D19B4B1E99DB2EDCAF09C2C24FAD2F00BC1F(G_B14_0, NULL);
@@ -19469,7 +19469,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MissingReportRecovery_DesiredStatus_m
 	{
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = ___0_report;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___en_utilisation_39;
+		int32_t L_3 = L_2->___en_utilisation_40;
 		if ((!(((uint32_t)L_3) == ((uint32_t)1))))
 		{
 			goto IL_001b;
@@ -19478,7 +19478,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MissingReportRecovery_DesiredStatus_m
 	{
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_4 = ___0_report;
 		NullCheck(L_4);
-		int32_t L_5 = L_4->___id_service_statut_previous_33;
+		int32_t L_5 = L_4->___id_service_statut_previous_34;
 		if ((((int32_t)L_5) > ((int32_t)0)))
 		{
 			goto IL_0022;
@@ -19489,7 +19489,7 @@ IL_001b:
 	{
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_6 = ___0_report;
 		NullCheck(L_6);
-		int32_t L_7 = L_6->___id_service_statut_32;
+		int32_t L_7 = L_6->___id_service_statut_33;
 		return L_7;
 	}
 
@@ -19497,7 +19497,7 @@ IL_0022:
 	{
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_8 = ___0_report;
 		NullCheck(L_8);
-		int32_t L_9 = L_8->___id_service_statut_previous_33;
+		int32_t L_9 = L_8->___id_service_statut_previous_34;
 		return L_9;
 	}
 
@@ -19806,7 +19806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MissingReportRecovery_Shape_m911071
 		U3CU3Ec__DisplayClass9_0_t6A3EFD8E11423205E533806C8D67BCE27D66395D* L_1 = V_0;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = ___0_report;
 		NullCheck(L_2);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_3 = L_2->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_3 = L_2->___sections_43;
 		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_4 = L_3;
 		G_B1_0 = L_4;
 		G_B1_1 = L_1;
@@ -19871,7 +19871,7 @@ IL_0036:
 		//     .OrderBy(value => value, StringComparer.Ordinal));
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_13 = ___0_report;
 		NullCheck(L_13);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_14 = L_13->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_14 = L_13->___sections_43;
 		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_15 = L_14;
 		G_B5_0 = L_15;
 		G_B5_1 = _stringLiteral951CCB49640C8F9E81FB4E0D82730321F4E15BB3;
@@ -19924,7 +19924,7 @@ IL_0079:
 		L_22 = Enumerable_Select_TisSection_t30B5C31DA3A0671379311A92A5EE2506C87489F9_TisString_t_m80ADF9D6D8AB05E57862B5F116A3CC5E5EB59AB7((RuntimeObject*)G_B8_1, G_B8_0, Enumerable_Select_TisSection_t30B5C31DA3A0671379311A92A5EE2506C87489F9_TisString_t_m80ADF9D6D8AB05E57862B5F116A3CC5E5EB59AB7_RuntimeMethod_var);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_23 = ___0_report;
 		NullCheck(L_23);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_24 = L_23->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_24 = L_23->___sections_43;
 		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_25 = L_24;
 		G_B9_0 = L_25;
 		G_B9_1 = L_22;
@@ -20104,10 +20104,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E9
 		// if (source.id != remote.id || Shape(source) != Shape(remote))
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___1_source;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_25;
+		int32_t L_1 = L_0->___id_26;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = ___2_remote;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_25;
+		int32_t L_3 = L_2->___id_26;
 		if ((!(((uint32_t)L_1) == ((uint32_t)L_3))))
 		{
 			goto IL_0021;
@@ -20170,16 +20170,16 @@ IL_0040:
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_16 = V_0;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_17 = ___1_source;
 		NullCheck(L_17);
-		List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_18 = L_17->___notes_40;
+		List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_18 = L_17->___notes_41;
 		List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* L_19;
 		L_19 = MissingReportRecovery_U3CCopyToNewReportU3Eg__NotesU7C10_0_m5858D3BD91D005A3066BFCEC938A3276674D1BB6(L_18, NULL);
 		NullCheck(L_16);
-		L_16->___notes_40 = L_19;
-		Il2CppCodeGenWriteBarrier((void**)(&L_16->___notes_40), (void*)L_19);
+		L_16->___notes_41 = L_19;
+		Il2CppCodeGenWriteBarrier((void**)(&L_16->___notes_41), (void*)L_19);
 		// foreach (var section in copy.sections ?? new Section[0]) {
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_20 = V_0;
 		NullCheck(L_20);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_21 = L_20->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_21 = L_20->___sections_43;
 		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_22 = L_21;
 		G_B6_0 = L_22;
 		if (L_22)
@@ -20219,7 +20219,7 @@ IL_0075:
 		// var original = source.sections.Single(item => item.id == section.id);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_30 = ___1_source;
 		NullCheck(L_30);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_31 = L_30->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_31 = L_30->___sections_43;
 		U3CU3Ec__DisplayClass10_0_t16B5868A8F8501EA09F7E7FCBD302D03827A9296* L_32 = V_3;
 		Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303* L_33 = (Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303*)il2cpp_codegen_object_new(Func_2_t5EFAA70D8AA0AA35D0D97EDBB3C876AB7CA02303_il2cpp_TypeInfo_var);
 		NullCheck(L_33);
@@ -20641,8 +20641,8 @@ IL_02c2:
 		NullCheck(L_137);
 		List_1__ctor_m71901C934F8499EA53888127BD053432E80B9986(L_137, List_1__ctor_m71901C934F8499EA53888127BD053432E80B9986_RuntimeMethod_var);
 		NullCheck(L_136);
-		L_136->___pj_tableau_43 = L_137;
-		Il2CppCodeGenWriteBarrier((void**)(&L_136->___pj_tableau_43), (void*)L_137);
+		L_136->___pj_tableau_44 = L_137;
+		Il2CppCodeGenWriteBarrier((void**)(&L_136->___pj_tableau_44), (void*)L_137);
 		// copy.sync_id = copy.sync_payload = copy.sync_local_hash = copy.sync_conflict = copy.sync_resolution = copy.sync_resolution_version = copy.sync_resolution_hash = null;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_138 = V_0;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_139 = V_0;
@@ -20715,7 +20715,7 @@ IL_02c2:
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_161 = V_0;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_162 = ___1_source;
 		NullCheck(L_162);
-		int32_t L_163 = L_162->___id_service_rapport_41;
+		int32_t L_163 = L_162->___id_service_rapport_42;
 		NullCheck(L_161);
 		L_161->___sync_recovery_source_id_3 = L_163;
 		// copy.sync_title_original = copy.sync_title_expected = copy.sync_title_remote = null;
@@ -20785,12 +20785,12 @@ IL_02c2:
 		int64_t L_185;
 		L_185 = DateTimeOffset_ToUnixTimeSeconds_m91F88288451BAB5A8373467A94DAEA359AAF34BD((&V_14), NULL);
 		NullCheck(L_183);
-		L_183->___last_mod_36 = L_185;
+		L_183->___last_mod_37 = L_185;
 		// copy.derniere_modification = DateTimeOffset.FromUnixTimeSeconds(copy.last_mod).ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss");
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_186 = V_0;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_187 = V_0;
 		NullCheck(L_187);
-		int64_t L_188 = L_187->___last_mod_36;
+		int64_t L_188 = L_187->___last_mod_37;
 		DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 L_189;
 		L_189 = DateTimeOffset_FromUnixTimeSeconds_mE1FA5E04CCCE8A0E8903C9DACC64526C721C0A47(L_188, NULL);
 		V_14 = L_189;
@@ -20800,8 +20800,8 @@ IL_02c2:
 		String_t* L_191;
 		L_191 = DateTimeOffset_ToString_mAC5241022745D7158B8ED97099483537115ACA80((&V_14), _stringLiteralED45F4AF48C69346087C97D466BF405E270AABE2, NULL);
 		NullCheck(L_186);
-		L_186->___derniere_modification_30 = L_191;
-		Il2CppCodeGenWriteBarrier((void**)(&L_186->___derniere_modification_30), (void*)L_191);
+		L_186->___derniere_modification_31 = L_191;
+		Il2CppCodeGenWriteBarrier((void**)(&L_186->___derniere_modification_31), (void*)L_191);
 		// return copy;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_192 = V_0;
 		return L_192;
@@ -20959,7 +20959,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass0_0_U3CFindU3Eb__1_
 		// return owner.listeServices.FirstOrDefault(service => service.id_service == serviceId)?.rapports?.FirstOrDefault(report => report.id_service_rapport == reportId);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_report;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		int32_t L_2 = __this->___reportId_1;
 		return (bool)((((int32_t)L_1) == ((int32_t)L_2))? 1 : 0);
 	}
@@ -21372,10 +21372,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass6_0_U3CRemoveU3Eb__
 		// service.rapports = before.Where(report => report.id_service_rapport != source.id_service_rapport).ToArray();
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_report;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___source_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
@@ -21546,10 +21546,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass8_0_U3CRemoveAsyncU
 		// replacement.rapports=replacement.rapports.Where(item=>item.id_service_rapport!=source.id_service_rapport).ToArray();
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___source_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
@@ -21560,10 +21560,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass8_0_U3CRemoveAsyncU
 		// service.rapports=service.rapports.Where(item=>item.id_service_rapport!=source.id_service_rapport).ToArray();
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_item;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_2 = __this->___source_0;
 		NullCheck(L_2);
-		int32_t L_3 = L_2->___id_service_rapport_41;
+		int32_t L_3 = L_2->___id_service_rapport_42;
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
@@ -22646,7 +22646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass11_0_U3CRecreateU3E
 		// if (source.est_bontravail && service.rapports.Any(report => report.est_bontravail && !report.sync_server_missing && report.id_service_rapport != source.sync_recovery_report_id))
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_report;
 		NullCheck(L_0);
-		bool L_1 = L_0->___est_bontravail_28;
+		bool L_1 = L_0->___est_bontravail_29;
 		if (!L_1)
 		{
 			goto IL_0027;
@@ -22664,7 +22664,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass11_0_U3CRecreateU3E
 	{
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_4 = ___0_report;
 		NullCheck(L_4);
-		int32_t L_5 = L_4->___id_service_rapport_41;
+		int32_t L_5 = L_4->___id_service_rapport_42;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_6 = __this->___source_1;
 		NullCheck(L_6);
 		int32_t L_7 = L_6->___sync_recovery_report_id_2;
@@ -22759,12 +22759,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E9
 		// service.rapports=before.Select(report=>report.id_service_rapport==target.id_service_rapport?copy:report).ToArray();
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_0 = ___0_report;
 		NullCheck(L_0);
-		int32_t L_1 = L_0->___id_service_rapport_41;
+		int32_t L_1 = L_0->___id_service_rapport_42;
 		U3CU3Ec__DisplayClass11_0_t954EAD528D334118F65CA6C11CD633FD5E7A05F7* L_2 = __this->___CSU24U3CU3E8__locals1_2;
 		NullCheck(L_2);
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_3 = L_2->___target_3;
 		NullCheck(L_3);
-		int32_t L_4 = L_3->___id_service_rapport_41;
+		int32_t L_4 = L_3->___id_service_rapport_42;
 		if ((((int32_t)L_1) == ((int32_t)L_4)))
 		{
 			goto IL_001a;
@@ -23333,7 +23333,7 @@ IL_01e6_1:
 				NullCheck(L_48);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_49 = L_48->___source_1;
 				NullCheck(L_49);
-				int32_t L_50 = L_49->___id_25;
+				int32_t L_50 = L_49->___id_26;
 				if ((((int32_t)L_50) > ((int32_t)0)))
 				{
 					goto IL_0204_1;
@@ -23396,7 +23396,7 @@ IL_0240_1:
 				NullCheck(L_60);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_61 = L_60->___source_1;
 				NullCheck(L_61);
-				bool L_62 = L_61->___est_bontravail_28;
+				bool L_62 = L_61->___est_bontravail_29;
 				if (!L_62)
 				{
 					goto IL_0280_1;
@@ -23571,7 +23571,7 @@ IL_0365_1:
 				NullCheck(L_103);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_104 = L_103->___source_1;
 				NullCheck(L_104);
-				int32_t* L_105 = (int32_t*)(&L_104->___id_25);
+				int32_t* L_105 = (int32_t*)(&L_104->___id_26);
 				String_t* L_106;
 				L_106 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_105, NULL);
 				NullCheck(L_102);
@@ -23582,7 +23582,7 @@ IL_0365_1:
 				NullCheck(L_108);
 				Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_109 = L_108->___source_1;
 				NullCheck(L_109);
-				String_t* L_110 = L_109->___titre_fr_26;
+				String_t* L_110 = L_109->___titre_fr_27;
 				String_t* L_111 = L_110;
 				G_B35_0 = L_111;
 				G_B35_1 = _stringLiteralC7B4D926EF9532A71B25AEC040A33D52C926425F;
@@ -25016,7 +25016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotesManager_SetSection_m6E38281100FF16A
 		int32_t L_10 = L_9;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_11 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
 		NullCheck(L_11);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_12 = L_11->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_12 = L_11->___sections_43;
 		int32_t L_13 = ___0_indexSection;
 		Section_t30B5C31DA3A0671379311A92A5EE2506C87489F9* L_14;
 		L_14 = Enumerable_ElementAtOrDefault_TisSection_t30B5C31DA3A0671379311A92A5EE2506C87489F9_m40B88650DD567F5F76AB8AE38396533537651F3D((RuntimeObject*)L_12, L_13, Enumerable_ElementAtOrDefault_TisSection_t30B5C31DA3A0671379311A92A5EE2506C87489F9_m40B88650DD567F5F76AB8AE38396533537651F3D_RuntimeMethod_var);
@@ -27194,7 +27194,7 @@ IL_018b:
 		// if(report.sections==null||this._section<0||this._section>=report.sections.Length||report.sections[this._section]==null)
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_82 = V_3;
 		NullCheck(L_82);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_83 = L_82->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_83 = L_82->___sections_43;
 		if (!L_83)
 		{
 			goto IL_01c7;
@@ -27215,7 +27215,7 @@ IL_018b:
 		int32_t L_87 = L_86->____section_4;
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_88 = V_3;
 		NullCheck(L_88);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_89 = L_88->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_89 = L_88->___sections_43;
 		NullCheck(L_89);
 		if ((((int32_t)L_87) >= ((int32_t)((int32_t)(((RuntimeArray*)L_89)->max_length)))))
 		{
@@ -27225,7 +27225,7 @@ IL_018b:
 	{
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_90 = V_3;
 		NullCheck(L_90);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_91 = L_90->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_91 = L_90->___sections_43;
 		NotesManager_tD186238281AC6C6DD083D5617258C11C9270050A* L_92 = V_1;
 		NullCheck(L_92);
 		int32_t L_93 = L_92->____section_4;
@@ -27252,7 +27252,7 @@ IL_01d2:
 		// List<Section> lst_sections = report.sections.ToList();
 		Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* L_97 = V_3;
 		NullCheck(L_97);
-		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_98 = L_97->___sections_42;
+		SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* L_98 = L_97->___sections_43;
 		List_1_t8D85EA11D0C19F1ACB86FE9D12F445B0489FBE95* L_99;
 		L_99 = Enumerable_ToList_TisSection_t30B5C31DA3A0671379311A92A5EE2506C87489F9_mE81666C2DAECCFC053B094A5724017F453863FCB((RuntimeObject*)L_98, Enumerable_ToList_TisSection_t30B5C31DA3A0671379311A92A5EE2506C87489F9_mE81666C2DAECCFC053B094A5724017F453863FCB_RuntimeMethod_var);
 		// Section section = lst_sections[this._section];
