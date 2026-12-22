@@ -234,6 +234,8 @@ struct Dictionary_2_t085D321FFFE1629BA3A62F7A3CBC29EED22EEB68;
 struct Dictionary_2_t609CD6E7E686007E5CF00E6A12C74A3B3106EF96;
 // System.Collections.Generic.Dictionary`2<UnityEngine.InputSystem.InputControl,System.Single>
 struct Dictionary_2_t955741F14981C0BAF47FDE7823F2703758A8723C;
+// System.Collections.Generic.Dictionary`2<System.Int32,System.ValueTuple`3<System.Int32,System.Single,System.String>>
+struct Dictionary_2_tFE3B34424AC1990C1B976A7C6C2A59C8D0EAB17C;
 // System.Collections.Generic.Dictionary`2<System.Int32,UnityEngine.UIElements.ComputedTransitionProperty[]>
 struct Dictionary_2_tBFA6A92ADF404217ADC6287258F898AC33533339;
 // System.Collections.Generic.Dictionary`2<System.Int32,System.Globalization.CodePageDataItem>
@@ -542,6 +544,8 @@ struct Func_2_t44A84DFEC17D21F48DB728CFCC86C59B1BFDC143;
 struct Func_2_t432EFA0194D2FB6D42ADDDCE800B0B6DD8580FE0;
 // System.Func`2<Newtonsoft.Json.Linq.JProperty,System.Boolean>
 struct Func_2_tC267CB4CC689FA7F12AA9136DA48E5C7D94E6A46;
+// System.Func`2<Newtonsoft.Json.Linq.JToken,System.Boolean>
+struct Func_2_t2CFB5E06C753AB17317E061277625156FD9B8547;
 // System.Func`2<Newtonsoft.Json.Linq.JToken,System.Int32>
 struct Func_2_tDCA5640B1089AF684DEFF04B3CADB4AC90A71116;
 // System.Func`2<MissingAttachmentInfo,System.Boolean>
@@ -614,8 +618,6 @@ struct Func_2_t2285D1AC2CF66CDD7B5653B4C29167E58DBD2681;
 struct Func_2_t00B1A32F980A5BD62DDFAFC120AE643D36A64502;
 // System.Func`2<ServiceClient,System.Boolean>
 struct Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203;
-// System.Func`2<ServiceClient,System.Int32>
-struct Func_2_t202980D71E41712B89E84490EEA1852ABE172CB6;
 // System.Func`2<ServiceClient,System.Int64>
 struct Func_2_t17A1B6CD1532BF97A4E26E5A6EED8967BB3B45CF;
 // System.Func`2<ServiceClient,System.String>
@@ -3386,6 +3388,8 @@ struct ResponseDescription_t5A661AE824700CC3F19B5762F53AEB947B44AAC7;
 struct RestrictionFacets_t9546DED41D86F10C458F2068C109F9578A01F117;
 // UnityEngine.UIElements.ReusableCollectionItem
 struct ReusableCollectionItem_t58A07E0E19A545B24DBE7711A46490EF5E239086;
+// ReviewRetries
+struct ReviewRetries_t6DDADC03DB5C3E65E4F1B3FAF0F560E4D0857D24;
 // System.Reflection.RuntimeAssembly
 struct RuntimeAssembly_tA26A4DE82E77826DFC3D58AD976BCFC6BCA918AF;
 // System.Reflection.RuntimeConstructorInfo
@@ -4408,16 +4412,16 @@ struct KeyGeneratedEventHandler_tB6F6C235FC6C71F4B5F6D6C87A5E4A38BC3549FC;
 struct UxmlTraits_t42E316800695D69D7A3970740D34C8A35F556DF3;
 // UnityEngine.UIElements.RadioButtonGroup/UxmlTraits
 struct UxmlTraits_t2B80C3B5E7B8E0FBF2384F6224536E39AF415DB3;
-// RapportManager/<>c__DisplayClass14_0
-struct U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675;
 // RapportManager/<>c__DisplayClass16_0
 struct U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936;
-// RapportManager/<>c__DisplayClass19_0
-struct U3CU3Ec__DisplayClass19_0_tE18EAE17708D33EFC94A4D17635570EFBDA4B00F;
-// RapportManager/<>c__DisplayClass25_0
-struct U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3;
-// RapportManager/<>c__DisplayClass25_1
-struct U3CU3Ec__DisplayClass25_1_t49487C3E83560435957BEF74C023E90C8C5A3B3A;
+// RapportManager/<>c__DisplayClass18_0
+struct U3CU3Ec__DisplayClass18_0_tAF1E83A5D6EED00127A9FFB3B343D07BB0063A4F;
+// RapportManager/<>c__DisplayClass21_0
+struct U3CU3Ec__DisplayClass21_0_tAC27EDF4258777DD4A7E18E92C4379512339E4C3;
+// RapportManager/<>c__DisplayClass27_0
+struct U3CU3Ec__DisplayClass27_0_tF4C2CA6F75BF54805E2964746C37373FB9D918F7;
+// RapportManager/<>c__DisplayClass27_1
+struct U3CU3Ec__DisplayClass27_1_t8E67BD4BD5D9BAD6B77837BBD75C577C032ECC80;
 // System.Text.RegularExpressions.Regex/CachedCodeEntry
 struct CachedCodeEntry_tE201C3AD65C234AD9ED7A78C95025824A7A9FF39;
 // UnityEngine.UIElements.RepeatButton/UxmlTraits
@@ -4436,6 +4440,8 @@ struct U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57;
 struct CultureNameResourceSetPair_t06C5772C09CA853E70E42C0E8BC57FE0AA2CB674;
 // System.Resources.ResourceManager/ResourceManagerMediator
 struct ResourceManagerMediator_t4C99C7311AA1B872C2D6052F140A4BB6FD984FAE;
+// ReviewQueue/<>c__DisplayClass5_0
+struct U3CU3Ec__DisplayClass5_0_tAFCAD9AD284296F18221216921B0B2F2325539FE;
 // ReviewQueue/<>c__DisplayClass6_0
 struct U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F;
 // System.Reflection.RuntimePropertyInfo/GetterAdapter
@@ -4576,38 +4582,38 @@ struct U3CU3Ec__DisplayClass31_0_tD2B4AED236014B0911F14C59231F892A71FBFECF;
 struct U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428;
 // TabletSyncClient/<>c__DisplayClass20_0
 struct U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F;
-// TabletSyncClient/<>c__DisplayClass27_0
-struct U3CU3Ec__DisplayClass27_0_tE54C3D49DE48F52AF7598691FB07D69F5617CDC7;
+// TabletSyncClient/<>c__DisplayClass24_0
+struct U3CU3Ec__DisplayClass24_0_tB4D7A2C9ADFA28FC5276114EDEEA9E77D9A08177;
+// TabletSyncClient/<>c__DisplayClass24_1
+struct U3CU3Ec__DisplayClass24_1_t3CE23C5114456665076D54731EFFFBB982267FD7;
 // TabletSyncClient/<>c__DisplayClass29_0
 struct U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A;
-// TabletSyncClient/<>c__DisplayClass29_1
-struct U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4;
-// TabletSyncClient/<>c__DisplayClass29_2
-struct U3CU3Ec__DisplayClass29_2_t38DEF4BEC54EB14587EBDBBEE4179BA62E4ACAFB;
-// TabletSyncClient/<>c__DisplayClass29_3
-struct U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85;
-// TabletSyncClient/<>c__DisplayClass29_4
-struct U3CU3Ec__DisplayClass29_4_t343DB530B2A72513CE9AC7D739393D0ED0EA95E7;
-// TabletSyncClient/<>c__DisplayClass30_0
-struct U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206;
+// TabletSyncClient/<>c__DisplayClass31_0
+struct U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33;
+// TabletSyncClient/<>c__DisplayClass31_1
+struct U3CU3Ec__DisplayClass31_1_tC774500B33220703FAA5BB0EEB66F4E649BEA5A8;
+// TabletSyncClient/<>c__DisplayClass31_2
+struct U3CU3Ec__DisplayClass31_2_t34BA16FC9259E8E2076E87503CB33E2A57A1D9C0;
+// TabletSyncClient/<>c__DisplayClass31_3
+struct U3CU3Ec__DisplayClass31_3_tBA53D276495E1C5736CD064722FC88E77F1E35D0;
+// TabletSyncClient/<>c__DisplayClass31_4
+struct U3CU3Ec__DisplayClass31_4_tCA1A3070F67F3845F1D09923BFD966CCF3BDE2E3;
 // TabletSyncClient/<>c__DisplayClass32_0
 struct U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D;
-// TabletSyncClient/<>c__DisplayClass33_0
-struct U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62;
 // TabletSyncClient/<>c__DisplayClass34_0
 struct U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389;
 // TabletSyncClient/<>c__DisplayClass35_0
 struct U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23;
-// TabletSyncClient/<>c__DisplayClass35_1
-struct U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5;
-// TabletSyncClient/<>c__DisplayClass35_2
-struct U3CU3Ec__DisplayClass35_2_t9B00DC590EA56F5E7318C2E6746A098E4E80E24E;
-// TabletSyncClient/<>c__DisplayClass35_3
-struct U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB;
-// TabletSyncClient/<>c__DisplayClass35_4
-struct U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59;
-// TabletSyncClient/<>c__DisplayClass35_5
-struct U3CU3Ec__DisplayClass35_5_t2151E324DA095027D7AEE9C9245E5E118B723CF6;
+// TabletSyncClient/<>c__DisplayClass36_0
+struct U3CU3Ec__DisplayClass36_0_t0CCE5598F0ADA77C8A77129319A92CC6EF7C166A;
+// TabletSyncClient/<>c__DisplayClass37_0
+struct U3CU3Ec__DisplayClass37_0_t5CE10F5E08FA617C4A2D99EB0A291A9F0CB1CB31;
+// TabletSyncClient/<>c__DisplayClass37_1
+struct U3CU3Ec__DisplayClass37_1_t0E6CF4C0B4A8F9F897DC88A6CBAD04A876CBCEE2;
+// TabletSyncClient/<>c__DisplayClass37_2
+struct U3CU3Ec__DisplayClass37_2_t6D72DE00804DED980D8232F483A0FF1F4CC5D58C;
+// TabletSyncClient/<>c__DisplayClass37_3
+struct U3CU3Ec__DisplayClass37_3_tDF954E8E37219145F8594A3CD6064F7995029933;
 // TabletSyncContract/<>c__DisplayClass2_0
 struct U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511;
 // TabletSyncContract/CompletionExpectation
@@ -10654,48 +10660,46 @@ struct Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2  : public RuntimeObject
 	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___sync_missing_attachments_22;
 	// System.Int32 Rapport::sync_pending_status
 	int32_t ___sync_pending_status_23;
-	// System.Boolean Rapport::sync_review_manual_only
-	bool ___sync_review_manual_only_24;
 	// System.Boolean Rapport::sync_save_incomplete
-	bool ___sync_save_incomplete_25;
+	bool ___sync_save_incomplete_24;
 	// System.Int32 Rapport::id
-	int32_t ___id_26;
+	int32_t ___id_25;
 	// System.String Rapport::titre_fr
-	String_t* ___titre_fr_27;
+	String_t* ___titre_fr_26;
 	// System.String Rapport::type_titre_fr
-	String_t* ___type_titre_fr_28;
+	String_t* ___type_titre_fr_27;
 	// System.Boolean Rapport::est_bontravail
-	bool ___est_bontravail_29;
+	bool ___est_bontravail_28;
 	// System.Boolean Rapport::est_recommandation
-	bool ___est_recommandation_30;
+	bool ___est_recommandation_29;
 	// System.String Rapport::derniere_modification
-	String_t* ___derniere_modification_31;
+	String_t* ___derniere_modification_30;
 	// System.String Rapport::modifie_par
-	String_t* ___modifie_par_32;
+	String_t* ___modifie_par_31;
 	// System.Int32 Rapport::id_service_statut
-	int32_t ___id_service_statut_33;
+	int32_t ___id_service_statut_32;
 	// System.Int32 Rapport::id_service_statut_previous
-	int32_t ___id_service_statut_previous_34;
+	int32_t ___id_service_statut_previous_33;
 	// System.Int32 Rapport::modifie_par_id
-	int32_t ___modifie_par_id_35;
+	int32_t ___modifie_par_id_34;
 	// System.Int32 Rapport::step
-	int32_t ___step_36;
+	int32_t ___step_35;
 	// System.Int64 Rapport::last_mod
-	int64_t ___last_mod_37;
+	int64_t ___last_mod_36;
 	// System.String Rapport::statut
-	String_t* ___statut_38;
+	String_t* ___statut_37;
 	// System.String Rapport::abrevstatut
-	String_t* ___abrevstatut_39;
+	String_t* ___abrevstatut_38;
 	// System.Int32 Rapport::en_utilisation
-	int32_t ___en_utilisation_40;
+	int32_t ___en_utilisation_39;
 	// System.Collections.Generic.List`1<Note> Rapport::notes
-	List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* ___notes_41;
+	List_1_t2F44E2D89EEAFD4871BA0F1D996D4D0333F53221* ___notes_40;
 	// System.Int32 Rapport::id_service_rapport
-	int32_t ___id_service_rapport_42;
+	int32_t ___id_service_rapport_41;
 	// Section[] Rapport::sections
-	SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* ___sections_43;
+	SectionU5BU5D_tB015CDAE7B4B809E138D37CF59FE8AAA35FE49A6* ___sections_42;
 	// System.Collections.Generic.List`1<PjTableau> Rapport::pj_tableau
-	List_1_t2A2B96598027F86C18DFF15D1EDC6FA185C1FDDF* ___pj_tableau_44;
+	List_1_t2A2B96598027F86C18DFF15D1EDC6FA185C1FDDF* ___pj_tableau_43;
 };
 
 // UnityEngine.InputSystem.Utilities.ReadOnlyArrayExtensions
@@ -11172,6 +11176,15 @@ struct ReusableCollectionItem_t58A07E0E19A545B24DBE7711A46490EF5E239086  : publi
 // ReviewQueue
 struct ReviewQueue_tC2B50466D6B09899A441A0076BA8BC34AF033224  : public RuntimeObject
 {
+};
+
+// ReviewRetries
+struct ReviewRetries_t6DDADC03DB5C3E65E4F1B3FAF0F560E4D0857D24  : public RuntimeObject
+{
+	// System.Collections.Generic.Dictionary`2<System.Int32,System.ValueTuple`3<System.Int32,System.Single,System.String>> ReviewRetries::attempts
+	Dictionary_2_tFE3B34424AC1990C1B976A7C6C2A59C8D0EAB17C* ___attempts_1;
+	// System.String ReviewRetries::account
+	String_t* ___account_2;
 };
 
 // Mono.Runtime
@@ -17761,224 +17774,227 @@ struct U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E  : public RuntimeObject
 {
 };
 
-// RapportManager/<>c__DisplayClass14_0
-struct U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675  : public RuntimeObject
+// RapportManager/<>c__DisplayClass12_0
+struct U3CU3Ec__DisplayClass12_0_tF20BC76FECB8ADD8BC257D05F7F70EB1FBA92F7F  : public RuntimeObject
 {
-	// RapportManager RapportManager/<>c__DisplayClass14_0::<>4__this
-	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_0;
-	// Rapport RapportManager/<>c__DisplayClass14_0::immediateRename
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___immediateRename_1;
-	// System.Boolean RapportManager/<>c__DisplayClass14_0::started
-	bool ___started_2;
-	// SyncBatchResult RapportManager/<>c__DisplayClass14_0::result
-	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___result_3;
-	// System.Exception RapportManager/<>c__DisplayClass14_0::failure
-	Exception_t* ___failure_4;
-};
-
-// RapportManager/<>c__DisplayClass15_0
-struct U3CU3Ec__DisplayClass15_0_t6FC241050EBE03512572E0788D091B49BDEEDAA2  : public RuntimeObject
-{
-	// Champ RapportManager/<>c__DisplayClass15_0::champL
-	Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8* ___champL_0;
-};
-
-// RapportManager/<>c__DisplayClass15_1
-struct U3CU3Ec__DisplayClass15_1_t25D243BD7E973CCE9CA07041F5783EDC614BFDEC  : public RuntimeObject
-{
-	// Reponse RapportManager/<>c__DisplayClass15_1::x
-	Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B* ___x_0;
+	// ReportSyncResult RapportManager/<>c__DisplayClass12_0::item
+	ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* ___item_0;
 };
 
 // RapportManager/<>c__DisplayClass16_0
 struct U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936  : public RuntimeObject
 {
+	// RapportManager RapportManager/<>c__DisplayClass16_0::<>4__this
+	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_0;
+	// Rapport RapportManager/<>c__DisplayClass16_0::immediateRename
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___immediateRename_1;
+	// System.Boolean RapportManager/<>c__DisplayClass16_0::started
+	bool ___started_2;
+	// SyncBatchResult RapportManager/<>c__DisplayClass16_0::result
+	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___result_3;
 	// System.Exception RapportManager/<>c__DisplayClass16_0::failure
-	Exception_t* ___failure_0;
+	Exception_t* ___failure_4;
 };
 
-// RapportManager/<>c__DisplayClass19_0
-struct U3CU3Ec__DisplayClass19_0_tE18EAE17708D33EFC94A4D17635570EFBDA4B00F  : public RuntimeObject
+// RapportManager/<>c__DisplayClass17_0
+struct U3CU3Ec__DisplayClass17_0_t209F7656A77B233D0F82E5BDD2C7EDCEDDBB4A1B  : public RuntimeObject
 {
-	// System.Exception RapportManager/<>c__DisplayClass19_0::failure
+	// Champ RapportManager/<>c__DisplayClass17_0::champL
+	Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8* ___champL_0;
+};
+
+// RapportManager/<>c__DisplayClass17_1
+struct U3CU3Ec__DisplayClass17_1_t6ABEBCD74BD10F594BAA8F9D79CCE046642ABDB4  : public RuntimeObject
+{
+	// Reponse RapportManager/<>c__DisplayClass17_1::x
+	Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B* ___x_0;
+};
+
+// RapportManager/<>c__DisplayClass18_0
+struct U3CU3Ec__DisplayClass18_0_tAF1E83A5D6EED00127A9FFB3B343D07BB0063A4F  : public RuntimeObject
+{
+	// System.Exception RapportManager/<>c__DisplayClass18_0::failure
 	Exception_t* ___failure_0;
 };
 
 // RapportManager/<>c__DisplayClass21_0
 struct U3CU3Ec__DisplayClass21_0_tAC27EDF4258777DD4A7E18E92C4379512339E4C3  : public RuntimeObject
 {
-	// Champ RapportManager/<>c__DisplayClass21_0::champL
+	// System.Exception RapportManager/<>c__DisplayClass21_0::failure
+	Exception_t* ___failure_0;
+};
+
+// RapportManager/<>c__DisplayClass23_0
+struct U3CU3Ec__DisplayClass23_0_t250FA5ADAE427B3493E5FC7E92E354C61F17C4B1  : public RuntimeObject
+{
+	// Champ RapportManager/<>c__DisplayClass23_0::champL
 	Champ_tD2B96901967ACAD5FC515CC6FD7C38CEF1540CE8* ___champL_0;
 };
 
-// RapportManager/<>c__DisplayClass21_1
-struct U3CU3Ec__DisplayClass21_1_tB9A9B6687A6CE9E12BCCE1B258EC8ADCCDBCCCA5  : public RuntimeObject
+// RapportManager/<>c__DisplayClass23_1
+struct U3CU3Ec__DisplayClass23_1_t308052CC7022757AD8CEA905044F469C92C037F3  : public RuntimeObject
 {
-	// Reponse RapportManager/<>c__DisplayClass21_1::answer
+	// Reponse RapportManager/<>c__DisplayClass23_1::answer
 	Reponse_t4F6AF0B9622A3050B0627A92E0A7EF9C2604A40B* ___answer_0;
-};
-
-// RapportManager/<>c__DisplayClass22_0
-struct U3CU3Ec__DisplayClass22_0_t9CB7855F509DEBDA1D073CEB6369755435FA54CA  : public RuntimeObject
-{
-	// System.String[] RapportManager/<>c__DisplayClass22_0::infos
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___infos_0;
-};
-
-// RapportManager/<>c__DisplayClass22_1
-struct U3CU3Ec__DisplayClass22_1_t8729F175BB4EE243F68CFAE247A5BD3245A7293E  : public RuntimeObject
-{
-	// System.String[] RapportManager/<>c__DisplayClass22_1::infos
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___infos_0;
-};
-
-// RapportManager/<>c__DisplayClass22_2
-struct U3CU3Ec__DisplayClass22_2_t2BD5AC8D754A0100265A2855325E802768AC6C11  : public RuntimeObject
-{
-	// System.String RapportManager/<>c__DisplayClass22_2::nomChamp
-	String_t* ___nomChamp_0;
-};
-
-// RapportManager/<>c__DisplayClass22_3
-struct U3CU3Ec__DisplayClass22_3_tE6ECA27F3836299B4E5522BE2F63D27DAEE16445  : public RuntimeObject
-{
-	// System.String[] RapportManager/<>c__DisplayClass22_3::infosNom
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___infosNom_0;
-	// System.String RapportManager/<>c__DisplayClass22_3::txtValeurRadio
-	String_t* ___txtValeurRadio_1;
-};
-
-// RapportManager/<>c__DisplayClass22_4
-struct U3CU3Ec__DisplayClass22_4_t3D6357154D0B72FFB00DD3985A4B44E81FCE6214  : public RuntimeObject
-{
-	// System.String RapportManager/<>c__DisplayClass22_4::valeurDropD
-	String_t* ___valeurDropD_0;
-};
-
-// RapportManager/<>c__DisplayClass22_5
-struct U3CU3Ec__DisplayClass22_5_t9C4720C2BBB1919DAC524A93F169D6020C4026D6  : public RuntimeObject
-{
-	// System.String[] RapportManager/<>c__DisplayClass22_5::infos
-	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___infos_0;
-};
-
-// RapportManager/<>c__DisplayClass22_6
-struct U3CU3Ec__DisplayClass22_6_tC289E7C834043975457533C5F2EBD77132F477C8  : public RuntimeObject
-{
-	// Option RapportManager/<>c__DisplayClass22_6::opt
-	Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6* ___opt_0;
 };
 
 // RapportManager/<>c__DisplayClass24_0
 struct U3CU3Ec__DisplayClass24_0_t0D324008EE335DC988D8E085FBAFC00517EE323A  : public RuntimeObject
 {
-	// RapportManager RapportManager/<>c__DisplayClass24_0::<>4__this
+	// System.String[] RapportManager/<>c__DisplayClass24_0::infos
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___infos_0;
+};
+
+// RapportManager/<>c__DisplayClass24_1
+struct U3CU3Ec__DisplayClass24_1_tDAB04D8AC50D7B9260637BC3EE63F4042F1C0A06  : public RuntimeObject
+{
+	// System.String[] RapportManager/<>c__DisplayClass24_1::infos
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___infos_0;
+};
+
+// RapportManager/<>c__DisplayClass24_2
+struct U3CU3Ec__DisplayClass24_2_t02F1715E8D4C28E6310C01241FE9B41FB4F8B1E4  : public RuntimeObject
+{
+	// System.String RapportManager/<>c__DisplayClass24_2::nomChamp
+	String_t* ___nomChamp_0;
+};
+
+// RapportManager/<>c__DisplayClass24_3
+struct U3CU3Ec__DisplayClass24_3_t58CF7781CBFAB64151F27DF2900AE223994642FC  : public RuntimeObject
+{
+	// System.String[] RapportManager/<>c__DisplayClass24_3::infosNom
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___infosNom_0;
+	// System.String RapportManager/<>c__DisplayClass24_3::txtValeurRadio
+	String_t* ___txtValeurRadio_1;
+};
+
+// RapportManager/<>c__DisplayClass24_4
+struct U3CU3Ec__DisplayClass24_4_t5575206801060EA4175AE1387408CFB7722752EF  : public RuntimeObject
+{
+	// System.String RapportManager/<>c__DisplayClass24_4::valeurDropD
+	String_t* ___valeurDropD_0;
+};
+
+// RapportManager/<>c__DisplayClass24_5
+struct U3CU3Ec__DisplayClass24_5_t712805660097436A2DA453C916E2A5D6819F37D8  : public RuntimeObject
+{
+	// System.String[] RapportManager/<>c__DisplayClass24_5::infos
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___infos_0;
+};
+
+// RapportManager/<>c__DisplayClass24_6
+struct U3CU3Ec__DisplayClass24_6_t586BDAFD9D0FA6783B2B7AF30F6D028A79CC38BC  : public RuntimeObject
+{
+	// Option RapportManager/<>c__DisplayClass24_6::opt
+	Option_t12C5B91C2C20CE174E1260BE6A02B61251A115B6* ___opt_0;
+};
+
+// RapportManager/<>c__DisplayClass26_0
+struct U3CU3Ec__DisplayClass26_0_t9FC754476B22A52D29ED9BE708169EC33F3A55C0  : public RuntimeObject
+{
+	// RapportManager RapportManager/<>c__DisplayClass26_0::<>4__this
 	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_0;
-	// System.Action`1<SyncBatchResult> RapportManager/<>c__DisplayClass24_0::callback
+	// System.Action`1<SyncBatchResult> RapportManager/<>c__DisplayClass26_0::callback
 	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___callback_1;
 };
 
-// RapportManager/<>c__DisplayClass25_0
-struct U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3  : public RuntimeObject
+// RapportManager/<>c__DisplayClass27_0
+struct U3CU3Ec__DisplayClass27_0_tF4C2CA6F75BF54805E2964746C37373FB9D918F7  : public RuntimeObject
 {
-	// SyncBatchResult RapportManager/<>c__DisplayClass25_0::batch
+	// SyncBatchResult RapportManager/<>c__DisplayClass27_0::batch
 	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___batch_0;
-	// System.Int32 RapportManager/<>c__DisplayClass25_0::openReportId
+	// System.Int32 RapportManager/<>c__DisplayClass27_0::openReportId
 	int32_t ___openReportId_1;
-	// System.Action`1<SyncBatchResult> RapportManager/<>c__DisplayClass25_0::<>9__4
+	// System.Action`1<SyncBatchResult> RapportManager/<>c__DisplayClass27_0::<>9__4
 	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___U3CU3E9__4_2;
 };
 
-// RapportManager/<>c__DisplayClass25_1
-struct U3CU3Ec__DisplayClass25_1_t49487C3E83560435957BEF74C023E90C8C5A3B3A  : public RuntimeObject
+// RapportManager/<>c__DisplayClass27_1
+struct U3CU3Ec__DisplayClass27_1_t8E67BD4BD5D9BAD6B77837BBD75C577C032ECC80  : public RuntimeObject
 {
-	// System.String RapportManager/<>c__DisplayClass25_1::token
+	// System.String RapportManager/<>c__DisplayClass27_1::token
 	String_t* ___token_0;
 };
 
-// RapportManager/<ResumeReviews>d__14
-struct U3CResumeReviewsU3Ed__14_t1CD067CDC447CB15BF675E5865499FF51DAAAE49  : public RuntimeObject
+// RapportManager/<ResumeReviews>d__16
+struct U3CResumeReviewsU3Ed__16_tAAA153672AC6DDF672634C30773444EF7F106CC3  : public RuntimeObject
 {
-	// System.Int32 RapportManager/<ResumeReviews>d__14::<>1__state
+	// System.Int32 RapportManager/<ResumeReviews>d__16::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object RapportManager/<ResumeReviews>d__14::<>2__current
+	// System.Object RapportManager/<ResumeReviews>d__16::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// RapportManager RapportManager/<ResumeReviews>d__14::<>4__this
+	// RapportManager RapportManager/<ResumeReviews>d__16::<>4__this
 	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_2;
-	// Rapport RapportManager/<ResumeReviews>d__14::immediateRename
+	// Rapport RapportManager/<ResumeReviews>d__16::immediateRename
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___immediateRename_3;
-	// RapportManager/<>c__DisplayClass14_0 RapportManager/<ResumeReviews>d__14::<>8__1
-	U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675* ___U3CU3E8__1_4;
+	// RapportManager/<>c__DisplayClass16_0 RapportManager/<ResumeReviews>d__16::<>8__1
+	U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936* ___U3CU3E8__1_4;
 };
 
-// RapportManager/<SaveCollectedReport>d__16
-struct U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E  : public RuntimeObject
+// RapportManager/<SaveCollectedReport>d__18
+struct U3CSaveCollectedReportU3Ed__18_t031B171ECA0F0C8F5A86549D3EC71D279B8F926C  : public RuntimeObject
 {
-	// System.Int32 RapportManager/<SaveCollectedReport>d__16::<>1__state
+	// System.Int32 RapportManager/<SaveCollectedReport>d__18::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object RapportManager/<SaveCollectedReport>d__16::<>2__current
+	// System.Object RapportManager/<SaveCollectedReport>d__18::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// RapportManager RapportManager/<SaveCollectedReport>d__16::<>4__this
+	// RapportManager RapportManager/<SaveCollectedReport>d__18::<>4__this
 	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_2;
-	// ServiceClient RapportManager/<SaveCollectedReport>d__16::service
+	// ServiceClient RapportManager/<SaveCollectedReport>d__18::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_3;
-	// System.Int32 RapportManager/<SaveCollectedReport>d__16::indexRapport
+	// System.Int32 RapportManager/<SaveCollectedReport>d__18::indexRapport
 	int32_t ___indexRapport_4;
-	// System.Boolean RapportManager/<SaveCollectedReport>d__16::envoi
-	bool ___envoi_5;
-	// System.Int32 RapportManager/<SaveCollectedReport>d__16::emptyFields
-	int32_t ___emptyFields_6;
-	// System.String RapportManager/<SaveCollectedReport>d__16::statusCode
-	String_t* ___statusCode_7;
-	// RapportManager/<>c__DisplayClass16_0 RapportManager/<SaveCollectedReport>d__16::<>8__1
-	U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936* ___U3CU3E8__1_8;
-	// System.Int32 RapportManager/<SaveCollectedReport>d__16::indexClient
-	int32_t ___indexClient_9;
-	// System.Int32 RapportManager/<SaveCollectedReport>d__16::<actor>5__2
-	int32_t ___U3CactorU3E5__2_10;
-	// System.String RapportManager/<SaveCollectedReport>d__16::<api>5__3
-	String_t* ___U3CapiU3E5__3_11;
-	// System.Boolean RapportManager/<SaveCollectedReport>d__16::<cancelled>5__4
-	bool ___U3CcancelledU3E5__4_12;
-	// Rapport RapportManager/<SaveCollectedReport>d__16::<requested>5__5
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___U3CrequestedU3E5__5_13;
+	// RapportManager/<>c__DisplayClass18_0 RapportManager/<SaveCollectedReport>d__18::<>8__1
+	U3CU3Ec__DisplayClass18_0_tAF1E83A5D6EED00127A9FFB3B343D07BB0063A4F* ___U3CU3E8__1_5;
+	// System.String RapportManager/<SaveCollectedReport>d__18::statusCode
+	String_t* ___statusCode_6;
+	// System.Boolean RapportManager/<SaveCollectedReport>d__18::envoi
+	bool ___envoi_7;
+	// System.Int32 RapportManager/<SaveCollectedReport>d__18::indexClient
+	int32_t ___indexClient_8;
+	// System.Int32 RapportManager/<SaveCollectedReport>d__18::<actor>5__2
+	int32_t ___U3CactorU3E5__2_9;
+	// System.String RapportManager/<SaveCollectedReport>d__18::<api>5__3
+	String_t* ___U3CapiU3E5__3_10;
+	// Rapport RapportManager/<SaveCollectedReport>d__18::<requested>5__4
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___U3CrequestedU3E5__4_11;
 };
 
-// RapportManager/<SaveNavigationDraft>d__19
-struct U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90  : public RuntimeObject
+// RapportManager/<SaveNavigationDraft>d__21
+struct U3CSaveNavigationDraftU3Ed__21_t60BF1F57122DA22A015A36BDF4D73501B7358D66  : public RuntimeObject
 {
-	// System.Int32 RapportManager/<SaveNavigationDraft>d__19::<>1__state
+	// System.Int32 RapportManager/<SaveNavigationDraft>d__21::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object RapportManager/<SaveNavigationDraft>d__19::<>2__current
+	// System.Object RapportManager/<SaveNavigationDraft>d__21::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// RapportManager RapportManager/<SaveNavigationDraft>d__19::<>4__this
+	// RapportManager RapportManager/<SaveNavigationDraft>d__21::<>4__this
 	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_2;
-	// RapportManager/<>c__DisplayClass19_0 RapportManager/<SaveNavigationDraft>d__19::<>8__1
-	U3CU3Ec__DisplayClass19_0_tE18EAE17708D33EFC94A4D17635570EFBDA4B00F* ___U3CU3E8__1_3;
-	// System.Action RapportManager/<SaveNavigationDraft>d__19::afterSave
+	// RapportManager/<>c__DisplayClass21_0 RapportManager/<SaveNavigationDraft>d__21::<>8__1
+	U3CU3Ec__DisplayClass21_0_tAC27EDF4258777DD4A7E18E92C4379512339E4C3* ___U3CU3E8__1_3;
+	// System.Action RapportManager/<SaveNavigationDraft>d__21::afterSave
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___afterSave_4;
-	// System.Int32 RapportManager/<SaveNavigationDraft>d__19::<actor>5__2
+	// System.Int32 RapportManager/<SaveNavigationDraft>d__21::<actor>5__2
 	int32_t ___U3CactorU3E5__2_5;
-	// System.String RapportManager/<SaveNavigationDraft>d__19::<api>5__3
+	// System.String RapportManager/<SaveNavigationDraft>d__21::<api>5__3
 	String_t* ___U3CapiU3E5__3_6;
-	// ContenuRapportManager RapportManager/<SaveNavigationDraft>d__19::<editor>5__4
+	// ContenuRapportManager RapportManager/<SaveNavigationDraft>d__21::<editor>5__4
 	ContenuRapportManager_t1246C45A36047FA097C07FFB64574E5974E068E4* ___U3CeditorU3E5__4_7;
-	// ServiceClient RapportManager/<SaveNavigationDraft>d__19::<service>5__5
+	// ServiceClient RapportManager/<SaveNavigationDraft>d__21::<service>5__5
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___U3CserviceU3E5__5_8;
 };
 
-// RapportManager/<Synchroniser>d__23
-struct U3CSynchroniserU3Ed__23_t50F362E924F9A412C2C7F9317B7F133630222EA3  : public RuntimeObject
+// RapportManager/<Synchroniser>d__25
+struct U3CSynchroniserU3Ed__25_t986E11E448766C72CC5908CA7B47F18DA40281FD  : public RuntimeObject
 {
-	// System.Int32 RapportManager/<Synchroniser>d__23::<>1__state
+	// System.Int32 RapportManager/<Synchroniser>d__25::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object RapportManager/<Synchroniser>d__23::<>2__current
+	// System.Object RapportManager/<Synchroniser>d__25::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// RapportManager RapportManager/<Synchroniser>d__23::<>4__this
+	// RapportManager RapportManager/<Synchroniser>d__25::<>4__this
 	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_2;
-	// System.Int32 RapportManager/<Synchroniser>d__23::offsetService
+	// System.Int32 RapportManager/<Synchroniser>d__25::offsetService
 	int32_t ___offsetService_3;
-	// System.Action`1<SyncBatchResult> RapportManager/<Synchroniser>d__23::callback
+	// System.Action`1<SyncBatchResult> RapportManager/<Synchroniser>d__25::callback
 	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___callback_4;
 };
 
@@ -18300,11 +18316,6 @@ struct ResourceEnumerator_t6BAC4B31C7448C9868FB43C5899684520F2DB085  : public Ru
 	int32_t ____dataPosition_3;
 };
 
-// ReviewQueue/<>c
-struct U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867  : public RuntimeObject
-{
-};
-
 // ReviewQueue/<>c__DisplayClass1_0
 struct U3CU3Ec__DisplayClass1_0_tED5FBCA454BFD3E87B1C87FFDB4F8D50EBA41D6D  : public RuntimeObject
 {
@@ -18319,8 +18330,17 @@ struct U3CU3Ec__DisplayClass1_0_tED5FBCA454BFD3E87B1C87FFDB4F8D50EBA41D6D  : pub
 // ReviewQueue/<>c__DisplayClass5_0
 struct U3CU3Ec__DisplayClass5_0_tAFCAD9AD284296F18221216921B0B2F2325539FE  : public RuntimeObject
 {
-	// ServiceClient ReviewQueue/<>c__DisplayClass5_0::service
+	// System.Func`2<Rapport,System.Boolean> ReviewQueue/<>c__DisplayClass5_0::ready
+	Func_2_tF22CD0FB78512AECD92F1F08994A826ABCEB8118* ___ready_0;
+};
+
+// ReviewQueue/<>c__DisplayClass5_1
+struct U3CU3Ec__DisplayClass5_1_t0C14403090FB48D64D25A9BFD735FEC1E8EF9293  : public RuntimeObject
+{
+	// ServiceClient ReviewQueue/<>c__DisplayClass5_1::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_0;
+	// ReviewQueue/<>c__DisplayClass5_0 ReviewQueue/<>c__DisplayClass5_1::CS$<>8__locals1
+	U3CU3Ec__DisplayClass5_0_tAFCAD9AD284296F18221216921B0B2F2325539FE* ___CSU24U3CU3E8__locals1_1;
 };
 
 // ReviewQueue/<>c__DisplayClass6_0
@@ -18336,10 +18356,12 @@ struct U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F  : pub
 	List_1_t44AE1E098C20DCB6502FBFF0DC2FCB3A908D8F53* ___services_3;
 	// System.String ReviewQueue/<>c__DisplayClass6_0::token
 	String_t* ___token_4;
+	// System.Func`2<Rapport,System.Boolean> ReviewQueue/<>c__DisplayClass6_0::ready
+	Func_2_tF22CD0FB78512AECD92F1F08994A826ABCEB8118* ___ready_5;
 	// SyncBatchResult ReviewQueue/<>c__DisplayClass6_0::batch
-	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___batch_5;
+	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___batch_6;
 	// System.Action`1<SyncBatchResult> ReviewQueue/<>c__DisplayClass6_0::<>9__4
-	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___U3CU3E9__4_6;
+	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___U3CU3E9__4_7;
 };
 
 // ReviewQueue/<>c__DisplayClass6_1
@@ -18347,6 +18369,8 @@ struct U3CU3Ec__DisplayClass6_1_t0F6F5BF3643E387216A2F1AF6001C4EB95A7EE18  : pub
 {
 	// ServiceClient ReviewQueue/<>c__DisplayClass6_1::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_0;
+	// ReviewQueue/<>c__DisplayClass6_0 ReviewQueue/<>c__DisplayClass6_1::CS$<>8__locals1
+	U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F* ___CSU24U3CU3E8__locals1_1;
 };
 
 // ReviewQueue/<Resume>d__6
@@ -18358,22 +18382,24 @@ struct U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397  : public Runt
 	RuntimeObject* ___U3CU3E2__current_1;
 	// MainScript ReviewQueue/<Resume>d__6::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_2;
+	// System.Func`2<Rapport,System.Boolean> ReviewQueue/<Resume>d__6::ready
+	Func_2_tF22CD0FB78512AECD92F1F08994A826ABCEB8118* ___ready_3;
 	// System.Func`1<System.Boolean> ReviewQueue/<Resume>d__6::idle
-	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___idle_3;
+	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___idle_4;
 	// ReviewQueue/<>c__DisplayClass6_0 ReviewQueue/<Resume>d__6::<>8__1
-	U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F* ___U3CU3E8__1_4;
+	U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F* ___U3CU3E8__1_5;
 	// System.Action ReviewQueue/<Resume>d__6::begin
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___begin_5;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___begin_6;
 	// System.Action`1<SyncBatchResult> ReviewQueue/<Resume>d__6::finish
-	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___finish_6;
+	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___finish_7;
 	// System.Int32 ReviewQueue/<Resume>d__6::<i>5__2
-	int32_t ___U3CiU3E5__2_7;
+	int32_t ___U3CiU3E5__2_8;
 	// ServiceClient ReviewQueue/<Resume>d__6::<service>5__3
-	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___U3CserviceU3E5__3_8;
+	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___U3CserviceU3E5__3_9;
 	// Rapport[] ReviewQueue/<Resume>d__6::<>7__wrap3
-	RapportU5BU5D_t389AE0AA323AC3F97640FE49A24D144C010203AF* ___U3CU3E7__wrap3_9;
+	RapportU5BU5D_t389AE0AA323AC3F97640FE49A24D144C010203AF* ___U3CU3E7__wrap3_10;
 	// System.Int32 ReviewQueue/<Resume>d__6::<>7__wrap4
-	int32_t ___U3CU3E7__wrap4_10;
+	int32_t ___U3CU3E7__wrap4_11;
 };
 
 // UnityEngine.UIElements.ScheduledItem/<>c
@@ -19924,254 +19950,282 @@ struct U3CU3Ec__DisplayClass23_0_t30143F62546AC687CB6035D04ECA946AA91B0F05  : pu
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___panel_0;
 };
 
-// TabletSyncClient/<>c__DisplayClass27_0
-struct U3CU3Ec__DisplayClass27_0_tE54C3D49DE48F52AF7598691FB07D69F5617CDC7  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass24_0
+struct U3CU3Ec__DisplayClass24_0_tB4D7A2C9ADFA28FC5276114EDEEA9E77D9A08177  : public RuntimeObject
 {
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass27_0::reply
-	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___reply_0;
-	// System.String TabletSyncClient/<>c__DisplayClass27_0::error
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass24_0::ack
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___ack_0;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0::error
 	String_t* ___error_1;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0::label
+	String_t* ___label_2;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0::saveId
+	String_t* ___saveId_3;
+	// System.Int32 TabletSyncClient/<>c__DisplayClass24_0::reportId
+	int32_t ___reportId_4;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0::payloadHash
+	String_t* ___payloadHash_5;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0::clientId
+	String_t* ___clientId_6;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0::expected
+	String_t* ___expected_7;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0::path
+	String_t* ___path_8;
+	// MainScript TabletSyncClient/<>c__DisplayClass24_0::owner
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_9;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0::token
+	String_t* ___token_10;
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass24_0::file
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___file_11;
+	// System.Int32 TabletSyncClient/<>c__DisplayClass24_0::number
+	int32_t ___number_12;
+	// System.Int32 TabletSyncClient/<>c__DisplayClass24_0::total
+	int32_t ___total_13;
+	// System.Action`1<Newtonsoft.Json.Linq.JObject> TabletSyncClient/<>c__DisplayClass24_0::done
+	Action_1_tCB836D797B953CF353359CF7437BC640226B9F85* ___done_14;
+	// System.Int64 TabletSyncClient/<>c__DisplayClass24_0::size
+	int64_t ___size_15;
+	// System.Int64 TabletSyncClient/<>c__DisplayClass24_0::confirmed
+	int64_t ___confirmed_16;
+	// System.Boolean TabletSyncClient/<>c__DisplayClass24_0::large
+	bool ___large_17;
+	// System.Func`1<System.Boolean> TabletSyncClient/<>c__DisplayClass24_0::<>9__8
+	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___U3CU3E9__8_18;
+};
+
+// TabletSyncClient/<>c__DisplayClass24_1
+struct U3CU3Ec__DisplayClass24_1_t3CE23C5114456665076D54731EFFFBB982267FD7  : public RuntimeObject
+{
+	// System.Int64 TabletSyncClient/<>c__DisplayClass24_1::bytes
+	int64_t ___bytes_0;
+	// System.String TabletSyncClient/<>c__DisplayClass24_1::spool
+	String_t* ___spool_1;
+	// System.String TabletSyncClient/<>c__DisplayClass24_1::boundary
+	String_t* ___boundary_2;
+	// System.Int32 TabletSyncClient/<>c__DisplayClass24_1::index
+	int32_t ___index_3;
+	// System.String TabletSyncClient/<>c__DisplayClass24_1::digest
+	String_t* ___digest_4;
+	// TabletSyncClient/<>c__DisplayClass24_0 TabletSyncClient/<>c__DisplayClass24_1::CS$<>8__locals1
+	U3CU3Ec__DisplayClass24_0_tB4D7A2C9ADFA28FC5276114EDEEA9E77D9A08177* ___CSU24U3CU3E8__locals1_5;
 };
 
 // TabletSyncClient/<>c__DisplayClass29_0
 struct U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A  : public RuntimeObject
 {
-	// MainScript TabletSyncClient/<>c__DisplayClass29_0::owner
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass29_0::reply
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___reply_0;
+	// System.String TabletSyncClient/<>c__DisplayClass29_0::error
+	String_t* ___error_1;
+};
+
+// TabletSyncClient/<>c__DisplayClass31_0
+struct U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33  : public RuntimeObject
+{
+	// MainScript TabletSyncClient/<>c__DisplayClass31_0::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_0;
-	// System.Int32 TabletSyncClient/<>c__DisplayClass29_0::actor
+	// System.Int32 TabletSyncClient/<>c__DisplayClass31_0::actor
 	int32_t ___actor_1;
-	// System.String TabletSyncClient/<>c__DisplayClass29_0::server
+	// System.String TabletSyncClient/<>c__DisplayClass31_0::server
 	String_t* ___server_2;
-	// System.Int32 TabletSyncClient/<>c__DisplayClass29_0::client
+	// System.Int32 TabletSyncClient/<>c__DisplayClass31_0::client
 	int32_t ___client_3;
-	// ServiceClient TabletSyncClient/<>c__DisplayClass29_0::service
+	// ServiceClient TabletSyncClient/<>c__DisplayClass31_0::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_4;
-	// System.Boolean TabletSyncClient/<>c__DisplayClass29_0::pendingOnly
+	// System.Boolean TabletSyncClient/<>c__DisplayClass31_0::pendingOnly
 	bool ___pendingOnly_5;
-	// System.Func`1<System.Boolean> TabletSyncClient/<>c__DisplayClass29_0::<>9__5
+	// System.Func`1<System.Boolean> TabletSyncClient/<>c__DisplayClass31_0::<>9__5
 	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___U3CU3E9__5_6;
 };
 
-// TabletSyncClient/<>c__DisplayClass29_1
-struct U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass31_1
+struct U3CU3Ec__DisplayClass31_1_tC774500B33220703FAA5BB0EEB66F4E649BEA5A8  : public RuntimeObject
 {
-	// Rapport TabletSyncClient/<>c__DisplayClass29_1::report
+	// Rapport TabletSyncClient/<>c__DisplayClass31_1::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_0;
-	// ReportSyncResult TabletSyncClient/<>c__DisplayClass29_1::result
+	// ReportSyncResult TabletSyncClient/<>c__DisplayClass31_1::result
 	ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* ___result_1;
-	// System.Int32 TabletSyncClient/<>c__DisplayClass29_1::confirmedStatus
+	// System.Int32 TabletSyncClient/<>c__DisplayClass31_1::confirmedStatus
 	int32_t ___confirmedStatus_2;
-	// System.Exception TabletSyncClient/<>c__DisplayClass29_1::reportFailure
+	// System.Exception TabletSyncClient/<>c__DisplayClass31_1::reportFailure
 	Exception_t* ___reportFailure_3;
-	// TabletSyncClient/<>c__DisplayClass29_0 TabletSyncClient/<>c__DisplayClass29_1::CS$<>8__locals1
-	U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A* ___CSU24U3CU3E8__locals1_4;
+	// TabletSyncClient/<>c__DisplayClass31_0 TabletSyncClient/<>c__DisplayClass31_1::CS$<>8__locals1
+	U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33* ___CSU24U3CU3E8__locals1_4;
 };
 
-// TabletSyncClient/<>c__DisplayClass29_2
-struct U3CU3Ec__DisplayClass29_2_t38DEF4BEC54EB14587EBDBBEE4179BA62E4ACAFB  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass31_2
+struct U3CU3Ec__DisplayClass31_2_t34BA16FC9259E8E2076E87503CB33E2A57A1D9C0  : public RuntimeObject
 {
-	// System.Exception TabletSyncClient/<>c__DisplayClass29_2::storageError
+	// System.Exception TabletSyncClient/<>c__DisplayClass31_2::storageError
 	Exception_t* ___storageError_0;
 };
 
-// TabletSyncClient/<>c__DisplayClass29_3
-struct U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass31_3
+struct U3CU3Ec__DisplayClass31_3_tBA53D276495E1C5736CD064722FC88E77F1E35D0  : public RuntimeObject
 {
-	// AttachmentJournal/StorageContext TabletSyncClient/<>c__DisplayClass29_3::storage
+	// AttachmentJournal/StorageContext TabletSyncClient/<>c__DisplayClass31_3::storage
 	StorageContext_t22CFB67551BA58343FC3DBC947482031F6936D9F* ___storage_0;
-	// ServiceClient TabletSyncClient/<>c__DisplayClass29_3::metadata
+	// ServiceClient TabletSyncClient/<>c__DisplayClass31_3::metadata
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___metadata_1;
-	// Rapport TabletSyncClient/<>c__DisplayClass29_3::check
+	// Rapport TabletSyncClient/<>c__DisplayClass31_3::check
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___check_2;
-	// System.Collections.Generic.List`1<MissingAttachmentInfo> TabletSyncClient/<>c__DisplayClass29_3::missing
+	// System.Collections.Generic.List`1<MissingAttachmentInfo> TabletSyncClient/<>c__DisplayClass31_3::missing
 	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___missing_3;
-	// System.Func`1<System.Collections.Generic.List`1<MissingAttachmentInfo>> TabletSyncClient/<>c__DisplayClass29_3::<>9__10
+	// System.Func`1<System.Collections.Generic.List`1<MissingAttachmentInfo>> TabletSyncClient/<>c__DisplayClass31_3::<>9__10
 	Func_1_tFF4E97CC1A6C945C1087F8C44F50DA806997038A* ___U3CU3E9__10_4;
 };
 
-// TabletSyncClient/<>c__DisplayClass29_4
-struct U3CU3Ec__DisplayClass29_4_t343DB530B2A72513CE9AC7D739393D0ED0EA95E7  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass31_4
+struct U3CU3Ec__DisplayClass31_4_tCA1A3070F67F3845F1D09923BFD966CCF3BDE2E3  : public RuntimeObject
 {
-	// System.Exception TabletSyncClient/<>c__DisplayClass29_4::cacheError
+	// System.Exception TabletSyncClient/<>c__DisplayClass31_4::cacheError
 	Exception_t* ___cacheError_0;
-};
-
-// TabletSyncClient/<>c__DisplayClass30_0
-struct U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206  : public RuntimeObject
-{
-	// Rapport TabletSyncClient/<>c__DisplayClass30_0::report
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_0;
-	// System.Int32 TabletSyncClient/<>c__DisplayClass30_0::index
-	int32_t ___index_1;
-	// System.Exception TabletSyncClient/<>c__DisplayClass30_0::failure
-	Exception_t* ___failure_2;
 };
 
 // TabletSyncClient/<>c__DisplayClass32_0
 struct U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D  : public RuntimeObject
 {
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass32_0::review
-	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___review_0;
-	// MainScript TabletSyncClient/<>c__DisplayClass32_0::owner
-	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_1;
-	// System.String TabletSyncClient/<>c__DisplayClass32_0::token
-	String_t* ___token_2;
-	// ServiceClient TabletSyncClient/<>c__DisplayClass32_0::service
-	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_3;
 	// Rapport TabletSyncClient/<>c__DisplayClass32_0::report
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_4;
-};
-
-// TabletSyncClient/<>c__DisplayClass33_0
-struct U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62  : public RuntimeObject
-{
-	// AttachmentJournal/StorageContext TabletSyncClient/<>c__DisplayClass33_0::storage
-	StorageContext_t22CFB67551BA58343FC3DBC947482031F6936D9F* ___storage_0;
-	// ServiceClient TabletSyncClient/<>c__DisplayClass33_0::metadata
-	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___metadata_1;
-	// Rapport TabletSyncClient/<>c__DisplayClass33_0::snapshot
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___snapshot_2;
-	// System.Collections.Generic.List`1<MissingAttachmentInfo> TabletSyncClient/<>c__DisplayClass33_0::missing
-	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___missing_3;
-	// System.Exception TabletSyncClient/<>c__DisplayClass33_0::failure
-	Exception_t* ___failure_4;
-	// System.Func`1<System.Collections.Generic.List`1<MissingAttachmentInfo>> TabletSyncClient/<>c__DisplayClass33_0::<>9__5
-	Func_1_tFF4E97CC1A6C945C1087F8C44F50DA806997038A* ___U3CU3E9__5_5;
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_0;
+	// System.Int32 TabletSyncClient/<>c__DisplayClass32_0::index
+	int32_t ___index_1;
+	// System.Exception TabletSyncClient/<>c__DisplayClass32_0::failure
+	Exception_t* ___failure_2;
 };
 
 // TabletSyncClient/<>c__DisplayClass34_0
 struct U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389  : public RuntimeObject
 {
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass34_0::receipt
-	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___receipt_0;
-	// System.String TabletSyncClient/<>c__DisplayClass34_0::error
-	String_t* ___error_1;
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass34_0::review
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___review_0;
+	// MainScript TabletSyncClient/<>c__DisplayClass34_0::owner
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_1;
+	// System.String TabletSyncClient/<>c__DisplayClass34_0::token
+	String_t* ___token_2;
+	// ServiceClient TabletSyncClient/<>c__DisplayClass34_0::service
+	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_3;
+	// Rapport TabletSyncClient/<>c__DisplayClass34_0::report
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_4;
 };
 
 // TabletSyncClient/<>c__DisplayClass35_0
 struct U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23  : public RuntimeObject
 {
-	// MainScript TabletSyncClient/<>c__DisplayClass35_0::owner
-	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_0;
-	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass35_0::prepared
-	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___prepared_1;
-	// Rapport TabletSyncClient/<>c__DisplayClass35_0::report
-	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
-	// System.String TabletSyncClient/<>c__DisplayClass35_0::jsonSpool
-	String_t* ___jsonSpool_3;
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass35_0::acknowledgement
-	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___acknowledgement_4;
-	// System.String TabletSyncClient/<>c__DisplayClass35_0::error
-	String_t* ___error_5;
-	// TabletSyncContract/CompletionExpectation TabletSyncClient/<>c__DisplayClass35_0::completion
-	CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C* ___completion_6;
-	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass35_0::finalSnapshot
-	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___finalSnapshot_7;
-	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass35_0::completedSnapshot
-	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___completedSnapshot_8;
-	// System.Func`1<System.Boolean> TabletSyncClient/<>c__DisplayClass35_0::<>9__19
-	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___U3CU3E9__19_9;
-	// System.Action`2<Newtonsoft.Json.Linq.JToken,System.String> TabletSyncClient/<>c__DisplayClass35_0::<>9__20
-	Action_2_t3880D255137BC000C14FEB45EE4BCFAA4901ECAB* ___U3CU3E9__20_10;
+	// AttachmentJournal/StorageContext TabletSyncClient/<>c__DisplayClass35_0::storage
+	StorageContext_t22CFB67551BA58343FC3DBC947482031F6936D9F* ___storage_0;
+	// ServiceClient TabletSyncClient/<>c__DisplayClass35_0::metadata
+	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___metadata_1;
+	// Rapport TabletSyncClient/<>c__DisplayClass35_0::snapshot
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___snapshot_2;
+	// System.Collections.Generic.List`1<MissingAttachmentInfo> TabletSyncClient/<>c__DisplayClass35_0::missing
+	List_1_t7DA06C2768AB12D9EC71AE8C47CBD9455900FE33* ___missing_3;
+	// System.Exception TabletSyncClient/<>c__DisplayClass35_0::failure
+	Exception_t* ___failure_4;
+	// System.Func`1<System.Collections.Generic.List`1<MissingAttachmentInfo>> TabletSyncClient/<>c__DisplayClass35_0::<>9__5
+	Func_1_tFF4E97CC1A6C945C1087F8C44F50DA806997038A* ___U3CU3E9__5_5;
 };
 
-// TabletSyncClient/<>c__DisplayClass35_1
-struct U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass36_0
+struct U3CU3Ec__DisplayClass36_0_t0CCE5598F0ADA77C8A77129319A92CC6EF7C166A  : public RuntimeObject
 {
-	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass35_1::current
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass36_0::receipt
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___receipt_0;
+	// System.String TabletSyncClient/<>c__DisplayClass36_0::error
+	String_t* ___error_1;
+};
+
+// TabletSyncClient/<>c__DisplayClass37_0
+struct U3CU3Ec__DisplayClass37_0_t5CE10F5E08FA617C4A2D99EB0A291A9F0CB1CB31  : public RuntimeObject
+{
+	// MainScript TabletSyncClient/<>c__DisplayClass37_0::owner
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_0;
+	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass37_0::prepared
+	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___prepared_1;
+	// Rapport TabletSyncClient/<>c__DisplayClass37_0::report
+	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
+	// System.String TabletSyncClient/<>c__DisplayClass37_0::jsonSpool
+	String_t* ___jsonSpool_3;
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass37_0::acknowledgement
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___acknowledgement_4;
+	// System.String TabletSyncClient/<>c__DisplayClass37_0::error
+	String_t* ___error_5;
+	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass37_0::finalSnapshot
+	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___finalSnapshot_6;
+	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass37_0::completedSnapshot
+	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___completedSnapshot_7;
+	// System.Action`1<Newtonsoft.Json.Linq.JObject> TabletSyncClient/<>c__DisplayClass37_0::<>9__17
+	Action_1_tCB836D797B953CF353359CF7437BC640226B9F85* ___U3CU3E9__17_8;
+};
+
+// TabletSyncClient/<>c__DisplayClass37_1
+struct U3CU3Ec__DisplayClass37_1_t0E6CF4C0B4A8F9F897DC88A6CBAD04A876CBCEE2  : public RuntimeObject
+{
+	// TabletSyncContract/PreparedPayload TabletSyncClient/<>c__DisplayClass37_1::current
 	PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21* ___current_0;
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass35_1::check
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<>c__DisplayClass37_1::check
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___check_1;
 };
 
-// TabletSyncClient/<>c__DisplayClass35_2
-struct U3CU3Ec__DisplayClass35_2_t9B00DC590EA56F5E7318C2E6746A098E4E80E24E  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass37_2
+struct U3CU3Ec__DisplayClass37_2_t6D72DE00804DED980D8232F483A0FF1F4CC5D58C  : public RuntimeObject
 {
-	// System.Exception TabletSyncClient/<>c__DisplayClass35_2::persistenceFailure
+	// System.Exception TabletSyncClient/<>c__DisplayClass37_2::persistenceFailure
 	Exception_t* ___persistenceFailure_0;
 };
 
-// TabletSyncClient/<>c__DisplayClass35_3
-struct U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB  : public RuntimeObject
+// TabletSyncClient/<>c__DisplayClass37_3
+struct U3CU3Ec__DisplayClass37_3_tDF954E8E37219145F8594A3CD6064F7995029933  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<>c__DisplayClass35_3::fileNumber
-	int32_t ___fileNumber_0;
-	// TabletSyncClient/<>c__DisplayClass35_0 TabletSyncClient/<>c__DisplayClass35_3::CS$<>8__locals1
-	U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23* ___CSU24U3CU3E8__locals1_1;
-	// System.Action`1<System.Single> TabletSyncClient/<>c__DisplayClass35_3::<>9__21
-	Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* ___U3CU3E9__21_2;
-};
-
-// TabletSyncClient/<>c__DisplayClass35_4
-struct U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59  : public RuntimeObject
-{
-	// System.String TabletSyncClient/<>c__DisplayClass35_4::path
-	String_t* ___path_0;
-	// System.String TabletSyncClient/<>c__DisplayClass35_4::expectedHash
-	String_t* ___expectedHash_1;
-	// System.String TabletSyncClient/<>c__DisplayClass35_4::saveId
-	String_t* ___saveId_2;
-	// System.String TabletSyncClient/<>c__DisplayClass35_4::clientId
-	String_t* ___clientId_3;
-	// System.String TabletSyncClient/<>c__DisplayClass35_4::spool
-	String_t* ___spool_4;
-	// System.String TabletSyncClient/<>c__DisplayClass35_4::boundary
-	String_t* ___boundary_5;
-};
-
-// TabletSyncClient/<>c__DisplayClass35_5
-struct U3CU3Ec__DisplayClass35_5_t2151E324DA095027D7AEE9C9245E5E118B723CF6  : public RuntimeObject
-{
-	// System.Exception TabletSyncClient/<>c__DisplayClass35_5::completionSaveFailure
+	// System.Exception TabletSyncClient/<>c__DisplayClass37_3::completionSaveFailure
 	Exception_t* ___completionSaveFailure_0;
 };
 
-// TabletSyncClient/<Guard>d__25
-struct U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B  : public RuntimeObject
+// TabletSyncClient/<Guard>d__27
+struct U3CGuardU3Ed__27_tA8D4FA7BEB79765AA2890BC2A417C105A85D8FBC  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<Guard>d__25::<>1__state
+	// System.Int32 TabletSyncClient/<Guard>d__27::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<Guard>d__25::<>2__current
+	// System.Object TabletSyncClient/<Guard>d__27::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// System.Collections.IEnumerator TabletSyncClient/<Guard>d__25::routine
+	// System.Collections.IEnumerator TabletSyncClient/<Guard>d__27::routine
 	RuntimeObject* ___routine_2;
-	// System.Func`1<System.Boolean> TabletSyncClient/<Guard>d__25::cancelled
+	// System.Func`1<System.Boolean> TabletSyncClient/<Guard>d__27::cancelled
 	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___cancelled_3;
-	// System.Action`1<System.Exception> TabletSyncClient/<Guard>d__25::failure
+	// System.Action`1<System.Exception> TabletSyncClient/<Guard>d__27::failure
 	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ___failure_4;
-	// System.Collections.Generic.Stack`1<System.Collections.IEnumerator> TabletSyncClient/<Guard>d__25::<stack>5__2
+	// System.Collections.Generic.Stack`1<System.Collections.IEnumerator> TabletSyncClient/<Guard>d__27::<stack>5__2
 	Stack_1_tCCF0E342E1E3E67D3A5E29186184FCC97134D9AB* ___U3CstackU3E5__2_5;
 };
 
-// TabletSyncClient/<PersistRemoval>d__31
-struct U3CPersistRemovalU3Ed__31_t4B5026E323E8456ECB021CA62A9C45CE01606AD4  : public RuntimeObject
+// TabletSyncClient/<PersistRemoval>d__33
+struct U3CPersistRemovalU3Ed__33_t57F98DAEB05005C93B6973D3312F4BF7629A39B1  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<PersistRemoval>d__31::<>1__state
+	// System.Int32 TabletSyncClient/<PersistRemoval>d__33::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<PersistRemoval>d__31::<>2__current
+	// System.Object TabletSyncClient/<PersistRemoval>d__33::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// ServiceClient TabletSyncClient/<PersistRemoval>d__31::snapshot
+	// ServiceClient TabletSyncClient/<PersistRemoval>d__33::snapshot
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___snapshot_2;
 };
 
-// TabletSyncClient/<PrefetchConflict>d__32
-struct U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E  : public RuntimeObject
+// TabletSyncClient/<PrefetchConflict>d__34
+struct U3CPrefetchConflictU3Ed__34_t519116ECD3089AA4FFB979404EF5D52FDF57CA7B  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<PrefetchConflict>d__32::<>1__state
+	// System.Int32 TabletSyncClient/<PrefetchConflict>d__34::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<PrefetchConflict>d__32::<>2__current
+	// System.Object TabletSyncClient/<PrefetchConflict>d__34::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// MainScript TabletSyncClient/<PrefetchConflict>d__32::owner
+	// MainScript TabletSyncClient/<PrefetchConflict>d__34::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_2;
-	// System.String TabletSyncClient/<PrefetchConflict>d__32::token
+	// System.String TabletSyncClient/<PrefetchConflict>d__34::token
 	String_t* ___token_3;
-	// ServiceClient TabletSyncClient/<PrefetchConflict>d__32::service
+	// ServiceClient TabletSyncClient/<PrefetchConflict>d__34::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_4;
-	// Rapport TabletSyncClient/<PrefetchConflict>d__32::report
+	// Rapport TabletSyncClient/<PrefetchConflict>d__34::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_5;
-	// TabletSyncClient/<>c__DisplayClass32_0 TabletSyncClient/<PrefetchConflict>d__32::<>8__1
-	U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D* ___U3CU3E8__1_6;
-	// System.Collections.Generic.List`1<System.Action> TabletSyncClient/<PrefetchConflict>d__32::mediaJobs
+	// TabletSyncClient/<>c__DisplayClass34_0 TabletSyncClient/<PrefetchConflict>d__34::<>8__1
+	U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389* ___U3CU3E8__1_6;
+	// System.Collections.Generic.List`1<System.Action> TabletSyncClient/<PrefetchConflict>d__34::mediaJobs
 	List_1_tDB72209F35D56F62A287633F9450978E90B90987* ___mediaJobs_7;
 };
 
@@ -20188,187 +20242,228 @@ struct U3CRemoveCachedServiceAsyncU3Ed__20_t2263EB82CCFC9108EFD5593040F3822AD66B
 	U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F* ___U3CU3E8__1_3;
 };
 
-// TabletSyncClient/<RemoveConfirmed>d__30
-struct U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2  : public RuntimeObject
+// TabletSyncClient/<RemoveConfirmed>d__32
+struct U3CRemoveConfirmedU3Ed__32_t6CB6D8682E0C1D568BC8995117FD4EBD178F78F0  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<RemoveConfirmed>d__30::<>1__state
+	// System.Int32 TabletSyncClient/<RemoveConfirmed>d__32::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<RemoveConfirmed>d__30::<>2__current
+	// System.Object TabletSyncClient/<RemoveConfirmed>d__32::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// Rapport TabletSyncClient/<RemoveConfirmed>d__30::report
+	// Rapport TabletSyncClient/<RemoveConfirmed>d__32::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
-	// SyncBatchResult TabletSyncClient/<RemoveConfirmed>d__30::batch
+	// SyncBatchResult TabletSyncClient/<RemoveConfirmed>d__32::batch
 	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___batch_3;
-	// ServiceClient TabletSyncClient/<RemoveConfirmed>d__30::service
+	// ServiceClient TabletSyncClient/<RemoveConfirmed>d__32::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_4;
-	// SyncDeletedReportException TabletSyncClient/<RemoveConfirmed>d__30::deletion
+	// SyncDeletedReportException TabletSyncClient/<RemoveConfirmed>d__32::deletion
 	SyncDeletedReportException_t61C5B4988B415A3BF9952AFCF16F49E0D7C7740A* ___deletion_5;
-	// TabletSyncClient/<>c__DisplayClass30_0 TabletSyncClient/<RemoveConfirmed>d__30::<>8__1
-	U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206* ___U3CU3E8__1_6;
-	// MainScript TabletSyncClient/<RemoveConfirmed>d__30::owner
+	// TabletSyncClient/<>c__DisplayClass32_0 TabletSyncClient/<RemoveConfirmed>d__32::<>8__1
+	U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D* ___U3CU3E8__1_6;
+	// MainScript TabletSyncClient/<RemoveConfirmed>d__32::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_7;
-	// ReportSyncResult TabletSyncClient/<RemoveConfirmed>d__30::<result>5__2
+	// ReportSyncResult TabletSyncClient/<RemoveConfirmed>d__32::<result>5__2
 	ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43* ___U3CresultU3E5__2_8;
-	// Rapport[] TabletSyncClient/<RemoveConfirmed>d__30::<remaining>5__3
+	// Rapport[] TabletSyncClient/<RemoveConfirmed>d__32::<remaining>5__3
 	RapportU5BU5D_t389AE0AA323AC3F97640FE49A24D144C010203AF* ___U3CremainingU3E5__3_9;
 };
 
-// TabletSyncClient/<Request>d__24
-struct U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579  : public RuntimeObject
+// TabletSyncClient/<Request>d__25
+struct U3CRequestU3Ed__25_tBB3F39300651D39FCF62B872E58A83CCC31FA360  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<Request>d__24::<>1__state
+	// System.Int32 TabletSyncClient/<Request>d__25::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<Request>d__24::<>2__current
+	// System.Object TabletSyncClient/<Request>d__25::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// MainScript TabletSyncClient/<Request>d__24::owner
+	// MainScript TabletSyncClient/<Request>d__25::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_2;
-	// System.Action`2<Newtonsoft.Json.Linq.JToken,System.String> TabletSyncClient/<Request>d__24::callback
+	// System.Action`2<Newtonsoft.Json.Linq.JToken,System.String> TabletSyncClient/<Request>d__25::callback
 	Action_2_t3880D255137BC000C14FEB45EE4BCFAA4901ECAB* ___callback_3;
-	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<Request>d__24::request
+	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<Request>d__25::request
 	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___request_4;
-	// System.Action`1<System.Single> TabletSyncClient/<Request>d__24::transfer
+	// System.Action`1<System.Single> TabletSyncClient/<Request>d__25::transfer
 	Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* ___transfer_5;
-	// UnityEngine.Networking.UnityWebRequestAsyncOperation TabletSyncClient/<Request>d__24::<operation>5__2
+	// UnityEngine.Networking.UnityWebRequestAsyncOperation TabletSyncClient/<Request>d__25::<operation>5__2
 	UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* ___U3CoperationU3E5__2_6;
-	// System.String TabletSyncClient/<Request>d__24::<error>5__3
+	// System.String TabletSyncClient/<Request>d__25::<error>5__3
 	String_t* ___U3CerrorU3E5__3_7;
 };
 
-// TabletSyncClient/<ResumeAcceptedBaseline>d__34
-struct U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742  : public RuntimeObject
+// TabletSyncClient/<ResumeAcceptedBaseline>d__36
+struct U3CResumeAcceptedBaselineU3Ed__36_t4A528B49EE46D35BB6E2605C90B22BDCC913B234  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<ResumeAcceptedBaseline>d__34::<>1__state
+	// System.Int32 TabletSyncClient/<ResumeAcceptedBaseline>d__36::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<ResumeAcceptedBaseline>d__34::<>2__current
+	// System.Object TabletSyncClient/<ResumeAcceptedBaseline>d__36::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// Rapport TabletSyncClient/<ResumeAcceptedBaseline>d__34::report
+	// Rapport TabletSyncClient/<ResumeAcceptedBaseline>d__36::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
-	// ServiceClient TabletSyncClient/<ResumeAcceptedBaseline>d__34::service
+	// ServiceClient TabletSyncClient/<ResumeAcceptedBaseline>d__36::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_3;
-	// MainScript TabletSyncClient/<ResumeAcceptedBaseline>d__34::owner
+	// MainScript TabletSyncClient/<ResumeAcceptedBaseline>d__36::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_4;
-	// System.String TabletSyncClient/<ResumeAcceptedBaseline>d__34::token
+	// System.String TabletSyncClient/<ResumeAcceptedBaseline>d__36::token
 	String_t* ___token_5;
-	// TabletSyncClient/<>c__DisplayClass34_0 TabletSyncClient/<ResumeAcceptedBaseline>d__34::<>8__1
-	U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389* ___U3CU3E8__1_6;
-	// System.String TabletSyncClient/<ResumeAcceptedBaseline>d__34::<hash>5__2
+	// TabletSyncClient/<>c__DisplayClass36_0 TabletSyncClient/<ResumeAcceptedBaseline>d__36::<>8__1
+	U3CU3Ec__DisplayClass36_0_t0CCE5598F0ADA77C8A77129319A92CC6EF7C166A* ___U3CU3E8__1_6;
+	// System.String TabletSyncClient/<ResumeAcceptedBaseline>d__36::<hash>5__2
 	String_t* ___U3ChashU3E5__2_7;
-	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<ResumeAcceptedBaseline>d__34::<request>5__3
+	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<ResumeAcceptedBaseline>d__36::<request>5__3
 	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___U3CrequestU3E5__3_8;
 };
 
-// TabletSyncClient/<SendAvailableReport>d__33
-struct U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC  : public RuntimeObject
+// TabletSyncClient/<SendAttachment>d__24
+struct U3CSendAttachmentU3Ed__24_t4A79BD20F2CF880BAEF5FDEECFFEE0F205EC561E  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<SendAvailableReport>d__33::<>1__state
+	// System.Int32 TabletSyncClient/<SendAttachment>d__24::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<SendAvailableReport>d__33::<>2__current
+	// System.Object TabletSyncClient/<SendAttachment>d__24::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// Rapport TabletSyncClient/<SendAvailableReport>d__33::report
+	// System.String TabletSyncClient/<SendAttachment>d__24::saveId
+	String_t* ___saveId_2;
+	// System.Int32 TabletSyncClient/<SendAttachment>d__24::reportId
+	int32_t ___reportId_3;
+	// System.String TabletSyncClient/<SendAttachment>d__24::payloadHash
+	String_t* ___payloadHash_4;
+	// MainScript TabletSyncClient/<SendAttachment>d__24::owner
+	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_5;
+	// System.String TabletSyncClient/<SendAttachment>d__24::token
+	String_t* ___token_6;
+	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<SendAttachment>d__24::file
+	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___file_7;
+	// System.Int32 TabletSyncClient/<SendAttachment>d__24::number
+	int32_t ___number_8;
+	// System.Int32 TabletSyncClient/<SendAttachment>d__24::total
+	int32_t ___total_9;
+	// System.Action`1<Newtonsoft.Json.Linq.JObject> TabletSyncClient/<SendAttachment>d__24::done
+	Action_1_tCB836D797B953CF353359CF7437BC640226B9F85* ___done_10;
+	// System.Boolean TabletSyncClient/<SendAttachment>d__24::resumable
+	bool ___resumable_11;
+	// TabletSyncClient/<>c__DisplayClass24_0 TabletSyncClient/<SendAttachment>d__24::<>8__1
+	U3CU3Ec__DisplayClass24_0_tB4D7A2C9ADFA28FC5276114EDEEA9E77D9A08177* ___U3CU3E8__1_12;
+	// TabletSyncClient/<>c__DisplayClass24_1 TabletSyncClient/<SendAttachment>d__24::<>8__2
+	U3CU3Ec__DisplayClass24_1_t3CE23C5114456665076D54731EFFFBB982267FD7* ___U3CU3E8__2_13;
+	// System.Int32 TabletSyncClient/<SendAttachment>d__24::<count>5__2
+	int32_t ___U3CcountU3E5__2_14;
+	// System.Collections.Generic.HashSet`1<System.Int32> TabletSyncClient/<SendAttachment>d__24::<received>5__3
+	HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* ___U3CreceivedU3E5__3_15;
+	// System.Int32 TabletSyncClient/<SendAttachment>d__24::<i>5__4
+	int32_t ___U3CiU3E5__4_16;
+	// System.String TabletSyncClient/<SendAttachment>d__24::<step>5__5
+	String_t* ___U3CstepU3E5__5_17;
+	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<SendAttachment>d__24::<request>5__6
+	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___U3CrequestU3E5__6_18;
+};
+
+// TabletSyncClient/<SendAvailableReport>d__35
+struct U3CSendAvailableReportU3Ed__35_t938D8DE54DEC06FCEBD75FF7C0F930E4E955F2DB  : public RuntimeObject
+{
+	// System.Int32 TabletSyncClient/<SendAvailableReport>d__35::<>1__state
+	int32_t ___U3CU3E1__state_0;
+	// System.Object TabletSyncClient/<SendAvailableReport>d__35::<>2__current
+	RuntimeObject* ___U3CU3E2__current_1;
+	// Rapport TabletSyncClient/<SendAvailableReport>d__35::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
-	// MainScript TabletSyncClient/<SendAvailableReport>d__33::owner
+	// MainScript TabletSyncClient/<SendAvailableReport>d__35::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_3;
-	// System.String TabletSyncClient/<SendAvailableReport>d__33::token
+	// System.String TabletSyncClient/<SendAvailableReport>d__35::token
 	String_t* ___token_4;
-	// ServiceClient TabletSyncClient/<SendAvailableReport>d__33::service
+	// ServiceClient TabletSyncClient/<SendAvailableReport>d__35::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_5;
-	// System.Action`1<ReportSyncResult> TabletSyncClient/<SendAvailableReport>d__33::callback
+	// System.Action`1<ReportSyncResult> TabletSyncClient/<SendAvailableReport>d__35::callback
 	Action_1_tA1EC1C85A758F528167F8850DCA99AC3D1E2D5F7* ___callback_6;
-	// System.Action`1<System.Int32> TabletSyncClient/<SendAvailableReport>d__33::statusConfirmed
+	// System.Action`1<System.Int32> TabletSyncClient/<SendAvailableReport>d__35::statusConfirmed
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___statusConfirmed_7;
-	// TabletSyncClient/<>c__DisplayClass33_0 TabletSyncClient/<SendAvailableReport>d__33::<>8__1
-	U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62* ___U3CU3E8__1_8;
-	// System.Boolean TabletSyncClient/<SendAvailableReport>d__33::requireAllFiles
+	// TabletSyncClient/<>c__DisplayClass35_0 TabletSyncClient/<SendAvailableReport>d__35::<>8__1
+	U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23* ___U3CU3E8__1_8;
+	// System.Boolean TabletSyncClient/<SendAvailableReport>d__35::requireAllFiles
 	bool ___requireAllFiles_9;
-	// System.Int32 TabletSyncClient/<SendAvailableReport>d__33::<attempt>5__2
+	// System.Int32 TabletSyncClient/<SendAvailableReport>d__35::<attempt>5__2
 	int32_t ___U3CattemptU3E5__2_10;
 };
 
-// TabletSyncClient/<SendReport>d__35
-struct U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F  : public RuntimeObject
+// TabletSyncClient/<SendReport>d__37
+struct U3CSendReportU3Ed__37_tCA216B4B9E62872AF63730A5BEC9ABBEC77C72A6  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<SendReport>d__35::<>1__state
+	// System.Int32 TabletSyncClient/<SendReport>d__37::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<SendReport>d__35::<>2__current
+	// System.Object TabletSyncClient/<SendReport>d__37::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// MainScript TabletSyncClient/<SendReport>d__35::owner
+	// MainScript TabletSyncClient/<SendReport>d__37::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_2;
-	// Rapport TabletSyncClient/<SendReport>d__35::report
+	// Rapport TabletSyncClient/<SendReport>d__37::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_3;
-	// ServiceClient TabletSyncClient/<SendReport>d__35::service
+	// ServiceClient TabletSyncClient/<SendReport>d__37::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_4;
-	// TabletSyncClient/<>c__DisplayClass35_1 TabletSyncClient/<SendReport>d__35::<>8__1
-	U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5* ___U3CU3E8__1_5;
-	// TabletSyncClient/<>c__DisplayClass35_0 TabletSyncClient/<SendReport>d__35::<>8__2
-	U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23* ___U3CU3E8__2_6;
-	// System.String TabletSyncClient/<SendReport>d__35::token
+	// TabletSyncClient/<>c__DisplayClass37_1 TabletSyncClient/<SendReport>d__37::<>8__1
+	U3CU3Ec__DisplayClass37_1_t0E6CF4C0B4A8F9F897DC88A6CBAD04A876CBCEE2* ___U3CU3E8__1_5;
+	// TabletSyncClient/<>c__DisplayClass37_0 TabletSyncClient/<SendReport>d__37::<>8__2
+	U3CU3Ec__DisplayClass37_0_t5CE10F5E08FA617C4A2D99EB0A291A9F0CB1CB31* ___U3CU3E8__2_6;
+	// System.String TabletSyncClient/<SendReport>d__37::token
 	String_t* ___token_7;
-	// System.Action`1<ReportSyncResult> TabletSyncClient/<SendReport>d__35::callback
+	// System.Action`1<ReportSyncResult> TabletSyncClient/<SendReport>d__37::callback
 	Action_1_tA1EC1C85A758F528167F8850DCA99AC3D1E2D5F7* ___callback_8;
-	// TabletSyncClient/<>c__DisplayClass35_2 TabletSyncClient/<SendReport>d__35::<>8__3
-	U3CU3Ec__DisplayClass35_2_t9B00DC590EA56F5E7318C2E6746A098E4E80E24E* ___U3CU3E8__3_9;
-	// TabletSyncClient/<>c__DisplayClass35_3 TabletSyncClient/<SendReport>d__35::<>8__4
-	U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB* ___U3CU3E8__4_10;
-	// TabletSyncClient/<>c__DisplayClass35_4 TabletSyncClient/<SendReport>d__35::<>8__5
-	U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59* ___U3CU3E8__5_11;
-	// System.Action`1<System.Int32> TabletSyncClient/<SendReport>d__35::statusConfirmed
-	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___statusConfirmed_12;
-	// TabletSyncClient/<>c__DisplayClass35_5 TabletSyncClient/<SendReport>d__35::<>8__6
-	U3CU3Ec__DisplayClass35_5_t2151E324DA095027D7AEE9C9245E5E118B723CF6* ___U3CU3E8__6_13;
-	// System.String TabletSyncClient/<SendReport>d__35::<logicalHash>5__2
-	String_t* ___U3ClogicalHashU3E5__2_14;
-	// System.String TabletSyncClient/<SendReport>d__35::<payloadHash>5__3
-	String_t* ___U3CpayloadHashU3E5__3_15;
-	// System.String TabletSyncClient/<SendReport>d__35::<acknowledgedPayload>5__4
-	String_t* ___U3CacknowledgedPayloadU3E5__4_16;
-	// System.Boolean TabletSyncClient/<SendReport>d__35::<completedSave>5__5
-	bool ___U3CcompletedSaveU3E5__5_17;
-	// System.String TabletSyncClient/<SendReport>d__35::<currentHash>5__6
-	String_t* ___U3CcurrentHashU3E5__6_18;
-	// System.String TabletSyncClient/<SendReport>d__35::<previousPayload>5__7
-	String_t* ___U3CpreviousPayloadU3E5__7_19;
-	// System.Boolean TabletSyncClient/<SendReport>d__35::<saved>5__8
-	bool ___U3CsavedU3E5__8_20;
-	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<SendReport>d__35::<request>5__9
-	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___U3CrequestU3E5__9_21;
-	// System.Collections.Generic.IEnumerator`1<Newtonsoft.Json.Linq.JToken> TabletSyncClient/<SendReport>d__35::<>7__wrap9
-	RuntimeObject* ___U3CU3E7__wrap9_22;
-	// Newtonsoft.Json.Linq.JObject TabletSyncClient/<SendReport>d__35::<file>5__11
-	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___U3CfileU3E5__11_23;
+	// TabletSyncClient/<>c__DisplayClass37_2 TabletSyncClient/<SendReport>d__37::<>8__3
+	U3CU3Ec__DisplayClass37_2_t6D72DE00804DED980D8232F483A0FF1F4CC5D58C* ___U3CU3E8__3_9;
+	// System.Action`1<System.Int32> TabletSyncClient/<SendReport>d__37::statusConfirmed
+	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___statusConfirmed_10;
+	// TabletSyncClient/<>c__DisplayClass37_3 TabletSyncClient/<SendReport>d__37::<>8__4
+	U3CU3Ec__DisplayClass37_3_tDF954E8E37219145F8594A3CD6064F7995029933* ___U3CU3E8__4_11;
+	// System.String TabletSyncClient/<SendReport>d__37::<logicalHash>5__2
+	String_t* ___U3ClogicalHashU3E5__2_12;
+	// TabletSyncContract/CompletionExpectation TabletSyncClient/<SendReport>d__37::<completion>5__3
+	CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C* ___U3CcompletionU3E5__3_13;
+	// System.String TabletSyncClient/<SendReport>d__37::<payloadHash>5__4
+	String_t* ___U3CpayloadHashU3E5__4_14;
+	// System.String TabletSyncClient/<SendReport>d__37::<acknowledgedPayload>5__5
+	String_t* ___U3CacknowledgedPayloadU3E5__5_15;
+	// System.Boolean TabletSyncClient/<SendReport>d__37::<completedSave>5__6
+	bool ___U3CcompletedSaveU3E5__6_16;
+	// System.String TabletSyncClient/<SendReport>d__37::<currentHash>5__7
+	String_t* ___U3CcurrentHashU3E5__7_17;
+	// System.String TabletSyncClient/<SendReport>d__37::<previousPayload>5__8
+	String_t* ___U3CpreviousPayloadU3E5__8_18;
+	// System.Boolean TabletSyncClient/<SendReport>d__37::<saved>5__9
+	bool ___U3CsavedU3E5__9_19;
+	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<SendReport>d__37::<request>5__10
+	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___U3CrequestU3E5__10_20;
+	// System.Int32 TabletSyncClient/<SendReport>d__37::<fileNumber>5__11
+	int32_t ___U3CfileNumberU3E5__11_21;
+	// System.Collections.Generic.IEnumerator`1<Newtonsoft.Json.Linq.JToken> TabletSyncClient/<SendReport>d__37::<>7__wrap11
+	RuntimeObject* ___U3CU3E7__wrap11_22;
 };
 
-// TabletSyncClient/<SendTitle>d__27
-struct U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51  : public RuntimeObject
+// TabletSyncClient/<SendTitle>d__29
+struct U3CSendTitleU3Ed__29_tAC1735EE5C21DD832AC90B3866EDC26A9C0E149E  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<SendTitle>d__27::<>1__state
+	// System.Int32 TabletSyncClient/<SendTitle>d__29::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<SendTitle>d__27::<>2__current
+	// System.Object TabletSyncClient/<SendTitle>d__29::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// Rapport TabletSyncClient/<SendTitle>d__27::report
+	// Rapport TabletSyncClient/<SendTitle>d__29::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_2;
-	// MainScript TabletSyncClient/<SendTitle>d__27::owner
+	// MainScript TabletSyncClient/<SendTitle>d__29::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_3;
-	// System.String TabletSyncClient/<SendTitle>d__27::token
+	// System.String TabletSyncClient/<SendTitle>d__29::token
 	String_t* ___token_4;
-	// ServiceClient TabletSyncClient/<SendTitle>d__27::service
+	// ServiceClient TabletSyncClient/<SendTitle>d__29::service
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___service_5;
-	// TabletSyncClient/<>c__DisplayClass27_0 TabletSyncClient/<SendTitle>d__27::<>8__1
-	U3CU3Ec__DisplayClass27_0_tE54C3D49DE48F52AF7598691FB07D69F5617CDC7* ___U3CU3E8__1_6;
-	// System.String TabletSyncClient/<SendTitle>d__27::<title>5__2
+	// TabletSyncClient/<>c__DisplayClass29_0 TabletSyncClient/<SendTitle>d__29::<>8__1
+	U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A* ___U3CU3E8__1_6;
+	// System.String TabletSyncClient/<SendTitle>d__29::<title>5__2
 	String_t* ___U3CtitleU3E5__2_7;
-	// System.Int32 TabletSyncClient/<SendTitle>d__27::<employee>5__3
+	// System.Int32 TabletSyncClient/<SendTitle>d__29::<employee>5__3
 	int32_t ___U3CemployeeU3E5__3_8;
-	// System.String TabletSyncClient/<SendTitle>d__27::<api>5__4
+	// System.String TabletSyncClient/<SendTitle>d__29::<api>5__4
 	String_t* ___U3CapiU3E5__4_9;
-	// System.String TabletSyncClient/<SendTitle>d__27::<original>5__5
+	// System.String TabletSyncClient/<SendTitle>d__29::<original>5__5
 	String_t* ___U3CoriginalU3E5__5_10;
-	// System.String TabletSyncClient/<SendTitle>d__27::<expected>5__6
+	// System.String TabletSyncClient/<SendTitle>d__29::<expected>5__6
 	String_t* ___U3CexpectedU3E5__6_11;
-	// System.Boolean TabletSyncClient/<SendTitle>d__27::<titleOnly>5__7
+	// System.Boolean TabletSyncClient/<SendTitle>d__29::<titleOnly>5__7
 	bool ___U3CtitleOnlyU3E5__7_12;
-	// System.Boolean TabletSyncClient/<SendTitle>d__27::<stored>5__8
+	// System.Boolean TabletSyncClient/<SendTitle>d__29::<stored>5__8
 	bool ___U3CstoredU3E5__8_13;
-	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<SendTitle>d__27::<request>5__9
+	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<SendTitle>d__29::<request>5__9
 	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___U3CrequestU3E5__9_14;
 };
 
@@ -20377,31 +20472,31 @@ struct U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9  : public RuntimeObject
 {
 };
 
-// TabletSyncContract/<>c__DisplayClass12_0
-struct U3CU3Ec__DisplayClass12_0_t88A25596A078E9F8418689A616130F0396D7A4A5  : public RuntimeObject
+// TabletSyncContract/<>c__DisplayClass14_0
+struct U3CU3Ec__DisplayClass14_0_t58D5588D132994B988563AC3FE2CDE7808FCBA8D  : public RuntimeObject
 {
-	// Newtonsoft.Json.Linq.JObject TabletSyncContract/<>c__DisplayClass12_0::file
+	// Newtonsoft.Json.Linq.JObject TabletSyncContract/<>c__DisplayClass14_0::file
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* ___file_0;
 };
 
-// TabletSyncContract/<>c__DisplayClass19_0
-struct U3CU3Ec__DisplayClass19_0_tB63FE83386C53A358015C941F3A09A79A66723FA  : public RuntimeObject
+// TabletSyncContract/<>c__DisplayClass21_0
+struct U3CU3Ec__DisplayClass21_0_tFCFF717EE15860F223F2C7EA9A7E5963E935E117  : public RuntimeObject
 {
-	// Rapport TabletSyncContract/<>c__DisplayClass19_0::report
+	// Rapport TabletSyncContract/<>c__DisplayClass21_0::report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___report_0;
 };
 
-// TabletSyncContract/<>c__DisplayClass19_1
-struct U3CU3Ec__DisplayClass19_1_t590A9F14FF3818A30D43D1C168A367892F72898D  : public RuntimeObject
+// TabletSyncContract/<>c__DisplayClass21_1
+struct U3CU3Ec__DisplayClass21_1_t2B84037982A05D3A37E95972C20CC05AD8F97AE0  : public RuntimeObject
 {
-	// PjTableau TabletSyncContract/<>c__DisplayClass19_1::row
+	// PjTableau TabletSyncContract/<>c__DisplayClass21_1::row
 	PjTableau_t73359227D599B909A65F958E57D3DCA0382ABA8D* ___row_0;
 };
 
-// TabletSyncContract/<>c__DisplayClass19_2
-struct U3CU3Ec__DisplayClass19_2_t11A8CCD8B1BBE8421380BD7B3BC12873F808DED9  : public RuntimeObject
+// TabletSyncContract/<>c__DisplayClass21_2
+struct U3CU3Ec__DisplayClass21_2_t963ED789B620F8C0903EA313D92C77DA2D3F032E  : public RuntimeObject
 {
-	// System.String[] TabletSyncContract/<>c__DisplayClass19_2::ids
+	// System.String[] TabletSyncContract/<>c__DisplayClass21_2::ids
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___ids_0;
 };
 
@@ -22085,6 +22180,21 @@ struct ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831  : public Runtim
 	ServiceClient_t07C84893BDB4121BAF09BDF559688F4714F9541D* ___Service_0;
 	// Rapport SyncConflictModal/Session/ConflictTarget::Report
 	Rapport_t0DED00B7690FCCDE651FB02E35DD4AFF93E927D2* ___Report_1;
+};
+
+// TabletSyncClient/<>c__DisplayClass24_0/<<SendAttachment>g__Control|2>d
+struct U3CU3CSendAttachmentU3Eg__ControlU7C2U3Ed_t4CC602A1487F8FDDA35B120A8B56E166ABFA6CEF  : public RuntimeObject
+{
+	// System.Int32 TabletSyncClient/<>c__DisplayClass24_0/<<SendAttachment>g__Control|2>d::<>1__state
+	int32_t ___U3CU3E1__state_0;
+	// System.Object TabletSyncClient/<>c__DisplayClass24_0/<<SendAttachment>g__Control|2>d::<>2__current
+	RuntimeObject* ___U3CU3E2__current_1;
+	// TabletSyncClient/<>c__DisplayClass24_0 TabletSyncClient/<>c__DisplayClass24_0/<<SendAttachment>g__Control|2>d::<>4__this
+	U3CU3Ec__DisplayClass24_0_tB4D7A2C9ADFA28FC5276114EDEEA9E77D9A08177* ___U3CU3E4__this_2;
+	// System.String TabletSyncClient/<>c__DisplayClass24_0/<<SendAttachment>g__Control|2>d::mode
+	String_t* ___mode_3;
+	// UnityEngine.Networking.UnityWebRequest TabletSyncClient/<>c__DisplayClass24_0/<<SendAttachment>g__Control|2>d::<request>5__2
+	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___U3CrequestU3E5__2_4;
 };
 
 // System.Data.TypeLimiter/Scope/<>c
@@ -30853,6 +30963,21 @@ struct __StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F
 	};
 };
 
+// <PrivateImplementationDetails>/__StaticArrayInitTypeSize=20
+struct __StaticArrayInitTypeSizeU3D20_tA394C0A7DC4F4F05D2190B09E23BDE8536718D72 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D20_tA394C0A7DC4F4F05D2190B09E23BDE8536718D72__padding[20];
+	};
+};
+
 // <PrivateImplementationDetails>/__StaticArrayInitTypeSize=12
 struct __StaticArrayInitTypeSizeU3D12_t32C4FAAB522AC6551334F4E397A28A8CF95552DD 
 {
@@ -35583,10 +35708,10 @@ struct SnapshotScalarConverter_t4C515AAD6F1D51BD4AC044C3B9B909FC0A573E26  : publ
 {
 };
 
-// TabletSyncContract/<>c__DisplayClass3_1
-struct U3CU3Ec__DisplayClass3_1_t24CD4E6284C56D6E20C2CFB0160C21DB05A0E124 
+// TabletSyncContract/<>c__DisplayClass5_1
+struct U3CU3Ec__DisplayClass5_1_t84AD002827F35199922476CE8D3CA6C356530EB5 
 {
-	// System.IO.FileStream TabletSyncContract/<>c__DisplayClass3_1::output
+	// System.IO.FileStream TabletSyncContract/<>c__DisplayClass5_1::output
 	FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8* ___output_0;
 };
 
@@ -46985,59 +47110,59 @@ struct Result_tBEBF555661C3E631D77404276F9D7D3D954C4E50
 	int64_t ___value___2;
 };
 
-// RapportManager/<RunSync>d__25
-struct U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC  : public RuntimeObject
+// RapportManager/<RunSync>d__27
+struct U3CRunSyncU3Ed__27_t97B8B8992100659CAA240339EDC7E4F221C0B07F  : public RuntimeObject
 {
-	// System.Int32 RapportManager/<RunSync>d__25::<>1__state
+	// System.Int32 RapportManager/<RunSync>d__27::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object RapportManager/<RunSync>d__25::<>2__current
+	// System.Object RapportManager/<RunSync>d__27::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// RapportManager RapportManager/<RunSync>d__25::<>4__this
+	// RapportManager RapportManager/<RunSync>d__27::<>4__this
 	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_2;
-	// System.Action`1<SyncBatchResult> RapportManager/<RunSync>d__25::callback
+	// System.Action`1<SyncBatchResult> RapportManager/<RunSync>d__27::callback
 	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___callback_3;
-	// System.Int32 RapportManager/<RunSync>d__25::serviceOffset
+	// System.Int32 RapportManager/<RunSync>d__27::serviceOffset
 	int32_t ___serviceOffset_4;
-	// System.Nullable`1<System.Int32> RapportManager/<RunSync>d__25::reportIndex
+	// System.Nullable`1<System.Int32> RapportManager/<RunSync>d__27::reportIndex
 	Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 ___reportIndex_5;
-	// RapportManager/<>c__DisplayClass25_1 RapportManager/<RunSync>d__25::<>8__1
-	U3CU3Ec__DisplayClass25_1_t49487C3E83560435957BEF74C023E90C8C5A3B3A* ___U3CU3E8__1_6;
-	// RapportManager/<>c__DisplayClass25_0 RapportManager/<RunSync>d__25::<>8__2
-	U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3* ___U3CU3E8__2_7;
-	// System.Boolean RapportManager/<RunSync>d__25::showList
+	// RapportManager/<>c__DisplayClass27_1 RapportManager/<RunSync>d__27::<>8__1
+	U3CU3Ec__DisplayClass27_1_t8E67BD4BD5D9BAD6B77837BBD75C577C032ECC80* ___U3CU3E8__1_6;
+	// RapportManager/<>c__DisplayClass27_0 RapportManager/<RunSync>d__27::<>8__2
+	U3CU3Ec__DisplayClass27_0_tF4C2CA6F75BF54805E2964746C37373FB9D918F7* ___U3CU3E8__2_7;
+	// System.Boolean RapportManager/<RunSync>d__27::showList
 	bool ___showList_8;
-	// System.Int32 RapportManager/<RunSync>d__25::<submittedReportId>5__2
+	// System.Int32 RapportManager/<RunSync>d__27::<submittedReportId>5__2
 	int32_t ___U3CsubmittedReportIdU3E5__2_9;
-	// System.Int32 RapportManager/<RunSync>d__25::<requestedStatus>5__3
+	// System.Int32 RapportManager/<RunSync>d__27::<requestedStatus>5__3
 	int32_t ___U3CrequestedStatusU3E5__3_10;
-	// UnityEngine.GameObject RapportManager/<RunSync>d__25::<openWindow>5__4
+	// UnityEngine.GameObject RapportManager/<RunSync>d__27::<openWindow>5__4
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CopenWindowU3E5__4_11;
-	// System.String RapportManager/<RunSync>d__25::<openServiceId>5__5
+	// System.String RapportManager/<RunSync>d__27::<openServiceId>5__5
 	String_t* ___U3CopenServiceIdU3E5__5_12;
-	// System.String RapportManager/<RunSync>d__25::<openContainer>5__6
+	// System.String RapportManager/<RunSync>d__27::<openContainer>5__6
 	String_t* ___U3CopenContainerU3E5__6_13;
-	// ServiceClient[] RapportManager/<RunSync>d__25::<services>5__7
+	// ServiceClient[] RapportManager/<RunSync>d__27::<services>5__7
 	ServiceClientU5BU5D_t21FEE7F4B5E38F0914100C63547BF0BA909D6249* ___U3CservicesU3E5__7_14;
-	// System.Int32 RapportManager/<RunSync>d__25::<i>5__8
+	// System.Int32 RapportManager/<RunSync>d__27::<i>5__8
 	int32_t ___U3CiU3E5__8_15;
 };
 
-// RapportManager/<RunSyncSafely>d__24
-struct U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1  : public RuntimeObject
+// RapportManager/<RunSyncSafely>d__26
+struct U3CRunSyncSafelyU3Ed__26_t24E242DC05081AB7060304D9EA52999AAEFC46A5  : public RuntimeObject
 {
-	// System.Int32 RapportManager/<RunSyncSafely>d__24::<>1__state
+	// System.Int32 RapportManager/<RunSyncSafely>d__26::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object RapportManager/<RunSyncSafely>d__24::<>2__current
+	// System.Object RapportManager/<RunSyncSafely>d__26::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// RapportManager RapportManager/<RunSyncSafely>d__24::<>4__this
+	// RapportManager RapportManager/<RunSyncSafely>d__26::<>4__this
 	RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F* ___U3CU3E4__this_2;
-	// System.Action`1<SyncBatchResult> RapportManager/<RunSyncSafely>d__24::callback
+	// System.Action`1<SyncBatchResult> RapportManager/<RunSyncSafely>d__26::callback
 	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___callback_3;
-	// System.Int32 RapportManager/<RunSyncSafely>d__24::serviceOffset
+	// System.Int32 RapportManager/<RunSyncSafely>d__26::serviceOffset
 	int32_t ___serviceOffset_4;
-	// System.Nullable`1<System.Int32> RapportManager/<RunSyncSafely>d__24::reportIndex
+	// System.Nullable`1<System.Int32> RapportManager/<RunSyncSafely>d__26::reportIndex
 	Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 ___reportIndex_5;
-	// System.Boolean RapportManager/<RunSyncSafely>d__24::showList
+	// System.Boolean RapportManager/<RunSyncSafely>d__26::showList
 	bool ___showList_6;
 };
 
@@ -47522,46 +47647,46 @@ struct U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4  : public Ru
 	RuntimeObject* ___U3CU3E7__wrap20_27;
 };
 
-// TabletSyncClient/<SendBatch>d__29
-struct U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675  : public RuntimeObject
+// TabletSyncClient/<SendBatch>d__31
+struct U3CSendBatchU3Ed__31_t60D505CB91A8DE45A636D6839F8F1C74CC027E79  : public RuntimeObject
 {
-	// System.Int32 TabletSyncClient/<SendBatch>d__29::<>1__state
+	// System.Int32 TabletSyncClient/<SendBatch>d__31::<>1__state
 	int32_t ___U3CU3E1__state_0;
-	// System.Object TabletSyncClient/<SendBatch>d__29::<>2__current
+	// System.Object TabletSyncClient/<SendBatch>d__31::<>2__current
 	RuntimeObject* ___U3CU3E2__current_1;
-	// MainScript TabletSyncClient/<SendBatch>d__29::owner
+	// MainScript TabletSyncClient/<SendBatch>d__31::owner
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___owner_2;
-	// System.Boolean TabletSyncClient/<SendBatch>d__29::pendingOnly
+	// System.Boolean TabletSyncClient/<SendBatch>d__31::pendingOnly
 	bool ___pendingOnly_3;
-	// System.Nullable`1<System.Int32> TabletSyncClient/<SendBatch>d__29::clientIndex
+	// System.Nullable`1<System.Int32> TabletSyncClient/<SendBatch>d__31::clientIndex
 	Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 ___clientIndex_4;
-	// System.Nullable`1<System.Int32> TabletSyncClient/<SendBatch>d__29::reportIndex
+	// System.Nullable`1<System.Int32> TabletSyncClient/<SendBatch>d__31::reportIndex
 	Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 ___reportIndex_5;
-	// System.Boolean TabletSyncClient/<SendBatch>d__29::sendAttachments
+	// System.Boolean TabletSyncClient/<SendBatch>d__31::sendAttachments
 	bool ___sendAttachments_6;
-	// System.Action`1<SyncBatchResult> TabletSyncClient/<SendBatch>d__29::callback
+	// System.Action`1<SyncBatchResult> TabletSyncClient/<SendBatch>d__31::callback
 	Action_1_tB139277354DED313EB56812416DFD6A6BFBB8ACC* ___callback_7;
-	// TabletSyncClient/<>c__DisplayClass29_0 TabletSyncClient/<SendBatch>d__29::<>8__1
-	U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A* ___U3CU3E8__1_8;
-	// System.String TabletSyncClient/<SendBatch>d__29::token
+	// TabletSyncClient/<>c__DisplayClass31_0 TabletSyncClient/<SendBatch>d__31::<>8__1
+	U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33* ___U3CU3E8__1_8;
+	// System.String TabletSyncClient/<SendBatch>d__31::token
 	String_t* ___token_9;
-	// System.Boolean TabletSyncClient/<SendBatch>d__29::requireAllFiles
+	// System.Boolean TabletSyncClient/<SendBatch>d__31::requireAllFiles
 	bool ___requireAllFiles_10;
-	// TabletSyncClient/<>c__DisplayClass29_1 TabletSyncClient/<SendBatch>d__29::<>8__2
-	U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4* ___U3CU3E8__2_11;
-	// TabletSyncClient/<>c__DisplayClass29_3 TabletSyncClient/<SendBatch>d__29::<>8__3
-	U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85* ___U3CU3E8__3_12;
-	// TabletSyncClient/<>c__DisplayClass29_2 TabletSyncClient/<SendBatch>d__29::<>8__4
-	U3CU3Ec__DisplayClass29_2_t38DEF4BEC54EB14587EBDBBEE4179BA62E4ACAFB* ___U3CU3E8__4_13;
-	// TabletSyncClient/<>c__DisplayClass29_4 TabletSyncClient/<SendBatch>d__29::<>8__5
-	U3CU3Ec__DisplayClass29_4_t343DB530B2A72513CE9AC7D739393D0ED0EA95E7* ___U3CU3E8__5_14;
-	// SyncBatchResult TabletSyncClient/<SendBatch>d__29::<batch>5__2
+	// TabletSyncClient/<>c__DisplayClass31_1 TabletSyncClient/<SendBatch>d__31::<>8__2
+	U3CU3Ec__DisplayClass31_1_tC774500B33220703FAA5BB0EEB66F4E649BEA5A8* ___U3CU3E8__2_11;
+	// TabletSyncClient/<>c__DisplayClass31_3 TabletSyncClient/<SendBatch>d__31::<>8__3
+	U3CU3Ec__DisplayClass31_3_tBA53D276495E1C5736CD064722FC88E77F1E35D0* ___U3CU3E8__3_12;
+	// TabletSyncClient/<>c__DisplayClass31_2 TabletSyncClient/<SendBatch>d__31::<>8__4
+	U3CU3Ec__DisplayClass31_2_t34BA16FC9259E8E2076E87503CB33E2A57A1D9C0* ___U3CU3E8__4_13;
+	// TabletSyncClient/<>c__DisplayClass31_4 TabletSyncClient/<SendBatch>d__31::<>8__5
+	U3CU3Ec__DisplayClass31_4_tCA1A3070F67F3845F1D09923BFD966CCF3BDE2E3* ___U3CU3E8__5_14;
+	// SyncBatchResult TabletSyncClient/<SendBatch>d__31::<batch>5__2
 	SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE* ___U3CbatchU3E5__2_15;
-	// System.Collections.Generic.List`1<System.Action> TabletSyncClient/<SendBatch>d__29::<mediaJobs>5__3
+	// System.Collections.Generic.List`1<System.Action> TabletSyncClient/<SendBatch>d__31::<mediaJobs>5__3
 	List_1_tDB72209F35D56F62A287633F9450978E90B90987* ___U3CmediaJobsU3E5__3_16;
-	// Rapport[] TabletSyncClient/<SendBatch>d__29::<>7__wrap3
+	// Rapport[] TabletSyncClient/<SendBatch>d__31::<>7__wrap3
 	RapportU5BU5D_t389AE0AA323AC3F97640FE49A24D144C010203AF* ___U3CU3E7__wrap3_17;
-	// System.Int32 TabletSyncClient/<SendBatch>d__29::<>7__wrap4
+	// System.Int32 TabletSyncClient/<SendBatch>d__31::<>7__wrap4
 	int32_t ___U3CU3E7__wrap4_18;
 };
 
@@ -47574,31 +47699,37 @@ struct U3CU3Ec__DisplayClass2_1_t90EB75ADEBD5E7BB526C522A66CC1ABF61FA1CED  : pub
 	U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511* ___CSU24U3CU3E8__locals1_1;
 };
 
-// TabletSyncContract/<>c__DisplayClass3_0
-struct U3CU3Ec__DisplayClass3_0_t69E338BF4D3CBE338E68698A593E5212CE20B024  : public RuntimeObject
+// TabletSyncContract/<>c__DisplayClass5_0
+struct U3CU3Ec__DisplayClass5_0_tF5F23F3B346ADFCA06FBB72639D524493C993F99  : public RuntimeObject
 {
-	// System.String TabletSyncContract/<>c__DisplayClass3_0::boundary
+	// System.String TabletSyncContract/<>c__DisplayClass5_0::boundary
 	String_t* ___boundary_0;
-	// System.String TabletSyncContract/<>c__DisplayClass3_0::saveId
+	// System.String TabletSyncContract/<>c__DisplayClass5_0::saveId
 	String_t* ___saveId_1;
-	// System.String TabletSyncContract/<>c__DisplayClass3_0::clientId
+	// System.String TabletSyncContract/<>c__DisplayClass5_0::clientId
 	String_t* ___clientId_2;
-	// System.String TabletSyncContract/<>c__DisplayClass3_0::source
-	String_t* ___source_3;
-	// System.Threading.CancellationToken TabletSyncContract/<>c__DisplayClass3_0::cancellation
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___cancellation_4;
-	// System.String TabletSyncContract/<>c__DisplayClass3_0::expectedHash
-	String_t* ___expectedHash_5;
+	// System.Int32 TabletSyncContract/<>c__DisplayClass5_0::part
+	int32_t ___part_3;
+	// System.String TabletSyncContract/<>c__DisplayClass5_0::source
+	String_t* ___source_4;
+	// System.Int64 TabletSyncContract/<>c__DisplayClass5_0::size
+	int64_t ___size_5;
+	// System.Threading.CancellationToken TabletSyncContract/<>c__DisplayClass5_0::cancellation
+	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___cancellation_6;
+	// System.String TabletSyncContract/<>c__DisplayClass5_0::actual
+	String_t* ___actual_7;
+	// System.String TabletSyncContract/<>c__DisplayClass5_0::expectedHash
+	String_t* ___expectedHash_8;
 };
 
-// TabletSyncContract/<>c__DisplayClass4_0
-struct U3CU3Ec__DisplayClass4_0_t9386DC2AB821077FD117578FFB5E505AF08A336B  : public RuntimeObject
+// TabletSyncContract/<>c__DisplayClass6_0
+struct U3CU3Ec__DisplayClass6_0_t43377CFB2C58F439CACCDF0884FDDDB9BF09F7FC  : public RuntimeObject
 {
-	// System.Threading.CancellationToken TabletSyncContract/<>c__DisplayClass4_0::cancellation
+	// System.Threading.CancellationToken TabletSyncContract/<>c__DisplayClass6_0::cancellation
 	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___cancellation_0;
-	// System.String TabletSyncContract/<>c__DisplayClass4_0::syncId
+	// System.String TabletSyncContract/<>c__DisplayClass6_0::syncId
 	String_t* ___syncId_1;
-	// System.String TabletSyncContract/<>c__DisplayClass4_0::payload
+	// System.String TabletSyncContract/<>c__DisplayClass6_0::payload
 	String_t* ___payload_2;
 };
 
@@ -73599,22 +73730,22 @@ struct RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F  : public MonoBe
 	MainScript_tE5DA41EF9F6C72F24338683BF923785400FDC5FF* ___mainScript_4;
 	// System.Int32 RapportManager::indexClientListe
 	int32_t ___indexClientListe_5;
-	// System.Int32 RapportManager::nbrChampsVides
-	int32_t ___nbrChampsVides_6;
 	// System.Boolean RapportManager::syncBusy
-	bool ___syncBusy_7;
+	bool ___syncBusy_6;
 	// UnityEngine.GameObject RapportManager::uiChargement
-	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___uiChargement_8;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___uiChargement_7;
 	// UnityEngine.UIElements.VisualTreeAsset RapportManager::templateAlerte
-	VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* ___templateAlerte_9;
+	VisualTreeAsset_tFB5BF81F0780A412AE5A7C2C552B3EEA64EA2EEB* ___templateAlerte_8;
 	// UnityEngine.GameObject RapportManager::UIPostEnregistrement
-	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___UIPostEnregistrement_10;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___UIPostEnregistrement_9;
 	// System.Single RapportManager::nextReviewCheck
-	float ___nextReviewCheck_11;
+	float ___nextReviewCheck_10;
 	// System.Boolean RapportManager::checkingReviews
-	bool ___checkingReviews_12;
+	bool ___checkingReviews_11;
 	// System.Boolean RapportManager::reviewsPaused
-	bool ___reviewsPaused_13;
+	bool ___reviewsPaused_12;
+	// ReviewRetries RapportManager::retries
+	ReviewRetries_t6DDADC03DB5C3E65E4F1B3FAF0F560E4D0857D24* ___retries_13;
 };
 
 // Recorder.Recorder
@@ -76480,6 +76611,8 @@ struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49
 {
 	// <PrivateImplementationDetails>/__StaticArrayInitTypeSize=12 <PrivateImplementationDetails>::13BA99FB374DE24EB2656ACE253C54E2DA7EBAEDA4DD3DAB04852553EAF91EF6
 	__StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F ___13BA99FB374DE24EB2656ACE253C54E2DA7EBAEDA4DD3DAB04852553EAF91EF6_0;
+	// <PrivateImplementationDetails>/__StaticArrayInitTypeSize=20 <PrivateImplementationDetails>::D2C3343C6A3CEB9C01C33840E3A50E5F82B74CB9416024363687C47E1C901C84
+	__StaticArrayInitTypeSizeU3D20_tA394C0A7DC4F4F05D2190B09E23BDE8536718D72 ___D2C3343C6A3CEB9C01C33840E3A50E5F82B74CB9416024363687C47E1C901C84_1;
 };
 
 // <PrivateImplementationDetails>
@@ -80803,6 +80936,15 @@ struct RequestCache_tE6EF47B39906B93E4777BC33B850BE7F9D4E3F9C_StaticFields
 
 // ReviewQueue
 
+// ReviewRetries
+struct ReviewRetries_t6DDADC03DB5C3E65E4F1B3FAF0F560E4D0857D24_StaticFields
+{
+	// System.Int32[] ReviewRetries::Delays
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___Delays_0;
+};
+
+// ReviewRetries
+
 // Mono.Runtime
 struct Runtime_tCE6A44C19FEF6A8D28F17A01934A7989D46E6CAE_StaticFields
 {
@@ -84750,97 +84892,103 @@ struct U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields
 {
 	// RapportManager/<>c RapportManager/<>c::<>9
 	U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E* ___U3CU3E9_0;
-	// System.Action`1<System.Exception> RapportManager/<>c::<>9__25_3
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ___U3CU3E9__25_3_1;
-	// System.Func`2<ReportSyncResult,System.Boolean> RapportManager/<>c::<>9__25_1
-	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__25_1_2;
+	// System.Func`2<ServiceClient,System.Collections.Generic.IEnumerable`1<Rapport>> RapportManager/<>c::<>9__12_0
+	Func_2_t00B1A32F980A5BD62DDFAFC120AE643D36A64502* ___U3CU3E9__12_0_1;
+	// System.Action`1<System.Exception> RapportManager/<>c::<>9__27_3
+	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ___U3CU3E9__27_3_2;
+	// System.Func`2<ReportSyncResult,System.Boolean> RapportManager/<>c::<>9__27_1
+	Func_2_t77182CC4264E0B482C51EAA145F34485EEFCF17C* ___U3CU3E9__27_1_3;
 };
 
 // RapportManager/<>c
 
-// RapportManager/<>c__DisplayClass14_0
+// RapportManager/<>c__DisplayClass12_0
 
-// RapportManager/<>c__DisplayClass14_0
-
-// RapportManager/<>c__DisplayClass15_0
-
-// RapportManager/<>c__DisplayClass15_0
-
-// RapportManager/<>c__DisplayClass15_1
-
-// RapportManager/<>c__DisplayClass15_1
+// RapportManager/<>c__DisplayClass12_0
 
 // RapportManager/<>c__DisplayClass16_0
 
 // RapportManager/<>c__DisplayClass16_0
 
-// RapportManager/<>c__DisplayClass19_0
+// RapportManager/<>c__DisplayClass17_0
 
-// RapportManager/<>c__DisplayClass19_0
+// RapportManager/<>c__DisplayClass17_0
+
+// RapportManager/<>c__DisplayClass17_1
+
+// RapportManager/<>c__DisplayClass17_1
+
+// RapportManager/<>c__DisplayClass18_0
+
+// RapportManager/<>c__DisplayClass18_0
 
 // RapportManager/<>c__DisplayClass21_0
 
 // RapportManager/<>c__DisplayClass21_0
 
-// RapportManager/<>c__DisplayClass21_1
+// RapportManager/<>c__DisplayClass23_0
 
-// RapportManager/<>c__DisplayClass21_1
+// RapportManager/<>c__DisplayClass23_0
 
-// RapportManager/<>c__DisplayClass22_0
+// RapportManager/<>c__DisplayClass23_1
 
-// RapportManager/<>c__DisplayClass22_0
-
-// RapportManager/<>c__DisplayClass22_1
-
-// RapportManager/<>c__DisplayClass22_1
-
-// RapportManager/<>c__DisplayClass22_2
-
-// RapportManager/<>c__DisplayClass22_2
-
-// RapportManager/<>c__DisplayClass22_3
-
-// RapportManager/<>c__DisplayClass22_3
-
-// RapportManager/<>c__DisplayClass22_4
-
-// RapportManager/<>c__DisplayClass22_4
-
-// RapportManager/<>c__DisplayClass22_5
-
-// RapportManager/<>c__DisplayClass22_5
-
-// RapportManager/<>c__DisplayClass22_6
-
-// RapportManager/<>c__DisplayClass22_6
+// RapportManager/<>c__DisplayClass23_1
 
 // RapportManager/<>c__DisplayClass24_0
 
 // RapportManager/<>c__DisplayClass24_0
 
-// RapportManager/<>c__DisplayClass25_0
+// RapportManager/<>c__DisplayClass24_1
 
-// RapportManager/<>c__DisplayClass25_0
+// RapportManager/<>c__DisplayClass24_1
 
-// RapportManager/<>c__DisplayClass25_1
+// RapportManager/<>c__DisplayClass24_2
 
-// RapportManager/<>c__DisplayClass25_1
+// RapportManager/<>c__DisplayClass24_2
 
-// RapportManager/<ResumeReviews>d__14
+// RapportManager/<>c__DisplayClass24_3
 
-// RapportManager/<ResumeReviews>d__14
+// RapportManager/<>c__DisplayClass24_3
 
-// RapportManager/<SaveCollectedReport>d__16
+// RapportManager/<>c__DisplayClass24_4
 
-// RapportManager/<SaveCollectedReport>d__16
+// RapportManager/<>c__DisplayClass24_4
 
-// RapportManager/<SaveNavigationDraft>d__19
+// RapportManager/<>c__DisplayClass24_5
 
-// RapportManager/<SaveNavigationDraft>d__19
+// RapportManager/<>c__DisplayClass24_5
 
-// RapportManager/<Synchroniser>d__23
+// RapportManager/<>c__DisplayClass24_6
 
-// RapportManager/<Synchroniser>d__23
+// RapportManager/<>c__DisplayClass24_6
+
+// RapportManager/<>c__DisplayClass26_0
+
+// RapportManager/<>c__DisplayClass26_0
+
+// RapportManager/<>c__DisplayClass27_0
+
+// RapportManager/<>c__DisplayClass27_0
+
+// RapportManager/<>c__DisplayClass27_1
+
+// RapportManager/<>c__DisplayClass27_1
+
+// RapportManager/<ResumeReviews>d__16
+
+// RapportManager/<ResumeReviews>d__16
+
+// RapportManager/<SaveCollectedReport>d__18
+
+// RapportManager/<SaveCollectedReport>d__18
+
+// RapportManager/<SaveNavigationDraft>d__21
+
+// RapportManager/<SaveNavigationDraft>d__21
+
+// RapportManager/<Synchroniser>d__25
+
+// RapportManager/<Synchroniser>d__25
 
 // Recorder.Recorder/<>c
 struct U3CU3Ec_t50945AB5DE8D524CCF2E81E18EA080A60C08AAAB_StaticFields
@@ -85014,19 +85162,6 @@ struct U3CU3Ec_t76597ADFB22B640564DE434C4A191604C5B2712C_StaticFields
 
 // System.Resources.ResourceReader/ResourceEnumerator
 
-// ReviewQueue/<>c
-struct U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields
-{
-	// ReviewQueue/<>c ReviewQueue/<>c::<>9
-	U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867* ___U3CU3E9_0;
-	// System.Func`2<ServiceClient,System.Boolean> ReviewQueue/<>c::<>9__5_0
-	Func_2_t24CA17142A117001A1FE4F9268D2B09D6284A203* ___U3CU3E9__5_0_1;
-	// System.Func`2<ServiceClient,System.Int32> ReviewQueue/<>c::<>9__6_2
-	Func_2_t202980D71E41712B89E84490EEA1852ABE172CB6* ___U3CU3E9__6_2_2;
-};
-
-// ReviewQueue/<>c
-
 // ReviewQueue/<>c__DisplayClass1_0
 
 // ReviewQueue/<>c__DisplayClass1_0
@@ -85034,6 +85169,10 @@ struct U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields
 // ReviewQueue/<>c__DisplayClass5_0
 
 // ReviewQueue/<>c__DisplayClass5_0
+
+// ReviewQueue/<>c__DisplayClass5_1
+
+// ReviewQueue/<>c__DisplayClass5_1
 
 // ReviewQueue/<>c__DisplayClass6_0
 
@@ -85868,18 +86007,18 @@ struct U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields
 	U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340* ___U3CU3E9_0;
 	// System.Func`2<Rapport,System.Boolean> TabletSyncClient/<>c::<>9__15_0
 	Func_2_tF22CD0FB78512AECD92F1F08994A826ABCEB8118* ___U3CU3E9__15_0_1;
-	// System.Action`1<System.Exception> TabletSyncClient/<>c::<>9__29_9
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ___U3CU3E9__29_9_2;
-	// System.Action`1<Newtonsoft.Json.Linq.JObject> TabletSyncClient/<>c::<>9__33_0
-	Action_1_tCB836D797B953CF353359CF7437BC640226B9F85* ___U3CU3E9__33_0_3;
-	// System.Action`1<MissingAttachmentInfo> TabletSyncClient/<>c::<>9__33_3
-	Action_1_t0DBAE4E89D4CC70443ADE1AC8A83A4156849F91D* ___U3CU3E9__33_3_4;
-	// System.Action`1<System.Boolean> TabletSyncClient/<>c::<>9__35_5
-	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___U3CU3E9__35_5_5;
-	// System.Action`1<System.Single> TabletSyncClient/<>c::<>9__35_16
-	Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* ___U3CU3E9__35_16_6;
-	// System.Action`1<System.Boolean> TabletSyncClient/<>c::<>9__35_18
-	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___U3CU3E9__35_18_7;
+	// System.Action`1<System.Exception> TabletSyncClient/<>c::<>9__31_9
+	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ___U3CU3E9__31_9_2;
+	// System.Action`1<Newtonsoft.Json.Linq.JObject> TabletSyncClient/<>c::<>9__35_0
+	Action_1_tCB836D797B953CF353359CF7437BC640226B9F85* ___U3CU3E9__35_0_3;
+	// System.Action`1<MissingAttachmentInfo> TabletSyncClient/<>c::<>9__35_3
+	Action_1_t0DBAE4E89D4CC70443ADE1AC8A83A4156849F91D* ___U3CU3E9__35_3_4;
+	// System.Action`1<System.Boolean> TabletSyncClient/<>c::<>9__37_5
+	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___U3CU3E9__37_5_5;
+	// System.Action`1<System.Single> TabletSyncClient/<>c::<>9__37_16
+	Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* ___U3CU3E9__37_16_6;
+	// System.Func`2<Newtonsoft.Json.Linq.JToken,System.Boolean> TabletSyncClient/<>c::<>9__37_18
+	Func_2_t2CFB5E06C753AB17317E061277625156FD9B8547* ___U3CU3E9__37_18_7;
 };
 
 // TabletSyncClient/<>c
@@ -85896,41 +86035,41 @@ struct U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields
 
 // TabletSyncClient/<>c__DisplayClass23_0
 
-// TabletSyncClient/<>c__DisplayClass27_0
+// TabletSyncClient/<>c__DisplayClass24_0
 
-// TabletSyncClient/<>c__DisplayClass27_0
+// TabletSyncClient/<>c__DisplayClass24_0
+
+// TabletSyncClient/<>c__DisplayClass24_1
+
+// TabletSyncClient/<>c__DisplayClass24_1
 
 // TabletSyncClient/<>c__DisplayClass29_0
 
 // TabletSyncClient/<>c__DisplayClass29_0
 
-// TabletSyncClient/<>c__DisplayClass29_1
+// TabletSyncClient/<>c__DisplayClass31_0
 
-// TabletSyncClient/<>c__DisplayClass29_1
+// TabletSyncClient/<>c__DisplayClass31_0
 
-// TabletSyncClient/<>c__DisplayClass29_2
+// TabletSyncClient/<>c__DisplayClass31_1
 
-// TabletSyncClient/<>c__DisplayClass29_2
+// TabletSyncClient/<>c__DisplayClass31_1
 
-// TabletSyncClient/<>c__DisplayClass29_3
+// TabletSyncClient/<>c__DisplayClass31_2
 
-// TabletSyncClient/<>c__DisplayClass29_3
+// TabletSyncClient/<>c__DisplayClass31_2
 
-// TabletSyncClient/<>c__DisplayClass29_4
+// TabletSyncClient/<>c__DisplayClass31_3
 
-// TabletSyncClient/<>c__DisplayClass29_4
+// TabletSyncClient/<>c__DisplayClass31_3
 
-// TabletSyncClient/<>c__DisplayClass30_0
+// TabletSyncClient/<>c__DisplayClass31_4
 
-// TabletSyncClient/<>c__DisplayClass30_0
-
-// TabletSyncClient/<>c__DisplayClass32_0
+// TabletSyncClient/<>c__DisplayClass31_4
 
 // TabletSyncClient/<>c__DisplayClass32_0
 
-// TabletSyncClient/<>c__DisplayClass33_0
-
-// TabletSyncClient/<>c__DisplayClass33_0
+// TabletSyncClient/<>c__DisplayClass32_0
 
 // TabletSyncClient/<>c__DisplayClass34_0
 
@@ -85940,100 +86079,104 @@ struct U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields
 
 // TabletSyncClient/<>c__DisplayClass35_0
 
-// TabletSyncClient/<>c__DisplayClass35_1
+// TabletSyncClient/<>c__DisplayClass36_0
 
-// TabletSyncClient/<>c__DisplayClass35_1
+// TabletSyncClient/<>c__DisplayClass36_0
 
-// TabletSyncClient/<>c__DisplayClass35_2
+// TabletSyncClient/<>c__DisplayClass37_0
 
-// TabletSyncClient/<>c__DisplayClass35_2
+// TabletSyncClient/<>c__DisplayClass37_0
 
-// TabletSyncClient/<>c__DisplayClass35_3
+// TabletSyncClient/<>c__DisplayClass37_1
 
-// TabletSyncClient/<>c__DisplayClass35_3
+// TabletSyncClient/<>c__DisplayClass37_1
 
-// TabletSyncClient/<>c__DisplayClass35_4
+// TabletSyncClient/<>c__DisplayClass37_2
 
-// TabletSyncClient/<>c__DisplayClass35_4
+// TabletSyncClient/<>c__DisplayClass37_2
 
-// TabletSyncClient/<>c__DisplayClass35_5
+// TabletSyncClient/<>c__DisplayClass37_3
 
-// TabletSyncClient/<>c__DisplayClass35_5
+// TabletSyncClient/<>c__DisplayClass37_3
 
-// TabletSyncClient/<Guard>d__25
+// TabletSyncClient/<Guard>d__27
 
-// TabletSyncClient/<Guard>d__25
+// TabletSyncClient/<Guard>d__27
 
-// TabletSyncClient/<PersistRemoval>d__31
+// TabletSyncClient/<PersistRemoval>d__33
 
-// TabletSyncClient/<PersistRemoval>d__31
+// TabletSyncClient/<PersistRemoval>d__33
 
-// TabletSyncClient/<PrefetchConflict>d__32
+// TabletSyncClient/<PrefetchConflict>d__34
 
-// TabletSyncClient/<PrefetchConflict>d__32
-
-// TabletSyncClient/<RemoveCachedServiceAsync>d__20
+// TabletSyncClient/<PrefetchConflict>d__34
 
 // TabletSyncClient/<RemoveCachedServiceAsync>d__20
 
-// TabletSyncClient/<RemoveConfirmed>d__30
+// TabletSyncClient/<RemoveCachedServiceAsync>d__20
 
-// TabletSyncClient/<RemoveConfirmed>d__30
+// TabletSyncClient/<RemoveConfirmed>d__32
 
-// TabletSyncClient/<Request>d__24
+// TabletSyncClient/<RemoveConfirmed>d__32
 
-// TabletSyncClient/<Request>d__24
+// TabletSyncClient/<Request>d__25
 
-// TabletSyncClient/<ResumeAcceptedBaseline>d__34
+// TabletSyncClient/<Request>d__25
 
-// TabletSyncClient/<ResumeAcceptedBaseline>d__34
+// TabletSyncClient/<ResumeAcceptedBaseline>d__36
 
-// TabletSyncClient/<SendAvailableReport>d__33
+// TabletSyncClient/<ResumeAcceptedBaseline>d__36
 
-// TabletSyncClient/<SendAvailableReport>d__33
+// TabletSyncClient/<SendAttachment>d__24
 
-// TabletSyncClient/<SendReport>d__35
+// TabletSyncClient/<SendAttachment>d__24
 
-// TabletSyncClient/<SendReport>d__35
+// TabletSyncClient/<SendAvailableReport>d__35
 
-// TabletSyncClient/<SendTitle>d__27
+// TabletSyncClient/<SendAvailableReport>d__35
 
-// TabletSyncClient/<SendTitle>d__27
+// TabletSyncClient/<SendReport>d__37
+
+// TabletSyncClient/<SendReport>d__37
+
+// TabletSyncClient/<SendTitle>d__29
+
+// TabletSyncClient/<SendTitle>d__29
 
 // TabletSyncContract/<>c
 struct U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields
 {
 	// TabletSyncContract/<>c TabletSyncContract/<>c::<>9
 	U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9* ___U3CU3E9_0;
-	// System.Func`2<Champ,System.Collections.Generic.IEnumerable`1<Note>> TabletSyncContract/<>c::<>9__14_1
-	Func_2_tB92D663B1E65C9FF4DD6584E56B5E5C17B9F24AB* ___U3CU3E9__14_1_1;
-	// System.Func`2<Section,System.Collections.Generic.IEnumerable`1<Note>> TabletSyncContract/<>c::<>9__14_0
-	Func_2_t2DE34D64F0763CF3B2A60852C209A77F9AB03956* ___U3CU3E9__14_0_2;
-	// System.Func`2<Newtonsoft.Json.Linq.JProperty,System.Boolean> TabletSyncContract/<>c::<>9__16_0
-	Func_2_tC267CB4CC689FA7F12AA9136DA48E5C7D94E6A46* ___U3CU3E9__16_0_3;
-	// System.Func`2<PjTableau,System.Int32> TabletSyncContract/<>c::<>9__19_1
-	Func_2_t89462B91BC49E973386F5D330F126EA32D7223C9* ___U3CU3E9__19_1_4;
-	// System.Func`2<Newtonsoft.Json.Linq.JObject,System.String> TabletSyncContract/<>c::<>9__19_4
-	Func_2_t432EFA0194D2FB6D42ADDDCE800B0B6DD8580FE0* ___U3CU3E9__19_4_5;
+	// System.Func`2<Champ,System.Collections.Generic.IEnumerable`1<Note>> TabletSyncContract/<>c::<>9__16_1
+	Func_2_tB92D663B1E65C9FF4DD6584E56B5E5C17B9F24AB* ___U3CU3E9__16_1_1;
+	// System.Func`2<Section,System.Collections.Generic.IEnumerable`1<Note>> TabletSyncContract/<>c::<>9__16_0
+	Func_2_t2DE34D64F0763CF3B2A60852C209A77F9AB03956* ___U3CU3E9__16_0_2;
+	// System.Func`2<Newtonsoft.Json.Linq.JProperty,System.Boolean> TabletSyncContract/<>c::<>9__18_0
+	Func_2_tC267CB4CC689FA7F12AA9136DA48E5C7D94E6A46* ___U3CU3E9__18_0_3;
+	// System.Func`2<PjTableau,System.Int32> TabletSyncContract/<>c::<>9__21_1
+	Func_2_t89462B91BC49E973386F5D330F126EA32D7223C9* ___U3CU3E9__21_1_4;
+	// System.Func`2<Newtonsoft.Json.Linq.JObject,System.String> TabletSyncContract/<>c::<>9__21_4
+	Func_2_t432EFA0194D2FB6D42ADDDCE800B0B6DD8580FE0* ___U3CU3E9__21_4_5;
 };
 
 // TabletSyncContract/<>c
 
-// TabletSyncContract/<>c__DisplayClass12_0
+// TabletSyncContract/<>c__DisplayClass14_0
 
-// TabletSyncContract/<>c__DisplayClass12_0
+// TabletSyncContract/<>c__DisplayClass14_0
 
-// TabletSyncContract/<>c__DisplayClass19_0
+// TabletSyncContract/<>c__DisplayClass21_0
 
-// TabletSyncContract/<>c__DisplayClass19_0
+// TabletSyncContract/<>c__DisplayClass21_0
 
-// TabletSyncContract/<>c__DisplayClass19_1
+// TabletSyncContract/<>c__DisplayClass21_1
 
-// TabletSyncContract/<>c__DisplayClass19_1
+// TabletSyncContract/<>c__DisplayClass21_1
 
-// TabletSyncContract/<>c__DisplayClass19_2
+// TabletSyncContract/<>c__DisplayClass21_2
 
-// TabletSyncContract/<>c__DisplayClass19_2
+// TabletSyncContract/<>c__DisplayClass21_2
 
 // TabletSyncContract/<>c__DisplayClass2_0
 
@@ -87033,6 +87176,10 @@ struct U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields
 // SyncConflictModal/Session/ConflictTarget
 
 // SyncConflictModal/Session/ConflictTarget
+
+// TabletSyncClient/<>c__DisplayClass24_0/<<SendAttachment>g__Control|2>d
+
+// TabletSyncClient/<>c__DisplayClass24_0/<<SendAttachment>g__Control|2>d
 
 // System.Data.TypeLimiter/Scope/<>c
 struct U3CU3Ec_tD622A96437AE64F04CC6B3A2C6F14D4CF28C7144_StaticFields
@@ -90373,6 +90520,10 @@ struct iOSStepCounterState_t083C1D97E6F948B31ADDD38B9DA83E6EA4F39E5B_StaticField
 
 // <PrivateImplementationDetails>/__StaticArrayInitTypeSize=12
 
+// <PrivateImplementationDetails>/__StaticArrayInitTypeSize=20
+
+// <PrivateImplementationDetails>/__StaticArrayInitTypeSize=20
+
 // <PrivateImplementationDetails>/__StaticArrayInitTypeSize=12
 
 // <PrivateImplementationDetails>/__StaticArrayInitTypeSize=12
@@ -91398,9 +91549,9 @@ struct RenderChainStaticIndexAllocator_tC0548F16A13EF0B0BF4612F39E619B1A950FD26F
 
 // SyncConflictCore/SnapshotScalarConverter
 
-// TabletSyncContract/<>c__DisplayClass3_1
+// TabletSyncContract/<>c__DisplayClass5_1
 
-// TabletSyncContract/<>c__DisplayClass3_1
+// TabletSyncContract/<>c__DisplayClass5_1
 
 // System.Threading.Tasks.Task/SetOnInvokeMres
 
@@ -95479,13 +95630,13 @@ struct Row_t5CAF04F94A4359C08ADDBA867B0817101F351999_StaticFields
 
 // UnityEngine.InputSystem.LowLevel.QueryPairedUserAccountCommand/Result
 
-// RapportManager/<RunSync>d__25
+// RapportManager/<RunSync>d__27
 
-// RapportManager/<RunSync>d__25
+// RapportManager/<RunSync>d__27
 
-// RapportManager/<RunSyncSafely>d__24
+// RapportManager/<RunSyncSafely>d__26
 
-// RapportManager/<RunSyncSafely>d__24
+// RapportManager/<RunSyncSafely>d__26
 
 // System.Xml.ReadContentAsBinaryHelper/State
 
@@ -95653,21 +95804,21 @@ struct ReadWriteTask_t0821BF49EE38596C7734E86E1A6A39D769BE2C05_StaticFields
 
 // TableauDeBordManager/<Refresh>d__24
 
-// TabletSyncClient/<SendBatch>d__29
+// TabletSyncClient/<SendBatch>d__31
 
-// TabletSyncClient/<SendBatch>d__29
-
-// TabletSyncContract/<>c__DisplayClass2_1
+// TabletSyncClient/<SendBatch>d__31
 
 // TabletSyncContract/<>c__DisplayClass2_1
 
-// TabletSyncContract/<>c__DisplayClass3_0
+// TabletSyncContract/<>c__DisplayClass2_1
 
-// TabletSyncContract/<>c__DisplayClass3_0
+// TabletSyncContract/<>c__DisplayClass5_0
 
-// TabletSyncContract/<>c__DisplayClass4_0
+// TabletSyncContract/<>c__DisplayClass5_0
 
-// TabletSyncContract/<>c__DisplayClass4_0
+// TabletSyncContract/<>c__DisplayClass6_0
+
+// TabletSyncContract/<>c__DisplayClass6_0
 
 // System.Threading.Tasks.Task/ContingentProperties
 
@@ -113590,391 +113741,391 @@ const Il2CppTypeDefinitionSizes g_typeDefinitionSize4764 = { sizeof(U3CU3Ec__Dis
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4765;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize4765 = { sizeof(PopupSizing_t854258200289A56422889E32A74E26AA63D1F7AB), -1, sizeof(PopupSizing_t854258200289A56422889E32A74E26AA63D1F7AB_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4766;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4766 = { sizeof(U3CU3Ec__DisplayClass14_0_t47CA19503840C05591760BD2CE2B46864CC17675), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4766 = { sizeof(U3CU3Ec__DisplayClass12_0_tF20BC76FECB8ADD8BC257D05F7F70EB1FBA92F7F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4767;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4767 = { sizeof(U3CResumeReviewsU3Ed__14_t1CD067CDC447CB15BF675E5865499FF51DAAAE49), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4767 = { sizeof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E), -1, sizeof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4768;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4768 = { sizeof(U3CU3Ec__DisplayClass15_0_t6FC241050EBE03512572E0788D091B49BDEEDAA2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4768 = { sizeof(U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4769;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4769 = { sizeof(U3CU3Ec__DisplayClass15_1_t25D243BD7E973CCE9CA07041F5783EDC614BFDEC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4769 = { sizeof(U3CResumeReviewsU3Ed__16_tAAA153672AC6DDF672634C30773444EF7F106CC3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4770;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4770 = { sizeof(U3CU3Ec__DisplayClass16_0_t23D68C0CD8892C49597A9F427A4AB6CDBBCD6936), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4770 = { sizeof(U3CU3Ec__DisplayClass17_0_t209F7656A77B233D0F82E5BDD2C7EDCEDDBB4A1B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4771;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4771 = { sizeof(U3CSaveCollectedReportU3Ed__16_t9AB2598680811EED448C100FC54E23D676EF360E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4771 = { sizeof(U3CU3Ec__DisplayClass17_1_t6ABEBCD74BD10F594BAA8F9D79CCE046642ABDB4), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4772;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4772 = { sizeof(U3CU3Ec__DisplayClass19_0_tE18EAE17708D33EFC94A4D17635570EFBDA4B00F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4772 = { sizeof(U3CU3Ec__DisplayClass18_0_tAF1E83A5D6EED00127A9FFB3B343D07BB0063A4F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4773;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4773 = { sizeof(U3CSaveNavigationDraftU3Ed__19_t64134512FC920DDDA78C6C222E0DA9B2ABBE9C90), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4773 = { sizeof(U3CSaveCollectedReportU3Ed__18_t031B171ECA0F0C8F5A86549D3EC71D279B8F926C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4774;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize4774 = { sizeof(U3CU3Ec__DisplayClass21_0_tAC27EDF4258777DD4A7E18E92C4379512339E4C3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4775;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4775 = { sizeof(U3CU3Ec__DisplayClass21_1_tB9A9B6687A6CE9E12BCCE1B258EC8ADCCDBCCCA5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4775 = { sizeof(U3CSaveNavigationDraftU3Ed__21_t60BF1F57122DA22A015A36BDF4D73501B7358D66), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4776;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4776 = { sizeof(U3CU3Ec__DisplayClass22_0_t9CB7855F509DEBDA1D073CEB6369755435FA54CA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4776 = { sizeof(U3CU3Ec__DisplayClass23_0_t250FA5ADAE427B3493E5FC7E92E354C61F17C4B1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4777;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4777 = { sizeof(U3CU3Ec__DisplayClass22_1_t8729F175BB4EE243F68CFAE247A5BD3245A7293E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4777 = { sizeof(U3CU3Ec__DisplayClass23_1_t308052CC7022757AD8CEA905044F469C92C037F3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4778;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4778 = { sizeof(U3CU3Ec__DisplayClass22_2_t2BD5AC8D754A0100265A2855325E802768AC6C11), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4778 = { sizeof(U3CU3Ec__DisplayClass24_0_t0D324008EE335DC988D8E085FBAFC00517EE323A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4779;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4779 = { sizeof(U3CU3Ec__DisplayClass22_3_tE6ECA27F3836299B4E5522BE2F63D27DAEE16445), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4779 = { sizeof(U3CU3Ec__DisplayClass24_1_tDAB04D8AC50D7B9260637BC3EE63F4042F1C0A06), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4780;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4780 = { sizeof(U3CU3Ec__DisplayClass22_4_t3D6357154D0B72FFB00DD3985A4B44E81FCE6214), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4780 = { sizeof(U3CU3Ec__DisplayClass24_2_t02F1715E8D4C28E6310C01241FE9B41FB4F8B1E4), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4781;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4781 = { sizeof(U3CU3Ec__DisplayClass22_5_t9C4720C2BBB1919DAC524A93F169D6020C4026D6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4781 = { sizeof(U3CU3Ec__DisplayClass24_3_t58CF7781CBFAB64151F27DF2900AE223994642FC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4782;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4782 = { sizeof(U3CU3Ec__DisplayClass22_6_tC289E7C834043975457533C5F2EBD77132F477C8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4782 = { sizeof(U3CU3Ec__DisplayClass24_4_t5575206801060EA4175AE1387408CFB7722752EF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4783;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4783 = { sizeof(U3CSynchroniserU3Ed__23_t50F362E924F9A412C2C7F9317B7F133630222EA3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4783 = { sizeof(U3CU3Ec__DisplayClass24_5_t712805660097436A2DA453C916E2A5D6819F37D8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4784;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4784 = { sizeof(U3CU3Ec__DisplayClass24_0_t0D324008EE335DC988D8E085FBAFC00517EE323A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4784 = { sizeof(U3CU3Ec__DisplayClass24_6_t586BDAFD9D0FA6783B2B7AF30F6D028A79CC38BC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4785;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4785 = { sizeof(U3CRunSyncSafelyU3Ed__24_t6501C4D1AF759685C6B6F6B745EB348E20CB8AF1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4785 = { sizeof(U3CSynchroniserU3Ed__25_t986E11E448766C72CC5908CA7B47F18DA40281FD), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4786;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4786 = { sizeof(U3CU3Ec__DisplayClass25_0_tB16507C0907001D79E6D7BE55ED5961A755114B3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4786 = { sizeof(U3CU3Ec__DisplayClass26_0_t9FC754476B22A52D29ED9BE708169EC33F3A55C0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4787;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4787 = { sizeof(U3CU3Ec__DisplayClass25_1_t49487C3E83560435957BEF74C023E90C8C5A3B3A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4787 = { sizeof(U3CRunSyncSafelyU3Ed__26_t24E242DC05081AB7060304D9EA52999AAEFC46A5), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4788;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4788 = { sizeof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E), -1, sizeof(U3CU3Ec_t5BFB05A07779874B2F76CE5F4AEB0EC15374192E_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4788 = { sizeof(U3CU3Ec__DisplayClass27_0_tF4C2CA6F75BF54805E2964746C37373FB9D918F7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4789;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4789 = { sizeof(U3CRunSyncU3Ed__25_t92539CFB532BEE70943030D71695A19BBFAD41AC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4789 = { sizeof(U3CU3Ec__DisplayClass27_1_t8E67BD4BD5D9BAD6B77837BBD75C577C032ECC80), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4790;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4790 = { sizeof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4790 = { sizeof(U3CRunSyncU3Ed__27_t97B8B8992100659CAA240339EDC7E4F221C0B07F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4791;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4791 = { sizeof(U3CPrepareAsyncU3Ed__8_t26FC40D29026240A5B6DE1A60D510DFF1D3B51A8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4791 = { sizeof(RapportManager_t2629F591BD0F53BB238268E996B5C2770A07DA0F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4792;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4792 = { sizeof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4792 = { sizeof(U3CPrepareAsyncU3Ed__8_t26FC40D29026240A5B6DE1A60D510DFF1D3B51A8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4793;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4793 = { sizeof(U3CU3Ec__DisplayClass9_1_t00D756F95ED1B753FE92A36915BE14F3709D2C30), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4793 = { sizeof(U3CU3Ec__DisplayClass9_0_t17693E4D2FBC1034CDCA43E9740B56BB98383A86), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4794;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4794 = { sizeof(U3CU3Ec_t29F99EFB35598DC2DF99DE43C24E6817A55341F8), -1, sizeof(U3CU3Ec_t29F99EFB35598DC2DF99DE43C24E6817A55341F8_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4794 = { sizeof(U3CU3Ec__DisplayClass9_1_t00D756F95ED1B753FE92A36915BE14F3709D2C30), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4795;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4795 = { sizeof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4795 = { sizeof(U3CU3Ec_t29F99EFB35598DC2DF99DE43C24E6817A55341F8), -1, sizeof(U3CU3Ec_t29F99EFB35598DC2DF99DE43C24E6817A55341F8_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4796;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4796 = { sizeof(U3CU3Ec__DisplayClass12_0_t36F0CB8D7A59DEE4C8739A8A564C0696503AA56B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4796 = { sizeof(U3CImportAsyncU3Ed__9_tE8F03094639303B60BEC7E625BA43A66970DB833), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4797;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4797 = { sizeof(U3CU3Ec__DisplayClass13_0_t9DFDDA421DDBB2D382EB348771C604637D682917), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4797 = { sizeof(U3CU3Ec__DisplayClass12_0_t36F0CB8D7A59DEE4C8739A8A564C0696503AA56B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4798;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4798 = { sizeof(U3CU3Ec__DisplayClass17_0_t4924F3430673E2999907D9AE0C6531940E79C119), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4798 = { sizeof(U3CU3Ec__DisplayClass13_0_t9DFDDA421DDBB2D382EB348771C604637D682917), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4799;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4799 = { sizeof(U3CU3Ec__DisplayClass17_1_t99530295F802C6F9A0E03FCFB70F6DCCA32EC88F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4799 = { sizeof(U3CU3Ec__DisplayClass17_0_t4924F3430673E2999907D9AE0C6531940E79C119), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4800;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4800 = { sizeof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4800 = { sizeof(U3CU3Ec__DisplayClass17_1_t99530295F802C6F9A0E03FCFB70F6DCCA32EC88F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4801;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4801 = { sizeof(U3CU3Ec__DisplayClass2_0_t3BA5B919079C049508B3ED42D3FD437B283C22DF), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4801 = { sizeof(Context_t350B2077E12ACB5CE89479357E0A55A207873FA2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4802;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4802 = { sizeof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4802 = { sizeof(U3CU3Ec__DisplayClass2_0_t3BA5B919079C049508B3ED42D3FD437B283C22DF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4803;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4803 = { sizeof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA), -1, sizeof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4803 = { sizeof(U3CLocalOperationU3Ed__2_t42C62056814D36292A59101D411F4A1A39C76504), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4804;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4804 = { sizeof(U3CU3Ec__DisplayClass5_0_t5109CD1B9746504A35895C8455046B331E555F45), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4804 = { sizeof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA), -1, sizeof(U3CU3Ec_tE38394B5CAB4F1390F31A0403A0BCBCBA91470FA_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4805;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4805 = { sizeof(U3CU3Ec__DisplayClass7_0_t8C5AA99980E7ED624D9954BEEC24DC57EE978B60), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4805 = { sizeof(U3CU3Ec__DisplayClass5_0_t5109CD1B9746504A35895C8455046B331E555F45), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4806;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4806 = { sizeof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4806 = { sizeof(U3CU3Ec__DisplayClass7_0_t8C5AA99980E7ED624D9954BEEC24DC57EE978B60), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4807;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4807 = { sizeof(U3CU3Ec__DisplayClass8_1_t9ABB0F1463619F223433211BFCA8961FE0255B01), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4807 = { sizeof(U3CU3Ec__DisplayClass8_0_tD06B819F5B76D3B5517430EFB04E7C5E6175FC0E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4808;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4808 = { sizeof(U3CSaveAsyncU3Ed__8_t6876AB1E748AAF7138C7907658FF6B585F0DAB17), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4808 = { sizeof(U3CU3Ec__DisplayClass8_1_t9ABB0F1463619F223433211BFCA8961FE0255B01), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4809;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4809 = { sizeof(U3CU3Ec__DisplayClass9_0_tCC74962346A6AF61A6945C14B095C259D8CF8F89), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4809 = { sizeof(U3CSaveAsyncU3Ed__8_t6876AB1E748AAF7138C7907658FF6B585F0DAB17), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4810;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4810 = { sizeof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4810 = { sizeof(U3CU3Ec__DisplayClass9_0_tCC74962346A6AF61A6945C14B095C259D8CF8F89), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4811;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4811 = { sizeof(U3CU3Ec__DisplayClass10_0_t33236D5E7117FE8A993556B3D5B2A5C28B399478), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4811 = { sizeof(U3CEditTextU3Ed__9_tB5B2668ABFEF1B4E5520A815AEE066ABAC5BD55D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4812;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4812 = { sizeof(ReportAttachmentStore_tBDE4E9E4B9BDE1AB90D3BC5303735D5AFD330951), -1, sizeof(ReportAttachmentStore_tBDE4E9E4B9BDE1AB90D3BC5303735D5AFD330951_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4812 = { sizeof(U3CU3Ec__DisplayClass10_0_t33236D5E7117FE8A993556B3D5B2A5C28B399478), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4813;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4813 = { sizeof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4813 = { sizeof(ReportAttachmentStore_tBDE4E9E4B9BDE1AB90D3BC5303735D5AFD330951), -1, sizeof(ReportAttachmentStore_tBDE4E9E4B9BDE1AB90D3BC5303735D5AFD330951_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4814;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4814 = { sizeof(U3CU3Ec__DisplayClass7_0_t24D7FC14531B6E10101456588787FCDD4CEE6ECC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4814 = { sizeof(ReportBuilder_tF99B65BFACBEB9EC2F2EC19E346F5EBCB42A2EEC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4815;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4815 = { sizeof(U3CU3Ec__DisplayClass8_0_tF3A84FEBC61A4F8DD76AD27ED9AB4561459F440D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4815 = { sizeof(U3CU3Ec__DisplayClass7_0_t24D7FC14531B6E10101456588787FCDD4CEE6ECC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4816;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4816 = { sizeof(U3CU3Ec_t3A02E75BB62CF2ACF1737DC91C6145E0BBC8DB86), -1, sizeof(U3CU3Ec_t3A02E75BB62CF2ACF1737DC91C6145E0BBC8DB86_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4816 = { sizeof(U3CU3Ec__DisplayClass8_0_tF3A84FEBC61A4F8DD76AD27ED9AB4561459F440D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4817;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4817 = { sizeof(U3CU3Ec__DisplayClass9_0_tE60B296DD12B26C5EF5465676CA1CA0D2E95F6EA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4817 = { sizeof(U3CU3Ec_t3A02E75BB62CF2ACF1737DC91C6145E0BBC8DB86), -1, sizeof(U3CU3Ec_t3A02E75BB62CF2ACF1737DC91C6145E0BBC8DB86_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4818;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4818 = { sizeof(ReportCreationRequest_t2888EE559769805A8699668B4A4F23B0A479E4D6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4818 = { sizeof(U3CU3Ec__DisplayClass9_0_tE60B296DD12B26C5EF5465676CA1CA0D2E95F6EA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4819;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4819 = { sizeof(U3CU3Ec__DisplayClass3_0_t37E2D8B1F055EF302EA2CBE1BAAA2270271312F8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4819 = { sizeof(ReportCreationRequest_t2888EE559769805A8699668B4A4F23B0A479E4D6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4820;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4820 = { sizeof(U3CU3Ec_t76597ADFB22B640564DE434C4A191604C5B2712C), -1, sizeof(U3CU3Ec_t76597ADFB22B640564DE434C4A191604C5B2712C_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4820 = { sizeof(U3CU3Ec__DisplayClass3_0_t37E2D8B1F055EF302EA2CBE1BAAA2270271312F8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4821;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4821 = { sizeof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4821 = { sizeof(U3CU3Ec_t76597ADFB22B640564DE434C4A191604C5B2712C), -1, sizeof(U3CU3Ec_t76597ADFB22B640564DE434C4A191604C5B2712C_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4822;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4822 = { sizeof(U3CU3Ec__DisplayClass4_1_t4A7E30AF83634DAFCA51C68254FBCDD86407C94C)+ sizeof(RuntimeObject), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4822 = { sizeof(U3CU3Ec__DisplayClass4_0_tFCC48C5374C27A5D89941B730B5D7606F65E1D57), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4823;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4823 = { sizeof(U3CU3Ec__DisplayClass4_2_t2A33E164ABE3A80942C93B42CA160C7BCF9ECED4), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4823 = { sizeof(U3CU3Ec__DisplayClass4_1_t4A7E30AF83634DAFCA51C68254FBCDD86407C94C)+ sizeof(RuntimeObject), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4824;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4824 = { sizeof(ReportTitleView_tABA78DE5FA9971DBD99765A119104B8E5815305E), -1, sizeof(ReportTitleView_tABA78DE5FA9971DBD99765A119104B8E5815305E_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4824 = { sizeof(U3CU3Ec__DisplayClass4_2_t2A33E164ABE3A80942C93B42CA160C7BCF9ECED4), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4825;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4825 = { sizeof(U3CU3Ec__DisplayClass1_0_tED5FBCA454BFD3E87B1C87FFDB4F8D50EBA41D6D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4825 = { sizeof(ReportTitleView_tABA78DE5FA9971DBD99765A119104B8E5815305E), -1, sizeof(ReportTitleView_tABA78DE5FA9971DBD99765A119104B8E5815305E_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4826;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4826 = { sizeof(U3CU3Ec__DisplayClass5_0_tAFCAD9AD284296F18221216921B0B2F2325539FE), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4826 = { sizeof(ReviewRetries_t6DDADC03DB5C3E65E4F1B3FAF0F560E4D0857D24), -1, sizeof(ReviewRetries_t6DDADC03DB5C3E65E4F1B3FAF0F560E4D0857D24_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4827;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4827 = { sizeof(U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867), -1, sizeof(U3CU3Ec_t207F0F01D0F6E38399B1E4C75190EFDFAFCB1867_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4827 = { sizeof(U3CU3Ec__DisplayClass1_0_tED5FBCA454BFD3E87B1C87FFDB4F8D50EBA41D6D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4828;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4828 = { sizeof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4828 = { sizeof(U3CU3Ec__DisplayClass5_0_tAFCAD9AD284296F18221216921B0B2F2325539FE), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4829;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4829 = { sizeof(U3CU3Ec__DisplayClass6_1_t0F6F5BF3643E387216A2F1AF6001C4EB95A7EE18), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4829 = { sizeof(U3CU3Ec__DisplayClass5_1_t0C14403090FB48D64D25A9BFD735FEC1E8EF9293), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4830;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4830 = { sizeof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4830 = { sizeof(U3CU3Ec__DisplayClass6_0_tD884EB88B7027FA07D11ECBC4E6306314D57CA2F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4831;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4831 = { sizeof(ReviewQueue_tC2B50466D6B09899A441A0076BA8BC34AF033224), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4831 = { sizeof(U3CU3Ec__DisplayClass6_1_t0F6F5BF3643E387216A2F1AF6001C4EB95A7EE18), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4832;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4832 = { sizeof(U3CU3Ec__DisplayClass13_0_tB00121412096563374CC3B5C77A0B96DDF6F9B16), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4832 = { sizeof(U3CResumeU3Ed__6_tB2C687847C7135B60C7A7147D77F9727D3A65397), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4833;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4833 = { sizeof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4833 = { sizeof(ReviewQueue_tC2B50466D6B09899A441A0076BA8BC34AF033224), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4834;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4834 = { sizeof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4834 = { sizeof(U3CU3Ec__DisplayClass13_0_tB00121412096563374CC3B5C77A0B96DDF6F9B16), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4835;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4835 = { sizeof(SnapshotScalarConverter_t4C515AAD6F1D51BD4AC044C3B9B909FC0A573E26), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4835 = { sizeof(ScrollSafeTapOpener_tB812D2B9377D7B5E6DEE456FD97D45BBEE885F9D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4836;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4836 = { sizeof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4836 = { sizeof(ConflictMediaJob_t94035A58B8134ED3A27617CA093EA56B20E87A64), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4837;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4837 = { sizeof(CachedReview_t1F3C1F06D868587A410397BB3013A3AC415C33ED), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4837 = { sizeof(SnapshotScalarConverter_t4C515AAD6F1D51BD4AC044C3B9B909FC0A573E26), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4838;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4838 = { sizeof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9), -1, sizeof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4838 = { sizeof(ComparisonSummary_t91F59D9849D84788688B1A58047FEF53BDAAF604), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4839;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4839 = { sizeof(U3CU3Ec__DisplayClass11_0_t20ECE056E190F9BA8735F2CC27644C119ABE5155), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4839 = { sizeof(CachedReview_t1F3C1F06D868587A410397BB3013A3AC415C33ED), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4840;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4840 = { sizeof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4840 = { sizeof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9), -1, sizeof(U3CU3Ec_tC2F2027299BE1FFF6752C7605D673D6009AED7E9_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4841;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4841 = { sizeof(U3CU3Ec__DisplayClass13_0_tBD7AA14738C0CFE42CA5A3695AE4AC94F385324A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4841 = { sizeof(U3CU3Ec__DisplayClass11_0_t20ECE056E190F9BA8735F2CC27644C119ABE5155), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4842;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4842 = { sizeof(U3CU3Ec__DisplayClass16_0_t2F1EE8B41F2D9AC1E1EC247E4FCB55F3BC64233B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4842 = { sizeof(U3CCallU3Ed__11_tA2FD41DB98CAC66FF43C55AFE5706EE166C27723), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4843;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4843 = { sizeof(U3CU3Ec__DisplayClass19_0_t357B4A60B6019B63B8D89DF618AD60A9B464B754), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4843 = { sizeof(U3CU3Ec__DisplayClass13_0_tBD7AA14738C0CFE42CA5A3695AE4AC94F385324A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4844;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4844 = { sizeof(U3CU3Ec__DisplayClass21_0_tCC1F879D0DCEC3AA0E1ACA1CE93657C45D877B12), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4844 = { sizeof(U3CU3Ec__DisplayClass16_0_t2F1EE8B41F2D9AC1E1EC247E4FCB55F3BC64233B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4845;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4845 = { sizeof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4845 = { sizeof(U3CU3Ec__DisplayClass19_0_t357B4A60B6019B63B8D89DF618AD60A9B464B754), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4846;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4846 = { sizeof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4846 = { sizeof(U3CU3Ec__DisplayClass21_0_tCC1F879D0DCEC3AA0E1ACA1CE93657C45D877B12), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4847;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4847 = { sizeof(U3CU3Ec__DisplayClass31_0_t45B3D024CB0DF01C00E25E6A3150890EEA134EA1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4847 = { sizeof(U3CU3Ec__DisplayClass30_0_tF1EC016ECCB5A67D16E2844687196D69210D3357), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4848;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4848 = { sizeof(U3CU3Ec__DisplayClass32_0_t4FDF9EECE91B6E0C28DA364A58EACF1337B71754), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4848 = { sizeof(U3CReadCachedReviewAsyncU3Ed__30_t033338963E53386235B36BAF1D5557A6FE86B39F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4849;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4849 = { sizeof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4849 = { sizeof(U3CU3Ec__DisplayClass31_0_t45B3D024CB0DF01C00E25E6A3150890EEA134EA1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4850;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4850 = { sizeof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4850 = { sizeof(U3CU3Ec__DisplayClass32_0_t4FDF9EECE91B6E0C28DA364A58EACF1337B71754), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4851;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4851 = { sizeof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4851 = { sizeof(U3CU3Ec__DisplayClass36_0_tE6F71550ADF3B5643C8EA7596FD1190141B83CCC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4852;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4852 = { sizeof(U3CU3Ec__DisplayClass39_1_tAB7F0C828CB8A9E7A69F03A86961005583994174), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4852 = { sizeof(U3CU3Ec__DisplayClass38_0_t7A1AC9AD7BBD4B4F6A0F0DC4E303B7524233A132), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4853;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4853 = { sizeof(U3CU3Ec__DisplayClass42_0_t098A1832C41C47159998F0A2843002FF684709A9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4853 = { sizeof(U3CU3Ec__DisplayClass39_0_tE1CDA032FC07944D9891D30209D68D1F6B5BDD20), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4854;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4854 = { sizeof(U3CProcessMediaQueueU3Ed__42_t84E41837C4477B965A8632C0E5EA44058A67CCF9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4854 = { sizeof(U3CU3Ec__DisplayClass39_1_tAB7F0C828CB8A9E7A69F03A86961005583994174), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4855;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4855 = { sizeof(U3CU3Ec__DisplayClass43_0_tDF8BCE926FD3C39EA0A938BB920E5E1FCB71B991), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4855 = { sizeof(U3CU3Ec__DisplayClass42_0_t098A1832C41C47159998F0A2843002FF684709A9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4856;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4856 = { sizeof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4856 = { sizeof(U3CProcessMediaQueueU3Ed__42_t84E41837C4477B965A8632C0E5EA44058A67CCF9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4857;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4857 = { sizeof(U3CU3Ec__DisplayClass44_0_t09BA9B980503E768103B9208DE6A4BF74124B2C6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4857 = { sizeof(U3CU3Ec__DisplayClass43_0_tDF8BCE926FD3C39EA0A938BB920E5E1FCB71B991), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4858;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4858 = { sizeof(U3CU3Ec__DisplayClass44_1_t8C637E3A76B8422975AC3FA0D230F574CE987998), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4858 = { sizeof(U3CCacheMediaInBackgroundU3Ed__43_t13550F27854A57033A5F3DC61884C0AEDA3703AF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4859;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4859 = { sizeof(U3CU3Ec__DisplayClass44_2_t2FFFCA0318C00E4681B4AC5BC1F56CBC3E540094), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4859 = { sizeof(U3CU3Ec__DisplayClass44_0_t09BA9B980503E768103B9208DE6A4BF74124B2C6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4860;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4860 = { sizeof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4860 = { sizeof(U3CU3Ec__DisplayClass44_1_t8C637E3A76B8422975AC3FA0D230F574CE987998), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4861;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4861 = { sizeof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4861 = { sizeof(U3CU3Ec__DisplayClass44_2_t2FFFCA0318C00E4681B4AC5BC1F56CBC3E540094), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4862;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4862 = { sizeof(U3CU3Ec__DisplayClass45_1_tE672897A68960FCD1D15BB1DD0B9C979C8F31142), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4862 = { sizeof(U3CCacheReviewU3Ed__44_tDC10D2E89A8F94C59AE0B6E445743AD685D39CD5), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4863;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4863 = { sizeof(U3CWaitForPublicationU3Ed__46_t3F743888B0CBA5C5151DA603241B58A56973193E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4863 = { sizeof(U3CU3Ec__DisplayClass45_0_t2C38506E6FD7C32D11BD7F5466AFB1B40A8F5EFD), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4864;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4864 = { sizeof(U3CU3Ec__DisplayClass47_0_tEC14EC9C68A60C2E7F7D22E388AD13F5C9B8260C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4864 = { sizeof(U3CU3Ec__DisplayClass45_1_tE672897A68960FCD1D15BB1DD0B9C979C8F31142), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4865;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4865 = { sizeof(U3CU3Ec__DisplayClass48_0_tB072B3FF1869D1C6FFA17EA153D12764B91F941C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4865 = { sizeof(U3CWaitForPublicationU3Ed__46_t3F743888B0CBA5C5151DA603241B58A56973193E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4866;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4866 = { sizeof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4866 = { sizeof(U3CU3Ec__DisplayClass47_0_tEC14EC9C68A60C2E7F7D22E388AD13F5C9B8260C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4867;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4867 = { sizeof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4867 = { sizeof(U3CU3Ec__DisplayClass48_0_tB072B3FF1869D1C6FFA17EA153D12764B91F941C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4868;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4868 = { sizeof(U3CU3Ec__DisplayClass52_0_tA21E3EB5EFFB67523388026C1144334DE7D4D61A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4868 = { sizeof(U3CU3Ec__DisplayClass49_0_tCD930958616D590EB1D4CCC64D05026F847DB32B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4869;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4869 = { sizeof(U3CU3Ec__DisplayClass52_1_t75931CCE5F35AFAE11E0B9975BDB54C038660DFC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4869 = { sizeof(U3CQueueRemoteAsyncU3Ed__49_tF7A082AB763C195BBA831F1EEF5DABF1CE2C2D73), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4870;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4870 = { sizeof(U3CU3Ec__DisplayClass52_2_t6328DE4D416BEC8292C058DBC47F4B9FC3B9A436), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4870 = { sizeof(U3CU3Ec__DisplayClass52_0_tA21E3EB5EFFB67523388026C1144334DE7D4D61A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4871;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4871 = { sizeof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4871 = { sizeof(U3CU3Ec__DisplayClass52_1_t75931CCE5F35AFAE11E0B9975BDB54C038660DFC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4872;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4872 = { sizeof(U3CU3Ec__DisplayClass54_0_t8C3BD0258385E2DA2A4112AD04C3D9337366251A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4872 = { sizeof(U3CU3Ec__DisplayClass52_2_t6328DE4D416BEC8292C058DBC47F4B9FC3B9A436), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4873;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4873 = { sizeof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4873 = { sizeof(U3CApplyCachedRemoteU3Ed__53_t67D55CE1AFC7E255C8D777B7EB8EB71206B5C2FD), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4874;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4874 = { sizeof(U3CU3Ec__DisplayClass56_0_tE2B6D879059330F1AA1FFAF85752564FD64BA526), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4874 = { sizeof(U3CU3Ec__DisplayClass54_0_t8C3BD0258385E2DA2A4112AD04C3D9337366251A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4875;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4875 = { sizeof(U3CU3Ec__DisplayClass59_0_t30EEA5E43F00CE4F9CAFB83BD1D8DB24581DB56E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4875 = { sizeof(U3CCheckReviewCurrentU3Ed__54_t520D3739F78A05CB936B1BEDAC555B21BA244CD4), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4876;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4876 = { sizeof(U3CU3Ec__DisplayClass60_0_t1443131E1A2DFB744240A80F2AEAE7AD23B532E8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4876 = { sizeof(U3CU3Ec__DisplayClass56_0_tE2B6D879059330F1AA1FFAF85752564FD64BA526), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4877;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4877 = { sizeof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4877 = { sizeof(U3CU3Ec__DisplayClass59_0_t30EEA5E43F00CE4F9CAFB83BD1D8DB24581DB56E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4878;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4878 = { sizeof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4878 = { sizeof(U3CU3Ec__DisplayClass60_0_t1443131E1A2DFB744240A80F2AEAE7AD23B532E8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4879;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4879 = { sizeof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4879 = { sizeof(U3CU3Ec__DisplayClass62_0_tD8033F6326A2A2FA18849AA037A5D210B6E66675), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4880;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4880 = { sizeof(U3CU3Ec__DisplayClass65_0_tA1EFF438F6A3243EDE852CD6F3FCE3BE52994AD6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4880 = { sizeof(U3CPrepareLocalAsyncU3Ed__62_tB198F8534FC6E22AD61A9D4B9768B9BC5AC5A029), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4881;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4881 = { sizeof(U3CU3Ec__DisplayClass65_1_t0F54AFE6C3FCB32376F8F3A1CC80A4E19BDF0BC2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4881 = { sizeof(U3CReplaceAsyncU3Ed__64_tB4A0465C33CC90AF77038E7BD2D16E0F0248C0EA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4882;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4882 = { sizeof(U3CU3Ec__DisplayClass65_2_tB370B4CE8086A5F6813385B05C3FEB8D859BBCFE), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4882 = { sizeof(U3CU3Ec__DisplayClass65_0_tA1EFF438F6A3243EDE852CD6F3FCE3BE52994AD6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4883;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4883 = { sizeof(U3CU3Ec__DisplayClass65_3_t943A91316D680EDCE8EA70A774EF83E8685A81A8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4883 = { sizeof(U3CU3Ec__DisplayClass65_1_t0F54AFE6C3FCB32376F8F3A1CC80A4E19BDF0BC2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4884;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4884 = { sizeof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4884 = { sizeof(U3CU3Ec__DisplayClass65_2_tB370B4CE8086A5F6813385B05C3FEB8D859BBCFE), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4885;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4885 = { sizeof(U3CU3Ec__DisplayClass66_0_t204C04738BC54B130FF2C16C72D47597D619B856), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4885 = { sizeof(U3CU3Ec__DisplayClass65_3_t943A91316D680EDCE8EA70A774EF83E8685A81A8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4886;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4886 = { sizeof(U3CU3Ec__DisplayClass68_0_t8FDC883A8DB61CD2DB792BF8C1D9A2668CF8A5BA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4886 = { sizeof(U3CUseRemoteU3Ed__65_t163FCB73FF5CF97118128E62E19CE0B6EC8568B1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4887;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4887 = { sizeof(U3CU3Ec__DisplayClass68_1_t3DD32F2F02D1EFA99781D3EB2DE407146D579994), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4887 = { sizeof(U3CU3Ec__DisplayClass66_0_t204C04738BC54B130FF2C16C72D47597D619B856), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4888;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4888 = { sizeof(U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4888 = { sizeof(U3CU3Ec__DisplayClass68_0_t8FDC883A8DB61CD2DB792BF8C1D9A2668CF8A5BA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4889;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4889 = { sizeof(U3CU3Ec__DisplayClass70_1_t3E84FD4C996749ED49BF3A8D61818DC42CE214B3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4889 = { sizeof(U3CU3Ec__DisplayClass68_1_t3DD32F2F02D1EFA99781D3EB2DE407146D579994), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4890;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4890 = { sizeof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4890 = { sizeof(U3CU3Ec__DisplayClass70_0_tB2D97AEC6C4700383D87D7A65FDD394A6855154F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4891;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4891 = { sizeof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3), -1, sizeof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4891 = { sizeof(U3CU3Ec__DisplayClass70_1_t3E84FD4C996749ED49BF3A8D61818DC42CE214B3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4892;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4892 = { sizeof(ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4892 = { sizeof(U3CChangeStatusU3Ed__70_tBFA8806516181BB95AA97806A816B26B67B0CA1C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4893;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4893 = { sizeof(U3CU3Ec__DisplayClass37_0_t7DFBA9DBE79BA15316588648E64F9FCA89D06C66), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4893 = { sizeof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3), -1, sizeof(SyncConflictCore_t523DF51143DA377F1FCF6FF462D1D10139FE77F3_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4894;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4894 = { sizeof(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969), -1, sizeof(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4894 = { sizeof(ConflictTarget_t36B7EC994522D9035A224B28FF1CA9C45A2A2831), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4895;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4895 = { sizeof(U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4895 = { sizeof(U3CU3Ec__DisplayClass37_0_t7DFBA9DBE79BA15316588648E64F9FCA89D06C66), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4896;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4896 = { sizeof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4896 = { sizeof(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969), -1, sizeof(U3CU3Ec_t9FEFF4775B8241EB6F36BEF45126C028C435E969_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4897;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4897 = { sizeof(U3CU3Ec__DisplayClass45_0_t41FB031C1970BB72AFC10601134BD48C0D481A7C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4897 = { sizeof(U3CU3Ec__DisplayClass44_0_t00984381B3D2B5D1106DC6A546F76B938B553B1E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4898;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4898 = { sizeof(U3CTokenU3Ed__45_tAC7D1631536D684B671D56DC118BEB312E00BE8C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4898 = { sizeof(U3CRunU3Ed__44_t912C8EAEEC5AE7F937FE3BA5346B7FEC58217563), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4899;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4899 = { sizeof(U3CU3Ec__DisplayClass46_0_t7B14311E812A5314ACEE08F4D104ED18EBCC30A0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4899 = { sizeof(U3CU3Ec__DisplayClass45_0_t41FB031C1970BB72AFC10601134BD48C0D481A7C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4900;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4900 = { sizeof(U3CU3Ec__DisplayClass46_1_t2FD68F6A30B4C31C16B424325E6DBACC499A5FFD), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4900 = { sizeof(U3CTokenU3Ed__45_tAC7D1631536D684B671D56DC118BEB312E00BE8C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4901;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4901 = { sizeof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4901 = { sizeof(U3CU3Ec__DisplayClass46_0_t7B14311E812A5314ACEE08F4D104ED18EBCC30A0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4902;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4902 = { sizeof(U3CU3Ec__DisplayClass47_0_t3C7CBE398B273B02B3AB5B07FA5DB351A7A13AED), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4902 = { sizeof(U3CU3Ec__DisplayClass46_1_t2FD68F6A30B4C31C16B424325E6DBACC499A5FFD), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4903;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4903 = { sizeof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4903 = { sizeof(U3CPrepareMissingReviewsU3Ed__46_t41AC0B1586DEDF82C37A1414AD10BFC1DE0B4B65), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4904;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4904 = { sizeof(U3CU3Ec__DisplayClass50_0_t194CEB84952A4A874CA363BBB0CC5CE0D5724069), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4904 = { sizeof(U3CU3Ec__DisplayClass47_0_t3C7CBE398B273B02B3AB5B07FA5DB351A7A13AED), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4905;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4905 = { sizeof(U3CU3Ec__DisplayClass50_1_t2B78F35A255B777BBB73940472DDA59F8FDC33CC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4905 = { sizeof(U3CFetchAndCacheReviewU3Ed__47_tF029800FF1039D531E855CEA7655EAF2B4B3C8C7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4906;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4906 = { sizeof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4906 = { sizeof(U3CU3Ec__DisplayClass50_0_t194CEB84952A4A874CA363BBB0CC5CE0D5724069), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4907;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4907 = { sizeof(U3CU3Ec__DisplayClass50_3_tF1D71A4822463C842134CC3C3F3F2714F8BFD1A9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4907 = { sizeof(U3CU3Ec__DisplayClass50_1_t2B78F35A255B777BBB73940472DDA59F8FDC33CC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4908;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4908 = { sizeof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4908 = { sizeof(U3CU3Ec__DisplayClass50_2_t37CB110125F2D0F3F4F43800275D4A360492535F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4909;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4909 = { sizeof(U3CU3Ec__DisplayClass51_0_t172EEDB831CC9923CECC226DE5131066FE2F7641), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4909 = { sizeof(U3CU3Ec__DisplayClass50_3_tF1D71A4822463C842134CC3C3F3F2714F8BFD1A9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4910;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4910 = { sizeof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4910 = { sizeof(U3CApplySelectedU3Ed__50_t7D318DC95D74327FF6D7BD2FBF9A630741C9B239), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4911;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4911 = { sizeof(U3CU3Ec__DisplayClass52_0_tA5FE79DFC41F803FBEF09F87D59C9D498ED60608), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4911 = { sizeof(U3CU3Ec__DisplayClass51_0_t172EEDB831CC9923CECC226DE5131066FE2F7641), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4912;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4912 = { sizeof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4912 = { sizeof(U3CKeepU3Ed__51_tFE32448BC153DD9A747362EDEEF10E11712439A2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4913;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4913 = { sizeof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4913 = { sizeof(U3CU3Ec__DisplayClass52_0_tA5FE79DFC41F803FBEF09F87D59C9D498ED60608), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4914;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4914 = { sizeof(U3CU3Ec__DisplayClass0_0_tFE99D10808F4B79B2EF6AE274B50DF0613F80A7E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4914 = { sizeof(U3CRemoteU3Ed__52_t93A068D41FA7145A005758F9B37032D1C040EF8C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4915;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4915 = { sizeof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4915 = { sizeof(Session_tC6B7273AB913414FE467FDB00061458CA36589A6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4916;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4916 = { sizeof(SyncConflictModal_t9421C969728C56658EEE9813A842BA04B1C75364), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4916 = { sizeof(U3CU3Ec__DisplayClass0_0_tFE99D10808F4B79B2EF6AE274B50DF0613F80A7E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4917;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4917 = { sizeof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC), -1, sizeof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4917 = { sizeof(U3CU3Ec__DisplayClass4_0_t5616DA3D9481D9634175D2EA890BFAD079E238AA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4918;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4918 = { sizeof(U3CLoadCacheAndRefreshU3Ed__19_t7D4D6A24D8527937028A68D4FBDA18F2C8D01C5C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4918 = { sizeof(SyncConflictModal_t9421C969728C56658EEE9813A842BA04B1C75364), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4919;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4919 = { sizeof(U3CU3Ec__DisplayClass22_0_tCD61F2048C622428321516DB4435CCB05093B867), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4919 = { sizeof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC), -1, sizeof(SyncProgressView_t3BC9A26A9FC25D95926908668EEC9B2A2D1AD4DC_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4920;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4920 = { sizeof(U3CReconcileAfterInterruptedCommitU3Ed__22_t9780A133215A1BA749A21EEE93AD448E1D4A06C5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4920 = { sizeof(U3CLoadCacheAndRefreshU3Ed__19_t7D4D6A24D8527937028A68D4FBDA18F2C8D01C5C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4921;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4921 = { sizeof(U3CU3Ec__DisplayClass24_0_tDDF839717CC383EB597BEB7B15054ADD8B7CA233), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4921 = { sizeof(U3CU3Ec__DisplayClass22_0_tCD61F2048C622428321516DB4435CCB05093B867), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4922;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4922 = { sizeof(U3CU3Ec__DisplayClass24_1_t2D814F94C30CC284561FEA0FEE35354D6A36E226), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4922 = { sizeof(U3CReconcileAfterInterruptedCommitU3Ed__22_t9780A133215A1BA749A21EEE93AD448E1D4A06C5), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4923;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4923 = { sizeof(U3CU3Ec__DisplayClass24_2_t95748689261FDC44AF418FB5C46B8E7375ADFB4C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4923 = { sizeof(U3CU3Ec__DisplayClass24_0_tDDF839717CC383EB597BEB7B15054ADD8B7CA233), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4924;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4924 = { sizeof(U3CU3Ec__DisplayClass24_3_t27E9660F63928DB6DF9E2E90D0FC4C72081DF197), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4924 = { sizeof(U3CU3Ec__DisplayClass24_1_t2D814F94C30CC284561FEA0FEE35354D6A36E226), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4925;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4925 = { sizeof(U3CU3Ec__DisplayClass24_4_t563BDD243BEB0758BAB83C3EE4F4E71153279C72), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4925 = { sizeof(U3CU3Ec__DisplayClass24_2_t95748689261FDC44AF418FB5C46B8E7375ADFB4C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4926;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4926 = { sizeof(U3CU3Ec__DisplayClass24_5_tADCD2DA4AAEB2FAE98E7999B44F60B42D91A5D9E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4926 = { sizeof(U3CU3Ec__DisplayClass24_3_t27E9660F63928DB6DF9E2E90D0FC4C72081DF197), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4927;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4927 = { sizeof(U3CU3Ec__DisplayClass24_6_tA23DC6617AC1A59167B7DA4F5F7B9C9DE3961BD4), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4927 = { sizeof(U3CU3Ec__DisplayClass24_4_t563BDD243BEB0758BAB83C3EE4F4E71153279C72), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4928;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4928 = { sizeof(U3CU3Ec__DisplayClass24_7_tB760F33E5E4F6EC2C7DB48950E2E6586EDCF691F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4928 = { sizeof(U3CU3Ec__DisplayClass24_5_tADCD2DA4AAEB2FAE98E7999B44F60B42D91A5D9E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4929;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4929 = { sizeof(U3CU3Ec__DisplayClass24_8_t3AA908D5E2488CDDCCC42DBCB07A6377DCD95959), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4929 = { sizeof(U3CU3Ec__DisplayClass24_6_tA23DC6617AC1A59167B7DA4F5F7B9C9DE3961BD4), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4930;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4930 = { sizeof(U3CU3Ec__DisplayClass24_9_t494C4E74B6345C6408CC92171FE3D0EF3C89B949), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4930 = { sizeof(U3CU3Ec__DisplayClass24_7_tB760F33E5E4F6EC2C7DB48950E2E6586EDCF691F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4931;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4931 = { sizeof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F), -1, sizeof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4931 = { sizeof(U3CU3Ec__DisplayClass24_8_t3AA908D5E2488CDDCCC42DBCB07A6377DCD95959), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4932;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4932 = { sizeof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4932 = { sizeof(U3CU3Ec__DisplayClass24_9_t494C4E74B6345C6408CC92171FE3D0EF3C89B949), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4933;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4933 = { sizeof(U3CU3Ec__DisplayClass28_0_t310D46E8E8011CAE1ECCA59957799B8D2549E941), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4933 = { sizeof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F), -1, sizeof(U3CU3Ec_tEA8FA2E51021759A8AD6C18A44FFD7166CBCCD6F_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4934;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4934 = { sizeof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4934 = { sizeof(U3CRefreshU3Ed__24_t3F48B10C10EB6F1949EA32F09EC3CDFBCF7177F4), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4935;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4935 = { sizeof(U3CU3Ec__DisplayClass30_0_tEEEEA616F6F064B81B54348D1913CA24D7FF49E6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4935 = { sizeof(U3CU3Ec__DisplayClass28_0_t310D46E8E8011CAE1ECCA59957799B8D2549E941), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4936;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4936 = { sizeof(U3CU3Ec__DisplayClass31_0_tD2B4AED236014B0911F14C59231F892A71FBFECF), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4936 = { sizeof(U3CDownloadU3Ed__29_tF5964D1138E8C5AB3C147F8B01EFDA78A674E8B9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4937;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4937 = { sizeof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4937 = { sizeof(U3CU3Ec__DisplayClass30_0_tEEEEA616F6F064B81B54348D1913CA24D7FF49E6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4938;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4938 = { sizeof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4938 = { sizeof(U3CU3Ec__DisplayClass31_0_tD2B4AED236014B0911F14C59231F892A71FBFECF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4939;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4939 = { sizeof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4939 = { sizeof(U3CLoadSingleServiceU3Ed__31_t824631DF568309B572939A21EFB8239A1E74E87E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4940;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4940 = { sizeof(U3CU3Ec__DisplayClass33_0_t52BDC637939DD75479B8C03A426A4624707D2BEB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4940 = { sizeof(U3CU3Ec__DisplayClass32_0_tC49BE35F52545940C594C405746B146447156428), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4941;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4941 = { sizeof(U3CU3Ec__DisplayClass33_1_t634FF13430451DA572F6801859C311625C39EA5B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4941 = { sizeof(U3CDownloadServiceU3Ed__32_tBD52A42142CB9E94281DF14C86FD8B42F36CEB92), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4942;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4942 = { sizeof(U3CU3Ec__DisplayClass33_2_t20EC555DE0DAF874C738FC124DA534B6AD30B26B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4942 = { sizeof(U3CU3Ec__DisplayClass33_0_t52BDC637939DD75479B8C03A426A4624707D2BEB), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4943;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4943 = { sizeof(U3CU3Ec__DisplayClass37_0_tC4CAEC0CEAE920D09A13D99B29220E04E5E5606E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4943 = { sizeof(U3CU3Ec__DisplayClass33_1_t634FF13430451DA572F6801859C311625C39EA5B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4944;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4944 = { sizeof(U3CU3Ec__DisplayClass37_1_tC4317DD936DEF338BFFB4D1E56856025F8F7A015), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4944 = { sizeof(U3CU3Ec__DisplayClass33_2_t20EC555DE0DAF874C738FC124DA534B6AD30B26B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4945;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4945 = { sizeof(U3CU3Ec__DisplayClass37_2_t42EA13FF2C70A487DFE6681EE9926B14A84E285C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4945 = { sizeof(U3CU3Ec__DisplayClass37_0_tC4CAEC0CEAE920D09A13D99B29220E04E5E5606E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4946;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4946 = { sizeof(U3CresetStatutU3Ed__40_tB63EE19027FBA09774537A5CA024BB50191BF0ED), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4946 = { sizeof(U3CU3Ec__DisplayClass37_1_tC4317DD936DEF338BFFB4D1E56856025F8F7A015), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4947;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4947 = { sizeof(U3CU3Ec__DisplayClass42_0_t1EFDFBFAB545FD7B313D4BA8A1A72AA636900FF3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4947 = { sizeof(U3CU3Ec__DisplayClass37_2_t42EA13FF2C70A487DFE6681EE9926B14A84E285C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4948;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4948 = { sizeof(U3CU3Ec__DisplayClass42_1_t922F1513C61E5B534C27E3C4A19F4A6C52669B77), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4948 = { sizeof(U3CresetStatutU3Ed__40_tB63EE19027FBA09774537A5CA024BB50191BF0ED), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4949;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4949 = { sizeof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4949 = { sizeof(U3CU3Ec__DisplayClass42_0_t1EFDFBFAB545FD7B313D4BA8A1A72AA636900FF3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4950;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4950 = { sizeof(TableRowAddress_t91CC1FB3AD27A0D8F038F0813535503D4A20CE89), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4950 = { sizeof(U3CU3Ec__DisplayClass42_1_t922F1513C61E5B534C27E3C4A19F4A6C52669B77), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4951;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4951 = { sizeof(U3CU3Ec__DisplayClass0_0_t999D9D3D5025D6A58A3C7FAC2F0B90866A4E20B3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4951 = { sizeof(TableauDeBordManager_tA7AD82080208885B2C8D75E6A3AC224247F736AA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4952;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4952 = { sizeof(U3CU3Ec__DisplayClass1_0_t94DBFB77905CCA92BE3D3C5FD6738C6C47D2818A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4952 = { sizeof(TableRowAddress_t91CC1FB3AD27A0D8F038F0813535503D4A20CE89), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4953;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4953 = { sizeof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035), -1, sizeof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4953 = { sizeof(U3CU3Ec__DisplayClass0_0_t999D9D3D5025D6A58A3C7FAC2F0B90866A4E20B3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4954;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4954 = { sizeof(U3CU3Ec__DisplayClass2_0_t39111A061C5B0CC491DD6C7BAF16FD61443CA29B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4954 = { sizeof(U3CU3Ec__DisplayClass1_0_t94DBFB77905CCA92BE3D3C5FD6738C6C47D2818A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4955;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4955 = { sizeof(TableRowAssociations_t95AE509FC8ACA2BF3A5971CA162617F22F63E0A6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4955 = { sizeof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035), -1, sizeof(U3CU3Ec_t883BA40689DC7C3D36134E785ABC730FB62CE035_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4956;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4956 = { sizeof(Timing_t45C889AFFB64156157DA16B281F9F62D6D4C8BAC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4956 = { sizeof(U3CU3Ec__DisplayClass2_0_t39111A061C5B0CC491DD6C7BAF16FD61443CA29B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4957;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4957 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4957 = { sizeof(TableRowAssociations_t95AE509FC8ACA2BF3A5971CA162617F22F63E0A6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4958;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4958 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4958 = { sizeof(Timing_t45C889AFFB64156157DA16B281F9F62D6D4C8BAC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4959;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize4959 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4960;
@@ -113982,867 +114133,867 @@ const Il2CppTypeDefinitionSizes g_typeDefinitionSize4960 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4961;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize4961 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4962;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4962 = { sizeof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24), -1, sizeof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4962 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4963;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4963 = { 0, -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4963 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4964;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4964 = { sizeof(References_t0C55A6981AB5CFE310A402292A5A2CF9806AF92B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4964 = { sizeof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24), -1, sizeof(TabletBackground_t4A66F2CEB006E1BBF0777E9BD79F73B0DD0BFB24_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4965;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4965 = { sizeof(U3CU3Ec__DisplayClass3_0_tBE8765AD3006CA960BF2F2A28AB2E4B18A092D15), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4965 = { 0, -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4966;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4966 = { sizeof(TabletSnapshot_t62EEDC28BD7605946772C164D940545048E86871), -1, sizeof(TabletSnapshot_t62EEDC28BD7605946772C164D940545048E86871_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4966 = { sizeof(References_t0C55A6981AB5CFE310A402292A5A2CF9806AF92B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4967;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4967 = { sizeof(U3CU3Ec__DisplayClass14_0_tF58EC216CB915A37E28B54C4C1D9DB5DC5ECE47E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4967 = { sizeof(U3CU3Ec__DisplayClass3_0_tBE8765AD3006CA960BF2F2A28AB2E4B18A092D15), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4968;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4968 = { sizeof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340), -1, sizeof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4968 = { sizeof(TabletSnapshot_t62EEDC28BD7605946772C164D940545048E86871), -1, sizeof(TabletSnapshot_t62EEDC28BD7605946772C164D940545048E86871_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4969;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4969 = { sizeof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4969 = { sizeof(U3CU3Ec__DisplayClass14_0_tF58EC216CB915A37E28B54C4C1D9DB5DC5ECE47E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4970;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4970 = { sizeof(U3CRemoveCachedServiceAsyncU3Ed__20_t2263EB82CCFC9108EFD5593040F3822AD66B6B21), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4970 = { sizeof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340), -1, sizeof(U3CU3Ec_t25B727230B1C22DA129710FAC8A64C22E065C340_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4971;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4971 = { sizeof(U3CU3Ec__DisplayClass23_0_t30143F62546AC687CB6035D04ECA946AA91B0F05), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4971 = { sizeof(U3CU3Ec__DisplayClass20_0_t454DACA81801BDA4C32CD535F66EAB142260AD3F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4972;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4972 = { sizeof(U3CRequestU3Ed__24_t489C4ACD62D9052B1A19E845068B8452A54E9579), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4972 = { sizeof(U3CRemoveCachedServiceAsyncU3Ed__20_t2263EB82CCFC9108EFD5593040F3822AD66B6B21), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4973;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4973 = { sizeof(U3CGuardU3Ed__25_tC4513B404FDE692503F5DC9A4874A5C5F4564B3B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4973 = { sizeof(U3CU3Ec__DisplayClass23_0_t30143F62546AC687CB6035D04ECA946AA91B0F05), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4974;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4974 = { sizeof(U3CU3Ec__DisplayClass27_0_tE54C3D49DE48F52AF7598691FB07D69F5617CDC7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4974 = { sizeof(U3CU3CSendAttachmentU3Eg__ControlU7C2U3Ed_t4CC602A1487F8FDDA35B120A8B56E166ABFA6CEF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4975;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4975 = { sizeof(U3CSendTitleU3Ed__27_t12BB142CAA31FC9B9ECB41C76A214966EC678F51), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4975 = { sizeof(U3CU3Ec__DisplayClass24_0_tB4D7A2C9ADFA28FC5276114EDEEA9E77D9A08177), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4976;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4976 = { sizeof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4976 = { sizeof(U3CU3Ec__DisplayClass24_1_t3CE23C5114456665076D54731EFFFBB982267FD7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4977;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4977 = { sizeof(U3CU3Ec__DisplayClass29_1_t6111B1068E7C1F5410B225593BEA8F236F1208C4), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4977 = { sizeof(U3CSendAttachmentU3Ed__24_t4A79BD20F2CF880BAEF5FDEECFFEE0F205EC561E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4978;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4978 = { sizeof(U3CU3Ec__DisplayClass29_2_t38DEF4BEC54EB14587EBDBBEE4179BA62E4ACAFB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4978 = { sizeof(U3CRequestU3Ed__25_tBB3F39300651D39FCF62B872E58A83CCC31FA360), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4979;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4979 = { sizeof(U3CU3Ec__DisplayClass29_3_tC28F1F8C43D616DF46DD4E08D3B49CE65E3F1A85), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4979 = { sizeof(U3CGuardU3Ed__27_tA8D4FA7BEB79765AA2890BC2A417C105A85D8FBC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4980;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4980 = { sizeof(U3CU3Ec__DisplayClass29_4_t343DB530B2A72513CE9AC7D739393D0ED0EA95E7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4980 = { sizeof(U3CU3Ec__DisplayClass29_0_t7D6C2CD6721419631B0955583E0CE20CDCAC420A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4981;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4981 = { sizeof(U3CSendBatchU3Ed__29_t94AB868D2BD4C7727C2D89B6A3E0193FE19D1675), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4981 = { sizeof(U3CSendTitleU3Ed__29_tAC1735EE5C21DD832AC90B3866EDC26A9C0E149E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4982;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4982 = { sizeof(U3CU3Ec__DisplayClass30_0_tBD413D1217E2A23487839EC63E1DC5768EF71206), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4982 = { sizeof(U3CU3Ec__DisplayClass31_0_t4264133CD6A6AD4CC5D817E345F9F032E25A8D33), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4983;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4983 = { sizeof(U3CRemoveConfirmedU3Ed__30_tE763A15A3B3C5C43A833815610E0680B5AE810A2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4983 = { sizeof(U3CU3Ec__DisplayClass31_1_tC774500B33220703FAA5BB0EEB66F4E649BEA5A8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4984;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4984 = { sizeof(U3CPersistRemovalU3Ed__31_t4B5026E323E8456ECB021CA62A9C45CE01606AD4), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4984 = { sizeof(U3CU3Ec__DisplayClass31_2_t34BA16FC9259E8E2076E87503CB33E2A57A1D9C0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4985;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4985 = { sizeof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4985 = { sizeof(U3CU3Ec__DisplayClass31_3_tBA53D276495E1C5736CD064722FC88E77F1E35D0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4986;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4986 = { sizeof(U3CPrefetchConflictU3Ed__32_t6045A1DEF58FFF67E4A2946BD59CB7962E84DF2E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4986 = { sizeof(U3CU3Ec__DisplayClass31_4_tCA1A3070F67F3845F1D09923BFD966CCF3BDE2E3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4987;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4987 = { sizeof(U3CU3Ec__DisplayClass33_0_t54518C62C5B95BE3E219C0C6B0F6025FB4D22B62), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4987 = { sizeof(U3CSendBatchU3Ed__31_t60D505CB91A8DE45A636D6839F8F1C74CC027E79), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4988;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4988 = { sizeof(U3CSendAvailableReportU3Ed__33_tE8EC355B6FBF2B5A8D40211A8E1D0EA0D3686EFC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4988 = { sizeof(U3CU3Ec__DisplayClass32_0_t2123D4AC079A65433CAE5A4CBA0851989A42597D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4989;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4989 = { sizeof(U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4989 = { sizeof(U3CRemoveConfirmedU3Ed__32_t6CB6D8682E0C1D568BC8995117FD4EBD178F78F0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4990;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4990 = { sizeof(U3CResumeAcceptedBaselineU3Ed__34_tFC2E6C889B6873630B468442A5D8A934124BC742), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4990 = { sizeof(U3CPersistRemovalU3Ed__33_t57F98DAEB05005C93B6973D3312F4BF7629A39B1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4991;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4991 = { sizeof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4991 = { sizeof(U3CU3Ec__DisplayClass34_0_t8FF7E4008409FBB9CF3E0252DEA1BC7F1BE25389), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4992;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4992 = { sizeof(U3CU3Ec__DisplayClass35_1_t22A0AC9A8421A4D3149A78BCBBEF7C7E240FCDE5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4992 = { sizeof(U3CPrefetchConflictU3Ed__34_t519116ECD3089AA4FFB979404EF5D52FDF57CA7B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4993;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4993 = { sizeof(U3CU3Ec__DisplayClass35_2_t9B00DC590EA56F5E7318C2E6746A098E4E80E24E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4993 = { sizeof(U3CU3Ec__DisplayClass35_0_tB86E693DFB25A774890631DC626EF905B5E45C23), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4994;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4994 = { sizeof(U3CU3Ec__DisplayClass35_3_tB00694DD8ADE9783AD157DF9B35CB7E04F3523FB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4994 = { sizeof(U3CSendAvailableReportU3Ed__35_t938D8DE54DEC06FCEBD75FF7C0F930E4E955F2DB), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4995;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4995 = { sizeof(U3CU3Ec__DisplayClass35_4_t80711821E769F3B6606D635B5A3AE929E1C88A59), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4995 = { sizeof(U3CU3Ec__DisplayClass36_0_t0CCE5598F0ADA77C8A77129319A92CC6EF7C166A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4996;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4996 = { sizeof(U3CU3Ec__DisplayClass35_5_t2151E324DA095027D7AEE9C9245E5E118B723CF6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4996 = { sizeof(U3CResumeAcceptedBaselineU3Ed__36_t4A528B49EE46D35BB6E2605C90B22BDCC913B234), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4997;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4997 = { sizeof(U3CSendReportU3Ed__35_t325873F0D79109B32C3FC19E51A31DF05B74531F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4997 = { sizeof(U3CU3Ec__DisplayClass37_0_t5CE10F5E08FA617C4A2D99EB0A291A9F0CB1CB31), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4998;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4998 = { sizeof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D), -1, sizeof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4998 = { sizeof(U3CU3Ec__DisplayClass37_1_t0E6CF4C0B4A8F9F897DC88A6CBAD04A876CBCEE2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4999;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4999 = { sizeof(SyncMissingReportException_t88134D2580F7AB69C1353F275F7476067BDE7ED0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4999 = { sizeof(U3CU3Ec__DisplayClass37_2_t6D72DE00804DED980D8232F483A0FF1F4CC5D58C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5000;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5000 = { sizeof(SyncDeletedReportException_t61C5B4988B415A3BF9952AFCF16F49E0D7C7740A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5000 = { sizeof(U3CU3Ec__DisplayClass37_3_tDF954E8E37219145F8594A3CD6064F7995029933), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5001;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5001 = { sizeof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5001 = { sizeof(U3CSendReportU3Ed__37_tCA216B4B9E62872AF63730A5BEC9ABBEC77C72A6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5002;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5002 = { sizeof(U3CU3Ec__DisplayClass1_0_tF8511892D5377E29A6F55FDDCC37B405559EA14E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5002 = { sizeof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D), -1, sizeof(TabletSyncClient_t9AE1DDE720D7B8AACC16664561491E16F6291F7D_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5003;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5003 = { sizeof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8), -1, sizeof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5003 = { sizeof(SyncMissingReportException_t88134D2580F7AB69C1353F275F7476067BDE7ED0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5004;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5004 = { sizeof(U3CU3Ec__DisplayClass18_0_t283BFF518BC516D516FDA58274D6D8C4D1689812), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5004 = { sizeof(SyncDeletedReportException_t61C5B4988B415A3BF9952AFCF16F49E0D7C7740A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5005;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5005 = { sizeof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5005 = { sizeof(ReportSyncResult_t7AAFDABA3111498A424BA60577311CB99DF27F43), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5006;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5006 = { sizeof(U3CU3Ec_t03B4ED4B35A2557C5ECE711BEFA47DED584106B3), -1, sizeof(U3CU3Ec_t03B4ED4B35A2557C5ECE711BEFA47DED584106B3_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5006 = { sizeof(U3CU3Ec__DisplayClass1_0_tF8511892D5377E29A6F55FDDCC37B405559EA14E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5007;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5007 = { sizeof(MissingAttachmentsException_tD998AF8912A8D07C71E24EFB14E063EBB54A312A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5007 = { sizeof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8), -1, sizeof(U3CU3Ec_t3FCB60F07DDC3D9B3C0A2A3ACDCEF15C75CF03D8_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5008;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5008 = { sizeof(SyncConflictException_t5D5EAE1B13B2F84F278F87C7CB94F764E1BB2AF8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5008 = { sizeof(U3CU3Ec__DisplayClass18_0_t283BFF518BC516D516FDA58274D6D8C4D1689812), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5009;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5009 = { sizeof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B), -1, sizeof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5009 = { sizeof(MissingAttachmentInfo_tDAB772ABF87C29179773352C81F07A17DFC2CB67), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5010;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5010 = { sizeof(U3CU3Ec__DisplayClass5_0_t6C6ED62A10F3E8589B1152881160225E33A12480), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5010 = { sizeof(U3CU3Ec_t03B4ED4B35A2557C5ECE711BEFA47DED584106B3), -1, sizeof(U3CU3Ec_t03B4ED4B35A2557C5ECE711BEFA47DED584106B3_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5011;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5011 = { sizeof(SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5011 = { sizeof(MissingAttachmentsException_tD998AF8912A8D07C71E24EFB14E063EBB54A312A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5012;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5012 = { sizeof(CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5012 = { sizeof(SyncConflictException_t5D5EAE1B13B2F84F278F87C7CB94F764E1BB2AF8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5013;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5013 = { sizeof(PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5013 = { sizeof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B), -1, sizeof(U3CU3Ec_t4DB837A57A6FAA4B0EA861D0311BEDE651419E4B_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5014;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5014 = { sizeof(U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5014 = { sizeof(U3CU3Ec__DisplayClass5_0_t6C6ED62A10F3E8589B1152881160225E33A12480), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5015;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5015 = { sizeof(U3CU3Ec__DisplayClass2_1_t90EB75ADEBD5E7BB526C522A66CC1ABF61FA1CED), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5015 = { sizeof(SyncBatchResult_t32FB01DB6833ECE12C3B4E677BD6CAEECFB59CDE), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5016;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5016 = { sizeof(U3CU3Ec__DisplayClass3_0_t69E338BF4D3CBE338E68698A593E5212CE20B024), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5016 = { sizeof(CompletionExpectation_t375C23FE0695393A04E23238F5F7AAC0D2270B5C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5017;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5017 = { sizeof(U3CU3Ec__DisplayClass3_1_t24CD4E6284C56D6E20C2CFB0160C21DB05A0E124)+ sizeof(RuntimeObject), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5017 = { sizeof(PreparedPayload_t3422CCA2875CFFDEF0EB6369A236E08EC4F78A21), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5018;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5018 = { sizeof(U3CU3Ec__DisplayClass4_0_t9386DC2AB821077FD117578FFB5E505AF08A336B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5018 = { sizeof(U3CU3Ec__DisplayClass2_0_tBD5D79002917AD3EF48CF089DCADE79491748511), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5019;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5019 = { sizeof(U3CU3Ec__DisplayClass12_0_t88A25596A078E9F8418689A616130F0396D7A4A5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5019 = { sizeof(U3CU3Ec__DisplayClass2_1_t90EB75ADEBD5E7BB526C522A66CC1ABF61FA1CED), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5020;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5020 = { sizeof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9), -1, sizeof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5020 = { sizeof(U3CU3Ec__DisplayClass5_0_tF5F23F3B346ADFCA06FBB72639D524493C993F99), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5021;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5021 = { sizeof(U3CU3Ec__DisplayClass19_0_tB63FE83386C53A358015C941F3A09A79A66723FA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5021 = { sizeof(U3CU3Ec__DisplayClass5_1_t84AD002827F35199922476CE8D3CA6C356530EB5)+ sizeof(RuntimeObject), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5022;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5022 = { sizeof(U3CU3Ec__DisplayClass19_1_t590A9F14FF3818A30D43D1C168A367892F72898D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5022 = { sizeof(U3CU3Ec__DisplayClass6_0_t43377CFB2C58F439CACCDF0884FDDDB9BF09F7FC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5023;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5023 = { sizeof(U3CU3Ec__DisplayClass19_2_t11A8CCD8B1BBE8421380BD7B3BC12873F808DED9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5023 = { sizeof(U3CU3Ec__DisplayClass14_0_t58D5588D132994B988563AC3FE2CDE7808FCBA8D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5024;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5024 = { sizeof(TabletSyncContract_t8DA8EB7B09A1F5F6677C9ED132B148B19B8CC67F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5024 = { sizeof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9), -1, sizeof(U3CU3Ec_t07FD681C221E985A05D87E00D2D70D47892E47B9_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5025;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5025 = { sizeof(U3CU3Ec_t3DCC32584F1959FE92134DA5294E2F9979B7F02B), -1, sizeof(U3CU3Ec_t3DCC32584F1959FE92134DA5294E2F9979B7F02B_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5025 = { sizeof(U3CU3Ec__DisplayClass21_0_tFCFF717EE15860F223F2C7EA9A7E5963E935E117), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5026;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5026 = { sizeof(TabletAttachmentPaths_t896F9C12247FD257B276F13765F19378060DB747), -1, sizeof(TabletAttachmentPaths_t896F9C12247FD257B276F13765F19378060DB747_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5026 = { sizeof(U3CU3Ec__DisplayClass21_1_t2B84037982A05D3A37E95972C20CC05AD8F97AE0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5027;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5027 = { sizeof(TabletAttachmentPathConverter_t3550FAF0223EA7A305A067640A12934E5A7AB9F3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5027 = { sizeof(U3CU3Ec__DisplayClass21_2_t963ED789B620F8C0903EA313D92C77DA2D3F032E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5028;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5028 = { sizeof(U3CU3Ec__DisplayClass9_0_tD199659377C7DCA969454D01E80252289E18F342), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5028 = { sizeof(TabletSyncContract_t8DA8EB7B09A1F5F6677C9ED132B148B19B8CC67F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5029;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5029 = { sizeof(U3CU3Ec_tE96A6AE87CD1E512454DC3E46644DE5ED7425E1D), -1, sizeof(U3CU3Ec_tE96A6AE87CD1E512454DC3E46644DE5ED7425E1D_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5029 = { sizeof(U3CU3Ec_t3DCC32584F1959FE92134DA5294E2F9979B7F02B), -1, sizeof(U3CU3Ec_t3DCC32584F1959FE92134DA5294E2F9979B7F02B_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5030;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5030 = { sizeof(Utils_tDC76C0B066427F57CE1560F010CAD6E7E7FC192A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5030 = { sizeof(TabletAttachmentPaths_t896F9C12247FD257B276F13765F19378060DB747), -1, sizeof(TabletAttachmentPaths_t896F9C12247FD257B276F13765F19378060DB747_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5031;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5031 = { sizeof(NoteParams_t5B692A90B616009FE3D6EB92910ED2C85DB50385), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5031 = { sizeof(TabletAttachmentPathConverter_t3550FAF0223EA7A305A067640A12934E5A7AB9F3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5032;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5032 = { sizeof(VideoManagerApp_t7CF0204FC57070E4A398DFBC1B8EE88B261362E3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5032 = { sizeof(U3CU3Ec__DisplayClass9_0_tD199659377C7DCA969454D01E80252289E18F342), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5033;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5033 = { sizeof(U3Cprepare_videoU3Ed__12_tFE12D7111F862EC1A5A7758828A96BE3D4A3B8D1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5033 = { sizeof(U3CU3Ec_tE96A6AE87CD1E512454DC3E46644DE5ED7425E1D), -1, sizeof(U3CU3Ec_tE96A6AE87CD1E512454DC3E46644DE5ED7425E1D_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5034;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5034 = { sizeof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5034 = { sizeof(Utils_tDC76C0B066427F57CE1560F010CAD6E7E7FC192A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5035;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5035 = { sizeof(U3CU3Ec__DisplayClass2_0_t67C4B0CE8A6C68B3E687A267F16351113315F378), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5035 = { sizeof(NoteParams_t5B692A90B616009FE3D6EB92910ED2C85DB50385), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5036;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5036 = { sizeof(U3CU3Ec__DisplayClass2_1_tB6F6627F1FE01D70D6153DBD46777F9B7BA386F3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5036 = { sizeof(VideoManagerApp_t7CF0204FC57070E4A398DFBC1B8EE88B261362E3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5037;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5037 = { sizeof(U3CU3Ec__DisplayClass3_0_t572198240F1546B9513A101285FF0382A5AD3B41), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5037 = { sizeof(U3Cprepare_videoU3Ed__12_tFE12D7111F862EC1A5A7758828A96BE3D4A3B8D1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5038;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5038 = { sizeof(U3CU3Ec__DisplayClass3_1_tC90F386EAB5AD2338B0232EF3406B1BB88918422), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5038 = { sizeof(VideoPlayer_tA6DFDAFA33AA6126AEC916B8C578E9197C0974DA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5039;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5039 = { sizeof(U3CU3Ec__DisplayClass5_0_tF87AA3E604BD73F819D7235500F3A3932FA76121), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5039 = { sizeof(U3CU3Ec__DisplayClass2_0_t67C4B0CE8A6C68B3E687A267F16351113315F378), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5040;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5040 = { sizeof(U3CU3Ec__DisplayClass6_0_tBFFB9CDF42749C0DE9721FB93D7E6D7D825FC99E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5040 = { sizeof(U3CU3Ec__DisplayClass2_1_tB6F6627F1FE01D70D6153DBD46777F9B7BA386F3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5041;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5041 = { sizeof(U3CU3Ec__DisplayClass7_0_t587587512B80722DBB3DBA2C5456D90092566586), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5041 = { sizeof(U3CU3Ec__DisplayClass3_0_t572198240F1546B9513A101285FF0382A5AD3B41), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5042;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5042 = { sizeof(VideoRecording_tF9BDBE286EFA7F9DE6C9B5051F1657BAB17F49B0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5042 = { sizeof(U3CU3Ec__DisplayClass3_1_tC90F386EAB5AD2338B0232EF3406B1BB88918422), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5043;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5043 = { sizeof(U3CU3Ec__DisplayClass6_0_t164CE2EA5C300D17C343DE6A23605223D8AE336D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5043 = { sizeof(U3CU3Ec__DisplayClass5_0_tF87AA3E604BD73F819D7235500F3A3932FA76121), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5044;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5044 = { sizeof(U3CU3Ec__DisplayClass6_1_t09CC0FF74E46439CDAE3A88CB67DA07E96EBB36A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5044 = { sizeof(U3CU3Ec__DisplayClass6_0_tBFFB9CDF42749C0DE9721FB93D7E6D7D825FC99E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5045;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5045 = { sizeof(U3CU3Ec__DisplayClass7_0_t76A9325C1A56E1CD6814EB8F334895904A29A195), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5045 = { sizeof(U3CU3Ec__DisplayClass7_0_t587587512B80722DBB3DBA2C5456D90092566586), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5046;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5046 = { sizeof(U3CU3Ec__DisplayClass7_1_tA95C075BA18B5AB0D1B3B4268EA33643FB8D0B7E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5046 = { sizeof(VideoRecording_tF9BDBE286EFA7F9DE6C9B5051F1657BAB17F49B0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5047;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5047 = { sizeof(U3CU3Ec__DisplayClass9_0_t453693DE45AA81A77BAC149549CA1BCEDDACA096), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5047 = { sizeof(U3CU3Ec__DisplayClass6_0_t164CE2EA5C300D17C343DE6A23605223D8AE336D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5048;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5048 = { sizeof(U3CU3Ec__DisplayClass10_0_t4006F915C22260DC75F37EA163C7018815E7F750), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5048 = { sizeof(U3CU3Ec__DisplayClass6_1_t09CC0FF74E46439CDAE3A88CB67DA07E96EBB36A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5049;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5049 = { sizeof(U3CU3Ec__DisplayClass11_0_t3FF0098811169CA4451206163439547F826FD58E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5049 = { sizeof(U3CU3Ec__DisplayClass7_0_t76A9325C1A56E1CD6814EB8F334895904A29A195), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5050;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5050 = { sizeof(WebCamPhotoCamera_t9012ECCDB28660ED206FDE043EBBF32F914995F8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5050 = { sizeof(U3CU3Ec__DisplayClass7_1_tA95C075BA18B5AB0D1B3B4268EA33643FB8D0B7E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5051;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5051 = { sizeof(VideoManager_tD52415921BDBDAFDF573E5FAA3CCFD7F996CD991), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5051 = { sizeof(U3CU3Ec__DisplayClass9_0_t453693DE45AA81A77BAC149549CA1BCEDDACA096), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5052;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5052 = { sizeof(ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5052 = { sizeof(U3CU3Ec__DisplayClass10_0_t4006F915C22260DC75F37EA163C7018815E7F750), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5053;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5053 = { sizeof(DropdownSample_tCE5EBEBD2E880BDC4DF110CCD08388269E021100), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5053 = { sizeof(U3CU3Ec__DisplayClass11_0_t3FF0098811169CA4451206163439547F826FD58E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5054;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5054 = { sizeof(U3CStartU3Ed__4_t7AF0F1ABA8D3AE9575A02603D2DC2137FA816557), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5054 = { sizeof(WebCamPhotoCamera_t9012ECCDB28660ED206FDE043EBBF32F914995F8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5055;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5055 = { sizeof(EnvMapAnimator_tFBDB01D5863979E446E8FF4A3A9C1EA6933D38DB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5055 = { sizeof(VideoManager_tD52415921BDBDAFDF573E5FAA3CCFD7F996CD991), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5056;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5056 = { sizeof(TMP_DigitValidator_t1C162B062ED9C2BB89E448EAA6D43CC4B82D4B14), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5056 = { sizeof(ChatController_t21BE953E1D5ADF0BA9F3B03C205203CADDC64C15), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5057;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5057 = { sizeof(TMP_PhoneNumberValidator_t0746D23F4BE9695B737D9997BCD6A3B3F916B48C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5057 = { sizeof(DropdownSample_tCE5EBEBD2E880BDC4DF110CCD08388269E021100), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5058;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5058 = { sizeof(CharacterSelectionEvent_t5D7AF67F47A37175CF8615AD66DEC4A0AA021392), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5058 = { sizeof(U3CStartU3Ed__4_t7AF0F1ABA8D3AE9575A02603D2DC2137FA816557), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5059;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5059 = { sizeof(SpriteSelectionEvent_t770551D2973013622C464E817FA74D53BCD4FD95), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5059 = { sizeof(EnvMapAnimator_tFBDB01D5863979E446E8FF4A3A9C1EA6933D38DB), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5060;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5060 = { sizeof(WordSelectionEvent_t340E6006406B5E90F7190C56218E8F7E3712945E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5060 = { sizeof(TMP_DigitValidator_t1C162B062ED9C2BB89E448EAA6D43CC4B82D4B14), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5061;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5061 = { sizeof(LineSelectionEvent_t526120C6113E0638913B951E3D1D7B1CF94F0880), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5061 = { sizeof(TMP_PhoneNumberValidator_t0746D23F4BE9695B737D9997BCD6A3B3F916B48C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5062;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5062 = { sizeof(LinkSelectionEvent_t5CE74F742D231580ED2C810ECE394E1A2BC81B3D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5062 = { sizeof(CharacterSelectionEvent_t5D7AF67F47A37175CF8615AD66DEC4A0AA021392), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5063;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5063 = { sizeof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5063 = { sizeof(SpriteSelectionEvent_t770551D2973013622C464E817FA74D53BCD4FD95), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5064;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5064 = { sizeof(U3CStartU3Ed__10_tB81FF4C98E539AF1EEA095D6A6C11409A26E7819), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5064 = { sizeof(WordSelectionEvent_t340E6006406B5E90F7190C56218E8F7E3712945E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5065;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5065 = { sizeof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5065 = { sizeof(LineSelectionEvent_t526120C6113E0638913B951E3D1D7B1CF94F0880), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5066;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5066 = { sizeof(U3CStartU3Ed__10_t06713955D554742C727996BE112A81AD0BCF3D00), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5066 = { sizeof(LinkSelectionEvent_t5CE74F742D231580ED2C810ECE394E1A2BC81B3D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5067;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5067 = { sizeof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5067 = { sizeof(TMP_TextEventHandler_t1B20EF196557E1AC0E6AB6AACFA95740CC17A333), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5068;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5068 = { sizeof(Benchmark02_t4F19F4C449CC8F7FAAED31A6C1D03F4192B3C7E8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5068 = { sizeof(U3CStartU3Ed__10_tB81FF4C98E539AF1EEA095D6A6C11409A26E7819), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5069;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5069 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5069 = { sizeof(Benchmark01_t5B476C61575B5B6B64FA318EE0B32114E702DD5D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5070;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5070 = { sizeof(Benchmark03_t20465BC4BB859B19BA37877E83DC8946576C359D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5070 = { sizeof(U3CStartU3Ed__10_t06713955D554742C727996BE112A81AD0BCF3D00), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5071;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5071 = { sizeof(Benchmark04_t10F8FE01330047EC5B83FE59EE23381CD2BE2F01), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5071 = { sizeof(Benchmark01_UGUI_t7DF9DF96E75AF6072B851B638B90BD76FEE0EFD7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5072;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5072 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5072 = { sizeof(Benchmark02_t4F19F4C449CC8F7FAAED31A6C1D03F4192B3C7E8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5073;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5073 = { sizeof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5073 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5074;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5074 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5074 = { sizeof(Benchmark03_t20465BC4BB859B19BA37877E83DC8946576C359D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5075;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5075 = { sizeof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5075 = { sizeof(Benchmark04_t10F8FE01330047EC5B83FE59EE23381CD2BE2F01), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5076;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5076 = { sizeof(U3CAnimatePropertiesU3Ed__6_tF5A2F267919D456EDB1730E0AF6F8776728475FB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5076 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5077;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5077 = { sizeof(ShaderPropAnimator_t768B23A41FC3CFB5B3C2501C2411B4DEBA296906), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5077 = { sizeof(CameraController_t7E0AA7DC0B482A31CC3D60F6032912FE8B581DA8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5078;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5078 = { sizeof(SimpleScript_t2024C71CEB7376A61970D719F7476FCEB3390DBF), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5078 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5079;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5079 = { sizeof(U3CWarpTextU3Ed__7_t81F532662DA2606D7C0F4196B3804AB983C30508), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5079 = { sizeof(ObjectSpin_tE4A801A6C63FE0773DE2FD043571CB80CC9F194B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5080;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5080 = { sizeof(SkewTextExample_t23E1D8362105119C600703D984514C02617441D1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5080 = { sizeof(U3CAnimatePropertiesU3Ed__6_tF5A2F267919D456EDB1730E0AF6F8776728475FB), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5081;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5081 = { sizeof(U3CStartU3Ed__4_t34C4F7117E4A5E63F9D03A9DD3C2493CEB376E75), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5081 = { sizeof(ShaderPropAnimator_t768B23A41FC3CFB5B3C2501C2411B4DEBA296906), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5082;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5082 = { sizeof(TeleType_tA6F2E696EFE0B4124756D8810A7AAFB7829EE2F5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5082 = { sizeof(SimpleScript_t2024C71CEB7376A61970D719F7476FCEB3390DBF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5083;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5083 = { sizeof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5083 = { sizeof(U3CWarpTextU3Ed__7_t81F532662DA2606D7C0F4196B3804AB983C30508), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5084;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5084 = { sizeof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5084 = { sizeof(SkewTextExample_t23E1D8362105119C600703D984514C02617441D1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5085;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5085 = { sizeof(TextConsoleSimulator_t986082F574CD2A38D6E40D856C6A9926D7EF49D2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5085 = { sizeof(U3CStartU3Ed__4_t34C4F7117E4A5E63F9D03A9DD3C2493CEB376E75), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5086;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5086 = { sizeof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5086 = { sizeof(TeleType_tA6F2E696EFE0B4124756D8810A7AAFB7829EE2F5), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5087;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5087 = { sizeof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5087 = { sizeof(U3CRevealCharactersU3Ed__7_tB14F85C7FC57BEFD555A1A9CD8D3FF41E0F676F9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5088;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5088 = { sizeof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31), -1, sizeof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5088 = { sizeof(U3CRevealWordsU3Ed__8_t912CFD430C602C79AE6BC1BC6C4AEBF101B4D7C8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5089;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5089 = { sizeof(TextMeshSpawner_tB6905931E9BE4D7A2A2E37A51E221A7B462D75BB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5089 = { sizeof(TextConsoleSimulator_t986082F574CD2A38D6E40D856C6A9926D7EF49D2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5090;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5090 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5090 = { sizeof(U3CDisplayTextMeshProFloatingTextU3Ed__15_tDFD30981C9C1189D2AC3AA6C07DA7EFE7E1694F3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5091;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5091 = { sizeof(TMPro_InstructionOverlay_t1CFD12C64F70D5D2FBE29466015C02776A406B62), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5091 = { sizeof(U3CDisplayTextMeshFloatingTextU3Ed__16_t5CBD7868EB4D3D561D539B99B4541CC014DFF5F0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5092;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5092 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5092 = { sizeof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31), -1, sizeof(TextMeshProFloatingText_t833773B79A4826E78EDF2799C157B0EC3ACACB31_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5093;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5093 = { sizeof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5093 = { sizeof(TextMeshSpawner_tB6905931E9BE4D7A2A2E37A51E221A7B462D75BB), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5094;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize5094 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5095;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5095 = { sizeof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5095 = { sizeof(TMPro_InstructionOverlay_t1CFD12C64F70D5D2FBE29466015C02776A406B62), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5096;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5096 = { sizeof(TMP_TextEventCheck_tC19A6E94690E74ED73926E8EDC5F611501DC6233), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5096 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5097;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5097 = { sizeof(TMP_TextInfoDebugTool_tC8728D25321C0091ECD61B136B0E3A5B4AB4B76F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5097 = { sizeof(TMP_ExampleScript_01_t12A14830C25DE1BA02443B22907A196BE4B44305), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5098;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5098 = { sizeof(TMP_TextSelector_A_t088F530FC9DE9E7B6AC9720D50A05B757189B294), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5098 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5099;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5099 = { sizeof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5099 = { sizeof(TMP_FrameRateCounter_t65C436069EE403C827CBE41C38F5B5C9D2FC946B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5100;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5100 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5100 = { sizeof(TMP_TextEventCheck_tC19A6E94690E74ED73926E8EDC5F611501DC6233), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5101;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5101 = { sizeof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5101 = { sizeof(TMP_TextInfoDebugTool_tC8728D25321C0091ECD61B136B0E3A5B4AB4B76F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5102;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5102 = { sizeof(U3CAnimateVertexColorsU3Ed__3_t88CF335125784EBBA1DA65AF7B815F1814D31264), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5102 = { sizeof(TMP_TextSelector_A_t088F530FC9DE9E7B6AC9720D50A05B757189B294), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5103;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5103 = { sizeof(VertexColorCycler_t527535DC3F38CBB70E8A4B35907DA8EC4FC62C8D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5103 = { sizeof(TMP_TextSelector_B_t57166268B8E5437286F55085EA19969D0A528CC2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5104;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5104 = { sizeof(VertexAnim_tFF5399F548EE5426E46DEB662F561DDE129E20D7)+ sizeof(RuntimeObject), sizeof(VertexAnim_tFF5399F548EE5426E46DEB662F561DDE129E20D7), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5104 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5105;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5105 = { sizeof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5105 = { sizeof(TMP_UiFrameRateCounter_t3CB67462256A3570DFD0BD10261E7CABB11AFC0E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5106;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5106 = { sizeof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5106 = { sizeof(U3CAnimateVertexColorsU3Ed__3_t88CF335125784EBBA1DA65AF7B815F1814D31264), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5107;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5107 = { sizeof(U3CAnimateVertexColorsU3Ed__11_t2E62EF65D8AE7185E18D8711E582A76E45AC843E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5107 = { sizeof(VertexColorCycler_t527535DC3F38CBB70E8A4B35907DA8EC4FC62C8D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5108;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5108 = { sizeof(VertexShakeA_t0915AA60878050D69BA28697506CF5CF6F789E8F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5108 = { sizeof(VertexAnim_tFF5399F548EE5426E46DEB662F561DDE129E20D7)+ sizeof(RuntimeObject), sizeof(VertexAnim_tFF5399F548EE5426E46DEB662F561DDE129E20D7), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5109;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5109 = { sizeof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5109 = { sizeof(U3CAnimateVertexColorsU3Ed__11_t2EF4BA1F3569F2C4ECDD4AD4980AAC251CD1D956), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5110;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5110 = { sizeof(VertexShakeB_tA3849618A1BE8DCE150A615F38CE2E247FC6F6C8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5110 = { sizeof(VertexJitter_t5D8689E23D1DD2CCF81ACE6FFC9E34797E8AE4C7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5111;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5111 = { sizeof(U3CU3Ec__DisplayClass10_0_t62C0E1CEED92DDFC3DD4C58EC8806FC7D82A7FB7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5111 = { sizeof(U3CAnimateVertexColorsU3Ed__11_t2E62EF65D8AE7185E18D8711E582A76E45AC843E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5112;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5112 = { sizeof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5112 = { sizeof(VertexShakeA_t0915AA60878050D69BA28697506CF5CF6F789E8F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5113;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5113 = { sizeof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5113 = { sizeof(U3CAnimateVertexColorsU3Ed__10_tD6C6C3147726423C8C82952A638432E12AA2C91E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5114;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5114 = { sizeof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5114 = { sizeof(VertexShakeB_tA3849618A1BE8DCE150A615F38CE2E247FC6F6C8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5115;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5115 = { sizeof(WarpTextExample_tB54C406E58B9D90FC49CD73B5FBF7FAFCCD3CD7E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5115 = { sizeof(U3CU3Ec__DisplayClass10_0_t62C0E1CEED92DDFC3DD4C58EC8806FC7D82A7FB7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5116;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5116 = { sizeof(SoundManagerDemo_t183A152C742D001A653CE9276E96180DFE01F304), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5116 = { sizeof(U3CAnimateVertexColorsU3Ed__10_t2EB585545BBB614E711BE1D5C7BF139053486123), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5117;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5117 = { sizeof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5117 = { sizeof(VertexZoom_t51F05EB153497034D27896F07590D790A73981A6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5118;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5118 = { sizeof(SoundManagerExtensions_t67CFC611CF786C8CE0E6222242923450B41A3FD1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5118 = { sizeof(U3CWarpTextU3Ed__8_tF1A14DF86D48AE9144155D4BF8E31E63471F358E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5119;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5119 = { sizeof(U3CRemoveVolumeFromClipU3Ed__24_t66AFC81D459739B38F239A02027F15AC23556CE9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5119 = { sizeof(WarpTextExample_tB54C406E58B9D90FC49CD73B5FBF7FAFCCD3CD7E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5120;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5120 = { sizeof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854), -1, sizeof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5120 = { sizeof(SoundManagerDemo_t183A152C742D001A653CE9276E96180DFE01F304), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5121;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5121 = { sizeof(U3CU3Ec_t50945AB5DE8D524CCF2E81E18EA080A60C08AAAB), -1, sizeof(U3CU3Ec_t50945AB5DE8D524CCF2E81E18EA080A60C08AAAB_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5121 = { sizeof(LoopingAudioSource_t79BF18A684E3FBA731AB54A759BAE27F45B71216), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5122;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5122 = { sizeof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62), -1, sizeof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5122 = { sizeof(SoundManagerExtensions_t67CFC611CF786C8CE0E6222242923450B41A3FD1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5123;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5123 = { sizeof(UxmlFactory_tC7812E22EE66E2878ABEA08BDC58229A259AF58D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5123 = { sizeof(U3CRemoveVolumeFromClipU3Ed__24_t66AFC81D459739B38F239A02027F15AC23556CE9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5124;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5124 = { sizeof(UxmlTraits_t8672B0F19509C3E0AD900F17618AB5E0E3A38FCF), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5124 = { sizeof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854), -1, sizeof(SoundManager_t53D0F6511075701FA89A80AB126EC86A1EDF1854_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5125;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5125 = { sizeof(U3CU3Ec__DisplayClass31_0_tFBF50BA68A2EF404EAF905CA73200EEB682CFEB2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5125 = { sizeof(U3CU3Ec_t50945AB5DE8D524CCF2E81E18EA080A60C08AAAB), -1, sizeof(U3CU3Ec_t50945AB5DE8D524CCF2E81E18EA080A60C08AAAB_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5126;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5126 = { sizeof(U3CU3Ec__DisplayClass33_0_t048FEFAB0FD85B2EFA30E9ED71D0A3C8DD5E2243), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5126 = { sizeof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62), -1, sizeof(Recorder_t1F610CC41AB9ACCC89FBD4A4750BF4604E3F8E62_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5127;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5127 = { sizeof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5127 = { sizeof(UxmlFactory_tC7812E22EE66E2878ABEA08BDC58229A259AF58D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5128;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5128 = { sizeof(UxmlFactory_tFD72383C157C2C3FAFF59F3834105BD6461D7ABF), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5128 = { sizeof(UxmlTraits_t8672B0F19509C3E0AD900F17618AB5E0E3A38FCF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5129;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5129 = { sizeof(UxmlTraits_tDA9D7D4AE6AC7EB36844E06072E6904ED3DC8423), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5129 = { sizeof(U3CU3Ec__DisplayClass31_0_tFBF50BA68A2EF404EAF905CA73200EEB682CFEB2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5130;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5130 = { sizeof(U3CU3Ec__DisplayClass27_0_t4509160D12EE10A2D091F602DB9DD7A113B7F4DA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5130 = { sizeof(U3CU3Ec__DisplayClass33_0_t048FEFAB0FD85B2EFA30E9ED71D0A3C8DD5E2243), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5131;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5131 = { sizeof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5131 = { sizeof(DatePickerElement_tC9F7AB0EB29119E72FB3F9B2C005AFE1C9442266), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5132;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5132 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5132 = { sizeof(UxmlFactory_tFD72383C157C2C3FAFF59F3834105BD6461D7ABF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5133;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5133 = { sizeof(ParseResult_tA916F16AEAE2A9FC5F3D7CCFD5BFA2FE5B09C484)+ sizeof(RuntimeObject), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5133 = { sizeof(UxmlTraits_tDA9D7D4AE6AC7EB36844E06072E6904ED3DC8423), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5134;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5134 = { sizeof(FieldNotFound_t200160ADCE437043A36556830C7A1C742867EF77), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5134 = { sizeof(U3CU3Ec__DisplayClass27_0_t4509160D12EE10A2D091F602DB9DD7A113B7F4DA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5135;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5135 = { sizeof(GetFieldResponse_tF9C18FE5B76ED6AFEFA7BA4CD88D47E63928C808), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5135 = { sizeof(NumberPadElement_t2473EBEAADDD2206BBD7B7A415B72546CCE7A011), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5136;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5136 = { sizeof(AddJSONContents_tA0877B191FE8359A43765E352E42F45E2A9EB488), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5136 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5137;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5137 = { sizeof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5137 = { sizeof(ParseResult_tA916F16AEAE2A9FC5F3D7CCFD5BFA2FE5B09C484)+ sizeof(RuntimeObject), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5138;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5138 = { sizeof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5138 = { sizeof(FieldNotFound_t200160ADCE437043A36556830C7A1C742867EF77), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5139;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5139 = { sizeof(U3CBakeAsyncU3Ed__144_t5CC28A6267A4E921B9339C070C53472C3FF408DD), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5139 = { sizeof(GetFieldResponse_tF9C18FE5B76ED6AFEFA7BA4CD88D47E63928C808), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5140;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5140 = { sizeof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5140 = { sizeof(AddJSONContents_tA0877B191FE8359A43765E352E42F45E2A9EB488), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5141;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5141 = { sizeof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5141 = { sizeof(U3CCreateAsyncU3Ed__68_tE9C5AE44093001F2540C7C3D54DDAE5BC1C60FF0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5142;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5142 = { sizeof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5142 = { sizeof(U3CParseAsyncU3Ed__73_tFED58AEB3DFC9E4F099906BC1A2C8DA9486F7548), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5143;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5143 = { sizeof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC), -1, sizeof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5143 = { sizeof(U3CBakeAsyncU3Ed__144_t5CC28A6267A4E921B9339C070C53472C3FF408DD), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5144;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5144 = { sizeof(JSONObjectEnumerator_t943E3CCEC1B0A03D69F4FBD7A99C8355AEC408E5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5144 = { sizeof(U3CPrintAsyncU3Ed__149_t6ECF36D14A0FB96A77CACFD4CC88C27B71221F19), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5145;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5145 = { sizeof(JSONTemplates_tB2F0C81672CE1E84189D978B7126A7A45731620A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5145 = { sizeof(U3CPrintAsyncU3Ed__150_t15F8705A18B93E54CD78DBF9481940C621994B81), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5146;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5146 = { sizeof(__StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5146 = { sizeof(U3CStringifyAsyncU3Ed__151_tB4179317A7E08C8CC38B492A4860D0493088446F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5147;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5147 = { sizeof(U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA), -1, sizeof(U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5147 = { sizeof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC), -1, sizeof(JSONObject_t8EDF02FD857855C9DC72DE51C3FD37EEABC5EBCC_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5148;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5148 = { sizeof(U3CModuleU3E_t66E744E2558AA35C4499FDDF45FBC6369682A695), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5148 = { sizeof(JSONObjectEnumerator_t943E3CCEC1B0A03D69F4FBD7A99C8355AEC408E5), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5149;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5149 = { sizeof(EmbeddedAttribute_t936745E944CFFC931798E2A200748480CC806500), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5149 = { sizeof(JSONTemplates_tB2F0C81672CE1E84189D978B7126A7A45731620A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5150;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5150 = { sizeof(NullableAttribute_t544B22AD62627640760F7713B8E0624ADCFF8D7E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5150 = { sizeof(__StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5151;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5151 = { sizeof(NullableContextAttribute_tACDB0E7FAD9E15A9FE9566EB6D4933796CAD9B18), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5151 = { sizeof(__StaticArrayInitTypeSizeU3D20_tA394C0A7DC4F4F05D2190B09E23BDE8536718D72)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D20_tA394C0A7DC4F4F05D2190B09E23BDE8536718D72), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5152;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5152 = { sizeof(SR_t6A32C805D5F7527751DF149FEBF5B3A8927C73D6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5152 = { sizeof(U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA), -1, sizeof(U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5153;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5153 = { sizeof(LocalAppContextSwitches_t32A03612C8E7838013404DDA832026A71AC1F6BE), -1, sizeof(LocalAppContextSwitches_t32A03612C8E7838013404DDA832026A71AC1F6BE_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5153 = { sizeof(U3CModuleU3E_t66E744E2558AA35C4499FDDF45FBC6369682A695), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5154;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5154 = { sizeof(U3CU3Ec_tE5FC9D65B3489A2167871CB768759D115B176988), -1, sizeof(U3CU3Ec_tE5FC9D65B3489A2167871CB768759D115B176988_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5154 = { sizeof(EmbeddedAttribute_t936745E944CFFC931798E2A200748480CC806500), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5155;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5155 = { sizeof(LocalAppContext_tD045B134093312B71751DE03CA81AFBB6B115C8E), -1, sizeof(LocalAppContext_tD045B134093312B71751DE03CA81AFBB6B115C8E_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5155 = { sizeof(NullableAttribute_t544B22AD62627640760F7713B8E0624ADCFF8D7E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5156;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5156 = { sizeof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66), -1, sizeof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5156 = { sizeof(NullableContextAttribute_tACDB0E7FAD9E15A9FE9566EB6D4933796CAD9B18), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5157;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5157 = { sizeof(AutoIncrementValue_tB454D864DCB48A3C8EB2F806BD0AB284BB735BCE), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5157 = { sizeof(SR_t6A32C805D5F7527751DF149FEBF5B3A8927C73D6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5158;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5158 = { sizeof(AutoIncrementInt64_t602ECA0D293E98D04B4BDB5F3C6291CA44C4B5EC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5158 = { sizeof(LocalAppContextSwitches_t32A03612C8E7838013404DDA832026A71AC1F6BE), -1, sizeof(LocalAppContextSwitches_t32A03612C8E7838013404DDA832026A71AC1F6BE_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5159;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5159 = { sizeof(AutoIncrementBigInteger_tAAD6FA93B80FC7044741284466A29DBBE81AA71E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5159 = { sizeof(U3CU3Ec_tE5FC9D65B3489A2167871CB768759D115B176988), -1, sizeof(U3CU3Ec_tE5FC9D65B3489A2167871CB768759D115B176988_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5160;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5160 = { sizeof(DataException_t1E99D3FCC3CF588E58AF44A54A2B111AB0CF0C6C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5160 = { sizeof(LocalAppContext_tD045B134093312B71751DE03CA81AFBB6B115C8E), -1, sizeof(LocalAppContext_tD045B134093312B71751DE03CA81AFBB6B115C8E_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5161;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5161 = { sizeof(ConstraintException_t3D8BB68B8E10EF5FD7D8C494FBB249FB87FBEC8A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5161 = { sizeof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66), -1, sizeof(DataColumn_t07796C0DD83AD590E7C821E08FE04A38FE8B1A66_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5162;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5162 = { sizeof(DeletedRowInaccessibleException_t8466124DCF8870B5336EB5F7C95D7DF60E43A01E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5162 = { sizeof(AutoIncrementValue_tB454D864DCB48A3C8EB2F806BD0AB284BB735BCE), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5163;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5163 = { sizeof(DuplicateNameException_t86A6D0292722472E1293F1E8D45341596E5F89B5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5163 = { sizeof(AutoIncrementInt64_t602ECA0D293E98D04B4BDB5F3C6291CA44C4B5EC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5164;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5164 = { sizeof(InRowChangingEventException_tF344A9506DC53C967832DC802108CA9A7C63D280), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5164 = { sizeof(AutoIncrementBigInteger_tAAD6FA93B80FC7044741284466A29DBBE81AA71E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5165;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5165 = { sizeof(InvalidConstraintException_tA5890E36289BC3637A71DEFC0968024A29327DC3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5165 = { sizeof(DataException_t1E99D3FCC3CF588E58AF44A54A2B111AB0CF0C6C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5166;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5166 = { sizeof(NoNullAllowedException_t27935733232F27CF551B50EBACFDA4F04DE91E41), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5166 = { sizeof(ConstraintException_t3D8BB68B8E10EF5FD7D8C494FBB249FB87FBEC8A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5167;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5167 = { sizeof(ReadOnlyException_t6547E786D60C9701D099E018DEC817F0A31F0E8A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5167 = { sizeof(DeletedRowInaccessibleException_t8466124DCF8870B5336EB5F7C95D7DF60E43A01E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5168;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5168 = { sizeof(RowNotInTableException_t8B7B96BB944A9922835DF1C8928075CDEC6C23E7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5168 = { sizeof(DuplicateNameException_t86A6D0292722472E1293F1E8D45341596E5F89B5), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5169;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5169 = { sizeof(VersionNotFoundException_tEBDA70AE9FADECF16EBF2EEAA1678AFBF53E630C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5169 = { sizeof(InRowChangingEventException_tF344A9506DC53C967832DC802108CA9A7C63D280), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5170;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5170 = { sizeof(ExceptionBuilder_t01A677260708E7450A9923314D162AB474E5F02D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5170 = { sizeof(InvalidConstraintException_tA5890E36289BC3637A71DEFC0968024A29327DC3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5171;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5171 = { sizeof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B), -1, sizeof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5171 = { sizeof(NoNullAllowedException_t27935733232F27CF551B50EBACFDA4F04DE91E41), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5172;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5172 = { sizeof(RowDiffIdUsageSection_t157154888DA88AD7D8A00E97657B47BCFEE3AF0D)+ sizeof(RuntimeObject), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5172 = { sizeof(ReadOnlyException_t6547E786D60C9701D099E018DEC817F0A31F0E8A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5173;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5173 = { sizeof(DSRowDiffIdUsageSection_tAA85427FBBFA116FDA0BD0EA17A579EF777C716A)+ sizeof(RuntimeObject), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5173 = { sizeof(RowNotInTableException_t8B7B96BB944A9922835DF1C8928075CDEC6C23E7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5174;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5174 = { sizeof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07), -1, sizeof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5174 = { sizeof(VersionNotFoundException_tEBDA70AE9FADECF16EBF2EEAA1678AFBF53E630C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5175;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5175 = { sizeof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762), -1, sizeof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5175 = { sizeof(ExceptionBuilder_t01A677260708E7450A9923314D162AB474E5F02D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5176;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5176 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5176 = { sizeof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B), -1, sizeof(DataSet_t1F72E9737C995EBFDCF793C87CAC3196EA02411B_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5177;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5177 = { sizeof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF), -1, sizeof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5177 = { sizeof(RowDiffIdUsageSection_t157154888DA88AD7D8A00E97657B47BCFEE3AF0D)+ sizeof(RuntimeObject), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5178;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5178 = { sizeof(U3CU3Ec_tD622A96437AE64F04CC6B3A2C6F14D4CF28C7144), -1, sizeof(U3CU3Ec_tD622A96437AE64F04CC6B3A2C6F14D4CF28C7144_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5178 = { sizeof(DSRowDiffIdUsageSection_tAA85427FBBFA116FDA0BD0EA17A579EF777C716A)+ sizeof(RuntimeObject), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5179;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5179 = { sizeof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7), -1, sizeof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5179 = { sizeof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07), -1, sizeof(DataTable_t9240A0D6726299C55832BF4EE085C864A1CCBB07_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5180;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5180 = { sizeof(U3CU3Ec_tB8127E34FCC2CA7AC281B4957191BEFF3918B5E3), -1, sizeof(U3CU3Ec_tB8127E34FCC2CA7AC281B4957191BEFF3918B5E3_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5180 = { sizeof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762), -1, sizeof(FunctionNode_tC8525D61DE7B727405041623289EB5ECA7A9C762_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5181;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5181 = { sizeof(TypeLimiter_t25F5D4241586C6FA3CEB589BF78A434EF5EA2241), -1, 0, sizeof(TypeLimiter_t25F5D4241586C6FA3CEB589BF78A434EF5EA2241_ThreadStaticFields) };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5181 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5182;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5182 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5182 = { sizeof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF), -1, sizeof(Function_tAC32D286B7613834FFF024AD86D93B70554173BF_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5183;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5183 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5183 = { sizeof(U3CU3Ec_tD622A96437AE64F04CC6B3A2C6F14D4CF28C7144), -1, sizeof(U3CU3Ec_tD622A96437AE64F04CC6B3A2C6F14D4CF28C7144_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5184;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5184 = { sizeof(InternalDataCollectionBase_tDBDE593FD7AB64DA7E3C512E49C0E0B396D3DDB2), -1, sizeof(InternalDataCollectionBase_tDBDE593FD7AB64DA7E3C512E49C0E0B396D3DDB2_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5184 = { sizeof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7), -1, sizeof(Scope_tBABB6470E28ED4FFD41EF4F72E953C268DBC6FA7_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5185;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5185 = { sizeof(ColumnTypeConverter_t1101FCEB013096E798CD45B1CC27756BC47667BF), -1, sizeof(ColumnTypeConverter_t1101FCEB013096E798CD45B1CC27756BC47667BF_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5185 = { sizeof(U3CU3Ec_tB8127E34FCC2CA7AC281B4957191BEFF3918B5E3), -1, sizeof(U3CU3Ec_tB8127E34FCC2CA7AC281B4957191BEFF3918B5E3_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5186;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5186 = { sizeof(DataCommonEventSource_tC3BB57E78CED1A7EFBCC8F852266121F4641CBFE), -1, sizeof(DataCommonEventSource_tC3BB57E78CED1A7EFBCC8F852266121F4641CBFE_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5186 = { sizeof(TypeLimiter_t25F5D4241586C6FA3CEB589BF78A434EF5EA2241), -1, 0, sizeof(TypeLimiter_t25F5D4241586C6FA3CEB589BF78A434EF5EA2241_ThreadStaticFields) };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5187;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5187 = { sizeof(Constraint_t0A8908A502F0A089936D95EF44F76F9628CFB50A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5187 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5188;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5188 = { sizeof(ConstraintCollection_tE6135623B0068FD56F0D15E13FFA1882D36BDD40), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5188 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5189;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5189 = { sizeof(ConstraintConverter_tFE2E3B65929062B1C9A5681BA1037FF601F0521E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5189 = { sizeof(InternalDataCollectionBase_tDBDE593FD7AB64DA7E3C512E49C0E0B396D3DDB2), -1, sizeof(InternalDataCollectionBase_tDBDE593FD7AB64DA7E3C512E49C0E0B396D3DDB2_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5190;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5190 = { sizeof(ConstraintEnumerator_t449C9ABFA44F2D009B1672ACAE220DB0921BF2C0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5190 = { sizeof(ColumnTypeConverter_t1101FCEB013096E798CD45B1CC27756BC47667BF), -1, sizeof(ColumnTypeConverter_t1101FCEB013096E798CD45B1CC27756BC47667BF_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5191;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5191 = { sizeof(ForeignKeyConstraintEnumerator_t73CDA7DF702057B15267DED0938C77C1DAE3544F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5191 = { sizeof(DataCommonEventSource_tC3BB57E78CED1A7EFBCC8F852266121F4641CBFE), -1, sizeof(DataCommonEventSource_tC3BB57E78CED1A7EFBCC8F852266121F4641CBFE_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5192;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5192 = { sizeof(ChildForeignKeyConstraintEnumerator_t5737E0EBD52A50D48CE8992CEA1693F38EA96D4E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5192 = { sizeof(Constraint_t0A8908A502F0A089936D95EF44F76F9628CFB50A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5193;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5193 = { sizeof(ParentForeignKeyConstraintEnumerator_tEF13F4C70F7BF1FB919AD971A85A9823CE2ABDC6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5193 = { sizeof(ConstraintCollection_tE6135623B0068FD56F0D15E13FFA1882D36BDD40), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5194;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5194 = { sizeof(DataColumnChangeEventArgs_t69C41BC0C5140FCEDBD2BBBB132E0706D2871CD4), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5194 = { sizeof(ConstraintConverter_tFE2E3B65929062B1C9A5681BA1037FF601F0521E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5195;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5195 = { sizeof(DataColumnChangeEventHandler_t666070D5D5C9A6CF6E9FA12E6FC15B7DB20C8959), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5195 = { sizeof(ConstraintEnumerator_t449C9ABFA44F2D009B1672ACAE220DB0921BF2C0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5196;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5196 = { sizeof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5196 = { sizeof(ForeignKeyConstraintEnumerator_t73CDA7DF702057B15267DED0938C77C1DAE3544F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5197;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5197 = { sizeof(DataColumnPropertyDescriptor_tE3123E3564D152BE2D346B300BA8C33FF9A9C0B3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5197 = { sizeof(ChildForeignKeyConstraintEnumerator_t5737E0EBD52A50D48CE8992CEA1693F38EA96D4E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5198;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5198 = { sizeof(ColumnError_t3D871FBB7F0AF24C2D8AF6F334C1D65729079274)+ sizeof(RuntimeObject), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5198 = { sizeof(ParentForeignKeyConstraintEnumerator_tEF13F4C70F7BF1FB919AD971A85A9823CE2ABDC6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5199;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5199 = { sizeof(DataError_tEE3A28C2A673D369980814389991CD62F45E56A1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5199 = { sizeof(DataColumnChangeEventArgs_t69C41BC0C5140FCEDBD2BBBB132E0706D2871CD4), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5200;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5200 = { sizeof(DataKey_tC6DF14FCD651ACE82D9C872CFC449847B000F73A)+ sizeof(RuntimeObject), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5200 = { sizeof(DataColumnChangeEventHandler_t666070D5D5C9A6CF6E9FA12E6FC15B7DB20C8959), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5201;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5201 = { sizeof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656), -1, sizeof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5201 = { sizeof(DataColumnCollection_t8F6538DA2E98DED6F9FBD06C4C475533A548630E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5202;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5202 = { sizeof(DataTableRelationCollection_t6FC73ED4218AAA6300DB4967F24DB33AE5D055B2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5202 = { sizeof(DataColumnPropertyDescriptor_tE3123E3564D152BE2D346B300BA8C33FF9A9C0B3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5203;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5203 = { sizeof(DataSetRelationCollection_t78152AF6B7C521569DB5643A62570653A2FE981A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5203 = { sizeof(ColumnError_t3D871FBB7F0AF24C2D8AF6F334C1D65729079274)+ sizeof(RuntimeObject), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5204;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5204 = { sizeof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956), -1, sizeof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5204 = { sizeof(DataError_tEE3A28C2A673D369980814389991CD62F45E56A1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5205;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5205 = { sizeof(DataRelationPropertyDescriptor_tD2A16A5E7FA286C7D9C3C16E0D4C60A7FD2AC5D9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5205 = { sizeof(DataKey_tC6DF14FCD651ACE82D9C872CFC449847B000F73A)+ sizeof(RuntimeObject), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5206;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5206 = { sizeof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388), -1, sizeof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5206 = { sizeof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656), -1, sizeof(DataRelation_tCB36A11AB39874353B080F3CD6432C4F9828C656_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5207;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5207 = { sizeof(DataRowBuilder_t8EFCEBE1AE55392AAE53DA15D2B334C56BB14566), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5207 = { sizeof(DataTableRelationCollection_t6FC73ED4218AAA6300DB4967F24DB33AE5D055B2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5208;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5208 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5208 = { sizeof(DataSetRelationCollection_t78152AF6B7C521569DB5643A62570653A2FE981A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5209;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5209 = { sizeof(DataRowChangeEventArgs_t46DE926622BF954E7BE60FB4D0D6FBE0A5BC533C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5209 = { sizeof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956), -1, sizeof(DataRelationCollection_tA8655ADC9860DD89FDC0317E38C95CB740BC2956_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5210;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5210 = { sizeof(DataRowChangeEventHandler_t2F295C9D2283CBF4D109CBDFCD141EF2A58B24BF), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5210 = { sizeof(DataRelationPropertyDescriptor_tD2A16A5E7FA286C7D9C3C16E0D4C60A7FD2AC5D9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5211;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5211 = { sizeof(DataRowTree_tE2B5C209F0D2D3B72A2F747AEFD4F76CBDB92AAF), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5211 = { sizeof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388), -1, sizeof(DataRow_t4C2743279B40E332809F4E6EE3443B75E4C38388_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5212;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5212 = { sizeof(DataRowCollection_t77048F68C7B973AFF280E6C540CE321E242FF738), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5212 = { sizeof(DataRowBuilder_t8EFCEBE1AE55392AAE53DA15D2B334C56BB14566), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5213;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5213 = { sizeof(DataRowCreatedEventHandler_t9A8B728761AB985BA0979A4447A269DF5D429029), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5213 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5214;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5214 = { sizeof(DataSetClearEventhandler_t66917FBEC6137CBE9E5D72CB53E1FF6EBE8333E1), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5214 = { sizeof(DataRowChangeEventArgs_t46DE926622BF954E7BE60FB4D0D6FBE0A5BC533C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5215;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5215 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5215 = { sizeof(DataRowChangeEventHandler_t2F295C9D2283CBF4D109CBDFCD141EF2A58B24BF), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5216;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5216 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5216 = { sizeof(DataRowTree_tE2B5C209F0D2D3B72A2F747AEFD4F76CBDB92AAF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5217;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5217 = { sizeof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B), -1, sizeof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5217 = { sizeof(DataRowCollection_t77048F68C7B973AFF280E6C540CE321E242FF738), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5218;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5218 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5218 = { sizeof(DataRowCreatedEventHandler_t9A8B728761AB985BA0979A4447A269DF5D429029), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5219;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5219 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5219 = { sizeof(DataSetClearEventhandler_t66917FBEC6137CBE9E5D72CB53E1FF6EBE8333E1), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5220;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5220 = { sizeof(DataTableClearEventArgs_tA4EABDD0DB37EE6362BF319FA94FF694D2FF52A8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5220 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5221;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5221 = { sizeof(DataTableClearEventHandler_tE15A0F0DEDDCCACFBD4F9F19F462C1FE90746B1B), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5221 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5222;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5222 = { sizeof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997), -1, sizeof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5222 = { sizeof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B), -1, sizeof(DataRowView_t51724505EADBB0C11EEA0252510644143191B23B_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5223;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5223 = { sizeof(DataTableNewRowEventArgs_t8D29EF7BEF61C5A41A00F28BE1508DAED3A987F3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5223 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5224;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5224 = { sizeof(DataTableNewRowEventHandler_t874CE0332A55E1F8A8CF67458AF71CE73975D827), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5224 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5225;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5225 = { sizeof(DataTableTypeConverter_t506CC2F52B4C3BDCA7B60DB91D9AC2620B07BCC7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5225 = { sizeof(DataTableClearEventArgs_tA4EABDD0DB37EE6362BF319FA94FF694D2FF52A8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5226;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5226 = { sizeof(DataRowReferenceComparer_tD1541229FDF72ECDA6003834593323E205266CA8), -1, sizeof(DataRowReferenceComparer_tD1541229FDF72ECDA6003834593323E205266CA8_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5226 = { sizeof(DataTableClearEventHandler_tE15A0F0DEDDCCACFBD4F9F19F462C1FE90746B1B), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5227;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5227 = { sizeof(DataView_t882C19B1455AFCE770D60A43A690096801824A50), -1, sizeof(DataView_t882C19B1455AFCE770D60A43A690096801824A50_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5227 = { sizeof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997), -1, sizeof(DataTableCollection_t9F8C02B7597B3B56A0DBB3313545C0AC3A4FE997_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5228;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5228 = { sizeof(DataViewListener_t0CBA8E7649653B4E902870C8631CE7361109E5BA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5228 = { sizeof(DataTableNewRowEventArgs_t8D29EF7BEF61C5A41A00F28BE1508DAED3A987F3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5229;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5229 = { sizeof(DataViewManager_t83DBD1D4E13D40F95A49F5EFB88BE0F60049B1F8), -1, sizeof(DataViewManager_t83DBD1D4E13D40F95A49F5EFB88BE0F60049B1F8_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5229 = { sizeof(DataTableNewRowEventHandler_t874CE0332A55E1F8A8CF67458AF71CE73975D827), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5230;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5230 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5230 = { sizeof(DataTableTypeConverter_t506CC2F52B4C3BDCA7B60DB91D9AC2620B07BCC7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5231;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5231 = { sizeof(DataViewSetting_tB99FD9B965F9FD3E9BDB703E1A0B851FC8357601), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5231 = { sizeof(DataRowReferenceComparer_tD1541229FDF72ECDA6003834593323E205266CA8), -1, sizeof(DataRowReferenceComparer_tD1541229FDF72ECDA6003834593323E205266CA8_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5232;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5232 = { sizeof(DataViewSettingCollection_tE1DD2D306B5849B4C616A6D4DBF8167744F49C73), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5232 = { sizeof(DataView_t882C19B1455AFCE770D60A43A690096801824A50), -1, sizeof(DataView_t882C19B1455AFCE770D60A43A690096801824A50_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5233;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5233 = { sizeof(DefaultValueTypeConverter_t30873F22C066A99FB484DF367EDC7066639DED21), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5233 = { sizeof(DataViewListener_t0CBA8E7649653B4E902870C8631CE7361109E5BA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5234;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5234 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5234 = { sizeof(DataViewManager_t83DBD1D4E13D40F95A49F5EFB88BE0F60049B1F8), -1, sizeof(DataViewManager_t83DBD1D4E13D40F95A49F5EFB88BE0F60049B1F8_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5235;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5235 = { sizeof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5235 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5236;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5236 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5236 = { sizeof(DataViewSetting_tB99FD9B965F9FD3E9BDB703E1A0B851FC8357601), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5237;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5237 = { sizeof(BinaryNode_t3DCCF8A8D60415E4A7840794E4A436A1847F6434), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5237 = { sizeof(DataViewSettingCollection_tE1DD2D306B5849B4C616A6D4DBF8167744F49C73), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5238;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5238 = { sizeof(LikeNode_tCC12858E3042D59646C8429CA0B8A8583C5E8001), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5238 = { sizeof(DefaultValueTypeConverter_t30873F22C066A99FB484DF367EDC7066639DED21), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5239;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5239 = { sizeof(ConstNode_t9063DADCD9C2FC188F898B8EFBD918E634BE0426), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5239 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5240;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5240 = { sizeof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5240 = { sizeof(AggregateNode_tDF993665905B71BFA7DE01E9B5E7007D7FFB2FC3), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5241;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5241 = { sizeof(ExpressionNode_t377E2E82FCBACA8E4C9CFE1C6640CAC1BF1F3C31), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5241 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5242;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5242 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5242 = { sizeof(BinaryNode_t3DCCF8A8D60415E4A7840794E4A436A1847F6434), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5243;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5243 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5243 = { sizeof(LikeNode_tCC12858E3042D59646C8429CA0B8A8583C5E8001), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5244;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5244 = { sizeof(ReservedWords_t2834E11516C795E0AD880A651793517590DFCF87)+ sizeof(RuntimeObject), sizeof(ReservedWords_t2834E11516C795E0AD880A651793517590DFCF87_marshaled_pinvoke), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5244 = { sizeof(ConstNode_t9063DADCD9C2FC188F898B8EFBD918E634BE0426), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5245;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5245 = { sizeof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311), -1, sizeof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5245 = { sizeof(DataExpression_t8B426B55556F5C9CD0AADB61EA0AE306F9AD72C6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5246;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5246 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5246 = { sizeof(ExpressionNode_t377E2E82FCBACA8E4C9CFE1C6640CAC1BF1F3C31), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5247;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5247 = { sizeof(OperatorInfo_t4BD7DBE5BC0BEA2933256855151EF404D454A054), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5247 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5248;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5248 = { sizeof(InvalidExpressionException_t65A0B84C5E8F1628BA2DCE9FF4D9B8E76D44F253), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5248 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5249;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5249 = { sizeof(EvaluateException_t78BD6A3F4B827B5CB5688268A536B3C304A6BC2C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5249 = { sizeof(ReservedWords_t2834E11516C795E0AD880A651793517590DFCF87)+ sizeof(RuntimeObject), sizeof(ReservedWords_t2834E11516C795E0AD880A651793517590DFCF87_marshaled_pinvoke), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5250;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5250 = { sizeof(SyntaxErrorException_t61EEBCDA188FBE67CA507AAB1DD179427A326A5C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5250 = { sizeof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311), -1, sizeof(ExpressionParser_tF1402BCC536E58E0FC153624C9FF367A3179A311_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5251;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5251 = { sizeof(ExprException_t103DC39019F327567E3E35A7713671DFCF521A40), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5251 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5252;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5252 = { 0, -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5252 = { sizeof(OperatorInfo_t4BD7DBE5BC0BEA2933256855151EF404D454A054), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5253;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5253 = { sizeof(LookupNode_t5D2F3718D344ABEABC8ED9A93702FC26BACC0598), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5253 = { sizeof(InvalidExpressionException_t65A0B84C5E8F1628BA2DCE9FF4D9B8E76D44F253), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5254;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5254 = { sizeof(NameNode_tFFE53AC842315A80CB3A2EC2BB84167C7F52DA05), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5254 = { sizeof(EvaluateException_t78BD6A3F4B827B5CB5688268A536B3C304A6BC2C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5255;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5255 = { sizeof(Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3), -1, sizeof(Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5255 = { sizeof(SyntaxErrorException_t61EEBCDA188FBE67CA507AAB1DD179427A326A5C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5256;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5256 = { sizeof(UnaryNode_t9B28C8CC1834B7C756EBE299CE2CFC1C845E66FE), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5256 = { sizeof(ExprException_t103DC39019F327567E3E35A7713671DFCF521A40), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5257;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5257 = { sizeof(ZeroOpNode_tE36719E363E813DC2EB69B2BA556C1CA87EB23E8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5257 = { 0, -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5258;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5258 = { sizeof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5258 = { sizeof(LookupNode_t5D2F3718D344ABEABC8ED9A93702FC26BACC0598), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5259;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5259 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5259 = { sizeof(NameNode_tFFE53AC842315A80CB3A2EC2BB84167C7F52DA05), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5260;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5260 = { sizeof(MergeFailedEventArgs_tD558C7567041B46FB078148A378B82DDC56EE74D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5260 = { sizeof(Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3), -1, sizeof(Operators_tF28485BC2B1176C9AFEA3F94F70F8843DFA953A3_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5261;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5261 = { sizeof(MergeFailedEventHandler_t9EB4948FFEF2AC7BC45273146717EFDA9A2EB9A9), sizeof(Il2CppMethodPointer), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5261 = { sizeof(UnaryNode_t9B28C8CC1834B7C756EBE299CE2CFC1C845E66FE), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5262;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5262 = { sizeof(Merger_t5C1852C0F57515F0E9813E01BADE3E993AAB1618), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5262 = { sizeof(ZeroOpNode_tE36719E363E813DC2EB69B2BA556C1CA87EB23E8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5263;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5263 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5263 = { sizeof(ForeignKeyConstraint_tBEE8801AF7B2F7F6C806B5347D18CEE1294A9062), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5264;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5264 = { sizeof(PrimaryKeyTypeConverter_t4B0AB822F25A0F925BD2CFD3139F9F18B63EFE00), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5264 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5265;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5265 = { sizeof(PropertyCollection_t531D3CA9714C3D7818C1B1C139A9C4F04B73EE7C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5265 = { sizeof(MergeFailedEventArgs_tD558C7567041B46FB078148A378B82DDC56EE74D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5266;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5266 = { sizeof(Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB)+ sizeof(RuntimeObject), sizeof(Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB_marshaled_pinvoke), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5266 = { sizeof(MergeFailedEventHandler_t9EB4948FFEF2AC7BC45273146717EFDA9A2EB9A9), sizeof(Il2CppMethodPointer), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5267;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5267 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5267 = { sizeof(Merger_t5C1852C0F57515F0E9813E01BADE3E993AAB1618), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5268;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize5268 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5269;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5269 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5269 = { sizeof(PrimaryKeyTypeConverter_t4B0AB822F25A0F925BD2CFD3139F9F18B63EFE00), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5270;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5270 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5270 = { sizeof(PropertyCollection_t531D3CA9714C3D7818C1B1C139A9C4F04B73EE7C), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5271;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5271 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5271 = { sizeof(Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB)+ sizeof(RuntimeObject), sizeof(Range_t9EC5E2092369BE26B499D5A6583CFAA391DDBACB_marshaled_pinvoke), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5272;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5272 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5272 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5273;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5273 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5273 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5274;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize5274 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5275;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5275 = { sizeof(RecordManager_t5525269209BE5391607F8C811470AC2EC5C8FA4A), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5275 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5276;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5276 = { sizeof(RelatedView_t591696A54F587B0C81FED986F360C882C72C4B27), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5276 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5277;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5277 = { sizeof(RelationshipConverter_tBD824CEB69C28E5ED6194ED61EDC3D1E65FC2688), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5277 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5278;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5278 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5278 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5279;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5279 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5279 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5280;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5280 = { sizeof(IndexField_t6285D0782FB7D55EC60F7DFB20AF7D3E7D37B795)+ sizeof(RuntimeObject), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5280 = { sizeof(RecordManager_t5525269209BE5391607F8C811470AC2EC5C8FA4A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5281;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5281 = { sizeof(IndexTree_t5A9D1B6E4C2AF3B18E6CC799F1A38063EAA53887), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5281 = { sizeof(RelatedView_t591696A54F587B0C81FED986F360C882C72C4B27), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5282;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5282 = { sizeof(U3CU3Ec_tFC2DECDE050AB35738091954807A0FC2A3F1DC7B), -1, sizeof(U3CU3Ec_tFC2DECDE050AB35738091954807A0FC2A3F1DC7B_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5282 = { sizeof(RelationshipConverter_tBD824CEB69C28E5ED6194ED61EDC3D1E65FC2688), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5283;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5283 = { sizeof(U3CU3Ec__DisplayClass86_0_t2030930DA758AAE7D177FAD4BEA2211440B58935), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5283 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5284;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5284 = { sizeof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483), -1, sizeof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5284 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5285;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5285 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5285 = { sizeof(IndexField_t6285D0782FB7D55EC60F7DFB20AF7D3E7D37B795)+ sizeof(RuntimeObject), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5286;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5286 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5286 = { sizeof(IndexTree_t5A9D1B6E4C2AF3B18E6CC799F1A38063EAA53887), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5287;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5287 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5287 = { sizeof(U3CU3Ec_tFC2DECDE050AB35738091954807A0FC2A3F1DC7B), -1, sizeof(U3CU3Ec_tFC2DECDE050AB35738091954807A0FC2A3F1DC7B_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5288;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5288 = { sizeof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5288 = { sizeof(U3CU3Ec__DisplayClass86_0_t2030930DA758AAE7D177FAD4BEA2211440B58935), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5289;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5289 = { sizeof(UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5289 = { sizeof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483), -1, sizeof(Index_tB35755A4A90336B5A005AD1320AAF1219DEE2483_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5290;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5290 = { sizeof(NameType_t9A191CCF4A4CCB9A5F54655450D73FFE60EB9FA8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5290 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5291;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5291 = { sizeof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F), -1, sizeof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5291 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5292;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5292 = { sizeof(XMLDiffLoader_tE5FEAD7AB597ECE6809A83884799433C9A1E4BB9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5292 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5293;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5293 = { sizeof(XMLSchema_t9EDB17EF8C9AFCB233D33028808DB72EB139EBB1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5293 = { sizeof(SimpleType_tE6F54AF1D35994BBDB2AEB808DB8C87AB7477D14), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5294;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5294 = { sizeof(ConstraintTable_t83EB48047A8B05AC17EC9E08C2F39667CA1275F6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5294 = { sizeof(UniqueConstraint_tE48A79D2F7DE0EA4A3F1BF5BB322C383E60465F6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5295;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5295 = { sizeof(NameType_t2D08B98343EC7DF287BEDD836726A091D75600AA), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5295 = { sizeof(NameType_t9A191CCF4A4CCB9A5F54655450D73FFE60EB9FA8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5296;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5296 = { sizeof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C), -1, sizeof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5296 = { sizeof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F), -1, sizeof(XDRSchema_t098728516CF1586B3022EF4B60EFA61F1A2A350F_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5297;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5297 = { sizeof(XmlIgnoreNamespaceReader_tC21578F68E398675807C9A5F591DF61ECC999704), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5297 = { sizeof(XMLDiffLoader_tE5FEAD7AB597ECE6809A83884799433C9A1E4BB9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5298;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5298 = { sizeof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5298 = { sizeof(XMLSchema_t9EDB17EF8C9AFCB233D33028808DB72EB139EBB1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5299;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5299 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5299 = { sizeof(ConstraintTable_t83EB48047A8B05AC17EC9E08C2F39667CA1275F6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5300;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5300 = { sizeof(XmlNodeIdentety_tE9FABD8AD66EABA03F76B44DBB4A1B8B37F091EB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5300 = { sizeof(NameType_t2D08B98343EC7DF287BEDD836726A091D75600AA), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5301;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5301 = { sizeof(XmlNodeIdHashtable_t050C2BF886A07F63E01E2F5A03C9332950CB381E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5301 = { sizeof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C), -1, sizeof(XSDSchema_t3BD7A85B5B77669F2A8AC189553BBDC0DC9B112C_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5302;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5302 = { sizeof(TableSchemaInfo_tF9B150D256CF384DEC7A5EEECE93A3790E8934E0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5302 = { sizeof(XmlIgnoreNamespaceReader_tC21578F68E398675807C9A5F591DF61ECC999704), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5303;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5303 = { sizeof(XmlToDatasetMap_t19FF0595E40611860F3ACECE2AAA720524F0A6FB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5303 = { sizeof(XmlDataLoader_tBDF13482A7B47DDD1EEA870B67C75A75F8A9ADF0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5304;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize5304 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5305;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5305 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5305 = { sizeof(XmlNodeIdentety_tE9FABD8AD66EABA03F76B44DBB4A1B8B37F091EB), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5306;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5306 = { sizeof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5306 = { sizeof(XmlNodeIdHashtable_t050C2BF886A07F63E01E2F5A03C9332950CB381E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5307;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5307 = { sizeof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5307 = { sizeof(TableSchemaInfo_tF9B150D256CF384DEC7A5EEECE93A3790E8934E0), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5308;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5308 = { sizeof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5308 = { sizeof(XmlToDatasetMap_t19FF0595E40611860F3ACECE2AAA720524F0A6FB), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5309;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5309 = { sizeof(DataTextWriter_t189D3446F5A88FFBE9EA19A0E69D8ADCB8BABAF4), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5309 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5310;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5310 = { sizeof(DataTextReader_t65C0AE9D12962CD315069CA9DC18BE80120D2D25), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5310 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5311;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5311 = { sizeof(SQLResource_t27E5E08A5D2E2656605F1733A3A25C38097D51D5), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5311 = { sizeof(XmlTreeGen_tDABA250349A4B0B3B1F62AF7136D3D7609FFF897), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5312;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5312 = { 0, -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5312 = { sizeof(NewDiffgramGen_t7DF688D99741DAFA8B591B08F0B6C67532D6AA97), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5313;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5313 = { sizeof(SqlBinary_tEFB13C14B44E4388798A2F7DB48438E16DE4E347)+ sizeof(RuntimeObject), sizeof(SqlBinary_tEFB13C14B44E4388798A2F7DB48438E16DE4E347_marshaled_pinvoke), sizeof(SqlBinary_tEFB13C14B44E4388798A2F7DB48438E16DE4E347_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5313 = { sizeof(XmlDataTreeWriter_tC4343E3227DE095CC2173F9209F95B0EB1C518C6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5314;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5314 = { sizeof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7)+ sizeof(RuntimeObject), sizeof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7), sizeof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5314 = { sizeof(DataTextWriter_t189D3446F5A88FFBE9EA19A0E69D8ADCB8BABAF4), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5315;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5315 = { sizeof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46)+ sizeof(RuntimeObject), sizeof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_marshaled_pinvoke), sizeof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5315 = { sizeof(DataTextReader_t65C0AE9D12962CD315069CA9DC18BE80120D2D25), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5316;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5316 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5316 = { sizeof(SQLResource_t27E5E08A5D2E2656605F1733A3A25C38097D51D5), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5317;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5317 = { sizeof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5317 = { 0, -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5318;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5318 = { sizeof(SqlChars_tFC993551370464CFEFD6F7C82D476B7C3AF1174F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5318 = { sizeof(SqlBinary_tEFB13C14B44E4388798A2F7DB48438E16DE4E347)+ sizeof(RuntimeObject), sizeof(SqlBinary_tEFB13C14B44E4388798A2F7DB48438E16DE4E347_marshaled_pinvoke), sizeof(SqlBinary_tEFB13C14B44E4388798A2F7DB48438E16DE4E347_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5319;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5319 = { sizeof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2)+ sizeof(RuntimeObject), sizeof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_marshaled_pinvoke), sizeof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5319 = { sizeof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7)+ sizeof(RuntimeObject), sizeof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7), sizeof(SqlBoolean_tAD22108BE5F656A5AAFE19B054B2CA56C0AEE1D7_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5320;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5320 = { sizeof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406)+ sizeof(RuntimeObject), sizeof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406), sizeof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5320 = { sizeof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46)+ sizeof(RuntimeObject), sizeof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_marshaled_pinvoke), sizeof(SqlByte_t39089DB566BD0047D5ED18807B145019FB0F0B46_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5321;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5321 = { sizeof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98)+ sizeof(RuntimeObject), sizeof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98_marshaled_pinvoke), sizeof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5321 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5322;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5322 = { sizeof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7)+ sizeof(RuntimeObject), sizeof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7_marshaled_pinvoke), sizeof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5322 = { sizeof(SqlBytes_t7672C327152FBD1C61DD8B3044F22F518E1622C7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5323;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5323 = { sizeof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B)+ sizeof(RuntimeObject), sizeof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_marshaled_pinvoke), sizeof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5323 = { sizeof(SqlChars_tFC993551370464CFEFD6F7C82D476B7C3AF1174F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5324;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5324 = { sizeof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152)+ sizeof(RuntimeObject), sizeof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_marshaled_pinvoke), sizeof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5324 = { sizeof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2)+ sizeof(RuntimeObject), sizeof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_marshaled_pinvoke), sizeof(SqlDateTime_tFB5902479382E8A61934E274E7BBF3280A3D25B2_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5325;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5325 = { sizeof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272)+ sizeof(RuntimeObject), sizeof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_marshaled_pinvoke), sizeof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5325 = { sizeof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406)+ sizeof(RuntimeObject), sizeof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406), sizeof(SqlDecimal_t7A833A6D857AB79C4B2E4011CB728AEC6954D406_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5326;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5326 = { sizeof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB)+ sizeof(RuntimeObject), sizeof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_marshaled_pinvoke), sizeof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5326 = { sizeof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98)+ sizeof(RuntimeObject), sizeof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98_marshaled_pinvoke), sizeof(SqlDouble_t028838C05B8C2E359848BEDB40C41CCCAA11CC98_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5327;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5327 = { sizeof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767)+ sizeof(RuntimeObject), sizeof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767_marshaled_pinvoke), sizeof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5327 = { sizeof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7)+ sizeof(RuntimeObject), sizeof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7_marshaled_pinvoke), sizeof(SqlGuid_t93C33E370E5D3A344A15F9EFD9A2D4177576DED7_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5328;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5328 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5328 = { sizeof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B)+ sizeof(RuntimeObject), sizeof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_marshaled_pinvoke), sizeof(SqlInt16_t30ED9856D3373398B6005B34D664C64EE224260B_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5329;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5329 = { sizeof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D)+ sizeof(RuntimeObject), -1, sizeof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5329 = { sizeof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152)+ sizeof(RuntimeObject), sizeof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_marshaled_pinvoke), sizeof(SqlInt32_t50DA35BC9FD9C46AA933DCF8195B2EE92064D152_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5330;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5330 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5330 = { sizeof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272)+ sizeof(RuntimeObject), sizeof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_marshaled_pinvoke), sizeof(SqlInt64_t6F2A4BE192CBAA1059DDAB0D02FEDF4EDEAD6272_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5331;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5331 = { sizeof(SqlTypeException_t93D97B141C16DC7DC601ED2ED8166B0596C4494E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5331 = { sizeof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB)+ sizeof(RuntimeObject), sizeof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_marshaled_pinvoke), sizeof(SqlMoney_t88BD587F422EA297502BC57B18010762C03531BB_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5332;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5332 = { sizeof(SqlNullValueException_t84216F8C86727B62B1C84EFCE7CFC403674ECAD7), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5332 = { sizeof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767)+ sizeof(RuntimeObject), sizeof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767_marshaled_pinvoke), sizeof(SqlSingle_tE807CFF8CCE4E77475D51223A37ADC73BC205767_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5333;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5333 = { sizeof(SqlTruncateException_t981F75EEF207F703C7397D094331E8026DD67E22), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5333 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5334;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5334 = { sizeof(SqlStreamChars_tFA7483114D21578BE0DD18D1F1C86926B9682FB8), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5334 = { sizeof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D)+ sizeof(RuntimeObject), -1, sizeof(SqlString_t49F9D31E7FD7F45509E26DEFEB61F006965D588D_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5335;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5335 = { sizeof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A), -1, sizeof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5335 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5336;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5336 = { sizeof(SqlXmlStreamWrapper_tA9F7A1E4AC5B9EA4C1963D95D14F573B55950F93), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5336 = { sizeof(SqlTypeException_t93D97B141C16DC7DC601ED2ED8166B0596C4494E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5337;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5337 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5337 = { sizeof(SqlNullValueException_t84216F8C86727B62B1C84EFCE7CFC403674ECAD7), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5338;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5338 = { sizeof(TempAssemblyComparer_t707E444B0527620C656AFC504DD81FE07EB285DB), -1, sizeof(TempAssemblyComparer_t707E444B0527620C656AFC504DD81FE07EB285DB_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5338 = { sizeof(SqlTruncateException_t981F75EEF207F703C7397D094331E8026DD67E22), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5339;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5339 = { sizeof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0), -1, sizeof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5339 = { sizeof(SqlStreamChars_tFA7483114D21578BE0DD18D1F1C86926B9682FB8), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5340;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5340 = { sizeof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0), -1, sizeof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5340 = { sizeof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A), -1, sizeof(SqlXml_tF404C3AC7DBB1462C00F4E9CA75EF9C804F23D0A_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5341;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5341 = { sizeof(BigIntegerStorage_t94814F0D7616BD78EFFC472C9B6608DB05B5D64B), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5341 = { sizeof(SqlXmlStreamWrapper_tA9F7A1E4AC5B9EA4C1963D95D14F573B55950F93), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5342;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5342 = { sizeof(BooleanStorage_t091B46091B7E5F6994B38B5E4FB83653D271995F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5342 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5343;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5343 = { sizeof(ByteStorage_t4E4B11DED4E1A56305B098A376DF61D33B76DC77), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5343 = { sizeof(TempAssemblyComparer_t707E444B0527620C656AFC504DD81FE07EB285DB), -1, sizeof(TempAssemblyComparer_t707E444B0527620C656AFC504DD81FE07EB285DB_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5344;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5344 = { sizeof(CharStorage_t7CF08E832A05D6BDB9AEE3BFDA946EB569C64ED9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5344 = { sizeof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0), -1, sizeof(ObjectStorage_t816E88583419792A49925A19C8692C8DF3AA99F0_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5345;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5345 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5345 = { sizeof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0), -1, sizeof(ADP_t2C39CD1D5CEFC1B88FF6F7C7AD1916F0FD538CC0_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5346;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5346 = { sizeof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A), -1, sizeof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5346 = { sizeof(BigIntegerStorage_t94814F0D7616BD78EFFC472C9B6608DB05B5D64B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5347;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5347 = { sizeof(DateTimeOffsetStorage_tAD74524FE51000993C4987F283F5F8E6CCD8DBE1), -1, sizeof(DateTimeOffsetStorage_tAD74524FE51000993C4987F283F5F8E6CCD8DBE1_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5347 = { sizeof(BooleanStorage_t091B46091B7E5F6994B38B5E4FB83653D271995F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5348;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5348 = { sizeof(DateTimeStorage_tB8D2C02DD263236D5B77BEE5B463C3D557FD5B3F), -1, sizeof(DateTimeStorage_tB8D2C02DD263236D5B77BEE5B463C3D557FD5B3F_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5348 = { sizeof(ByteStorage_t4E4B11DED4E1A56305B098A376DF61D33B76DC77), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5349;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5349 = { sizeof(DecimalStorage_t1753109C7DB1408B95B51E2A22254DECA145F474), -1, sizeof(DecimalStorage_t1753109C7DB1408B95B51E2A22254DECA145F474_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5349 = { sizeof(CharStorage_t7CF08E832A05D6BDB9AEE3BFDA946EB569C64ED9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5350;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5350 = { sizeof(DoubleStorage_tD6DF760F78FE2A592AF0C23C692F415A4E4DA771), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5350 = { sizeof(int32_t)+ sizeof(RuntimeObject), sizeof(int32_t), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5351;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5351 = { sizeof(Int16Storage_t3D7A41313C6D0493BA7C4D8021B260CF7628B8EE), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5351 = { sizeof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A), -1, sizeof(DataStorage_t862E6C556F9F1FB0BA5A4F51D926C40944A1EC7A_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5352;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5352 = { sizeof(Int32Storage_t34B3D3CD496E429A16060E410E2FC649178C9FB2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5352 = { sizeof(DateTimeOffsetStorage_tAD74524FE51000993C4987F283F5F8E6CCD8DBE1), -1, sizeof(DateTimeOffsetStorage_tAD74524FE51000993C4987F283F5F8E6CCD8DBE1_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5353;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5353 = { sizeof(Int64Storage_t876DBABE607D9123D4C3E81012343A67DFB904F6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5353 = { sizeof(DateTimeStorage_tB8D2C02DD263236D5B77BEE5B463C3D557FD5B3F), -1, sizeof(DateTimeStorage_tB8D2C02DD263236D5B77BEE5B463C3D557FD5B3F_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5354;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5354 = { sizeof(SByteStorage_tC708187C51C47E787ECDAE1E7D929C30CE3A123E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5354 = { sizeof(DecimalStorage_t1753109C7DB1408B95B51E2A22254DECA145F474), -1, sizeof(DecimalStorage_t1753109C7DB1408B95B51E2A22254DECA145F474_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5355;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5355 = { sizeof(SqlConvert_tD17B55647EA91B11AC73B6CA2B625750065E9A9D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5355 = { sizeof(DoubleStorage_tD6DF760F78FE2A592AF0C23C692F415A4E4DA771), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5356;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5356 = { sizeof(SqlBinaryStorage_t19158585475C535899BA1612DD9E69784D5920C2), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5356 = { sizeof(Int16Storage_t3D7A41313C6D0493BA7C4D8021B260CF7628B8EE), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5357;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5357 = { sizeof(SqlByteStorage_t4355B707BEF895413D851CB53C2DCA232AD15C22), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5357 = { sizeof(Int32Storage_t34B3D3CD496E429A16060E410E2FC649178C9FB2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5358;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5358 = { sizeof(SqlBytesStorage_t7EEDFB376E68067D2AFF8D6C905F45F3CCD402D1), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5358 = { sizeof(Int64Storage_t876DBABE607D9123D4C3E81012343A67DFB904F6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5359;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5359 = { sizeof(SqlCharsStorage_tABB186AD86A32C603909AE52FA669C533D975675), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5359 = { sizeof(SByteStorage_tC708187C51C47E787ECDAE1E7D929C30CE3A123E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5360;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5360 = { sizeof(SqlDateTimeStorage_t61FEBC82DEF1D37E0CC05A1DED1961AC5BA06E23), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5360 = { sizeof(SqlConvert_tD17B55647EA91B11AC73B6CA2B625750065E9A9D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5361;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5361 = { sizeof(SqlDecimalStorage_t441A81FB2EBA2ECD471F6DF8FF650B7F81110E17), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5361 = { sizeof(SqlBinaryStorage_t19158585475C535899BA1612DD9E69784D5920C2), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5362;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5362 = { sizeof(SqlDoubleStorage_t0DECABF667CA933EB7456ABAA7CC258E66971383), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5362 = { sizeof(SqlByteStorage_t4355B707BEF895413D851CB53C2DCA232AD15C22), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5363;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5363 = { sizeof(SqlGuidStorage_tDF1FC414689723A6400F8E45E3DEA113BC4E7C0D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5363 = { sizeof(SqlBytesStorage_t7EEDFB376E68067D2AFF8D6C905F45F3CCD402D1), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5364;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5364 = { sizeof(SqlInt16Storage_t33D075AC0E657F836F3690503BE595FC190429E6), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5364 = { sizeof(SqlCharsStorage_tABB186AD86A32C603909AE52FA669C533D975675), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5365;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5365 = { sizeof(SqlInt32Storage_tC0E8F4C5A4F407E22E86EFC30FC5AE7E59ED8883), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5365 = { sizeof(SqlDateTimeStorage_t61FEBC82DEF1D37E0CC05A1DED1961AC5BA06E23), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5366;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5366 = { sizeof(SqlInt64Storage_t8723D45757F6629D826FF4C353550DF53A9875CB), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5366 = { sizeof(SqlDecimalStorage_t441A81FB2EBA2ECD471F6DF8FF650B7F81110E17), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5367;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5367 = { sizeof(SqlMoneyStorage_t73DD2C8B83244A1B6651985BDF32387A74662B30), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5367 = { sizeof(SqlDoubleStorage_t0DECABF667CA933EB7456ABAA7CC258E66971383), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5368;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5368 = { sizeof(SqlSingleStorage_t521641843FBC1C8159B0D17D082F680912027D31), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5368 = { sizeof(SqlGuidStorage_tDF1FC414689723A6400F8E45E3DEA113BC4E7C0D), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5369;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5369 = { sizeof(SqlStringStorage_t94C5DE64AC3395FA6A9931AE0AD1561E5F73B22F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5369 = { sizeof(SqlInt16Storage_t33D075AC0E657F836F3690503BE595FC190429E6), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5370;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5370 = { sizeof(SqlBooleanStorage_tAE0880B17BCAC85D90CFCC823D50B112BC0BF731), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5370 = { sizeof(SqlInt32Storage_tC0E8F4C5A4F407E22E86EFC30FC5AE7E59ED8883), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5371;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5371 = { sizeof(SingleStorage_tE1D8B663170EBC119509B3C6D430FEC995193170), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5371 = { sizeof(SqlInt64Storage_t8723D45757F6629D826FF4C353550DF53A9875CB), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5372;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5372 = { sizeof(U3CU3Ec__DisplayClass6_0_tA94B883F7263633503099BA2D2DA99C3A9A63977), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5372 = { sizeof(SqlMoneyStorage_t73DD2C8B83244A1B6651985BDF32387A74662B30), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5373;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5373 = { sizeof(SqlUdtStorage_t5F263716B666F5A31BD1DC9AC94981BF3185F067), -1, sizeof(SqlUdtStorage_t5F263716B666F5A31BD1DC9AC94981BF3185F067_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5373 = { sizeof(SqlSingleStorage_t521641843FBC1C8159B0D17D082F680912027D31), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5374;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5374 = { sizeof(StringStorage_t5623F56E3F6C0F837E59522606FA5E4A1A63A0AC), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5374 = { sizeof(SqlStringStorage_t94C5DE64AC3395FA6A9931AE0AD1561E5F73B22F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5375;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5375 = { sizeof(TimeSpanStorage_tEB2C3069E8F22098F48B807F4CDDCDD5322E4F14), -1, sizeof(TimeSpanStorage_tEB2C3069E8F22098F48B807F4CDDCDD5322E4F14_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5375 = { sizeof(SqlBooleanStorage_tAE0880B17BCAC85D90CFCC823D50B112BC0BF731), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5376;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5376 = { sizeof(UInt16Storage_t7C13FE69DB3D901E0F3A122269F4030DE5FFE6F1), -1, sizeof(UInt16Storage_t7C13FE69DB3D901E0F3A122269F4030DE5FFE6F1_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5376 = { sizeof(SingleStorage_tE1D8B663170EBC119509B3C6D430FEC995193170), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5377;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5377 = { sizeof(UInt32Storage_tE443657FB5A2B5CB890027F5F90788A6EB08A93B), -1, sizeof(UInt32Storage_tE443657FB5A2B5CB890027F5F90788A6EB08A93B_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5377 = { sizeof(U3CU3Ec__DisplayClass6_0_tA94B883F7263633503099BA2D2DA99C3A9A63977), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5378;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5378 = { sizeof(UInt64Storage_t68ED94D155B4DC8ED4AB06F0018867A3A1B0709B), -1, sizeof(UInt64Storage_t68ED94D155B4DC8ED4AB06F0018867A3A1B0709B_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5378 = { sizeof(SqlUdtStorage_t5F263716B666F5A31BD1DC9AC94981BF3185F067), -1, sizeof(SqlUdtStorage_t5F263716B666F5A31BD1DC9AC94981BF3185F067_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5379;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5379 = { sizeof(__StaticArrayInitTypeSizeU3D36_t5DFB8228BC57D9CD6B42A53688F48793E6DAA9D4)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D36_t5DFB8228BC57D9CD6B42A53688F48793E6DAA9D4), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5379 = { sizeof(StringStorage_t5623F56E3F6C0F837E59522606FA5E4A1A63A0AC), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5380;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5380 = { sizeof(__StaticArrayInitTypeSizeU3D38_t5C677D32187456C0AE0B43ED3AA78B292A4ADCC4)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D38_t5C677D32187456C0AE0B43ED3AA78B292A4ADCC4), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5380 = { sizeof(TimeSpanStorage_tEB2C3069E8F22098F48B807F4CDDCDD5322E4F14), -1, sizeof(TimeSpanStorage_tEB2C3069E8F22098F48B807F4CDDCDD5322E4F14_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5381;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5381 = { sizeof(__StaticArrayInitTypeSizeU3D52_tED95E9726E6FE716D48863E9A8521D5525AEE99C)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D52_tED95E9726E6FE716D48863E9A8521D5525AEE99C), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5381 = { sizeof(UInt16Storage_t7C13FE69DB3D901E0F3A122269F4030DE5FFE6F1), -1, sizeof(UInt16Storage_t7C13FE69DB3D901E0F3A122269F4030DE5FFE6F1_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5382;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5382 = { sizeof(__StaticArrayInitTypeSizeU3D64_t44B99CEA9CF46C49BE965A9F9F9FEA108BD64970)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D64_t44B99CEA9CF46C49BE965A9F9F9FEA108BD64970), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5382 = { sizeof(UInt32Storage_tE443657FB5A2B5CB890027F5F90788A6EB08A93B), -1, sizeof(UInt32Storage_tE443657FB5A2B5CB890027F5F90788A6EB08A93B_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5383;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5383 = { sizeof(__StaticArrayInitTypeSizeU3D152_tD226678CEEBED2D4F85243437A61F5E21DC667F9)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D152_tD226678CEEBED2D4F85243437A61F5E21DC667F9), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5383 = { sizeof(UInt64Storage_t68ED94D155B4DC8ED4AB06F0018867A3A1B0709B), -1, sizeof(UInt64Storage_t68ED94D155B4DC8ED4AB06F0018867A3A1B0709B_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5384;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5384 = { sizeof(__StaticArrayInitTypeSizeU3D176_t7311E17E385322EBCED3FDFC17F9FD6B5DAA8BEE)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D176_t7311E17E385322EBCED3FDFC17F9FD6B5DAA8BEE), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5384 = { sizeof(__StaticArrayInitTypeSizeU3D36_t5DFB8228BC57D9CD6B42A53688F48793E6DAA9D4)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D36_t5DFB8228BC57D9CD6B42A53688F48793E6DAA9D4), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5385;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5385 = { sizeof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C), -1, sizeof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields), 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5385 = { sizeof(__StaticArrayInitTypeSizeU3D38_t5C677D32187456C0AE0B43ED3AA78B292A4ADCC4)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D38_t5C677D32187456C0AE0B43ED3AA78B292A4ADCC4), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5386;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5386 = { sizeof(U3CModuleU3E_tA3942657997767549ED3B944EB77AFA183BBF4B9), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5386 = { sizeof(__StaticArrayInitTypeSizeU3D52_tED95E9726E6FE716D48863E9A8521D5525AEE99C)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D52_tED95E9726E6FE716D48863E9A8521D5525AEE99C), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5387;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5387 = { sizeof(SR_tF79CE2856F7D3AF3AE5D28C5C52C986CAFBE262F), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5387 = { sizeof(__StaticArrayInitTypeSizeU3D64_t44B99CEA9CF46C49BE965A9F9F9FEA108BD64970)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D64_t44B99CEA9CF46C49BE965A9F9F9FEA108BD64970), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5388;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5388 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5388 = { sizeof(__StaticArrayInitTypeSizeU3D152_tD226678CEEBED2D4F85243437A61F5E21DC667F9)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D152_tD226678CEEBED2D4F85243437A61F5E21DC667F9), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5389;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5389 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5389 = { sizeof(__StaticArrayInitTypeSizeU3D176_t7311E17E385322EBCED3FDFC17F9FD6B5DAA8BEE)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D176_t7311E17E385322EBCED3FDFC17F9FD6B5DAA8BEE), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5390;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5390 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5390 = { sizeof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C), -1, sizeof(U3CPrivateImplementationDetailsU3E_t7A9A2AD29BEDCB07843BEF77FA3BA6C06C48D73C_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5391;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5391 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5391 = { sizeof(U3CModuleU3E_tA3942657997767549ED3B944EB77AFA183BBF4B9), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5392;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize5392 = { 0, 0, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize5392 = { sizeof(SR_tF79CE2856F7D3AF3AE5D28C5C52C986CAFBE262F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5393;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize5393 = { 0, 0, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize5394;
